@@ -474,7 +474,7 @@ Art. 84. § 1. Ustanowienie obrońcy lub wyznaczenie obrońcy z urzędu uprawnia
 
 § 2. Wyznaczenie obrońcy z urzędu nakłada na obrońcę obowiązek podejmowania czynności procesowych do prawomocnego zakończenia postępowania. Jeżeli jednak czynności należy dokonać poza siedzibą lub miejscem zamieszkania obrońcy z urzędu, prezes sądu, przed którym ma być dokonana czynność, a w postępowaniu przygotowawczym prezes sądu rejonowego miejsca czynności, wyznacza dla dokonania tej czynności, na wniosek dotychczasowego obrońcy, innego obrońcę spośród miejscowych adwokatów.
 
-§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji lub złożenia wniosku o wznowienie postępowania.
+§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym, w postępowaniu o stwierdzenie nieważności orzeczenia lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację, wniosek o stwierdzenie nieważności orzeczenia lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji, złożenia wniosku o stwierdzenie nieważności orzeczenia lub wniosku o wznowienie postępowania.
 
 Art. 85. § 1. Obrońca może bronić kilku oskarżonych, jeżeli ich interesy nie pozostają w sprzeczności.
 
@@ -572,37 +572,43 @@ Art. 100. § 1. Orzeczenie lub zarządzenie wydane na rozprawie ogłasza się us
 
 § 6. Po ogłoszeniu lub przy doręczeniu orzeczenia należy pouczyć uczestników postępowania o przysługującym im prawie, terminie i sposobie wniesienia środka zaskarżenia lub o tym, że orzeczenie nie podlega zaskarżeniu.
 
-Art. 101. § 1. Orzeczenie jest nieważne z mocy samego prawa, jeżeli:
+Art. 101. § 1. Wyrok, nakaz karny, a także postanowienie zamykające drogę do wydania wyroku, w przedmiocie warunkowego umorzenia postępowania albo środka zabezpieczającego, oddalające wniosek o wznowienie postępowania oraz wydane na podstawie art. 420 § 1 lub 2, są nieważne z mocy samego prawa, jeżeli:
 
 1) oskarżony nie podlegał orzecznictwu polskich sądów karnych,
 
-2) w wydaniu orzeczenia brała udział osoba nieuprawniona do orzekania bądź podlegająca wyłączeniu na podstawie art. 40 § 1 pkt 1-3 lub 6 oraz § 2 i 3,
+2) w wydaniu orzeczenia brała udział osoba nieuprawniona albo niezdolna do orzekania bądź podlegająca wyłączeniu na podstawie art. 40 § 1 pkt 1-3 lub 6 oraz § 2 i 3,
 
-3) zostało wydane pomimo to, że inne postępowanie karne co do tego samego czynu tej samej osoby zostało już prawomocnie ukończone,
+3) orzeczenie zostało wydane pomimo to, że inne postępowanie karne co do tego samego czynu tej samej osoby zostało już prawomocnie ukończone,
 
-4) orzeczono karę lub środek karny nie znane ustawie,
+4) orzeczono karę, środek karny lub środek zabezpieczający nie znane ustawie,
 
-5) zapadło z naruszeniem zasady większości głosów lub nie zostało podpisane przez którąkolwiek z osób biorących udział w jego wydaniu,
+5) orzeczenie zapadło z naruszeniem zasady większości głosów lub nie zostało podpisane przez którąkolwiek z osób biorących udział w jego wydaniu,
 
 6) sąd orzekł w składzie nie znanym ustawie,
 
-7) zachodzi sprzeczność w treści orzeczenia, uniemożliwiająca jego wykonanie,
-
-8) zachodzi inna, co najmniej równie poważna obraza prawa.
+7) zachodzi sprzeczność w treści orzeczenia, uniemożliwiająca jego wykonanie.
 
 § 2. Orzeczenie wydane przez sąd w sprawie o wykroczenie, pomimo braku podstaw do rozpoznania sprawy w postępowaniu sądowym, nie jest z tego powodu nieważne.
 
 Art. 102. § 1. Każdy organ postępowania jest obowiązany przedstawić uchybienie stanowiące przyczynę nieważności orzeczenia sądowi właściwemu do stwierdzenia nieważności.
 
-§ 2. Nieważność z mocy samego prawa stwierdza na posiedzeniu z urzędu, z inicjatywy organu postępowania albo na wniosek strony, sąd apelacyjny w składzie trzech sędziów. O nieważności jednak orzeczenia sądu apelacyjnego oraz Sądu Najwyższego orzeka Sąd Najwyższy. Sąd Najwyższy orzeka o nieważności wydanego przez siebie orzeczenia w składzie siedmiu sędziów.
+§ 2. Nieważność z mocy samego prawa stwierdza na posiedzeniu z urzędu, z inicjatywy organu postępowania albo na wniosek strony, sąd apelacyjny w składzie trzech sędziów. O nieważności orzeczenia sądu apelacyjnego oraz Sądu Najwyższego orzeka Sąd Najwyższy. Sąd Najwyższy orzeka o nieważności wydanego przez siebie orzeczenia w składzie siedmiu sędziów, chyba że orzeczenie zostało wydane jednoosobowo.
 
-§ 3. Stwierdzając nieważność orzeczenia sąd, w razie potrzeby, przekazuje sprawę komu należy lub podejmuje inne odpowiednie rozstrzygnięcie.
+§ 3. Wniosek strony o stwierdzenie nieważności orzeczenia, jeżeli nie pochodzi od prokuratora, powinien być sporządzony i podpisany przez adwokata albo radcę prawnego będącego pełnomocnikiem. Wniosek powinien zawierać wskazanie przyczyny nieważności oraz uzasadnienie.
 
-§ 4. Na postanowienie w przedmiocie nieważności przysługuje zażalenie, chyba że wydał je Sąd Najwyższy.
+§ 4. Jeżeli wniosek nie pochodzi od prokuratora, strona dołącza dowód uiszczenia opłaty sądowej w wysokości stanowiącej połowę opłaty od kasacji. Przepisy art. 527 § 2-4 stosuje się odpowiednio.
 
-§ 5. W posiedzeniu mają prawo wziąć udział strony, obrońcy i pełnomocnicy.
+§ 5. Prezes sądu właściwego do stwierdzenia nieważności orzeczenia odmawia przyjęcia wniosku, jeżeli został złożony przez osobę nieuprawnioną lub jest niedopuszczalny z mocy ustawy.
 
-Art. 103. § 1. W razie rozpoznawania z urzędu kwestii nieważności sąd wstrzymuje wykonanie orzeczenia. W innych wypadkach sąd może wstrzymać wykonanie.
+§ 6. Na zarządzenie w sprawie, o której mowa w § 5, oraz na zarządzenie odmawiające przyjęcia wniosku na podstawie art. 120 § 2 przysługuje zażalenie do sądu właściwego do rozpoznania wniosku. Przepis § 3 zdanie pierwsze stosuje się odpowiednio.
+
+§ 7. Przyjęty wniosek strony doręcza się pozostałym stronom, ich obrońcom i pełnomocnikom, którzy w terminie 14 dni od doręczenia mogą przedstawić sądowi na piśmie swoje stanowisko. Sąd rozpoznaje kwestię nieważności na posiedzeniu bez udziału stron, chyba że prezes sądu lub sąd postanowi inaczej.
+
+§ 8. Stwierdzając nieważność orzeczenia, sąd, w razie potrzeby, przekazuje sprawę, komu należy, lub podejmuje inne odpowiednie rozstrzygnięcie.
+
+§ 9. Na postanowienie w przedmiocie nieważności przysługuje zażalenie, chyba że wydał je Sąd Najwyższy.
+
+Art. 103. § 1. W razie rozpoznawania kwestii nieważności sąd może wstrzymać wykonanie orzeczenia. Wstrzymując wykonanie orzeczenia, sąd może zastosować środek zapobiegawczy. Przepis art. 538 stosuje się odpowiednio.
 
 § 2. Jeżeli nieważność zostanie stwierdzona wyłącznie na skutek środka odwoławczego wniesionego na korzyść oskarżonego, w dalszym postępowaniu nie można orzec na jego niekorzyść w porównaniu z nieważnym orzeczeniem. Nie dotyczy to wypadku określonego w art. 101 § 1 pkt 4.
 
@@ -1034,7 +1040,7 @@ Art. 179. § 1. Osoby obowiązane do zachowania tajemnicy państwowej mogą być
 
 Art. 180. § 1. Osoby obowiązane do zachowania tajemnicy służbowej lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator zwolni te osoby od obowiązku zachowania tajemnicy.
 
-§ 2. Osoby obowiązane do zachowania tajemnicy adwokackiej, lekarskiej lub dziennikarskiej mogą być przesłuchane co do faktów objętych tą tajemnicą tylko wtedy, gdy to jest niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. O przesłuchaniu lub zezwoleniu na przesłuchanie decyduje sąd. Na postanowienie sądu przysługuje zażalenie.
+§ 2. Osoby obowiązane do zachowania tajemnicy adwokackiej, radcy prawnego, lekarskiej lub dziennikarskiej mogą być przesłuchane co do faktów objętych tą tajemnicą tylko wtedy, gdy to jest niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. O przesłuchaniu lub zezwoleniu na przesłuchanie decyduje sąd. Na postanowienie sądu przysługuje zażalenie.
 
 § 3. Zwolnienie dziennikarza od obowiązku zachowania tajemnicy nie może dotyczyć danych umożliwiających identyfikację autora materiału prasowego, listu do redakcji lub innego materiału o tym charakterze, jak również identyfikację osób udzielających informacji opublikowanych lub przekazanych do opublikowania, jeżeli osoby te zastrzegły nieujawnianie powyższych danych.
 
@@ -1508,7 +1514,7 @@ Art. 250. § 1. Tymczasowe aresztowanie może nastąpić tylko na mocy postanowi
 
 Art. 251. § 1. W postanowieniu o zastosowaniu środka zapobiegawczego należy wymienić osobę, zarzucany jej czyn, jego kwalifikację prawną oraz podstawę prawną zastosowania tego środka.
 
-§ 2. W postanowieniu o zastosowaniu tymczasowego aresztowania należy określić czas jego trwania, a ponadto oznaczyć termin, do którego aresztowanie ma trwać.
+§ 2. W postanowieniu o zastosowaniu tymczasowego aresztowania należy określić czas jego trwania, a ponadto oznaczyć termin, do którego aresztowanie ma trwać. Obowiązek każdorazowego oznaczenia terminu stosowania tymczasowego aresztowania trwa do uprawomocnienia się orzeczenia kończącego postępowanie. W przedmiocie tymczasowego aresztowania po wydaniu orzeczenia kończącego postępowanie orzeka sąd, który wydał to orzeczenie, a w razie przekazania sprawy do drugiej instancji - sąd odwoławczy.
 
 § 3. Uzasadnienie postanowienia o zastosowaniu środka zapobiegawczego powinno zawierać przedstawienie dowodów świadczących o popełnieniu przez oskarżonego przestępstwa oraz przytoczenie okoliczności wskazujących na istnienie podstawy i konieczność zastosowania środka zapobiegawczego. W wypadku tymczasowego aresztowania należy ponadto wyjaśnić, dlaczego nie uznano za wystarczające zastosowanie innego środka zapobiegawczego.
 
@@ -1522,7 +1528,9 @@ Art. 253. § 1. Środek zapobiegawczy należy niezwłocznie uchylić lub zmieni�
 
 § 2. Zastosowany przez sąd środek zapobiegawczy może być w postępowaniu przygotowawczym uchylony lub zmieniony na łagodniejszy również przez prokuratora.
 
-Art. 254. Oskarżony może składać w każdym czasie wniosek o uchylenie lub zmianę środka zapobiegawczego; w przedmiocie wniosku rozstrzyga najpóźniej w ciągu 3 dni prokurator, a po wniesieniu aktu oskarżenia do sądu - sąd, przed którym sprawa się toczy. Na postanowienie sądu w przedmiocie wniosku zażalenie nie przysługuje, a w razie wniesienia zażalenia na postanowienie prokuratora, przepisu art. 252 § 2 nie stosuje się.
+Art. 254. § 1. Oskarżony może składać w każdym czasie wniosek o uchylenie lub zmianę środka zapobiegawczego; w przedmiocie wniosku rozstrzyga, najpóźniej w ciągu 3 dni, prokurator, a po wniesieniu aktu oskarżenia do sądu - sąd, przed którym sprawa się toczy. Przepisu art. 252 § 2 nie stosuje się, zaś przepis art. 263 § 5 stosuje się odpowiednio.
+
+§ 2. Na postanowienie w przedmiocie wniosku zażalenie przysługuje tylko wtedy, gdy wniosek został złożony po upływie co najmniej 2 miesięcy od dnia rozpoznania poprzedniego wniosku dotyczącego tego samego oskarżonego.
 
 Art. 255. Zawieszenie postępowania nie stoi na przeszkodzie orzekaniu co do środków zapobiegawczych.
 
@@ -1576,17 +1584,17 @@ Art. 262. § 1. Sąd stosujący tymczasowe aresztowanie ma obowiązek:
 
 Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresztowanie, oznacza jego termin na okres nie dłuższy niż 3 miesiące.
 
-§ 2. Jeżeli za względu na szczególne okoliczności sprawy nie można było ukończyć postępowania przygotowawczego w terminie określonym w § 1, na wniosek prokuratora tymczasowe aresztowanie mogą przedłużyć, gdy zachodzi tego potrzeba:
+§ 2. Jeżeli za względu na szczególne okoliczności sprawy nie można było ukończyć postępowania przygotowawczego w terminie określonym w § 1, na wniosek prokuratora, sąd pierwszej instancji właściwy do rozpoznania sprawy, gdy zachodzi tego potrzeba, może przedłużyć tymczasowe aresztowanie na okres, który łącznie nie może przekroczyć 12 miesięcy.
 
-1) sąd właściwy do rozpoznania sprawy - do 6 miesięcy,
+§ 3. Łączny okres stosowania tymczasowego aresztowania do chwili wydania pierwszego wyroku przez sąd pierwszej instancji nie może przekroczyć 2 lat.
 
-2) sąd wyższego rzędu nad sądem właściwym do rozpoznania sprawy - na dalszy okres oznaczony, niezbędny do ukończenia postępowania przygotowawczego, który jednak łącznie nie może przekroczyć 12 miesięcy.
+§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora apelacyjnego - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, celowym przewlekaniem postępowania przez oskarżonego, a także z powodu innych istotnych przeszkód, których usunięcie było niemożliwe.
 
-§ 3. Łączny czas stosowania tymczasowego aresztowania do chwili wydania pierwszego wyroku przez sąd pierwszej instancji nie może przekroczyć 2 lat.
+§ 5. Na postanowienie sądu apelacyjnego wydane na podstawie § 4 przysługuje zażalenie do sądu apelacyjnego orzekającego w składzie trzech sędziów.
 
-§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać tylko Sąd Najwyższy na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek Prokuratora Generalnego - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, celowym przewlekaniem postępowania przez oskarżonego, a także z powodu innych istotnych przeszkód, których usunięcie było niemożliwe.
+§ 6. Z wnioskiem o przedłużenie okresu tymczasowego aresztowania należy wystąpić, z jednoczesnym przesłaniem właściwemu sądowi akt sprawy, nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
 
-§ 5. Z wnioskiem o przedłużenie okresu tymczasowego aresztowania wystąpić należy, z jednoczesnym przesłaniem właściwemu sądowi akt sprawy, nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
+§ 7. Jeżeli zachodzi potrzeba stosowania tymczasowego aresztowania po wydaniu pierwszego wyroku przez sąd pierwszej instancji, każdorazowe jego przedłużenie może następować na okres nie dłuższy niż 3 miesiące.
 
 Art. 264. § 1. W razie uniewinnienia oskarżonego, umorzenia lub warunkowego umorzenia postępowania, warunkowego zawieszenia wykonania kary, wymierzenia kary pozbawienia wolności odpowiadającej co najwyżej okresowi tymczasowego aresztowania, skazania na karę łagodniejszą niż pozbawienie wolności albo w razie odstąpienia od wymierzenia kary, zarządza się niezwłoczne zwolnienie tymczasowo aresztowanego, jeżeli nie jest on pozbawiony wolności w innej sprawie.
 
@@ -1860,7 +1868,7 @@ Art. 309. § 1. Śledztwo prowadzi się w sprawach:
 
 § 2. Śledztwo powinno być ukończone w ciągu 3 miesięcy.
 
-§ 3. W uzasadnionych wypadkach okres śledztwa może być przedłużony przez prokuratora nadrzędnego na dalszy czas oznaczony, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach Prokurator Generalny może przedłużyć okres śledztwa na dalszy czas oznaczony.
+§ 3. W uzasadnionych wypadkach okres śledztwa może być przedłużony przez prokuratora nadrzędnego na dalszy czas oznaczony, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator apelacyjny może przedłużyć okres śledztwa na dalszy czas oznaczony.
 
 Art. 310. § 1. W sprawach, w których prowadzenie śledztwa nie jest obowiązkowe, prowadzi się dochodzenie.
 
@@ -2011,6 +2019,8 @@ Art. 330. § 1. Uchylając postanowienie o umorzeniu postępowania przygotowawcz
 Art. 331. § 1. W ciągu 14 dni od daty zamknięcia śledztwa lub dochodzenia albo od otrzymania aktu oskarżenia sporządzonego w postępowaniu uproszczonym prokurator wnosi do sądu akt oskarżenia albo wydaje postanowienie o umorzeniu, o zawieszeniu postępowania przygotowawczego albo o uzupełnieniu śledztwa lub dochodzenia.
 
 § 2. Jeżeli podejrzany jest tymczasowo aresztowany, termin wymieniony w § 1 wynosi 7 dni.
+
+§ 3. W sprawie, w której wobec podejrzanego stosowane jest tymczasowe aresztowanie, akt oskarżenia należy wnieść nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
 
 Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
@@ -2308,9 +2318,11 @@ Art. 377. § 1. Jeżeli oskarżony wprawił się ze swej winy w stan niezdolnoś
 
 § 6. Wyroku nie uważa się w tym wypadku za zaoczny.
 
-Art. 378. § 1. Jeżeli po rozpoczęciu rozprawy w sprawie, w której oskarżony musi mieć obrońcę, obrońca lub oskarżony wypowiada stosunek obrończy, prezes sądu w wypadku obrony z urzędu wyznacza nowego obrońcę, natomiast w wypadku obrony z wyboru sąd zakreśla oskarżonemu odpowiedni termin do powołania nowego obrońcy, a po bezskutecznym upływie terminu prezes sądu wyznacza obrońcę z urzędu. W razie potrzeby rozprawę przerywa się lub odracza.
+Art. 378. § 1. Jeżeli w sprawie, w której oskarżony musi mieć obrońcę i korzysta z obrony z wyboru, obrońca lub oskarżony wypowiada stosunek obrończy, sąd zakreśla oskarżonemu odpowiedni termin do powołania nowego obrońcy, a po bezskutecznym upływie tego terminu prezes sądu lub sąd wyznacza obrońcę z urzędu. W razie potrzeby rozprawę przerywa się lub odracza.
 
-§ 2. Dotychczasowy obrońca powinien pełnić obowiązek do czasu podjęcia obrony przez nowego obrońcę, chyba że przyczyną wypowiedzenia jest różnica zdań co do linii obrony.
+§ 2. W sprawie, w której oskarżony korzysta z obrońcy z urzędu, sąd na uzasadniony wniosek obrońcy lub oskarżonego zwalnia obrońcę z jego obowiązków i wyznacza oskarżonemu innego obrońcę z urzędu.
+
+§ 3. Wyznaczając nowego obrońcę, sąd jednocześnie podejmuje decyzję, czy dotychczasowy obrońca może bez uszczerbku dla prawa oskarżonego do obrony pełnić swe obowiązki do czasu podjęcia obrony przez nowego obrońcę.
 
 Art. 379. § 1. Gdy sąd wchodzi na salę lub ją opuszcza, wszyscy obecni wstają.
 
@@ -2642,7 +2654,7 @@ Art. 439. § 1. Niezależnie od granic zaskarżenia i podniesionych zarzutów or
 
 § 2. Uchylenie orzeczenia jedynie z powodów określonych w § 1 pkt 5-7 może nastąpić tylko na korzyść oskarżonego.
 
-§ 3. W posiedzeniu mają prawo wziąć udział strony, obrońcy i pełnomocnicy. Przepis art. 451 § 1 stosuje się odpowiednio.
+§ 3. W posiedzeniu mają prawo wziąć udział strony, obrońcy i pełnomocnicy. Przepis art. 451 stosuje się odpowiednio.
 
 Art. 440. Jeżeli utrzymanie orzeczenia w mocy byłoby rażąco niesprawiedliwe, podlega ono zmianie na korzyść oskarżonego albo uchyleniu niezależnie od granic zaskarżenia i podniesionych zarzutów.
 
@@ -2668,7 +2680,7 @@ Art. 443. W razie przekazania sprawy do ponownego rozpoznania wolno w dalszym po
 
 ## Apelacja
 
-Art. 444. Od wyroku sądu pierwszej instancji stronom przysługuje apelacja.
+Art. 444. Od wyroku sądu pierwszej instancji stronom i podmiotowi określonemu w art. 52 Kodeksu karnego przysługuje apelacja.
 
 Art. 445. § 1. Termin do wniesienia apelacji wynosi 14 dni i biegnie dla każdego uprawnionego od daty doręczenia mu wyroku z uzasadnieniem.
 
@@ -2696,9 +2708,7 @@ Art. 450. § 1. Udział w rozprawie prokuratora, a obrońcy w wypadkach określo
 
 § 3. Niestawiennictwo należycie zawiadomionych o terminie rozprawy stron, obrońców lub pełnomocników nie tamuje rozpoznania sprawy, chyba że ich udział jest obowiązkowy.
 
-Art. 451. § 1. Sąd odwoławczy może zarządzić sprowadzenie na rozprawę oskarżonego pozbawionego wolności.
-
-§ 2. Jeżeli wniesiono apelację na niekorzyść oskarżonego co do winy albo apelacja wnosi o wymierzenie lub zaostrzenie kary pozbawienia wolności, sąd odwoławczy zarządza sprowadzenie na rozprawę oskarżonego pozbawionego wolności, chyba że uzna za wystarczającą obecność obrońcy. Jeżeli sąd nie zarządza sprowadzenia oskarżonego, który nie ma obrońcy, wyznacza się obrońcę z urzędu.
+Art. 451. Sąd odwoławczy zarządza sprowadzenie na rozprawę oskarżonego pozbawionego wolności, chyba że uzna za wystarczającą obecność obrońcy. Jeżeli sąd nie zarządza sprowadzenia oskarżonego, który nie ma obrońcy, wyznacza obrońcę z urzędu.
 
 Art. 452. § 1. Sąd odwoławczy nie może przeprowadzić postępowania dowodowego co do istoty sprawy.
 
@@ -2754,7 +2764,7 @@ Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział
 
 § 2. W innych wypadkach sąd odwoławczy może zezwolić stronom lub obrońcy albo pełnomocnikowi na wzięcie udziału w posiedzeniu.
 
-§ 3. Przepis art. 451 § 1 stosuje się odpowiednio.
+§ 3. Przepis art. 451 stosuje się odpowiednio.
 
 Art. 465. § 1. Przepisy dotyczące zażaleń na postanowienia sądu stosuje się odpowiednio do zażaleń na postanowienia prokuratora i prowadzącego dochodzenie.
 
@@ -3066,7 +3076,17 @@ Art. 521. Minister Sprawiedliwości - Prokurator Generalny, a także Rzecznik Pr
 
 Art. 522. Kasację w stosunku do tego samego oskarżonego i od tego samego orzeczenia każdy uprawniony może wnieść tylko raz.
 
-Art. 523. Kasacja może być wniesiona tylko z powodu uchybień wymienionych w art. 439 lub innego rażącego naruszenia prawa, jeżeli mogło ono mieć istotny wpływ na treść orzeczenia; kasacja nie może być wniesiona wyłącznie z powodu niewspółmierności kary.
+Art. 523. § 1. Kasacja może być wniesiona tylko z powodu uchybień wymienionych w art. 439 lub innego rażącego naruszenia prawa, jeżeli mogło ono mieć istotny wpływ na treść orzeczenia; kasacja nie może być wniesiona wyłącznie z powodu niewspółmierności kary.
+
+§ 2. Kasację na korzyść można wnieść jedynie w razie skazania oskarżonego za przestępstwo lub przestępstwo skarbowe na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania.
+
+§ 3. Kasację na niekorzyść można wnieść jedynie w razie uniewinnienia oskarżonego albo umorzenia postępowania z przyczyn wskazanych w art. 17 § 1 pkt 3 i 4 oraz z powodu niepoczytalności sprawcy.
+
+§ 4. Ograniczenia przewidziane w § 2 i 3 nie dotyczą kasacji:
+
+1) wniesionej z powodu uchybień wymienionych w art. 439,
+
+2) w wypadku określonym w art. 521.
 
 Art. 524. § 1. Termin do wniesienia kasacji dla stron wynosi 30 dni od daty doręczenia orzeczenia z uzasadnieniem. Wniosek o doręczenie orzeczenia z uzasadnieniem należy zgłosić w sądzie, który wydał orzeczenie, w terminie zawitym 7 dni od daty ogłoszenia orzeczenia. Przepis art. 445 § 2 stosuje się odpowiednio.
 
@@ -3080,7 +3100,7 @@ Art. 525. § 1. Strona wnosi kasację do Sądu Najwyższego za pośrednictwem s�
 
 Art. 526. § 1. W kasacji należy podać, na czym polega zarzucane uchybienie.
 
-§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Ministra Sprawiedliwości - Prokuratora Generalnego albo Rzecznika Praw Obywatelskich, powinna być sporządzona i podpisana przez adwokata.
+§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Ministra Sprawiedliwości - Prokuratora Generalnego albo Rzecznika Praw Obywatelskich, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika będącego adwokatem albo radcą prawnym.
 
 Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; nie dotyczy to prokuratora.
 
@@ -3088,7 +3108,7 @@ Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; 
 
 § 3. Żołnierz odbywający zasadniczą służbę wojskową lub pełniący służbę wojskową w charakterze kandydata na żołnierza zawodowego nie uiszcza opłaty.
 
-§ 4. Opłata ulega zwrotowi stronie, która ją uiściła, jeżeli kasacja zostanie uwzględniona, chociażby w części.
+§ 4. Opłata ulega zwrotowi stronie, która ją uiściła, jeżeli kasacja zostanie uwzględniona, chociażby w części, albo zostanie cofnięta.
 
 § 5. Minister Sprawiedliwości określa, w drodze rozporządzenia, wysokość opłaty.
 
@@ -3096,19 +3116,23 @@ Art. 528. § 1. Środek odwoławczy nie przysługuje na odmowę:
 
 1) zwolnienia od uiszczenia opłaty, o której mowa w art. 527 § 1,
 
-2) wyznaczenia adwokata w celu sporządzenia kasacji,
+2) wyznaczenia adwokata lub radcy prawnego w celu sporządzenia kasacji,
 
-3) przywrócenia terminu, o którym mowa w art. 524 § 1.
+3) przywrócenia terminu, o którym mowa w art. 524 § 1 zdanie pierwsze.
 
 § 2. Przepis art. 447 § 3 stosuje się odpowiednio.
 
 Art. 529. Wniesieniu i rozpoznaniu kasacji na korzyść oskarżonego nie stoi na przeszkodzie wykonanie kary, zatarcie skazania, akt łaski ani też okoliczność wyłączająca ściganie lub uzasadniająca zawieszenie postępowania.
 
-Art. 530. § 1. W wypadku określonym w art. 525 § 1, przyjmując kasację, prezes sądu doręcza jej odpis pozostałym stronom oraz niezwłocznie przesyła akta sądowi kasacyjnemu, jeżeli sąd, do którego wniesiono kasację, nie jest uprawniony do jej rozpoznania.
+Art. 530. § 1. W wypadku określonym w art. 525 § 1, przyjmując kasację, prezes sądu doręcza jej odpis pozostałym stronom oraz, po złożeniu przez prokuratora pisemnej odpowiedzi na kasację, niezwłocznie przesyła akta sądowi właściwemu do rozpoznania kasacji, jeżeli sąd, do którego wniesiono kasację, nie jest uprawniony do jej rozpoznania.
 
-§ 2. Prezes sądu, do którego wniesiono kasację, odmawia jej przyjęcia, jeżeli zachodzą okoliczności, o których mowa w art. 120 § 2 lub w art. 429 § 1.
+§ 2. Prezes sądu, do którego wniesiono kasację, odmawia jej przyjęcia, jeżeli zachodzą okoliczności, o których mowa w art. 120 § 2 lub w art. 429 § 1, albo gdy kasację oparto na innych powodach niż wskazane w art. 523 § 1.
 
 § 3. Na zarządzenie, o którym mowa w § 2, zażalenie przysługuje do Sądu Najwyższego. Przepis art. 526 § 2 stosuje się odpowiednio. Sąd Najwyższy rozpoznaje zażalenie jednoosobowo.
+
+§ 4. W wypadku przyjęcia kasacji, której prokurator nie uznał za oczywiście bezzasadną, odpis pisemnej odpowiedzi prokuratora na kasację doręcza się pozostałym stronom, ich obrońcom i pełnomocnikom. Dalsze pisma procesowe wnosi się bezpośrednio do sądu kasacyjnego.
+
+§ 5. Prokurator, uznając kasację za oczywiście bezzasadną, przesyła odpis odpowiedzi na kasację pozostałym stronom, ich obrońcom i pełnomocnikom, którzy w terminie 14 dni od otrzymania odpowiedzi prokuratora mogą przedstawić sądowi na piśmie swoje stanowisko.
 
 Art. 531. § 1. Sąd Najwyższy pozostawia bez rozpoznania przyjętą kasację, jeżeli nie odpowiada ona przepisom wymienionym w art. 530 § 2 lub gdy przyjęcie kasacji nastąpiło na skutek niezasadnego przywrócenia terminu.
 
@@ -3124,9 +3148,11 @@ Art. 534. § 1. Jeżeli ustawa nie wymaga wydania wyroku, Sąd Najwyższy orzeka
 
 § 2. Jeżeli kasacja dotyczy orzeczenia Sądu Najwyższego, podlega rozpoznaniu w składzie siedmiu sędziów, chyba że orzeczenie zostało wydane jednoosobowo; w takim wypadku Sąd Najwyższy orzeka w składzie trzech sędziów.
 
-Art. 535. § 1. Kasację od wyroku Sąd Najwyższy rozpoznaje na rozprawie, a od postanowienia może rozpoznać na posiedzeniu, w którym strony mogą wziąć udział. Przepisu art. 451 § 1 nie stosuje się.
+Art. 535. § 1. Kasację od wyroku Sąd Najwyższy rozpoznaje na rozprawie, a od postanowienia może rozpoznać na posiedzeniu, w którym strony mogą wziąć udział. Oskarżonego pozbawionego wolności nie sprowadza się, chyba że prezes sądu lub sąd postanowi inaczej.
 
-§ 2. Sąd Najwyższy oddala na posiedzeniu kasację w razie jej oczywistej bezzasadności. Strony mogą wziąć udział w posiedzeniu. Oddalenie kasacji jako oczywiście bezzasadnej nie wymaga pisemnego uzasadnienia.
+§ 2. Sąd Najwyższy może oddalić na posiedzeniu bez udziału stron kasację w razie jej oczywistej bezzasadności. Nie dotyczy to kasacji wniesionej na podstawie art. 521. Oddalenie kasacji jako oczywiście bezzasadnej nie wymaga pisemnego uzasadnienia.
+
+§ 3. Sąd Najwyższy może uwzględnić w całości na posiedzeniu bez udziału stron kasację wniesioną na korzyść oskarżonego w razie jej oczywistej zasadności.
 
 Art. 536. Sąd Najwyższy rozpoznaje kasację w granicach zaskarżenia i podniesionych zarzutów, a w zakresie szerszym - tylko w wypadkach określonych w art. 435, 439 i 455.
 
@@ -3176,9 +3202,9 @@ Art. 544. § 1. W kwestii wznowienia postępowania orzeka sąd wojewódzki, zaś
 
 § 2. W kwestii wznowienia postępowania zakończonego orzeczeniem sądu apelacyjnego lub Sądu Najwyższego orzeka Sąd Najwyższy w składzie trzech sędziów.
 
-§ 3. W posiedzeniach sądu mają prawo wziąć udział strony, obrońcy i pełnomocnicy.
+§ 3. W kwestii wznowienia postępowania sąd orzeka na posiedzeniu bez udziału stron, chyba że prezes sądu lub sąd postanowi inaczej.
 
-Art. 545. § 1. W postępowaniu o wznowienie stosuje się odpowiednio art. 425 § 2 zdanie pierwsze, § 3 i 4, art. 429, 430 § 1, art. 431, 432, 435, 442, 455, 529, 530, 532 i 538, a w razie wznowienia postępowania na korzyść oskarżonego stosuje się odpowiednio art. 434 i 443.
+Art. 545. § 1. W postępowaniu o wznowienie stosuje się odpowiednio art. 425 § 2 zdanie pierwsze, § 3 i 4, art. 429, 430 § 1, art. 431, 432, 435, 442, 456, 529, 530, 532 i 538, a w razie wznowienia postępowania na korzyść oskarżonego stosuje się odpowiednio art. 434 i 443.
 
 § 2. Wniosek o wznowienie postępowania, jeżeli nie pochodzi od prokuratora, powinien być sporządzony i podpisany przez adwokata. Przepis art. 446 § 2 stosuje się odpowiednio.
 
@@ -3874,7 +3900,7 @@ Art. 656. § 1. W sprawie dwu lub więcej oskarżonych, należącej do właściw
 
 § 2. Jeżeli jednak sprawa należy do właściwości sądów wojskowych różnego rzędu, rozpoznaje ją sąd wyższego rzędu.
 
-Art. 657. § 1. Uprawnienia procesowe Prokuratora Generalnego przysługują również Naczelnemu Prokuratorowi Wojskowemu, jeżeli ustawa nie stanowi inaczej, a uprawnienia prokuratora wojewódzkiego przysługują odpowiednio wojskowemu prokuratorowi okręgowemu.
+Art. 657. § 1. Uprawnienia procesowe Prokuratora Generalnego i prokuratora apelacyjnego przysługują również Naczelnemu Prokuratorowi Wojskowemu, jeżeli ustawa nie stanowi inaczej, a uprawnienia prokuratora okręgowego przysługują odpowiednio wojskowemu prokuratorowi okręgowemu.
 
 § 2. Jeżeli niniejszy kodeks mówi o oskarżycielu publicznym lub prokuratorze, należy rozumieć przez to prokuratora wojskowego.
 
