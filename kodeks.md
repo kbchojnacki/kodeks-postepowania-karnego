@@ -2112,7 +2112,7 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 7) wydania nakazu karnego.
 
-§ 4. Prezes sądu kieruje sprawę na posiedzenie ponadto, gdy zachodzi potrzeba rozważenia możliwości przekazania jej do postępowania mediacyjnego; przepis art. 320 stosuje się odpowiednio.
+§ 4. Prezes sądu kieruje sprawę na posiedzenie ponadto, gdy zachodzi potrzeba rozważenia możliwości przekazania jej do postępowania mediacyjnego; przepis art. 23a stosuje się odpowiednio.
 
 § 5. Jeżeli ustawa nie stanowi inaczej, udział prokuratora w posiedzeniach wymienionych w § 1, 3 i 4 jest obowiązkowy. Inne strony, obrońcy i pełnomocnicy mogą w nich wziąć udział, jeżeli się stawią; zawiadomienie ich nie jest obowiązkowe, chyba że ustawa stanowi inaczej.
 
@@ -2874,7 +2874,7 @@ Art. 488. § 1. Policja na żądanie pokrzywdzonego przyjmuje ustną lub pisemn�
 
 Art. 489. § 1. Rozprawę główną poprzedza posiedzenie pojednawcze, które prowadzi sędzia.
 
-§ 2. Na wniosek lub za zgodą stron sąd może zamiast posiedzenia pojednawczego wyznaczyć odpowiedni termin dla przeprowadzenia postępowania mediacyjnego. Przepis art. 320 stosuje się odpowiednio.
+§ 2. Na wniosek lub za zgodą stron sąd może zamiast posiedzenia pojednawczego wyznaczyć odpowiedni termin dla przeprowadzenia postępowania mediacyjnego. Przepis art. 23a stosuje się odpowiednio.
 
 Art. 490. § 1. Posiedzenie pojednawcze rozpoczyna się wezwaniem stron do pojednania.
 
