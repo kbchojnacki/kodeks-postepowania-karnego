@@ -452,13 +452,15 @@ Art. 74. § 1. Oskarżony nie ma obowiązku dowodzenia swej niewinności ani obo
 
 § 2. Oskarżony jest jednak obowiązany poddać się:
 
-1) oględzinom zewnętrznym ciała oraz innym badaniom nie połączonym z naruszeniem integralności ciała; wolno także w szczególności od oskarżonego pobrać odciski, fotografować go oraz okazać go w celach rozpoznawczych innym osobom,
+1) oględzinom zewnętrznym ciała oraz innym badaniom niepołączonym z naruszeniem integralności ciała; wolno także w szczególności od oskarżonego pobrać odciski, fotografować go oraz okazać w celach rozpoznawczych innym osobom,
 
-2) badaniom psychologicznym i psychiatrycznym oraz badaniom połączonym z dokonaniem zabiegów na jego ciele, z wyjątkiem chirurgicznych, pod warunkiem że dokonywane są przez uprawnionego do tego pracownika służby zdrowia z zachowaniem wskazań wiedzy lekarskiej i nie zagrażają zdrowiu oskarżonego, jeżeli przeprowadzenie tych badań jest nieodzowne; w szczególności oskarżony jest obowiązany przy zachowaniu tych warunków poddać się pobraniu krwi, włosów lub wydzielin organizmu.
+2) badaniom psychologicznym i psychiatrycznym oraz badaniom połączonym z dokonaniem zabiegów na jego ciele, z wyjątkiem chirurgicznych, pod warunkiem że dokonywane są przez uprawnionego do tego pracownika służby zdrowia z zachowaniem wskazań wiedzy lekarskiej i nie zagrażają zdrowiu oskarżonego, jeżeli przeprowadzenie tych badań jest nieodzowne; w szczególności oskarżony jest obowiązany przy zachowaniu tych warunków poddać się pobraniu krwi, włosów lub wydzielin organizmu, z zastrzeżeniem pkt 3,
 
-§ 3. W stosunku do osoby podejrzanej można dokonać badań lub czynności, o których mowa w § 2 pkt 1, a także, przy zachowaniu wymagań określonych w § 2 pkt 2, pobrać krew, włosy lub wydzieliny organizmu.
+3) pobraniu przez funkcjonariusza Policji wymazu ze śluzówki policzków, jeżeli jest to nieodzowne i nie zachodzi obawa, że zagrażałoby to zdrowiu oskarżonego lub innych osób.
 
-§ 4. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw zdrowia, określi, w drodze rozporządzenia, szczegółowe warunki i sposób poddawania oskarżonego oraz osoby podejrzanej badaniom, a także dokonywania z ich udziałem czynności, o których mowa w § 2 pkt 1 oraz w § 3, mając na uwadze, by gromadzenie, utrwalanie i analiza materiału dowodowego dokonywane były zgodnie z aktualną wiedzą w zakresie kryminalistyki i medycyny sądowej.
+§ 3. W stosunku do osoby podejrzanej można dokonać badań lub czynności, o których mowa w § 2 pkt 1, a także, przy zachowaniu wymagań określonych w § 2 pkt 2 lub 3, pobrać krew, włosy, wymaz ze śluzówki policzków lub inne wydzieliny organizmu.
+
+§ 4. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe warunki i sposób poddawania oskarżonego oraz osoby podejrzanej badaniom, a także wykonywania z ich udziałem czynności, o których mowa w § 2 pkt 1 i 3 oraz § 3, mając na uwadze, aby gromadzenie, utrwalanie i analiza materiału dowodowego były dokonywane zgodnie z aktualną wiedzą w zakresie kryminalistyki i medycyny sądowej.
 
 Art. 75. § 1. Oskarżony, który pozostaje na wolności, jest obowiązany stawić się na każde wezwanie w toku postępowania karnego oraz zawiadamiać organ prowadzący postępowanie o każdej zmianie miejsca swego zamieszkania lub pobytu trwającego dłużej niż 7 dni, o czym należy oskarżonego uprzedzić przy pierwszym przesłuchaniu.
 
@@ -1154,9 +1156,11 @@ Art. 192. § 1. Jeżeli karalność czynu zależy od stanu zdrowia pokrzywdzoneg
 
 § 4. Dla celów dowodowych można również świadka, za jego zgodą, poddać oględzinom ciała i badaniu lekarskiemu lub psychologicznemu.
 
-Art. 192a. § 1. W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski daktyloskopijne, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt sprawy i zniszczyć.
+Art. 192a. § 1. W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski daktyloskopijne, wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć.
 
 § 2. W wypadkach, o których mowa w § 1, za zgodą osoby badanej biegły może również zastosować środki techniczne mające na celu kontrolę nieświadomych reakcji organizmu tej osoby.
+
+§ 3. Badania i czynności, o których mowa w § 1 i art. 192 § 1, wykonuje się odpowiednio w warunkach i w sposób określony w przepisach wydanych na podstawie art. 74 § 4.
 
 ## Rozdział 22
 
