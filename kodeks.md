@@ -3598,45 +3598,91 @@ Art. 607. § 1. Do rozstrzygania wniosków państwa obcego, dotyczących wydania
 
 ## Rozdział 66
 
-## Przejęcie i przekazywanie osób skazanych do wykonania wyroku
+## Przejęcie i przekazanie orzeczeń do wykonania
 
-Art. 608. § 1. W razie prawomocnego skazania obywatela polskiego przez sąd państwa obcego na karę pozbawienia wolności podlegającą wykonaniu, Minister Sprawiedliwości może wystąpić do właściwego organu tego państwa z wnioskiem o przejęcie skazanego w celu wykonania kary pozbawienia wolności w Rzeczypospolitej Polskiej.
+Art. 608. § 1. W razie prawomocnego skazania obywatela polskiego przez sąd państwa obcego na karę pozbawienia wolności podlegającą wykonaniu albo prawomocnego orzeczenia wobec obywatela polskiego środka polegającego na pozbawieniu wolności, Minister Sprawiedliwości może wystąpić do właściwego organu tego państwa z wnioskiem o przejęcie skazanego albo osoby, wobec której orzeczono środek, w celu wykonania kary pozbawienia wolności lub środka w Rzeczypospolitej Polskiej.
 
-§ 2. Przejęcie skazanego w celu wykonania kary może nastąpić, gdy czyn, za który nastąpiło skazanie, stanowi przestępstwo według prawa polskiego albo stanowiłby przestępstwo, gdyby został popełniony na terytorium Rzeczypospolitej Polskiej.
+§ 2. W razie prawomocnego skazania przez sąd państwa obcego obywatela polskiego, osoby mającej miejsce stałego pobytu, posiadającej mienie lub prowadzącej działalność zawodową na terytorium Rzeczypospolitej Polskiej, na grzywnę lub w razie prawomocnego orzeczenia wobec niej zakazu zajmowania określonego stanowiska, wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, Minister Sprawiedliwości może wystąpić do właściwego organu tego państwa z wnioskiem o przejęcie orzeczenia do wykonania w Rzeczypospolitej Polskiej.
 
-§ 3. Przejęcie nie następuje, gdy skazany nie wyraża na to zgody.
+§ 3. Przed wystąpieniem z wnioskiem, o którym mowa w § 1 lub 2, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przejęcia orzeczenia do wykonania w Rzeczypospolitej Polskiej.
 
-§ 4. Przed wystąpieniem z wnioskiem Minister Sprawiedliwości zwraca się do Sądu Wojewódzkiego w Warszawie o wydanie postanowienia w przedmiocie dopuszczalności przejęcia.
+Art. 609. § 1. W razie otrzymania wniosku państwa obcego o wykonanie wobec obywatela polskiego lub osoby mającej miejsce stałego pobytu na terytorium Rzeczypospolitej Polskiej prawomocnie orzeczonej kary pozbawienia wolności lub środka polegającego na pozbawieniu wolności, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przejęcia orzeczenia do wykonania na terytorium Rzeczypospolitej Polskiej.
 
-§ 5. Sąd wydaje postanowienie na posiedzeniu, w którym ma prawo wziąć udział obrońca skazanego.
+§ 2. W razie otrzymania wniosku państwa obcego o wykonanie wobec obywatela polskiego, osoby mającej miejsce stałego pobytu, posiadającej mienie lub prowadzącej działalność zawodową w Rzeczypospolitej Polskiej prawomocnie orzeczonej grzywny, zakazu zajmowania określonego stanowiska, wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przejęcia orzeczenia do wykonania w Rzeczypospolitej Polskiej.
 
-§ 6. Na postanowienie sądu przysługuje zażalenie.
+§ 3. Jeżeli orzeczenie, którego wniosek dotyczy, nie jest prawomocne lub osoba objęta wnioskiem określonym w § 1 nie jest obywatelem polskim lub nie ma na terytorium Rzeczypospolitej Polskiej miejsca stałego pobytu, Minister Sprawiedliwości zwraca wniosek.
 
-§ 7. Prawomocne postanowienie sądu stwierdzające niedopuszczalność przejęcia jest wiążące.
+Art. 610. § 1. W razie prawomocnego skazania cudzoziemca przez sąd polski na karę pozbawienia wolności podlegającą wykonaniu albo prawomocnego orzeczenia wobec niego środka polegającego na pozbawieniu wolności, Minister Sprawiedliwości może wystąpić do właściwego organu państwa, którego skazany albo osoba, wobec której orzeczono środek, jest obywatelem, z wnioskiem o przejęcie go w celu odbycia kary lub wykonania środka.
 
-§ 8. Przepisy § 1-7 stosuje się odpowiednio w razie przejęcia przez Ministra Sprawiedliwości wniosku od właściwego organu państwa o przejęcie skazanego za granicą obywatela polskiego.
+§ 2. Przed wystąpieniem z wnioskiem, o którym mowa w § 1, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przekazania orzeczenia do wykonania za granicą.
 
-Art. 609. § 1. Po przejęciu skazanego kwalifikację prawną czynu według prawa polskiego oraz karę albo środek wychowawczy lub poprawczy podlegające wykonaniu określa Sąd Wojewódzki w Warszawie.
+§ 3. W razie otrzymania wniosku państwa obcego o przejęcie cudzoziemca prawomocnie skazanego przez sąd polski na karę pozbawienia wolności podlegającą wykonaniu albo wobec którego prawomocnie orzeczono środek polegający na pozbawieniu wolności, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przekazania orzeczenia do wykonania za granicą.
 
-§ 2. Określając karę podlegającą wykonaniu sąd przyjmuje za podstawę wyrok wydany przez sąd państwa obcego, zagrożenie karą za ten czyn według prawa polskiego i okres kary odbytej za granicą, uwzględniając różnice na korzyść skazanego.
+§ 4. W razie prawomocnego skazania przez sąd polski osoby mającej miejsce stałego pobytu za granicą albo posiadającej mienie lub prowadzącej działalność zawodową za granicą na grzywnę lub prawomocnego orzeczenia wobec niej zakazu zajmowania określonego stanowiska, wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, sąd właściwy do wykonania kary lub środka może wystąpić za pośrednictwem Ministra Sprawiedliwości do właściwego organu państwa, na terytorium którego skazany lub osoba, wobec której orzeczono środek, stale przebywa, posiada mienie lub prowadzi działalność, z wnioskiem o wykonanie orzeczenia.
 
-§ 3. Sąd orzeka na posiedzeniu, w którym ma prawo wziąć udział skazany i jego obrońca. Przepis art. 352 stosuje się odpowiednio.
+§ 5. W razie otrzymania wniosku państwa obcego o przejęcie do wykonania prawomocnego skazania przez sąd polski osoby mającej miejsce stałego pobytu w tym państwie albo posiadającej mienie lub prowadzącej działalność zawodową w tym państwie na grzywnę lub prawomocnego orzeczenia wobec niej zakazu zajmowania określonego stanowiska, zakazu wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przekazania orzeczenia do wykonania za granicą.
 
-§ 4. Na postanowienie sądu przysługuje zażalenie.
+Art. 611. § 1. Właściwy do rozpoznania spraw określonych w art. 608 § 3 w związku z § 1 i art. 609 § 1 jest sąd okręgowy, w którego okręgu skazany ostatnio stale mieszkał lub czasowo przebywał.
 
-§ 5. Do czasu uprawomocnienia się orzeczenia, o którym mowa w § 3, skazanego umieszcza się w areszcie śledczym.
+§ 2. Właściwy do rozpoznania spraw określonych w art. 608 § 3 w związku z § 2, art. 609 § 2 i art. 610 § 5 jest sąd rejonowy, w którego okręgu skazany stale mieszkał lub czasowo przebywał, a jeżeli tego nie ustalono, gdzie znajduje się mienie nadające się do egzekucji lub też skazany prowadzi działalność objętą zakazem.
 
-Art. 610. § 1. W razie prawomocnego skazania cudzoziemca przez sąd polski na karę pozbawienia wolności podlegającą wykonaniu, Minister Sprawiedliwości może wystąpić do właściwego organu państwa, którego skazany jest obywatelem, z wnioskiem o przejęcie go w celu odbycia kary. Przepis art. 608 § 2 i 3 stosuje się odpowiednio.
+§ 3. Właściwy do rozpoznania spraw określonych w art. 610 § 2 i 3 jest sąd okręgowy, w którego okręgu wydano orzeczenie, którego wniosek dotyczy.
 
-§ 2. Przed wystąpieniem z wnioskiem Minister Sprawiedliwości zwraca się do właściwego sądu wojewódzkiego o wydanie postanowienia w przedmiocie dopuszczalności przekazania.
+§ 4. Jeżeli nie można ustalić właściwości według zasad określonych w § 1, sprawę rozpoznaje Sąd Okręgowy w Warszawie.
 
-§ 3. W posiedzeniu ma prawo wziąć udział skazany i jego obrońca. Przepis art. 608 § 6 i 7 stosuje się.
+§ 5. Jeżeli nie można ustalić właściwości według zasad określonych w § 2, sprawę rozpoznaje sąd właściwy dla dzielnicy Śródmieście gminy Warszawa-Centrum.
 
-§ 4. Przepisy § 1-3 stosuje się odpowiednio w razie przyjęcia przez Ministra Sprawiedliwości wniosku od właściwego organu państwa, którego skazany jest obywatelem.
+Art. 611a. § 1. Sąd rozpoznaje sprawę dopuszczalności przejęcia lub przekazania orzeczenia do wykonania na posiedzeniu, w którym ma prawo wziąć udział skazany, jeżeli przebywa na terytorium Rzeczypospolitej Polskiej, oraz obrońca skazanego, jeżeli się na nie stawi. Jeżeli skazany, który nie przebywa na terytorium Rzeczypospolitej Polskiej, nie posiada obrońcy, prezes sądu właściwego do rozpoznania sprawy może mu wyznaczyć obrońcę z urzędu.
 
-Art. 611. § 1. Jeżeli skazany prawomocnym wyrokiem opuści terytorium państwa skazania, udając się na terytorium państwa, którego jest obywatelem, zanim odbędzie orzeczoną karę pozbawienia wolności, przepisy niniejszego rozdziału stosuje się odpowiednio.
+§ 2. Jeżeli dane zawarte we wniosku są niewystarczające, sąd może zarządzić ich uzupełnienie. W tym celu sąd może odroczyć rozpoznanie sprawy.
 
-§ 2. Przepisu art. 608 § 3 nie stosuje się.
+§ 3. Jeżeli sąd wydał postanowienie o niedopuszczalności przejęcia lub przekazania orzeczenia do wykonania, przejęcie ani przekazanie nie może nastąpić.
+
+§ 4. W wypadku określonym w art. 610 § 4 sąd wydaje postanowienie o wystąpieniu z wnioskiem do organu obcego państwa o przejęcie orzeczenia do wykonania.
+
+§ 5. Na postanowienie sądu w przedmiocie przejęcia lub przekazania orzeczenia do wykonania przysługuje zażalenie.
+
+§ 6. Jeżeli postępowanie dotyczy przejęcia orzeczenia do wykonania, sąd może orzec środek zapobiegawczy.
+
+Art. 611b. § 1. Przejęcie orzeczenia do wykonania w Rzeczypospolitej Polskiej jest niedopuszczalne, jeżeli:
+
+1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu,
+
+2) wykonanie orzeczenia mogłoby naruszać suwerenność, bezpieczeństwo lub porządek prawny Rzeczypospolitej Polskiej,
+
+3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przejęcie,
+
+4) skazany na grzywnę albo wobec którego orzeczono przepadek, niezamieszkujący na stałe na terytorium Rzeczypospolitej Polskiej, nie posiada mienia na jej terytorium,
+
+5) czyn wskazany we wniosku nie stanowi czynu zabronionego według prawa polskiego,
+
+6) zachodzą okoliczności, o których mowa w art. 604 § 1 pkt 2, 3 i 5.
+
+§ 2. Przekazanie orzeczenia do wykonania w państwie obcym jest niedopuszczalne, jeżeli:
+
+1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu,
+
+2) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przekazanie,
+
+3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, jest osobą określoną w art. 604 § 1 pkt 1,
+
+4) zachodzą okoliczności, o których mowa w art. 604 § 1 pkt 3 i 5.
+
+Art. 611c. § 1. Po przejęciu orzeczenia do wykonania sąd określa kwalifikację prawną czynu według prawa polskiego oraz karę i środek podlegające wykonaniu.
+
+§ 2. Określając karę lub środek podlegające wykonaniu, sąd stosuje odpowiednio przepis art. 114 § 4 Kodeksu karnego.
+
+§ 3. Określając wysokość grzywny, sąd dokonuje przeliczenia wysokości grzywny orzeczonej kwotowo lub wysokości stawki dziennej, określonych w obcej walucie, według kursu średniego walut określonego przez Narodowy Bank Polski na dzień wydania orzeczenia w państwie obcym. Jeżeli grzywnę wymierzono kwotowo, iloraz stawki dziennej i ilości stawek dziennych nie może przekroczyć kwoty grzywny tak przeliczonej.
+
+§ 4. Sąd rozpoznaje sprawę na posiedzeniu. Przepisy art. 352 oraz 611a § 1 i 5 stosuje się odpowiednio.
+
+Art. 611d. § 1. Jeżeli w toku postępowania zajdą okoliczności uzasadniające wydanie orzeczenia o zabezpieczeniu majątkowym z uwagi na grożący przepadek przedmiotów albo mienia stanowiącego korzyść majątkową osiągniętą z popełnienia przestępstwa, a przedmioty te lub składniki tego mienia znajdują się na terytorium państwa obcego, sąd, a w postępowaniu przygotowawczym prokurator, może wystąpić za pośrednictwem Ministra Sprawiedliwości do właściwego organu tego państwa o zabezpieczenie przedmiotów lub mienia zagrożonych przepadkiem.
+
+§ 2. Jeżeli organ państwa obcego zwróci się o wykonanie prawomocnego orzeczenia o zabezpieczeniu mienia, gdy mienie podlegające zabezpieczeniu znajduje się na terytorium Rzeczypospolitej Polskiej, właściwy do wykonania orzeczenia jest sąd rejonowy lub prokurator, w którego okręgu znajduje się to mienie.
+
+Art. 611e. Jeżeli skazany prawomocnym wyrokiem albo wobec którego prawomocnie orzeczono środek, opuści terytorium państwa skazania, udając się na terytorium państwa, którego jest obywatelem, zanim odbędzie orzeczoną karę albo zanim zostanie wykonany orzeczony wobec niego środek, przepisy niniejszego rozdziału stosuje się odpowiednio. Przepisów art. 611b § 1 pkt 3 oraz § 2 pkt 2 nie stosuje się.
+
+Art. 611f. Przepisy niniejszego rozdziału stosuje się odpowiednio do przejęcia lub przekazania do wykonania orzeczeń o karach pieniężnych.
 
 ## Rozdział 67
 
