@@ -1052,7 +1052,7 @@ Art. 182. § 1. Osoba najbliższa dla oskarżonego może odmówić zeznań.
 
 § 3. Prawo odmowy zeznań przysługuje także świadkowi, który w innej toczącej się sprawie jest oskarżony o współudział w przestępstwie objętym postępowaniem.
 
-Art. 183. § 1. Świadek może uchylić się od odpowiedzi na pytanie, jeżeli udzielenie odpowiedzi mogłoby narazić jego lub osobę dla niego najbliższą na odpowiedzialność za przestępstwo lub wykroczenie.
+Art. 183. § 1. Świadek może uchylić się od odpowiedzi na pytanie, jeżeli udzielenie odpowiedzi mogłoby narazić jego lub osobę dla niego najbliższą na odpowiedzialność za przestępstwo, przestępstwo skarbowe, wykroczenie lub wykroczenie skarbowe.
 
 § 2. Świadek może żądać, aby przesłuchano go na rozprawie z wyłączeniem jawności, jeżeli treść zeznań mogłaby narazić na hańbę jego lub osobę dla niego najbliższą.
 
@@ -1248,7 +1248,7 @@ Art. 212. W toku oględzin lub eksperymentu procesowego można dokonywać równi
 
 Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego wiek, stosunki rodzinne i majątkowe, wykształcenie, zawód i źródła dochodu.
 
-§ 2. Jeżeli podejrzany był już prawomocnie skazany, dołącza się do akt postępowania odpis lub wyciąg wyroku z uzasadnieniem, jeżeli było sporządzone, i dane dotyczące odbycia kary, a gdy to nie wystarczy, w szczególności do ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego, akta poprzednich spraw oraz opinie zakładów poprawczych, wychowawczych i karnych, w których przebywał.
+§ 2. Jeżeli podejrzany był już prawomocnie skazany, dołącza się do akt postępowania odpis lub wyciąg wyroku z uzasadnieniem, jeżeli było sporządzone, i dane dotyczące odbycia kary, a gdy to nie wystarczy, w szczególności do ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego albo przestępstwo skarbowe w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego akta poprzednich spraw oraz opinie zakładów poprawczych, wychowawczych i karnych, w których przebywał.
 
 § 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb rejestracji osób wymienionych w § 2 oraz sposób zbierania danych, o których mowa w tym przepisie, jak również organy obowiązane do wykonywania tych czynności.
 
@@ -1754,7 +1754,7 @@ Art. 295. § 1. W razie popełnienia przestępstwa, o którym mowa w art. 291, P
 
 § 4. Tymczasowe zajęcie upada, jeżeli prokurator nie wyda postanowienia o jego zatwierdzeniu lub jeżeli w ciągu 14 dni od daty jego dokonania nie zostanie wydane postanowienie o zabezpieczeniu majątkowym.
 
-Art. 296. Przepis art. 295 stosuje się odpowiednio do organów kontroli finansowej, jeżeli organy te ujawniły przestępstwo.
+Art. 296. Przepis art. 295 stosuje się odpowiednio do finansowych organów dochodzenia, jeżeli organy te ujawniły przestępstwo, przestępstwo skarbowe lub wykroczenie skarbowe.
 
 ## Dział VII
 
@@ -1886,7 +1886,7 @@ Przepisu tego nie stosuje się w wypadku określonym w art. 309 § 1 pkt 4.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
-1) organom Straży Granicznej, Urzędu Ochrony Państwa oraz kontroli finansowej, w zakresie ich właściwości,
+1) organom Straży Granicznej, Urzędu Ochrony Państwa oraz finansowym organom dochodzenia, w zakresie ich właściwości,
 
 2) innym organom przewidzianym w przepisach szczególnych.
 
@@ -1952,7 +1952,7 @@ Art. 323. § 1. W razie umorzenia postępowania prokurator wydaje postanowienie 
 
 § 2. Na postanowienie, o którym mowa w § 1, przysługuje zażalenie podejrzanemu, pokrzywdzonemu i osobie, od której przedmioty te odebrano lub która zgłosiła do nich roszczenie.
 
-§ 3. Po uprawomocnieniu się postanowienia o umorzeniu postępowania przygotowawczego prokurator, w razie istnienia podstaw określonych w art. 99 § 1 lub art. 100 Kodeksu karnego, występuje do sądu z wnioskiem o orzeczenie, tytułem środka zabezpieczającego, przepadku wymienionego w art. 39 pkt 4 Kodeksu karnego.
+§ 3. Po uprawomocnieniu się postanowienia o umorzeniu postępowania przygotowawczego prokurator, w razie istnienia podstaw określonych w art. 99 § 1, art. 100 Kodeksu karnego lub w art. 43 § 1 i 2 oraz art. 47 § 3 Kodeksu karnego skarbowego, występuje do sądu z wnioskiem o orzeczenie, tytułem środka zabezpieczającego, przepadku przedmiotów.
 
 Art. 324. Jeżeli zostanie ustalone, że podejrzany dopuścił się czynu w stanie niepoczytalności, a istnieją podstawy do zastosowania środków zabezpieczających, prokurator po zamknięciu śledztwa lub dochodzenia kieruje sprawę do sądu z wnioskiem o umorzenie postępowania i zastosowanie środków zabezpieczających. Przepis art. 321 stosuje się odpowiednio.
 
@@ -2018,7 +2018,7 @@ Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
 2) dokładne określenie zarzucanego oskarżonemu czynu ze wskazaniem czasu, miejsca, sposobu i okoliczności jego popełnienia oraz skutków, a zwłaszcza wysokości powstałej szkody,
 
-3) wskazanie, że czyn został popełniony w warunkach wymienionych w art. 64 Kodeksu karnego,
+3) wskazanie, że czyn został popełniony w warunkach wymienionych w art. 64 Kodeksu karnego albo w art. 37 § 1 pkt 4 Kodeksu karnego skarbowego,
 
 4) wskazanie przepisów ustawy karnej, pod które zarzucany czyn podpada,
 
@@ -2110,7 +2110,7 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 Art. 340. § 1. W kwestii umorzenia postępowania stosuje się odpowiednio art. 322 oraz art. 323 § 1 i 2.
 
-§ 2. W razie istnienia podstaw określonych w art. 99 § 1 Kodeksu karnego, sąd, umarzając postępowanie lub rozpoznając wniosek prokuratora wymieniony w art. 323 § 3, orzeka przepadek, o którym mowa w art. 39 pkt 4 Kodeksu karnego.
+§ 2. W razie istnienia podstaw określonych w art. 99 § 1 Kodeksu karnego lub w art. 43 § 2 Kodeksu karnego skarbowego, sąd, umarzając postępowanie lub rozpoznając wniosek prokuratora wymieniony w art. 323 § 3, orzeka przepadek przedmiotów.
 
 § 3. Osoba roszcząca sobie prawo do korzyści lub przedmiotów, których przepadek orzeczono tytułem środka zabezpieczającego, może dochodzić swych roszczeń tylko w postępowaniu cywilnym.
 
@@ -2484,7 +2484,7 @@ Art. 414. § 1. W razie stwierdzenia po rozpoczęciu przewodu sądowego okoliczn
 
 § 2. Umarzając postępowanie sąd stosuje odpowiednio art. 322 § 2 i 3, art. 323 § 1 i 2 oraz art. 340 § 2 i 3.
 
-§ 3. Sąd stosuje środek zabezpieczający wskazany w art. 99 § 1 Kodeksu karnego, jeżeli wyniki przewodu sądowego to uzasadniają, a umorzenie następuje z powodu niepoczytalności sprawcy w chwili popełnienia czynu.
+§ 3. Sąd stosuje środek zabezpieczający wskazany w art. 99 § 1 Kodeksu karnego lub w art. 43 § 2 Kodeksu karnego skarbowego, jeżeli wyniki przewodu sądowego to uzasadniają, a umorzenie następuje z powodu niepoczytalności sprawcy w chwili popełnienia czynu.
 
 § 4. Umarzając postępowanie warunkowo, sąd stosuje odpowiednio art. 341.
 
@@ -2834,7 +2834,7 @@ Art. 479. § 1. Jeżeli oskarżony, któremu doręczono wezwanie, nie stawi się
 
 Art. 480. Rozprawy głównej nie można przeprowadzić w czasie nieobecności oskarżonego, jeżeli usprawiedliwiwszy swe niestawiennictwo wnosił o odroczenie rozprawy.
 
-Art. 481. Wyrokiem zaocznym można orzec tytułem środka zabezpieczającego jedynie przepadek wymieniony w art. 39 pkt 4 Kodeksu karnego.
+Art. 481. Wyrokiem zaocznym można orzec tytułem środka zabezpieczającego jedynie przepadek przedmiotów.
 
 Art. 482. § 1. Wyrok zaoczny doręcza się oskarżonemu. W terminie 7 dni od doręczenia odpisu wyroku zaocznego oskarżony może wnieść sprzeciw, w którym powinien usprawiedliwić swoją nieobecność na rozprawie. Może on połączyć ze sprzeciwem wniosek o uzasadnienie wyroku na wypadek nieprzyjęcia lub nieuwzględnienia sprzeciwu.
 
