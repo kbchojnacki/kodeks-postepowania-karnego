@@ -758,7 +758,7 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Urzędu Ochrony Państwa, Straży Granicznej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
+Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Straży Granicznej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
 
 § 2. Osobom pozbawionym wolności doręcza się pismo za pośrednictwem administracji odpowiedniego zakładu.
 
@@ -1860,7 +1860,7 @@ Art. 309. § 1. Śledztwo prowadzi się w sprawach:
 
 3) o inne występki, jeżeli ustawa zastrzega je do właściwości sądu wojewódzkiego,
 
-4) gdy podejrzanym jest funkcjonariusz Policji, Urzędu Ochrony Państwa, Straży Granicznej lub finansowych organów dochodzenia,
+4) gdy podejrzanym jest funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Straży Granicznej lub finansowych organów dochodzenia,
 
 5) o występki nie wymienione w pkt 2-4, jeżeli prokurator tak postanowi ze względu na wagę lub zawiłość sprawy.
 
@@ -1892,7 +1892,7 @@ Przepisu tego nie stosuje się w wypadku określonym w art. 309 § 1 pkt 4.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
-1) organom Straży Granicznej, Urzędu Ochrony Państwa oraz finansowym organom dochodzenia, w zakresie ich właściwości,
+1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego oraz finansowym organom dochodzenia, w zakresie ich właściwości,
 
 2) innym organom przewidzianym w przepisach szczególnych.
 
