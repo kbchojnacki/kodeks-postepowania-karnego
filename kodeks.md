@@ -1256,8 +1256,6 @@ Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dołącza się do akt postępowania odpis lub wyciąg wyroku z uzasadnieniem, jeżeli było sporządzone, i dane dotyczące odbycia kary, a gdy to nie wystarczy, w szczególności do ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego albo przestępstwo skarbowe w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego akta poprzednich spraw oraz opinie zakładów poprawczych, wychowawczych i karnych, w których przebywał.
 
-§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb rejestracji osób wymienionych w § 2 oraz sposób zbierania danych, o których mowa w tym przepisie, jak również organy obowiązane do wykonywania tych czynności.
-
 Art. 214. § 1. W razie potrzeby sąd, a w postępowaniu przygotowawczym prokurator lub Policja, zarządza w stosunku do oskarżonego przeprowadzenie wywiadu środowiskowego przez zawodowego kuratora sądowego.
 
 § 2. Przeprowadzenie wywiadu środowiskowego jest obowiązkowe:
