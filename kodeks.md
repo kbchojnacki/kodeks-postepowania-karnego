@@ -1304,7 +1304,7 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 4. Dokumentację psychiatryczną wydaje się tylko sądowi lub prokuratorowi.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty i telekomunikacji, urzędy celne oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w ich postanowieniu, korespondencję i przesyłki mające znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celne oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w ich postanowieniu, korespondencję i przesyłki mające znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
 § 2. Ogłoszenie postanowienia przewidzianego w § 1 może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy.
 
@@ -1424,7 +1424,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 § 4. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne w stosunku do osoby podejrzanej, oskarżonego oraz w stosunku do pokrzywdzonego lub innej osoby, z którą może się kontaktować oskarżony albo która może mieć związek ze sprawcą lub z grożącym przestępstwem.
 
-§ 5. Urzędy, instytucje oraz podmioty prowadzące działalność w dziedzinie poczty i telekomunikacji obowiązane są umożliwić wykonanie postanowienia sądu lub prokuratora w zakresie przeprowadzenia kontroli rozmów telefonicznych oraz zapewnić rejestrowanie faktu przeprowadzenia takiej kontroli.
+§ 5. Urzędy, instytucje oraz podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, obowiązane są umożliwić wykonanie postanowienia sądu lub prokuratora w zakresie przeprowadzenia kontroli rozmów telefonicznych oraz zapewnić rejestrowanie faktu przeprowadzenia takiej kontroli.
 
 § 6. Prawo odtwarzania zapisów ma sąd lub prokurator, a w wypadkach nie cierpiących zwłoki, za zgodą sądu lub prokuratora, także Policja.
 
