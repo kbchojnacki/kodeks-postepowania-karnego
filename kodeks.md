@@ -98,7 +98,7 @@ Art. 17. § 1. Nie wszczyna się postępowania, a wszczęte umarza, gdy:
 
 § 3. Niemożność przypisania winy sprawcy czynu nie wyłącza postępowania dotyczącego zastosowania środków zabezpieczających.
 
-Art. 18. § 1. Jeżeli czyn stanowi tylko wykroczenie, prokurator odmawiając wszczęcia postępowania lub umarzając je przekazuje sprawę Policji w celu wystąpienia z wnioskiem o ukaranie przez właściwy organ do spraw wykroczeń; prokurator może sam wystąpić z takim wnioskiem.
+Art. 18. § 1. Jeżeli czyn stanowi tylko wykroczenie, prokurator odmawiając wszczęcia postępowania lub umarzając je przekazuje sprawę Policji w celu wystąpienia z wnioskiem o ukaranie do właściwego sądu; prokurator może sam wystąpić z takim wnioskiem.
 
 § 2. Jeżeli sąd lub prokurator dopatruje się w czynie przewinienia dyscyplinarnego albo naruszenia obowiązków służbowych lub zasad współżycia społecznego, może odmawiając wszczęcia postępowania albo umarzając je, zwłaszcza z powodu znikomej szkodliwości społecznej czynu, przekazać sprawę innemu właściwemu organowi.
 
@@ -588,7 +588,7 @@ Art. 101. § 1. Wyrok, nakaz karny, a także postanowienie zamykające drogę do
 
 7) zachodzi sprzeczność w treści orzeczenia, uniemożliwiająca jego wykonanie.
 
-§ 2. Orzeczenie wydane przez sąd w sprawie o wykroczenie, pomimo braku podstaw do rozpoznania sprawy w postępowaniu sądowym, nie jest z tego powodu nieważne.
+§ 2. Orzeczenie wydane przez sąd w sprawie o wykroczenie, pomimo braku podstaw do rozpoznania sprawy w postępowaniu karnym, nie jest z tego powodu nieważne.
 
 Art. 102. § 1. Każdy organ postępowania jest obowiązany przedstawić uchybienie stanowiące przyczynę nieważności orzeczenia sądowi właściwemu do stwierdzenia nieważności.
 
@@ -2420,7 +2420,7 @@ Art. 399. § 1. Jeżeli w toku rozprawy okaże się, że nie wychodząc poza gra
 
 § 2. Na wniosek oskarżonego można przerwać rozprawę w celu umożliwienia mu przygotowania się do obrony.
 
-Art. 400. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy kolegium do spraw wykroczeń, rozpoznaje je na zasadach ogólnych.
+Art. 400. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku przepisy Kodeksu postępowania w sprawach o wykroczenia.
 
 Art. 401. § 1. Przewodniczący może przerwać rozprawę główną dla sprowadzenia dowodu albo dla wypoczynku lub z innej ważnej przyczyny.
 
@@ -2979,78 +2979,6 @@ Art. 506. § 1. Oskarżonemu i oskarżycielowi przysługuje prawo wniesienia spr
 § 5. Sprzeciw może być cofnięty do czasu rozpoczęcia przewodu sądowego na pierwszej rozprawie głównej.
 
 Art. 507. Nakaz karny, od którego nie wniesiono sprzeciwu lub sprzeciw cofnięto, ulega wykonaniu jak prawomocny wyrok skazujący.
-
-## Rozdział 54
-
-## Postępowanie w sprawach o wykroczenia
-
-Art. 508. § 1. Sąd rozpoznaje sprawę o wykroczenie, jeżeli kolegium do spraw wykroczeń albo przed rozprawą przewodniczący kolegium przekaże mu sprawę, uznając, że należy orzec:
-
-1) karę aresztu,
-
-2) zakaz prowadzenia pojazdów mechanicznych na okres powyżej roku.
-
-§ 2. Jeżeli sąd uzna przed rozprawą, że przekazanie sprawy nie było zasadne, zwraca sprawę kolegium lub przewodniczącemu kolegium, od którego ją otrzymał. Orzeczenie sądu jest wiążące.
-
-§ 3. Sąd rozpoznaje również środki zaskarżenia od rozstrzygnięć kolegium.
-
-§ 4. Sąd rozstrzyga także spór o właściwość między kolegiami i orzeka o przekazaniu sprawy innemu kolegium w wypadkach wskazanych w ustawie.
-
-§ 5. Sądem właściwym do rozpoznania sprawy w myśl § 1-4 jest sąd rejonowy, który orzeka jednoosobowo.
-
-Art. 509. § 1. W sprawie przekazanej na podstawie art. 508 § 1 stosuje się przepisy o postępowaniu uproszczonym, z wyjątkiem art. 469-474.
-
-§ 2. Wniosek o ukaranie zastępuje akt oskarżenia.
-
-§ 3. Organ uprawniony do działania w charakterze oskarżyciela w postępowaniu przed kolegium, jeżeli złożył wniosek o ukaranie, może brać udział w postępowaniu sądowym w tym samym charakterze, chyba że bierze w nim udział prokurator.
-
-§ 4. Pokrzywdzony może do rozpoczęcia przewodu sądowego przyłączyć się do postępowania w charakterze oskarżyciela posiłkowego. Przepisy art. 53-58 stosuje się odpowiednio.
-
-§ 5. Upoważnienie do obrony i pełnomocnictwo udzielone w postępowaniu przed kolegium osobom wskazanym w art. 82 i 88 zachowuje swą moc.
-
-§ 6. Powództwo cywilne i zasądzenie odszkodowania z urzędu nie jest dopuszczalne. Sąd może jednak zobowiązać oskarżonego do naprawienia szkody lub przywrócenia stanu poprzedniego albo orzec nawiązkę, jeżeli przewidują to przepisy prawa o wykroczeniach.
-
-Art. 510. W postępowaniu, toczącym się na skutek wniesienia środka zaskarżenia od rozstrzygnięcia kolegium, stosuje się przepisy o postępowaniu odwoławczym, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
-
-Art. 511. Na odmowę przyjęcia odwołania do sądu przysługuje zażalenie. Jeżeli przewodniczący kolegium nie przychyli się do zażalenia, przekazuje je do sądu; sąd rozpoznaje zażalenie na zasadach ogólnych.
-
-Art. 512. § 1. Do odwołania od orzeczenia kolegium stosuje się odpowiednio przepisy o apelacji.
-
-§ 2. Strony, które brały udział w postępowaniu przed kolegium, zachowują swe prawa w postępowaniu odwoławczym, z tym że pokrzywdzony korzysta wówczas z praw oskarżyciela posiłkowego. Jeżeli działa prokurator, inni oskarżyciele publiczni nie biorą udziału w tym postępowaniu.
-
-§ 3. Niestawiennictwo stron w postępowaniu nie tamuje rozpoznania sprawy. Przepis art. 79 § 3 stosuje się odpowiednio.
-
-§ 4. W sprawie, w której wniesiono odwołanie od orzeczenia kolegium, prezes sądu zarządza wezwanie na rozprawę świadków i biegłych, chyba że ich bezpośrednie przesłuchanie nie jest konieczne, zwłaszcza gdy mają oni stwierdzić okoliczności, którym oskarżony nie zaprzeczał. Na wniosek stron należy jednak osoby te wezwać.
-
-§ 5. Odwołanie powoduje kontrolę całości zaskarżonego orzeczenia wobec osoby, której dotyczy.
-
-§ 6. Jeżeli sąd orzeka karę aresztu lub środek karny wymieniony w art. 508 § 1, oskarżony może wnieść od takiego wyroku apelację na zasadach ogólnych.
-
-Art. 513. Sprawę rozpoznaną przez kolegium w postępowaniu przyspieszonym, przekazaną na skutek odwołania do sądu, rozpoznaje się najpóźniej w ciągu miesiąca od daty jej wpływu do sądu.
-
-Art. 514. O utrzymaniu w mocy, uchyleniu lub zmianie orzeczenia kolegium sąd orzeka wyrokiem.
-
-Art. 515. § 1. Prawomocne orzeczenie kolegium oraz prawomocne postanowienie o umorzeniu postępowania, a także prawomocny nakaz karny mogą być uchylone w wypadku wystąpienia uchybienia określonego w art. 112 Kodeksu postępowania w sprawach o wykroczenia.
-
-§ 2. Wniosek o zastosowanie § 1 może pochodzić od osób, którym w postępowaniu w sprawach o wykroczenie przysługiwały prawa stron, a ponadto od prezesa sądu rejonowego lub wojewódzkiego, w okręgu którego zapadło rozstrzygnięcie, oraz od prokuratora i Rzecznika Praw Obywatelskich. Wniosek pochodzący od stron powinien być sporządzony i podpisany przez adwokata. Uznanie orzeczenia, postanowienia lub nakazu karnego za nieważne może nastąpić także z urzędu.
-
-§ 3. O uchyleniu prawomocnego rozstrzygnięcia orzeka na posiedzeniu sąd wojewódzki w składzie trzech sędziów; w posiedzeniu może wziąć udział wnioskodawca i osoba, której wniosek dotyczy.
-
-§ 4. Wniosek, o którym mowa w § 2, powinien być rozpoznany w ciągu 2 miesięcy od jego wniesienia.
-
-§ 5. W miarę potrzeby sąd zarządza sprawdzenie okoliczności w trybie art. 97. Osoby, o których mowa w § 2, mogą wziąć udział w tych czynnościach.
-
-§ 6. Uchylenie rozstrzygnięcia na niekorzyść obwinionego jest niedopuszczalne po upływie 3 miesięcy od daty jego uprawomocnienia się lub upływie terminu, o którym mowa w art. 45 § 1 Kodeksu wykroczeń.
-
-§ 7. Przepis art. 441 stosuje się odpowiednio.
-
-Art. 516. § 1. Uchylając prawomocne rozstrzygnięcie, sąd uniewinnia obwinionego lub umarza postępowanie albo przekazuje sprawę do ponownego rozpoznania sądowi lub kolegium do spraw wykroczeń według właściwości.
-
-§ 2. Uchylenie orzeczenia następuje wyrokiem. O odmowie uchylenia prawomocnego rozstrzygnięcia sąd orzeka postanowieniem.
-
-§ 3. Na orzeczenie sądu środek odwoławczy nie przysługuje.
-
-Art. 517. Przepisy niniejszego rozdziału stosuje się także do rozstrzygnięć innych organów orzekających w sprawach o wykroczenia, chyba że ustawa stanowi inaczej.
 
 ## Dział XI
 
@@ -3852,7 +3780,7 @@ Art. 645. W razie zasądzenia odszkodowania pieniężnego z urzędu, sąd zasąd
 
 ## Przepisy ogólne
 
-Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu prywatnoskargowym i nakazowym. Przepisy o postępowaniu uproszczonym stosuje się tylko w sprawach o wykroczenia. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
+Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu uproszczonym, prywatno-skargowym i nakazowym. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
 
 Art. 647. § 1. Orzecznictwu sądów wojskowych podlegają sprawy:
 
@@ -4023,45 +3951,3 @@ Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi o
 Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu.
 
 Art. 673. W kwestii wznowienia postępowania oraz stwierdzenia nieważności z mocy samego prawa orzeka w składzie trzech sędziów wojskowy sąd okręgowy, a w sprawach zakończonych orzeczeniem tego sądu lub Sądu Najwyższego - Izba Wojskowa Sądu Najwyższego.
-
-## Rozdział 75
-
-## Postępowanie w sprawach o wykroczenia
-
-Art. 674. § 1. Orzecznictwu sądów wojskowych podlegają także sprawy o wykroczenia popełnione przez:
-
-1) żołnierzy w czynnej służbie wojskowej,
-
-2) żołnierzy sił zbrojnych państw obcych i członków ich personelu cywilnego, o których mowa w art. 647 § 1 pkt 3, jeżeli pozostają w związku z pełnieniem obowiązków służbowych.
-
-§ 2. Sprawy o wykroczenia, o których mowa w § 1, nie przestają podlegać orzecznictwu sądów wojskowych mimo zwolnienia żołnierza z czynnej służby wojskowej.
-
-§ 3. W razie zwolnienia żołnierza z czynnej służby wojskowej sąd wojskowy, najpóźniej do rozpoczęcia przewodu sądowego na rozprawie głównej, może przekazać sprawę o wykroczenie do rozpoznania kolegium do spraw wykroczeń, jeżeli wykroczenie popełniono w innych okolicznościach niż wskazane w art. 647 § 1 pkt 1 lit. b) lub c).
-
-§ 4. Przed złożeniem wniosku o ukaranie uprawnienie określone w § 3 przysługuje prokuratorowi wojskowemu.
-
-§ 5. Na postanowienie w przedmiocie przekazania sprawy, o którym mowa w § 3 i 4, przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd wojskowy.
-
-Art. 675. Przepisy art. 674 § 1 i 2 nie wyłączają w stosunku do żołnierzy w czynnej służbie wojskowej postępowania mandatowego na zasadach i w trybie określonych w Kodeksie postępowania w sprawach o wykroczenia, z tym że w razie odmowy przyjęcia mandatu lub nieuiszczenia w terminie wymierzonej grzywny - właściwym do rozpoznania sprawy jest sąd wojskowy. Przepisy art. 674 § 3-5 stosuje się.
-
-Art. 676. § 1. O popełnieniu przez żołnierza w czynnej służbie wojskowej wykroczenia, o którym mowa w art. 674, zawiadamia się prokuratora wojskowego. Dotyczy to również wypadku przewidzianego w art. 675, ale tylko w razie odmowy przyjęcia mandatu lub nieuiszczenia w terminie wymierzonej grzywny.
-
-§ 2. Jeżeli przepisy tego rozdziału nie stanowią inaczej, postępowanie w sprawach o wykroczenia odbywa się według przepisów niniejszego kodeksu mających zastosowanie w sprawach karnych podlegających orzecznictwu sądów wojskowych, które stosuje się odpowiednio.
-
-Art. 677. § 1. Sąd wojskowy może odmówić wszczęcia postępowania lub wszczęte umorzyć i sprawę przekazać właściwemu dowódcy z wnioskiem o wymierzenie kary przewidzianej w wojskowych przepisach dyscyplinarnych, jeżeli uzna to za wystarczającą reakcję na wykroczenie.
-
-§ 2. Przed złożeniem wniosku o ukaranie uprawnienia określone w § 1 przysługują prokuratorowi wojskowemu. Zażalenie na postanowienie prokuratora rozpoznaje sąd wojskowy.
-
-Art. 678. W sprawach o wykroczenia stosuje się przepisy o postępowaniu uproszczonym, z wyjątkiem art. 469-471 oraz art. 483.
-
-Art. 679. Sprawy o wykroczenia rozpoznaje właściwy miejscowo wojskowy sąd garnizonowy, także gdy chodzi o czyn popełniony przez żołnierza wskazanego w art. 654 § 1 pkt 1.
-
-Art. 680. § 1. Podstawę do wszczęcia postępowania przed sądem stanowi wniosek o ukaranie sporządzony lub zatwierdzony przez prokuratora wojskowego.
-
-§ 2. Wniosek o ukaranie zastępuje akt oskarżenia.
-
-Art. 681. § 1. Sąd pierwszej instancji orzeka jednoosobowo bez względu na tryb postępowania.
-
-§ 2. Sąd może nałożyć obowiązek naprawienia szkody. Powództwo cywilne i zasądzenie odszkodowania z urzędu nie jest dopuszczalne.
-
-Art. 682. Przepisów art. 678-681 nie stosuje się, jeżeli zachodzi wypadek przewidziany w art. 400, a także w razie zbiegu przestępstwa i wykroczenia objętych jednym postępowaniem; rozpoznanie sprawy następuje wówczas na zasadach ogólnych.
