@@ -1256,7 +1256,7 @@ Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dołącza się do akt postępowania odpis lub wyciąg wyroku z uzasadnieniem, jeżeli było sporządzone, i dane dotyczące odbycia kary, a gdy to nie wystarczy, w szczególności do ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego albo przestępstwo skarbowe w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego akta poprzednich spraw oraz opinie zakładów poprawczych, wychowawczych i karnych, w których przebywał.
 
-Art. 214. § 1. W razie potrzeby sąd, a w postępowaniu przygotowawczym prokurator lub Policja, zarządza w stosunku do oskarżonego przeprowadzenie wywiadu środowiskowego przez zawodowego kuratora sądowego.
+Art. 214. § 1. W razie potrzeby sąd, a w postępowaniu przygotowawczym prokurator lub Policja, zarządza w stosunku do oskarżonego przeprowadzenie wywiadu środowiskowego przez kuratora sądowego.
 
 § 2. Przeprowadzenie wywiadu środowiskowego jest obowiązkowe:
 
@@ -3674,7 +3674,9 @@ Art. 618. § 1. Wydatki Skarbu Państwa obejmują w szczególności wypłaty dok
 
 10) opłat przewidzianych za udzielenie informacji z rejestru skazanych,
 
-11) nie opłaconej przez strony pomocy prawnej udzielonej z urzędu przez adwokatów.
+11) nie opłaconej przez strony pomocy prawnej udzielonej z urzędu przez adwokatów,
+
+12) ryczałtu kuratora sądowego za przeprowadzenie wywiadu środowiskowego, o którym mowa w art. 214 § 1.
 
 § 2. Jeżeli wysokości i zasad ustalania należności określonych w § 1 nie regulują odrębne przepisy, Minister Sprawiedliwości w porozumieniu z Ministrem Finansów określi, w drodze rozporządzenia, wysokość i sposób ich obliczania.
 
