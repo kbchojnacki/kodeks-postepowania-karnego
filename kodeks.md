@@ -722,7 +722,7 @@ Art. 123. § 1. Do biegu terminu nie wlicza się dnia, od którego liczy się da
 
 § 3. Jeżeli koniec terminu przypada na dzień uznany przez ustawę za dzień wolny od pracy, czynność można wykonać następnego dnia.
 
-Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nadane w polskim urzędzie pocztowym, w polskim urzędzie konsularnym lub złożone przez żołnierza w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego kapitanowi statku.
+Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nadane w polskiej placówce pocztowej operatora publicznego, w polskim urzędzie konsularnym lub złożone przez żołnierza w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego kapitanowi statku.
 
 Art. 125. Pismo omyłkowo wniesione przed upływem terminu do niewłaściwego sądu, prokuratora, organu Policji albo innego organu postępowania przygotowawczego uważa się za wniesione z zachowaniem terminu.
 
@@ -762,7 +762,7 @@ Art. 132. § 1. Pismo doręcza się adresatowi osobiście.
 
 § 3. Pismo może być także doręczone za pośrednictwem telefaksu lub poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.
 
-Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art. 132, pismo przesłane pocztą pozostawia się w najbliższym urzędzie pocztowym, a przesłane w inny sposób - w najbliższej jednostce Policji albo we właściwym urzędzie administracji samorządowej szczebla podstawowego.
+Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art. 132, pismo przesłane pocztą pozostawia się w najbliższej placówce pocztowej operatora publicznego, a przesłane w inny sposób - w najbliższej jednostce Policji albo we właściwym urzędzie gminy.
 
 § 2. O pozostawieniu pisma w myśl § 1 doręczający umieszcza zawiadomienie w skrzynce do doręczania korespondencji bądź na drzwiach mieszkania adresata lub w innym widocznym miejscu ze wskazaniem, gdzie i kiedy pismo pozostawiono oraz że należy je odebrać w ciągu 7 dni; w razie bezskutecznego upływu tego terminu, należy czynność zawiadomienia powtórzyć jeden raz; tak samo należy postąpić w razie doręczenia pisma administracji domu, dozorcy domu lub sołtysowi.
 
