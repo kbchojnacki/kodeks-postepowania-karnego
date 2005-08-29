@@ -844,11 +844,15 @@ Art. 146. § 1. Protokolant i stenograf ulegają wyłączeniu z tych samych powo
 
 Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadto za pomocą urządzenia rejestrującego obraz i dźwięk, o czym należy przed uruchomieniem urządzenia uprzedzić osoby uczestniczące w czynności.
 
-§ 2. Jeżeli względy techniczne nie stoją na przeszkodzie, przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego dźwięk, gdy:
+§ 2. Jeżeli względy techniczne nie stoją na przeszkodzie:
 
-1) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu,
+1) przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego dźwięk, gdy:
 
-2) przesłuchanie następuje w trybie określonym w art. 396.
+a) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu,
+
+b) przesłuchanie następuje w trybie określonym w art. 396,
+
+2) przesłuchanie pokrzywdzonego, o którym mowa w art. 185a, oraz świadka, o którym mowa w art. 185b, utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk.
 
 § 3. Jeżeli czynność procesową utrwala się za pomocą urządzenia rejestrującego obraz lub dźwięk, protokół można ograniczyć do zapisu najbardziej istotnych oświadczeń osób biorących w niej udział. Zapis obrazu lub dźwięku, a także przekład zapisu dźwięku stają się załącznikami do protokołu.
 
@@ -1104,11 +1108,15 @@ Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia
 
 Art. 185. Można zwolnić od złożenia zeznania lub odpowiedzi na pytania osobę pozostającą z oskarżonym w szczególnie bliskim stosunku osobistym, jeżeli osoba taka wnosi o zwolnienie.
 
-Art. 185a. § 1. W sprawach o przestępstwa określone w rozdziale XXV Kodeksu karnego pokrzywdzonego, który w chwili czynu nie ukończył 15 lat, powinno się przesłuchiwać w charakterze świadka tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub zażąda tego oskarżony, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
+Art. 185a. § 1. W sprawach o przestępstwa określone w rozdziałach XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub zażąda tego oskarżony, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
 § 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego.
 
-§ 3. Protokół przesłuchania odczytuje się na rozprawie głównej; jeżeli został sporządzony zapis dźwiękowy przesłuchania, należy go odtworzyć.
+§ 3. Protokół przesłuchania odczytuje się na rozprawie głównej; jeżeli został sporządzony zapis obrazu i dźwięku przesłuchania, należy go odtworzyć.
+
+Art. 185b. § 1. Świadka, który w chwili przesłuchania nie ukończył 15 lat, można przesłuchać w warunkach określonych w art. 185a w sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub o przestępstwa określone w rozdziale XXV Kodeksu karnego, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
+
+§ 2. Przepisu § 1 nie stosuje się do świadka współdziałającego w popełnieniu czynu zabronionego, o który toczy się postępowanie karne.
 
 Art. 186. § 1. Osoba uprawniona do odmowy złożenia zeznań albo zwolniona na podstawie art. 185 może oświadczyć, że chce z tego prawa skorzystać, nie później jednak niż przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym; poprzednio złożone zeznanie tej osoby nie może wówczas służyć za dowód ani być odtworzone.
 
