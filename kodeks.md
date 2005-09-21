@@ -2930,11 +2930,11 @@ Art. 463. § 1. Sąd, na którego postanowienie złożono zażalenie, może je u
 
 § 2. Zażalenie na postanowienie w przedmiocie tymczasowego aresztowania oraz zabezpieczenia majątkowego powinno być przekazane do rozpoznania w ciągu 48 godzin.
 
-Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział w posiedzeniu sądu odwoławczego rozpoznającego zażalenie na postanowienie kończące postępowanie. Mają oni prawo udziału w posiedzeniu sądu odwoławczego także wtedy, gdy przysługuje im prawo udziału w posiedzeniu sądu pierwszej instancji.
+Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział w posiedzeniu sądu odwoławczego rozpoznającego zażalenie na postanowienie kończące postępowanie oraz na zatrzymanie. Mają oni prawo do udziału w posiedzeniu sądu odwoławczego także wtedy, gdy przysługuje im prawo udziału w posiedzeniu sądu pierwszej instancji.
 
 § 2. W innych wypadkach sąd odwoławczy może zezwolić stronom lub obrońcy albo pełnomocnikowi na wzięcie udziału w posiedzeniu.
 
-§ 3. Przepis art. 451 stosuje się odpowiednio, gdy przedmiotem posiedzenia ma być rozpoznanie zażalenia na postanowienie kończące postępowanie.
+§ 3. Przepis art. 451 stosuje się odpowiednio, gdy przedmiotem posiedzenia ma być rozpoznanie zażalenia na postanowienie kończące postępowanie oraz na zatrzymanie.
 
 Art. 465. § 1. Przepisy dotyczące zażaleń na postanowienia sądu stosuje się odpowiednio do zażaleń na postanowienia prokuratora i prowadzącego postępowanie przygotowawcze.
 
