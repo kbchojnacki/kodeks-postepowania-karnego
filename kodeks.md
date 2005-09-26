@@ -1722,7 +1722,7 @@ Art. 274. Jeżeli mimo poręczenia oskarżony nie stawi się na wezwanie lub w i
 
 Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod dozór Policji, a oskarżonego żołnierza - pod dozór przełożonego wojskowego.
 
-§ 2. Oddany pod dozór ma obowiązek stosowania się do wymagań zawartych w postanowieniu sądu lub prokuratora. Obowiązek ten może polegać na zakazie wydalania się z określonego miejsca pobytu, zgłaszaniu się do organu dozorującego w określonych odstępach czasu, zawiadamianiu go o zamierzonym wyjeździe oraz o terminie powrotu, a także na innych ograniczeniach jego swobody niezbędnych do wykonywania dozoru.
+§ 2. Oddany pod dozór ma obowiązek stosowania się do wymagań zawartych w postanowieniu sądu lub prokuratora. Obowiązek ten może polegać na zakazie opuszczania określonego miejsca pobytu, zgłaszaniu się do organu dozorującego w określonych odstępach czasu, zawiadamianiu go o zamierzonym wyjeździe oraz o terminie powrotu, a także na innych ograniczeniach jego swobody, niezbędnych do wykonywania dozoru.
 
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów.
 
