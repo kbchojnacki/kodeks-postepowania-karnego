@@ -1942,7 +1942,7 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego lub Agencji Wywiadu,
 
-3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowych organów dochodzenia lub organów nadrzędnych nad finansowymi organami dochodzenia, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych,
+3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowego organu postępowania przygotowawczego lub organu nadrzędnego nad finansowym organem postępowania przygotowawczego, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych,
 
 4) o występki, w których nie prowadzi się dochodzenia,
 
@@ -2024,7 +2024,7 @@ Art. 323. § 1. W razie umorzenia śledztwa prokurator wydaje postanowienie co d
 
 § 2. Na postanowienie, o którym mowa w § 1, przysługuje zażalenie podejrzanemu, pokrzywdzonemu i osobie, od której przedmioty te odebrano lub która zgłosiła do nich roszczenie.
 
-§ 3. Po uprawomocnieniu się postanowienia o umorzeniu śledztwa prokurator, w razie istnienia podstaw określonych w art. 99 § 1 i art. 100 Kodeksu karnego lub w art. 43 § 1 i 2 oraz art. 47 § 3 Kodeksu karnego skarbowego, występuje do sądu z wnioskiem o orzeczenie przepadku tytułem środka zabezpieczającego. Z takim wnioskiem prokurator może wystąpić również w wypadku umorzenia postępowania wobec niewykrycia sprawców przestępstwa, o ile przepisy przewidują orzeczenie przepadku.
+§ 3. Po uprawomocnieniu się postanowienia o umorzeniu śledztwa prokurator, w razie istnienia podstaw określonych w art. 99 § 1 i art. 100 Kodeksu karnego lub w art. 43 § 1 i 2 oraz art. 47 § 4 Kodeksu karnego skarbowego, występuje do sądu z wnioskiem o orzeczenie przepadku tytułem środka zabezpieczającego. Z takim wnioskiem prokurator może wystąpić również w wypadku umorzenia postępowania wobec niewykrycia sprawcy przestępstwa, przestępstwa skarbowego lub wykroczenia skarbowego, o ile przepis przewiduje orzeczenie przepadku.
 
 Art. 324. § 1. Jeżeli zostanie ustalone, że podejrzany dopuścił się czynu w stanie niepoczytalności, a istnieją podstawy do zastosowania środków zabezpieczających, prokurator po zamknięciu śledztwa kieruje sprawę do sądu z wnioskiem o umorzenie postępowania i zastosowanie środków zabezpieczających. Przepis art. 321 stosuje się odpowiednio.
 
@@ -2420,7 +2420,7 @@ Art. 370. § 1. Po swobodnym wypowiedzeniu się osoby przesłuchiwanej na wezwan
 
 § 3. W razie potrzeby członkowie składu orzekającego mogą zadawać dodatkowe pytania poza kolejnością.
 
-§ 4. Przewodniczący uchyla pytania, o których mowa w art. 171 § 5 lub gdy z innych powodów uzna je za niestosowne.
+§ 4. Przewodniczący uchyla pytania, o których mowa w art. 171 § 6, lub gdy z innych powodów uznaje je za niestosowne.
 
 Art. 371. § 1. Przy przesłuchaniu świadka nie powinni być świadkowie, którzy jeszcze nie zostali przesłuchani.
 
@@ -2772,7 +2772,7 @@ Art. 434. § 1. Sąd odwoławczy może orzec na niekorzyść oskarżonego tylko 
 
 § 2. Środek odwoławczy wniesiony na niekorzyść oskarżonego może spowodować orzeczenie także na korzyść oskarżonego.
 
-§ 3. Określonego w § 1 zakazu orzekania na niekorzyść oskarżonego nie stosuje się w wypadkach określonych w art. 60 § 3 i 4 Kodeksu karnego oraz w wypadkach skazania z zastosowaniem art. 343 lub 387.
+§ 3. Określonego w § 1 zakazu orzekania na niekorzyść oskarżonego nie stosuje się w wypadkach określonych w art. 60 § 3 i 4 Kodeksu karnego lub w art. 36 § 3 Kodeksu karnego skarbowego oraz w wypadkach skazania z zastosowaniem art. 343 lub art. 387 Kodeksu postępowania karnego albo art. 156 Kodeksu karnego skarbowego.
 
 Art. 435. Sąd odwoławczy uchyla lub zmienia orzeczenie na korzyść współoskarżonych, choćby nie wnieśli środka odwoławczego, jeżeli je uchylił lub zmienił na rzecz współoskarżonego, którego środek odwoławczy dotyczył, gdy te same względy przemawiają za uchyleniem lub zmianą na rzecz tamtych.
 
@@ -3272,7 +3272,7 @@ c) sąd umorzył lub warunkowo umorzył postępowanie karne błędnie przyjmują
 
 Art. 540a. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wznowić, jeżeli:
 
-1) skazany, do którego zastosowano przepis art. 60 § 3 lub 4 Kodeksu karnego, nie potwierdził w postępowaniu karnym ujawnionych przez siebie informacji,
+1) skazany, do którego zastosowano przepis art. 60 § 3 lub 4 Kodeksu karnego lub art. 36 § 3 Kodeksu karnego skarbowego, nie potwierdził w postępowaniu karnym ujawnionych przez siebie informacji.
 
 2) zachodzi okoliczność określona w art. 11 § 3.
 
