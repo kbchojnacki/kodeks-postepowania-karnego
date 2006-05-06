@@ -4412,6 +4412,8 @@ Art. 626. § 1. W orzeczeniu kończącym postępowanie w sprawie sąd określa, 
 
 § 3. Na orzeczenie w przedmiocie kosztów służy zażalenie, jeżeli nie wniesiono apelacji. W razie wniesienia apelacji i zażalenia - zażalenie rozpoznaje sąd odwoławczy łącznie z apelacją.
 
+Art. 626a. Zażalenie na postanowienie prokuratora albo innego organu prowadzącego postępowanie przygotowawcze w przedmiocie kosztów wnosi się, odpowiednio, do prokuratora nadrzędnego nad prokuratorem, który wydał postanowienie, albo do prokuratora właściwego do sprawowania nadzoru nad postępowaniem przygotowawczym prowadzonym przez inny organ. Jeżeli prokurator nie przychyli się do zażalenia, kieruje je do sądu.
+
 Art. 627. Od skazanego w sprawach z oskarżenia publicznego sąd zasądza koszty sądowe na rzecz Skarbu Państwa oraz wydatki na rzecz oskarżyciela posiłkowego.
 
 Art. 628. Od skazanego w sprawach z oskarżenia prywatnego sąd zasądza na rzecz:
