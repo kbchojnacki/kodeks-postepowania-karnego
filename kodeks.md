@@ -4434,6 +4434,8 @@ Art. 632. Jeżeli ustawa nie stanowi inaczej, w razie uniewinnienia oskarżonego
 
 2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności adwokackich z tytułu występowania w sprawie obrońcy lub pełnomocnika z wyboru; w uzasadnionych wypadkach sąd jednak może przyznać zwrot całości lub części wynagrodzenia jednego obrońcy.
 
+Art. 632a. W wyjątkowych wypadkach, w razie umorzenia postępowania, sąd może orzec, że koszty procesu ponosi w całości lub w części oskarżony, a w sprawach z oskarżenia prywatnego oskarżony lub Skarb Państwa.
+
 Art. 633. Koszty procesu przypadające od kilku oskarżonych lub oskarżycieli prywatnych albo posiłkowych, jak również od oskarżonych i oskarżycieli, sąd zasądza od każdego z nich według zasad słuszności, mając w szczególności na względzie koszty związane ze sprawą każdego z nich.
 
 Art. 634. Jeżeli przepisy ustawy nie stanowią inaczej, do kosztów procesu za postępowanie odwoławcze od orzeczeń kończących postępowanie w sprawie mają odpowiednie zastosowanie przepisy o kosztach za postępowanie przed sądem pierwszej instancji.
