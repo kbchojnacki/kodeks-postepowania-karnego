@@ -3808,9 +3808,9 @@ Art. 601. Przekazane przez państwo obce przedmioty uzyskane w wyniku przestęps
 
 ## Rozdział 65
 
-## Ekstradycja oraz przewóz osób ściganych albo skazanych lub wydanie przedmiotów na wniosek państw obcych
+## Wydanie oraz przewóz osób ściganych albo skazanych lub wydanie przedmiotów na wniosek państw obcych
 
-Art. 602. § 1. Z zastrzeżeniem przepisów rozdziałów 65b i 66a, ekstradycja jest wydaniem osoby ściganej albo skazanego, na wniosek państwa obcego, w celach określonych w § 2.
+Art. 602. § 1. (uchylony)
 
 § 2. W razie złożenia przez organ państwa obcego wniosku o wydanie osoby ściganej w celu przeprowadzenia przeciw niej postępowania karnego lub wykonania orzeczonej co do niej kary albo środka zabezpieczającego, prokurator przesłuchuje tę osobę i w miarę potrzeby zabezpiecza dowody znajdujące się w kraju, po czym wnosi sprawę do właściwego miejscowo sądu okręgowego.
 
@@ -3850,7 +3850,9 @@ Art. 604. § 1. Wydanie jest niedopuszczalne, jeżeli:
 
 6) zachodzi uzasadniona obawa, że w państwie żądającym wydania wobec osoby wydanej może zostać orzeczona lub wykonana kara śmierci,
 
-7) zachodzi uzasadniona obawa, że w państwie żądającym wydania osoba wydana może zostać poddana torturom.
+7) zachodzi uzasadniona obawa, że w państwie żądającym wydania może dojść do naruszenia wolności i praw osoby wydanej,
+
+8) dotyczy osoby ściganej za popełnienie bez użycia przemocy przestępstwa z przyczyn politycznych.
 
 § 2. Wydania można odmówić w szczególności, jeżeli:
 
@@ -3864,7 +3866,7 @@ Art. 604. § 1. Wydanie jest niedopuszczalne, jeżeli:
 
 5) według prawa państwa, które złożyło wniosek o wydanie, przestępstwo jest zagrożone karą pozbawienia wolności do roku lub karą łagodniejszą albo orzeczono taką karę,
 
-6) przestępstwo, w związku z którym żąda się wydania, jest przestępstwem o charakterze politycznym, wojskowym lub skarbowym,
+6) przestępstwo, w związku z którym żąda się wydania, jest przestępstwem o charakterze wojskowym lub skarbowym, albo o charakterze politycznym innym niż określone w § 1 pkt 8,
 
 7) państwo, które złożyło wniosek o wydanie, nie zapewnia wzajemności.
 
@@ -4010,7 +4012,7 @@ Art. 607n. § 1. Osobę ściganą, wobec której zapadło prawomocne postanowien
 
 Art. 607o. Jeżeli przeciwko osobie ściganej jest prowadzone w kraju postępowanie karne o inny czyn niż wskazany w nakazie europejskim lub osoba ta ma odbyć w kraju za taki czyn karę pozbawienia wolności, sąd, wydając postanowienie o przekazaniu, odracza jego wykonanie do czasu zakończenia w kraju postępowania karnego lub do czasu wykonania w kraju kary pozbawienia wolności.
 
-Art. 607p. Odmawia się wykonania nakazu europejskiego, jeżeli:
+Art. 607p. § 1. Odmawia się wykonania nakazu europejskiego, jeżeli:
 
 1) przestępstwo, którego dotyczy nakaz europejski, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
 
@@ -4018,7 +4020,13 @@ Art. 607p. Odmawia się wykonania nakazu europejskiego, jeżeli:
 
 3) w stosunku do osoby ściganej zapadło prawomocne orzeczenie o przekazaniu do innego państwa członkowskiego Unii Europejskiej,
 
-4) osoba, której dotyczy nakaz europejski, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania nakazu europejskiego.
+4) osoba, której dotyczy nakaz europejski, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania nakazu europejskiego,
+
+5) naruszałoby to wolności i prawa człowieka i obywatela,
+
+6) nakaz wydany został w związku z przestępstwem popełnionym bez użycia przemocy z przyczyn politycznych.
+
+§ 2. Jeżeli nakaz europejski został wydany wobec osoby ściganej, która jest obywatelem polskim, wykonanie nakazu może nastąpić pod warunkiem, że czyn, którego nakaz europejski dotyczy, nie został popełniony na terytorium Rzeczypospolitej Polskiej ani na polskim statku wodnym lub powietrznym oraz stanowił przestępstwo według prawa Rzeczypospolitej Polskiej lub stanowiłby przestępstwo według prawa Rzeczypospolitej Polskiej w razie popełnienia na terytorium Rzeczypospolitej Polskiej, zarówno w czasie jego popełnienia, jak i w chwili wpłynięcia nakazu europejskiego.
 
 Art. 607r. § 1. Można odmówić wykonania nakazu europejskiego, jeżeli:
 
@@ -4052,7 +4060,7 @@ Art. 607t. § 1. Jeżeli nakaz europejski został wydany w celu ścigania osoby,
 
 Art. 607u. Jeżeli nakaz europejski został wydany w celu wykonania kary albo środka zabezpieczającego, orzeczonych zaocznie, a osoba ścigana nie była wezwana do udziału w postępowaniu ani w inny sposób zawiadomiona o terminie i miejscu rozprawy albo posiedzenia, przekazanie tej osoby może się odbyć tylko wtedy, gdy organ, który wydał nakaz europejski, zapewni ją o możliwości wystąpienia w państwie wydania nakazu europejskiego z wnioskiem o przeprowadzenie z jej udziałem nowego postępowania sądowego w tej samej sprawie.
 
-Art. 607w. Okoliczność, że czyn nie jest przestępstwem według prawa polskiego, nie stanowi przeszkody do wykonania nakazu europejskiego, jeżeli dotyczy on czynu zagrożonego w państwie jego wydania karą co najmniej 3 lat pozbawienia wolności albo czynu, za który może być orzeczony co najmniej w tym samym wymiarze inny środek polegający na pozbawieniu wolności, będącego przestępstwem:
+Art. 607w. Jeżeli nakaz europejski dotyczy osoby niebędącej obywatelem polskim, okoliczność, że czyn nie jest przestępstwem według prawa polskiego, nie stanowi przeszkody do wykonania nakazu europejskiego, o ile dotyczy on czynu zagrożonego w państwie jego wydania karą co najmniej 3 lat pozbawienia wolności albo czynu, za który może być orzeczony co najmniej w tym samym wymiarze inny środek polegający na pozbawieniu wolności, będącego przestępstwem:
 
 1) udziału w zorganizowanej grupie albo związku mających na celu popełnianie przestępstw,
 
@@ -4254,29 +4262,29 @@ Art. 611g. § 1. Wniosek o współpracę Międzynarodowego Trybunału Karnego, z
 
 § 2. Przepis § 1 stosuje się odpowiednio do wniosku o pomoc prawną kierowanego do Trybunału przez sąd lub prokuratora.
 
-Art. 611h. § 1. W wypadku wniosku Trybunału o dostarczenie osoby Trybunałowi, w rozumieniu przepisów Statutu, zwanego dalej "wnioskiem o przekazanie osoby", przed pierwszym przesłuchaniem należy pouczyć osobę, której dotyczy wniosek, o jej uprawnieniach określonych w Statucie oraz o możliwości podniesienia zarzutu prawomocnego zakończenia prowadzonego przeciwko niej postępowania karnego o czyn, którego dotyczy wniosek o przekazanie osoby.
+Art. 611h. § 1. W wypadku wniosku Trybunału o dostarczenie osoby Trybunałowi, w rozumieniu przepisów Statutu, zwanego dalej "wnioskiem o dostarczenie osoby", przed pierwszym przesłuchaniem należy pouczyć osobę, której dotyczy wniosek, o jej uprawnieniach określonych w Statucie oraz o możliwości podniesienia zarzutu prawomocnego zakończenia prowadzonego przeciwko niej postępowania karnego o czyn, którego dotyczy wniosek o dostarczenie osoby.
 
-§ 2. W wypadku wystąpienia przesłanek uzasadniających zarzut, o którym mowa w § 1, sąd powiadamia o tym Ministra Sprawiedliwości, który może odroczyć wykonanie wniosku o przekazanie osoby.
+§ 2. W wypadku wystąpienia przesłanek uzasadniających zarzut, o którym mowa w § 1, sąd powiadamia o tym Ministra Sprawiedliwości, który może odroczyć wykonanie wniosku o dostarczenie osoby.
 
-§ 3. Przy orzekaniu w przedmiocie dopuszczalności przekazania osoby przepisów art. 604 nie stosuje się.
+§ 3. Przy orzekaniu w przedmiocie dopuszczalności dostarczenia osoby przepisów art. 604 nie stosuje się.
 
-§ 4. Jeżeli po wydaniu przez sąd postanowienia o dopuszczalności przekazania osoby Trybunałowi Minister Sprawiedliwości odroczył wykonanie wniosku o przekazanie osoby z powodu toczącego się w Rzeczypospolitej Polskiej postępowania karnego albo odbywania przez tę osobę kary pozbawienia wolności za inne przestępstwo, osobę, której wniosek o przekazanie osoby dotyczy, można tymczasowo przekazać Trybunałowi na zasadach ustalonych z Trybunałem.
+§ 4. Jeżeli po wydaniu przez sąd postanowienia o dopuszczalności dostarczenia osoby Trybunałowi Minister Sprawiedliwości odroczył wykonanie wniosku o dostarczenie osoby z powodu toczącego się w Rzeczypospolitej Polskiej postępowania karnego albo odbywania przez tę osobę kary pozbawienia wolności za inne przestępstwo, osobę, której wniosek o dostarczenie osoby dotyczy, można tymczasowo dostarczyć Trybunałowi na zasadach ustalonych z Trybunałem.
 
 § 5. Ustaleń z Trybunałem, o których mowa w § 4, dokonuje Minister Sprawiedliwości.
 
-Art. 611i. § 1. W wypadku nieprzewidzianego lądowania na terytorium Rzeczypospolitej Polskiej osoby przekazywanej Trybunałowi drogą powietrzną Minister Sprawiedliwości może zwrócić się do Trybunału o przekazanie wniosku o zezwolenie na ten przewóz.
+Art. 611i. § 1. W wypadku nieprzewidzianego lądowania na terytorium Rzeczypospolitej Polskiej osoby dostarczanej Trybunałowi drogą powietrzną Minister Sprawiedliwości może zwrócić się do Trybunału o przekazanie wniosku o zezwolenie na ten przewóz.
 
-§ 2. Jeżeli w ciągu 96 godzin od chwili nieprzewidzianego lądowania nie wpłynie wniosek, o którym mowa w § 1, osobę przekazywaną zwalnia się.
+§ 2. Jeżeli w ciągu 96 godzin od chwili nieprzewidzianego lądowania nie wpłynie wniosek, o którym mowa w § 1, osobę dostarczaną zwalnia się.
 
-Art. 611j. § 1. Na wniosek Trybunału o tymczasowe aresztowanie lub o aresztowanie i przekazanie osoby ściganej sąd stosuje tymczasowe aresztowanie.
+Art. 611j. § 1. Na wniosek Trybunału o tymczasowe aresztowanie lub o aresztowanie i dostarczenie osoby ściganej sąd stosuje tymczasowe aresztowanie.
 
 § 2. Tymczasowe aresztowanie, o którym mowa w § 1, można uchylić lub zmienić na łagodniejszy środek zapobiegawczy w wypadkach określonych w Statucie. Przepisów art. 257-259 nie stosuje się.
 
 § 3. W postępowaniu w przedmiocie uchylenia lub zmiany środka zapobiegawczego sąd lub prokurator uwzględnia stanowisko Trybunału.
 
-Art. 611k. Minister Sprawiedliwości przed rozpatrzeniem wniosku Trybunału o zgodę na ściganie, ukaranie lub pozbawienie wolności osoby przekazanej za przestępstwo popełnione przed przekazaniem, inne niż to, z powodu którego nastąpiło przekazanie, może zwrócić się do Trybunału o nadesłanie dodatkowych informacji, a także protokołu zawierającego oświadczenie osoby przekazanej dotyczące przestępstwa określonego w tym wniosku.
+Art. 611k. Minister Sprawiedliwości przed rozpatrzeniem wniosku Trybunału o zgodę na ściganie, ukaranie lub pozbawienie wolności osoby dostarczonej za przestępstwo popełnione przed dostarczeniem, inne niż to, z powodu którego nastąpiło dostarczenie, może zwrócić się do Trybunału o nadesłanie dodatkowych informacji, a także protokołu zawierającego oświadczenie osoby dostarczonej dotyczące przestępstwa określonego w tym wniosku.
 
-Art. 611l. Minister Sprawiedliwości może wyrazić zgodę na przekazanie Trybunałowi osoby wydanej lub przekazanej innemu państwu.
+Art. 611l. Minister Sprawiedliwości może wyrazić zgodę na dostarczenie Trybunałowi osoby wydanej lub przekazanej innemu państwu.
 
 Art. 611m. Jeżeli udzielenie pomocy prawnej przewidzianej w Statucie, w zakresie lub w sposób określony we wniosku Trybunału, byłoby sprzeczne z zasadami porządku prawnego Rzeczypospolitej Polskiej, sąd lub prokurator nie rozstrzyga w przedmiocie wniosku i przekazuje akta sprawy Ministrowi Sprawiedliwości w celu dokonania ustaleń z Trybunałem.
 
