@@ -3234,7 +3234,7 @@ Art. 534. § 1. Jeżeli ustawa nie wymaga wydania wyroku, Sąd Najwyższy orzeka
 
 Art. 535. § 1. Kasację od wyroku Sąd Najwyższy rozpoznaje na rozprawie, a od postanowienia może rozpoznać na posiedzeniu, w którym strony mogą wziąć udział. Oskarżonego pozbawionego wolności nie sprowadza się, chyba że prezes sądu lub sąd postanowi inaczej.
 
-§ 2. Sąd Najwyższy może oddalić na posiedzeniu bez udziału stron kasację w razie jej oczywistej bezzasadności. Nie dotyczy to kasacji wniesionej na podstawie art. 521. Oddalenie kasacji jako oczywiście bezzasadnej nie wymaga pisemnego uzasadnienia.
+§ 2. (utracił moc)
 
 § 3. Sąd Najwyższy może uwzględnić w całości na posiedzeniu bez udziału stron kasację wniesioną na korzyść oskarżonego w razie jej oczywistej zasadności.
 
