@@ -510,9 +510,9 @@ Art. 83. § 1. Obrońcę ustanawia oskarżony; do czasu ustanowienia obrońcy pr
 
 Art. 84. § 1. Ustanowienie obrońcy lub wyznaczenie obrońcy z urzędu uprawnia go do działania w całym postępowaniu, nie wyłączając czynności po uprawomocnieniu się orzeczenia, jeżeli nie zawiera ograniczeń.
 
-§ 2. Wyznaczenie obrońcy z urzędu nakłada na obrońcę obowiązek podejmowania czynności procesowych do prawomocnego zakończenia postępowania. Jeżeli jednak czynności należy dokonać poza siedzibą lub miejscem zamieszkania obrońcy z urzędu, prezes sądu, przed którym ma być dokonana czynność, a w postępowaniu przygotowawczym prezes sądu rejonowego miejsca czynności, na uzasadniony wniosek dotychczasowego obrońcy wyznacza dla dokonania tej czynności innego obrońcę spośród miejscowych adwokatów.
+§ 2. Wyznaczenie obrońcy z urzędu nakłada na obrońcę obowiązek podejmowania czynności procesowych do prawomocnego zakończenia postępowania. Jeżeli jednak czynności należy dokonać poza siedzibą lub miejscem zamieszkania obrońcy z urzędu, prezes sądu, przed którym ma być dokonana czynność, a w postępowaniu przygotowawczym prezes sądu rejonowego miejsca czynności, na uzasadniony wniosek dotychczasowego obrońcy może wyznaczyć dla dokonania tej czynności innego obrońcę spośród miejscowych adwokatów.
 
-§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji lub wniosku o wznowienie postępowania.
+§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji lub wniosku o wznowienie postępowania. Jeżeli kasacja lub wniosek zostaną wniesione, obrońca ten jest uprawniony do udziału w toczącym się postępowaniu.
 
 Art. 85. § 1. Obrońca może bronić kilku oskarżonych, jeżeli ich interesy nie pozostają w sprzeczności.
 
@@ -1666,9 +1666,11 @@ Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresz
 
 § 3. Łączny okres stosowania tymczasowego aresztowania do chwili wydania pierwszego wyroku przez sąd pierwszej instancji nie może przekroczyć 2 lat.
 
-§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora apelacyjnego - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, celowym przewlekaniem postępowania przez oskarżonego, a także z powodu innych istotnych przeszkód, których usunięcie było niemożliwe.
+§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora apelacyjnego - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, czynnościami zmierzającymi do ustalenia lub potwierdzenia tożsamości oskarżonego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, celowym przewlekaniem postępowania przez oskarżonego.
 
-§ 5. Na postanowienie sądu apelacyjnego wydane na podstawie § 4 przysługuje zażalenie do sądu apelacyjnego orzekającego w składzie trzech sędziów.
+§ 4a. Sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, może dokonać przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający termin określony w § 3, także z powodu innych istotnych przeszkód, których usunięcie było niemożliwe.
+
+§ 5. Na postanowienia sądu apelacyjnego wydane na podstawie § 4 i 4a przysługuje zażalenie do sądu apelacyjnego orzekającego w składzie trzech sędziów.
 
 § 6. Z wnioskiem o przedłużenie okresu tymczasowego aresztowania należy wystąpić, z jednoczesnym przesłaniem właściwemu sądowi akt sprawy, nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
 
@@ -3208,7 +3210,7 @@ Art. 530. § 1. W wypadku określonym w art. 525 § 1, przyjmując kasację, pre
 
 § 2. Prezes sądu, do którego wniesiono kasację, odmawia jej przyjęcia, jeżeli zachodzą okoliczności, o których mowa w art. 120 § 2 lub w art. 429 § 1, albo gdy kasację oparto na innych powodach niż wskazane w art. 523 § 1.
 
-§ 3. Na zarządzenie, o którym mowa w § 2, zażalenie przysługuje do Sądu Najwyższego. Przepis art. 526 § 2 stosuje się odpowiednio. Sąd Najwyższy rozpoznaje zażalenie jednoosobowo. Sąd kasacyjny wydaje postanowienie bez udziału stron, chyba że Prezes Sądu Najwyższego zarządzi inaczej.
+§ 3. Na zarządzenie, o którym mowa w § 2, zażalenie przysługuje do Sądu Najwyższego. Sąd Najwyższy rozpoznaje zażalenie jednoosobowo. Sąd kasacyjny wydaje postanowienie bez udziału stron, chyba że Prezes Sądu Najwyższego zarządzi inaczej.
 
 § 4. W wypadku przyjęcia kasacji, której prokurator nie uznał za oczywiście bezzasadną, odpis pisemnej odpowiedzi prokuratora na kasację doręcza się pozostałym stronom, ich obrońcom i pełnomocnikom. Dalsze pisma procesowe wnosi się bezpośrednio do sądu kasacyjnego.
 
@@ -3232,11 +3234,15 @@ Art. 534. § 1. Jeżeli ustawa nie wymaga wydania wyroku, Sąd Najwyższy orzeka
 
 § 2. Jeżeli kasacja dotyczy orzeczenia Sądu Najwyższego, podlega rozpoznaniu w składzie siedmiu sędziów, chyba że orzeczenie zostało wydane jednoosobowo; w takim wypadku Sąd Najwyższy orzeka w składzie trzech sędziów.
 
-Art. 535. § 1. Kasację od wyroku Sąd Najwyższy rozpoznaje na rozprawie, a od postanowienia może rozpoznać na posiedzeniu, w którym strony mogą wziąć udział. Oskarżonego pozbawionego wolności nie sprowadza się, chyba że prezes sądu lub sąd postanowi inaczej.
+Art. 535. § 1. Sąd Najwyższy rozpoznaje kasację na rozprawie, a w wypadkach przewidzianych przez ustawę - na posiedzeniu bez udziału stron.
 
-§ 2. (utracił moc)
+§ 2. Strony pozbawionej wolności nie sprowadza się na rozprawę, chyba że Prezes Sądu Najwyższego lub Sąd Najwyższy uzna to za konieczne.
 
-§ 3. Sąd Najwyższy może uwzględnić w całości na posiedzeniu bez udziału stron kasację wniesioną na korzyść oskarżonego w razie jej oczywistej zasadności.
+§ 3. Oddalenie kasacji jako oczywiście bezzasadnej nie wymaga pisemnego uzasadnienia; jeżeli postanowienie zostało wydane na posiedzeniu oraz wtedy, gdy zostało wydane na rozprawie a strona pozbawiona wolności nie miała przedstawiciela procesowego i nie została sprowadzona na rozprawę, uzasadnienie sporządza się na jej wniosek. Przepisy art. 422 i 423 stosuje się odpowiednio.
+
+§ 4. Kasację wniesioną na podstawie art. 521 Sąd Najwyższy rozpoznaje na rozprawie.
+
+§ 5. Kasacja wniesiona na korzyść oskarżonego może być uwzględniona w całości na posiedzeniu bez udziału stron, w razie jej oczywistej zasadności.
 
 Art. 536. Sąd Najwyższy rozpoznaje kasację w granicach zaskarżenia i podniesionych zarzutów, a w zakresie szerszym - tylko w wypadkach określonych w art. 435, 439 i 455.
 
