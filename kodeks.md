@@ -4512,7 +4512,7 @@ Art. 632. Jeżeli ustawa nie stanowi inaczej, w razie uniewinnienia oskarżonego
 
 1) w sprawach z oskarżenia prywatnego - oskarżyciel prywatny, a w razie pojednania się stron - oskarżyciel i oskarżony w zakresie przez siebie poniesionym, jeżeli strony w zawartej ugodzie nie uregulowały tego inaczej,
 
-2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności adwokackich z tytułu występowania w sprawie obrońcy lub pełnomocnika z wyboru; w uzasadnionych wypadkach sąd jednak może przyznać zwrot całości lub części wynagrodzenia jednego obrońcy.
+2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności z tytułu udziału adwokata lub radcy prawnego ustanowionego w charakterze pełnomocnika przez pokrzywdzonego, oskarżyciela posiłkowego, powoda cywilnego albo inną osobę, a także z tytułu obrony oskarżonego w sprawie, w której oskarżony skierował przeciwko sobie podejrzenie popełnienia czynu zabronionego.
 
 Art. 632a. W wyjątkowych wypadkach, w razie umorzenia postępowania, sąd może orzec, że koszty procesu ponosi w całości lub w części oskarżony, a w sprawach z oskarżenia prywatnego oskarżony lub Skarb Państwa.
 
