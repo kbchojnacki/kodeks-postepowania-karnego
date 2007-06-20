@@ -66,7 +66,9 @@ Art. 14. § 1. Wszczęcie postępowania sądowego następuje na żądanie uprawn
 
 Art. 15. § 1. Policja i inne organy w zakresie postępowania karnego wykonują polecenia sądu i prokuratora oraz prowadzą pod nadzorem prokuratora śledztwo lub dochodzenie w granicach określonych w ustawie.
 
-§ 2. Wszystkie instytucje państwowe, samorządowe i społeczne są obowiązane w zakresie swego działania do udzielania pomocy organom prowadzącym postępowanie karne.
+§ 2. Wszystkie instytucje państwowe i samorządowe są obowiązane w zakresie swego działania do udzielania pomocy organom prowadzącym postępowanie karne w terminie wyznaczonym przez te organy.
+
+§ 3. Osoby prawne lub jednostki organizacyjne niemające osobowości prawnej inne niż określone w § 2, a także osoby fizyczne są obowiązane do udzielenia pomocy na wezwanie organów prowadzących postępowanie karne w zakresie i w terminie przez nie wyznaczonym, jeżeli bez tej pomocy przeprowadzenie czynności procesowej jest niemożliwe albo znacznie utrudnione.
 
 Art. 16. § 1. Jeżeli organ prowadzący postępowanie jest obowiązany pouczyć uczestników postępowania o ciążących obowiązkach i o przysługujących im uprawnieniach, brak takiego pouczenia lub mylne pouczenie nie może wywoływać ujemnych skutków procesowych dla uczestnika postępowania lub innej osoby, której to dotyczy.
 
@@ -108,13 +110,19 @@ Art. 19. § 1. W razie stwierdzenia w postępowaniu karnym poważnego uchybienia
 
 § 2. Zawiadamiając o uchybieniu, sąd lub prokurator może zażądać nadesłania w wyznaczonym terminie wyjaśnień i podania środków podjętych w celu zapobieżenia takim uchybieniom w przyszłości.
 
-§ 3. W razie nieudzielenia wyjaśnień w wyznaczonym terminie można nałożyć na kierownika organu zobowiązanego do wyjaśnień karę pieniężną w wysokości do 3000 złotych.
+§ 3. W razie nieudzielenia wyjaśnień w wyznaczonym terminie można nałożyć na kierownika organu zobowiązanego do wyjaśnień karę pieniężną w wysokości do 10000 złotych.
 
-§ 4. Na postanowienie o ukaraniu przysługuje zażalenie.
+§ 4. Na postanowienie o nałożeniu kary pieniężnej przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd rejonowy, w którego okręgu toczy się postępowanie.
 
-Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika strony ich obowiązków procesowych sąd, a w postępowaniu przygotowawczym prokurator, zawiadamia o tym radę adwokacką lub inny właściwy organ.
+Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika strony ich obowiązków procesowych sąd, a w postępowaniu przygotowawczym prokurator, zawiadamia o tym właściwą okręgową radę adwokacką lub radę okręgowej izby radców prawnych, żądając od dziekana właściwej rady nadesłania w wyznaczonym, nie krótszym niż 30 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia. Odpis zawiadomienia przesyła się Ministrowi Sprawiedliwości.
 
-§ 2. W razie rażącego naruszenia obowiązków procesowych przez oskarżyciela publicznego lub prowadzącego postępowanie przygotowawcze sąd zawiadamia bezpośredniego przełożonego osoby, która dopuściła się uchybienia; w stosunku do Policji oraz innych organów postępowania przygotowawczego uprawnienie takie przysługuje również prokuratorowi.
+§ 1a. W razie nienadesłania w wyznaczonym terminie informacji, o których mowa w § 1, można nałożyć na dziekana właściwej rady karę pieniężną w wysokości do 10000 złotych.
+
+§ 1b. Na postanowienie o ukaraniu przysługuje zażalenie. Na postanowienie o ukaraniu wydane przez prokuratora w postępowaniu przygotowawczym zażalenie przysługuje do sądu rejonowego, w którego okręgu toczy się postępowanie.
+
+§ 2. W razie rażącego naruszenia obowiązków procesowych przez oskarżyciela publicznego lub prowadzącego postępowanie przygotowawcze sąd zawiadamia o tym bezpośredniego przełożonego osoby, która dopuściła się uchybienia, żądając nadesłania w wyznaczonym, nie krótszym niż 14 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia; w stosunku do Policji oraz innych organów postępowania przygotowawczego uprawnienie takie przysługuje również prokuratorowi.
+
+§ 2a. Odpis zawiadomienia, o którym mowa w § 2, sąd przesyła Prokuratorowi Generalnemu, jeżeli uchybienia dopuścił się prokurator, a w wypadku gdy uchybienia dopuścił się oskarżyciel publiczny niebędący prokuratorem - właściwemu organowi przełożonemu w stosunku do bezpośredniego przełożonego tego oskarżyciela.
 
 Art. 21. § 1. O ukończeniu postępowania toczącego się z urzędu przeciw osobom zatrudnionym w instytucjach państwowych, samorządowych i społecznych, uczniom i słuchaczom szkół oraz żołnierzom należy bezzwłocznie zawiadomić przełożonych tych osób.
 
@@ -685,6 +693,10 @@ Art. 117. § 1. Uprawnionego do wzięcia udziału w czynności procesowej zawiad
 § 3. W razie niestawiennictwa strony, obrońcy lub pełnomocnika, których stawiennictwo jest obowiązkowe, czynności procesowej nie przeprowadza się, chyba że ustawa stanowi inaczej.
 
 § 4. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw zdrowia, określi, w drodze rozporządzenia, warunki i tryb usprawiedliwiania niestawiennictwa oskarżonych, świadków i innych uczestników postępowania z powodu choroby oraz sposób wyznaczania lekarzy uprawnionych do wystawiania zaświadczeń potwierdzających niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie, mając na uwadze konieczność zapewnienia nieodpłatności przeprowadzenia badania i wystawienia zaświadczenia przez lekarza oraz dostępności takich badań dla osoby badanej.
+
+Art. 117a. § 1. Jeżeli strona ma więcej niż jednego obrońcę lub pełnomocnika, czynność procesową można przeprowadzić w wypadku stawiennictwa przynajmniej jednego z nich, chyba że strona wyrazi zgodę na przeprowadzenie czynności bez udziału obrońcy lub pełnomocnika, których udział nie jest obowiązkowy.
+
+§ 2. Przepis § 1 stosuje się odpowiednio do pełnomocników osoby niebędącej stroną, o której mowa w art. 87 § 2, oraz podmiotu określonego w art. 416.
 
 Art. 118. § 1. Znaczenie czynności procesowej ocenia się według treści złożonego oświadczenia.
 
@@ -1786,13 +1798,15 @@ Art. 284. § 1. Postanowienia przewidziane w niniejszym rozdziale sąd wydaje je
 
 ## Kary porządkowe
 
-Art. 285. § 1. Na świadka, biegłego, tłumacza lub specjalistę, który bez usprawiedliwienia nie stawił się na wezwanie organu prowadzącego postępowanie albo bez zezwolenia tego organu wydalił się z miejsca czynności przed jej zakończeniem, można nałożyć karę pieniężną w wysokości do 3000 złotych.
+Art. 285. § 1. Na świadka, biegłego, tłumacza lub specjalistę, który bez należytego usprawiedliwienia nie stawił się na wezwanie organu prowadzącego postępowanie albo bez zezwolenia tego organu wydalił się z miejsca czynności przed jej zakończeniem, można nałożyć karę pieniężną w wysokości do 10000 złotych.
+
+§ 1a. Przepis § 1 stosuje się odpowiednio do obrońcy lub pełnomocnika, w wypadkach szczególnych ze względu na ich wpływ na przebieg czynności; w postępowaniu przygotowawczym karę pieniężną, na wniosek prokuratora, nakłada sąd rejonowy, w którego okręgu prowadzi się postępowanie.
 
 § 2. W wypadkach określonych w § 1 można ponadto zarządzić zatrzymanie i przymusowe doprowadzenie świadka. Zatrzymanie i przymusowe doprowadzenie biegłego, tłumacza i specjalisty stosuje się tylko wyjątkowo. W stosunku do żołnierza stosuje się art. 247 § 3.
 
 Art. 286. Karę pieniężną należy uchylić, jeżeli ukarany dostatecznie usprawiedliwi swe niestawiennictwo lub samowolne oddalenie się. Usprawiedliwienie może nastąpić w ciągu tygodnia od daty doręczenia postanowienia wymierzającego karę pieniężną.
 
-Art. 287. § 1. Przepis art. 285 § 1 stosuje się odpowiednio do osoby, która bezpodstawnie uchyla się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty, złożenia przyrzeczenia, wydania przedmiotu, dopełnienia obowiązków poręczyciela albo spełnienia innego ciążącego na niej obowiązku w toku postępowania.
+Art. 287. § 1. Przepis art. 285 § 1 stosuje się odpowiednio do osoby, która bezpodstawnie uchyla się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty, złożenia przyrzeczenia, wydania przedmiotu, dopełnienia obowiązków poręczyciela albo spełnienia innego ciążącego na niej obowiązku w toku postępowania, jak również do przedstawiciela lub kierownika instytucji, osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej obowiązanej udzielić pomocy organowi prowadzącemu postępowanie karne, która bezpodstawnie nie udziela pomocy w wyznaczonym terminie.
 
 § 2. W razie uporczywego uchylania się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty oraz wydania przedmiotu można zastosować, niezależnie od kary pieniężnej, aresztowanie na czas nie przekraczający 30 dni.
 
@@ -1804,7 +1818,7 @@ Art. 288. § 1. W razie uchybienia przez żołnierza w czynnej służbie obowią
 
 § 2. Przepis § 1 stosuje się, choćby za uchybienie, którego dopuścił się żołnierz przed wstąpieniem do wojska, była mu poprzednio wymierzona kara porządkowa, lecz nie została do tego czasu wykonana.
 
-Art. 289. § 1. Osobę, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego nie obciąża się tymi kosztami.
+Art. 289. § 1. Osobę, w tym obrońcę, pełnomocnika lub oskarżyciela publicznego, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i 1a lub art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego nie obciąża się tymi kosztami.
 
 § 2. W razie uchylenia kary porządkowej ustaje również obowiązek pokrycia kosztów postępowania.
 
@@ -2458,11 +2472,11 @@ Art. 377. § 1. Jeżeli oskarżony wprawił się ze swej winy w stan niezdolnoś
 
 § 6. Wyroku nie uważa się w tym wypadku za zaoczny.
 
-Art. 378. § 1. Jeżeli w sprawie, w której oskarżony musi mieć obrońcę i korzysta z obrony z wyboru, obrońca lub oskarżony wypowiada stosunek obrończy, sąd zakreśla oskarżonemu odpowiedni termin do powołania nowego obrońcy, a po bezskutecznym upływie tego terminu prezes sądu lub sąd wyznacza obrońcę z urzędu. W razie potrzeby rozprawę przerywa się lub odracza.
+Art. 378. § 1. Jeżeli w sprawie, w której oskarżony musi mieć obrońcę i korzysta z obrony z wyboru, obrońca lub oskarżony wypowiada stosunek obrończy, prezes sądu lub sąd wyznacza obrońcę z urzędu, o ile oskarżony nie powołał obrońcy z wyboru. W razie potrzeby rozprawę przerywa się lub odracza.
 
 § 2. W sprawie, w której oskarżony korzysta z obrońcy z urzędu, sąd na uzasadniony wniosek obrońcy lub oskarżonego zwalnia obrońcę z jego obowiązków i wyznacza oskarżonemu innego obrońcę z urzędu.
 
-§ 3. Wyznaczając nowego obrońcę, sąd jednocześnie podejmuje decyzję, czy dotychczasowy obrońca może bez uszczerbku dla prawa oskarżonego do obrony pełnić swe obowiązki do czasu podjęcia obrony przez nowego obrońcę.
+§ 3. W wypadkach określonych w § 1 i 2 sąd podejmuje zarazem decyzję, czy dotychczasowy obrońca może bez uszczerbku dla prawa oskarżonego do obrony pełnić obowiązki do czasu podjęcia obrony przez nowego obrońcę.
 
 Art. 379. § 1. Gdy sąd wchodzi na salę lub ją opuszcza, wszyscy obecni wstają.
 
