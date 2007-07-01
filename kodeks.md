@@ -312,6 +312,8 @@ Art. 49. § 1. Pokrzywdzonym jest osoba fizyczna lub prawna, której dobro prawn
 
 § 3. Za pokrzywdzonego uważa się zakład ubezpieczeń w zakresie, w jakim pokrył szkodę wyrządzoną pokrzywdzonemu przez przestępstwo lub jest zobowiązany do jej pokrycia.
 
+§ 3a. W sprawach o przestępstwa przeciwko prawom osób wykonujących pracę zarobkową, o których mowa w art. 218-221 oraz w art. 225 § 2 Kodeksu karnego, organy Państwowej Inspekcji Pracy mogą wykonywać prawa pokrzywdzonego, jeżeli w zakresie swego działania ujawniły przestępstwo lub wystąpiły o wszczęcie postępowania.
+
 § 4. W sprawach o przestępstwa, którymi wyrządzono szkodę w mieniu instytucji państwowej, samorządowej lub społecznej, jeżeli nie działa organ pokrzywdzonej instytucji, prawa pokrzywdzonego mogą wykonywać organy kontroli państwowej, które w zakresie swojego działania ujawniły przestępstwo lub wystąpiły o wszczęcie postępowania.
 
 Art. 49a. Jeżeli nie wytoczono powództwa cywilnego, pokrzywdzony, a także prokurator, może aż do zakończenia pierwszego przesłuchania pokrzywdzonego na rozprawie głównej złożyć wniosek, o którym mowa w art. 46 § 1 Kodeksu karnego.
