@@ -162,7 +162,7 @@ Art. 25. § 1. Sąd okręgowy orzeka w pierwszej instancji w sprawach o następu
 
 1) o zbrodnie określone w Kodeksie karnym oraz w ustawach szczególnych,
 
-2) o występki określone w rozdziałach XVI i XVII oraz w art. 140-142, 148 § 4, art. 149, 150 § 1, art. 151-154, 156 § 3, art. 158 § 3, art. 163 § 3 i 4, art. 165 § 1, 3 i 4, art. 166 § 1, art. 173 § 3 i 4, art. 185 § 2, art. 210 § 2, art. 252 oraz 253 § 2 Kodeksu karnego,
+2) o występki określone w rozdziałach XVI i XVII oraz w art. 140-142, art. 148 § 4, art. 149, art. 150 § 1, art. 151-154, art. 156 § 3, art. 158 § 3, art. 163 § 3 i 4, art. 165 § 1, 3 i 4, art. 166 § 1, art. 173 § 3 i 4, art. 185 § 2, art. 210 § 2, art. 252, art. 253 § 2, art. 258 § 1-3, art. 265 § 1 i 2, art. 269, art. 278 § 1 i 2 w zw. z art. 294, art. 284 § 1 i 2 w zw. z art. 294, art. 286 § 1 w zw. z art. 294, art. 287 § 1 w zw. z art. 294, art. 296 § 3 oraz art. 299 Kodeksu karnego,
 
 3) o występki, które z mocy przepisu szczególnego należą do właściwości sądu okręgowego.
 
@@ -289,6 +289,12 @@ Art. 44. Przepisy niniejszego rozdziału stosuje się odpowiednio do ławników.
 ## Oskarżyciel publiczny
 
 Art. 45. § 1. Oskarżycielem publicznym przed wszystkimi sądami jest prokurator.
+
+§ 1a. W wypadkach określonych w ustawie czynności procesowe wykonuje prokurator bezpośrednio przełożony lub prokurator nadrzędny.
+
+§ 1b. Prokuratorem nadrzędnym jest prokurator kierujący jednostką organizacyjną wyższego stopnia, a także prokurator tej jednostki lub prokurator delegowany do niej w zakresie zleconych mu czynności.
+
+§ 1c. W sprawach, w których postanowienie lub zarządzenie wydał prokurator wykonujący czynności w Prokuraturze Krajowej, prokuratorem nadrzędnym jest Prokurator Generalny.
 
 § 2. Inny organ państwowy może być oskarżycielem publicznym z mocy szczególnych przepisów ustawy, określających zakres jego działania.
 
@@ -946,7 +952,7 @@ Art. 158. § 1. Prokurator może przeglądać akta sprawy sądowej w każdym jej
 
 § 2. W razie przesłania akt prokuratorowi jest on obowiązany udostępnić je stronie, obrońcy lub pełnomocnikowi.
 
-Art. 159. Na odmowę udostępnienia akt w postępowaniu przygotowawczym przysługuje stronom zażalenie.
+Art. 159. Na odmowę udostępnienia akt w postępowaniu przygotowawczym przysługuje stronom zażalenie; na zarządzenie prokuratora zażalenie przysługuje do prokuratora bezpośrednio przełożonego.
 
 ## Rozdział 18
 
@@ -1458,7 +1464,9 @@ Art. 234. Rozporządzenia przedmiotem dokonane po jego odebraniu lub zabezpiecze
 
 Art. 235. Sąd dokonuje czynności przewidzianych w tym rozdziale w postępowaniu sądowym, a prokurator w postępowaniu przygotowawczym, chyba że ustawa stanowi inaczej.
 
-Art. 236. Na postanowienie dotyczące przeszukania i zatrzymania rzeczy oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone.
+Art. 236. § 1. Na postanowienie dotyczące przeszukania i zatrzymania rzeczy oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone.
+
+§ 2. Zażalenie na postanowienie, o którym mowa w § 1, oraz na postanowienie w przedmiocie dowodów rzeczowych, a także inne czynności prokuratora w toku postępowania przygotowawczego, rozpoznaje prokurator nadrzędny.
 
 Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponenta i użytkownika urządzenia zawierającego dane informatyczne lub systemu informatycznego, w zakresie danych przechowywanych w tym urządzeniu lub systemie albo na nośniku znajdującym się w jego dyspozycji lub użytkowaniu, w tym korespondencji przesyłanej pocztą elektroniczną.
 
@@ -1652,7 +1660,7 @@ Art. 259. § 1. Jeżeli szczególne względy nie stoją temu na przeszkodzie, na
 
 § 2. Tymczasowego aresztowania nie stosuje się, gdy na podstawie okoliczności sprawy można przewidywać, że sąd orzeknie w stosunku do oskarżonego karę pozbawienia wolności z warunkowym zawieszeniem jej wykonania lub karę łagodniejszą albo że okres tymczasowego aresztowania przekroczy przewidywany wymiar kary pozbawienia wolności bez warunkowego zawieszenia.
 
-§ 3. Tymczasowe aresztowanie nie może być stosowane, jeżeli przestępstwo zagrożone jest karą pozbawienia wolności nie przekraczającą roku.
+§ 3. Tymczasowe aresztowanie nie może być stosowane, jeżeli przestępstwo zagrożone jest karą pozbawienia wolności nieprzekraczającą roku, chyba że sprawca został ujęty na gorącym uczynku lub bezpośrednio potem.
 
 § 4. Ograniczenia przewidziane w § 2 i 3 nie mają zastosowania, gdy oskarżony ukrywa się, uporczywie nie stawia się na wezwania lub w inny bezprawny sposób utrudnia postępowanie albo nie można ustalić jego tożsamości.
 
@@ -1680,7 +1688,7 @@ Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresz
 
 § 3. Łączny okres stosowania tymczasowego aresztowania do chwili wydania pierwszego wyroku przez sąd pierwszej instancji nie może przekroczyć 2 lat.
 
-§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora apelacyjnego - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, czynnościami zmierzającymi do ustalenia lub potwierdzenia tożsamości oskarżonego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, celowym przewlekaniem postępowania przez oskarżonego.
+§ 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3, może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora bezpośrednio przełożonego wobec prokuratora prowadzącego lub nadzorującego śledztwo - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, czynnościami zmierzającymi do ustalenia lub potwierdzenia tożsamości oskarżonego, przedłużającą się obserwacją psychiatryczną oskarżonego, przedłużającym się opracowywaniem opinii biegłego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, a także celowym przewlekaniem postępowania przez oskarżonego.
 
 § 4a. Sąd apelacyjny, w którego okręgu prowadzi się postępowanie, na wniosek sądu, przed którym sprawa się toczy, może dokonać przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający termin określony w § 3, także z powodu innych istotnych przeszkód, których usunięcie było niemożliwe.
 
@@ -1844,7 +1852,7 @@ Art. 292. § 1. Zabezpieczenie następuje w sposób wskazany w Kodeksie postępo
 
 Art. 293. § 1. Postanowienie o zabezpieczeniu wydaje sąd, a w postępowaniu przygotowawczym prokurator. W postanowieniu określa się zakres i sposób zabezpieczenia.
 
-§ 2. Na postanowienie co do zabezpieczenia przysługuje zażalenie. Zażalenie na postanowienie prokuratora o zabezpieczeniu rozpoznaje sąd rejonowy, w którego okręgu prowadzi się postępowanie.
+§ 2. Na postanowienie w przedmiocie zabezpieczenia przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd rejonowy, w którego okręgu prowadzi się postępowanie.
 
 Art. 294. § 1. Zabezpieczenie upada, gdy nie zostaną prawomocnie orzeczone: grzywna, przepadek, nawiązka, świadczenie pieniężne lub nie zostanie nałożony obowiązek naprawienia szkody lub zadośćuczynienia za doznaną krzywdę ani nie zostaną zasądzone roszczenia o naprawienie szkody, a powództwo o te roszczenia nie zostanie wytoczone przed upływem 3 miesięcy od daty uprawomocnienia się orzeczenia.
 
@@ -1876,13 +1884,13 @@ Art. 297. § 1. Celem postępowania przygotowawczego jest:
 
 3) zebranie danych stosownie do art. 213 i 214,
 
-4) wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
+4) wszechstronne wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
 
-5) zebranie, zabezpieczenie i w niezbędnym zakresie utrwalenie dowodów dla sądu.
+5) zebranie, zabezpieczenie i utrwalenie dowodów dla sądu tak, aby rozstrzygnięcie sprawy nastąpiło na pierwszej rozprawie głównej.
 
 § 2. W postępowaniu przygotowawczym należy dążyć także do wyjaśnienia okoliczności, które sprzyjały popełnieniu czynu.
 
-Art. 298. § 1. Postępowanie przygotowawcze prowadzi prokurator, a w zakresie przewidzianym w ustawie - Policja. W wypadkach przewidzianych w ustawie uprawnienia Policji przysługują innym organom.
+Art. 298. § 1. Postępowanie przygotowawcze prowadzi lub nadzoruje prokurator, a w zakresie przewidzianym w ustawie prowadzi je Policja. W wypadkach przewidzianych w ustawie uprawnienia Policji przysługują innym organom.
 
 § 2. Określone w ustawie czynności w postępowaniu przygotowawczym przeprowadza sąd.
 
@@ -1899,6 +1907,8 @@ Art. 301. Na żądanie podejrzanego należy przesłuchać go z udziałem ustanow
 Art. 302. § 1. Osobom nie będącym stronami przysługuje zażalenie na postanowienia i zarządzenia naruszające ich prawa.
 
 § 2. Stronom oraz osobom nie będącym stronami służy zażalenie na czynności inne niż postanowienia i zarządzenia naruszające ich prawa.
+
+§ 3. Zażalenie na postanowienia i zarządzenia oraz na inne czynności prokuratora w postępowaniu przygotowawczym, o których mowa odpowiednio w § 1 i 2, rozpoznaje prokurator bezpośrednio przełożony.
 
 ## Rozdział 34
 
@@ -1918,13 +1928,13 @@ Art. 305. § 1. Niezwłocznie po otrzymaniu zawiadomienia o przestępstwie organ
 
 § 2. (uchylony)
 
-§ 3. Jeżeli postanowienie o wszczęciu śledztwa wydaje Policja, niezwłocznie przesyła prokuratorowi jego odpis. Postanowienie o odmowie wszczęcia lub o umorzeniu śledztwa wydaje prokurator albo Policja; postanowienie wydane przez Policję zatwierdza prokurator.
+§ 3. Postanowienie o wszczęciu śledztwa wydaje prokurator. Postanowienie o odmowie wszczęcia lub o umorzeniu śledztwa wydaje prokurator albo Policja; postanowienie wydane przez Policję zatwierdza prokurator.
 
 § 4. O wszczęciu, odmowie wszczęcia albo o umorzeniu śledztwa zawiadamia się osobę lub instytucję państwową, samorządową lub społeczną, która złożyła zawiadomienie o przestępstwie, oraz ujawnionego pokrzywdzonego, a o umorzeniu także podejrzanego - z pouczeniem o przysługujących im uprawnieniach.
 
 Art. 306. § 1. Pokrzywdzonemu oraz instytucji wymienionej w art. 305 § 4 przysługuje zażalenie na postanowienie o odmowie wszczęcia śledztwa, a stronom - na postanowienie o jego umorzeniu. Uprawnionym do złożenia zażalenia przysługuje prawo przejrzenia akt.
 
-§ 2. Zażalenie wnosi się do prokuratora nadrzędnego nad prokuratorem, który wydał lub zatwierdził postanowienie. Jeżeli prokurator nadrzędny nie przychyli się do zażalenia, kieruje je do sądu.
+§ 2. (uchylony)
 
 § 3. Jeżeli osoba lub instytucja, która złożyła zawiadomienie o przestępstwie, nie zostanie w ciągu 6 tygodni powiadomiona o wszczęciu albo odmowie wszczęcia śledztwa, może wnieść zażalenie do prokuratora nadrzędnego albo powołanego do nadzoru nad organem, któremu złożono zawiadomienie.
 
@@ -1944,7 +1954,7 @@ Art. 308. § 1. W granicach koniecznych dla zabezpieczenia śladów i dowodów p
 
 § 3. W wypadku przewidzianym w § 2, w sprawach, w których prowadzenie śledztwa jest obowiązkowe, najpóźniej w ciągu 5 dni od dnia przesłuchania wydaje się postanowienie o przedstawieniu zarzutów albo, w razie braku warunków do jego sporządzenia, umarza się postępowanie w stosunku do osoby przesłuchanej.
 
-§ 4. W sprawach, w których obowiązkowe jest prowadzenie śledztwa przez prokuratora, postanowienie przewidziane w § 3 wydaje prokurator.
+§ 4. W sprawach, w których obowiązkowe jest prowadzenie śledztwa, postanowienie przewidziane w § 3 wydaje prokurator.
 
 § 5. Czynności, o których mowa w § 1 i 2, mogą być dokonywane tylko w ciągu 5 dni od dnia pierwszej czynności.
 
@@ -1956,7 +1966,7 @@ Art. 308. § 1. W granicach koniecznych dla zabezpieczenia śladów i dowodów p
 
 Art. 309. Śledztwo prowadzi się w sprawach:
 
-1) o zbrodnie,
+1) w których rozpoznanie w pierwszej instancji należy do właściwości sądu okręgowego,
 
 2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego lub Centralnego Biura Antykorupcyjnego,
 
@@ -1968,17 +1978,17 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 Art. 310. § 1. Śledztwo powinno być ukończone w ciągu 3 miesięcy.
 
-§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora nadrzędnego nad prokuratorem, który prowadzi śledztwo, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator nadrzędny nad prokuratorem nadzorującym lub prowadzącym śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
+§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora bezpośrednio przełożonego wobec prokuratora, który prowadzi śledztwo, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator bezpośrednio przełożony wobec prokuratora nadzorującego lub prowadzącego śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
 
-Art. 311. § 1. Śledztwo prowadzi Policja, jeżeli nie prowadzi go prokurator.
+Art. 311. § 1. Śledztwo prowadzi prokurator.
 
-§ 2. Prokurator prowadzi śledztwo w wypadkach określonych w art. 309 pkt 2 i 3 oraz w sprawach o przestępstwo określone w art. 148 Kodeksu karnego.
+§ 2. Prokurator może powierzyć Policji przeprowadzenie śledztwa w całości lub w określonym zakresie albo dokonanie poszczególnych czynności śledztwa; w wypadkach określonych w art. 309 pkt 2 i 3 można powierzyć Policji jedynie dokonanie poszczególnych czynności śledztwa.
 
-§ 3. Jeżeli prokurator wszczął śledztwo, może powierzyć Policji jego przeprowadzenie w całości lub w określonym zakresie albo dokonanie poszczególnych czynności śledztwa; w wypadkach określonych w art. 309 pkt 2 i 3 nie można powierzyć Policji prowadzenia śledztwa w całości.
+§ 3. Powierzenie przewidziane w § 2 nie może obejmować czynności związanych z przedstawieniem zarzutów, zmianą lub uzupełnieniem postanowienia o przedstawieniu zarzutów oraz zamknięciem śledztwa; może jednak mieć zastosowanie art. 308 § 2.
 
-§ 4. W sytuacji, o której mowa w § 3, Policja może dokonać innych czynności, jeżeli wyłoni się taka potrzeba.
+§ 4. W sytuacji, o której mowa w § 2, Policja może dokonać innych czynności, jeżeli wyłoni się taka potrzeba.
 
-§ 5. Prokurator może zastrzec do osobistego wykonania jakąkolwiek czynność śledztwa, a w szczególności czynności wymagające postanowienia, związane z przedstawieniem zarzutów, zmianą postanowienia o przedstawieniu zarzutów lub zamknięciem śledztwa.
+§ 5. Prokurator może zastrzec do osobistego wykonania jakąkolwiek czynność śledztwa, a w szczególności czynności wymagające postanowienia.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
@@ -2056,31 +2066,39 @@ Art. 325. Postanowienie o zawieszeniu śledztwa, jeżeli nie zostało wydane prz
 
 ## Dochodzenie
 
-Art. 325a. Przepisy dotyczące śledztwa stosuje się odpowiednio do dochodzenia, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
+Art. 325a. § 1. Dochodzenie prowadzi Policja lub organy, o których mowa w art. 312, chyba że prowadzi je prokurator.
+
+§ 2. Przepisy dotyczące śledztwa stosuje się odpowiednio do dochodzenia, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
 
 Art. 325b. § 1. Dochodzenie prowadzi się w sprawach o przestępstwa należące do właściwości sądu rejonowego:
 
-1) zagrożone karą nieprzekraczającą 5 lat pozbawienia wolności, z tym że w wypadku przestępstw przeciwko mieniu tylko wówczas, gdy wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 50000 złotych,
+1) zagrożone karą nieprzekraczającą 5 lat pozbawienia wolności, z tym że w wypadku przestępstw przeciwko mieniu tylko wówczas, gdy wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 100000 zł,
 
 2) przewidziane w art. 159 i 262 § 2 Kodeksu karnego,
 
-3) przewidziane w art. 279 § 1, art. 286 § 1 i 2 oraz w art. 289 § 2 Kodeksu karnego, jeżeli wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 50000 złotych.
+3) przewidziane w art. 279 § 1, art. 286 § 1 i 2 oraz w art. 289 § 2 Kodeksu karnego, jeżeli wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 100000 zł.
 
-§ 2. Spośród spraw o przestępstwa wymienione w § 1 pkt 1 nie prowadzi się dochodzenia w sprawach o przestępstwa określone w Kodeksie karnym w art. 155, 156 § 2, art. 157a § 1, art. 164 § 2, art. 165 § 2, art. 168, 174 § 2, art. 175, 181-184, 186, 187, 197 § 2, art. 201, 228 § 2, art. 229 § 2, art. 230, 231 § 1 i 3, art. 233 § 1 i 4, art. 234, 235, 240 § 1, art. 258 § 1, art. 265 § 1 i 3, art. 266 § 2, art. 271 § 1 i 2 oraz w rozdziale XXXVI i XXXVII.
+§ 2. Spośród spraw o przestępstwa wymienione w § 1 pkt 1 nie prowadzi się dochodzenia w sprawach o przestępstwa określone w Kodeksie karnym w art. 155, art. 156 § 2, art. 157a § 1, art. 164 § 2, art. 165 § 2, art. 168, art. 174 § 2, art. 175, 181-184, 186, 201, art. 231 § 1 i 3, art. 233 § 1 i 4, art. 240 § 1, art. 250a § 1-3, art. 265 § 3 oraz w rozdziale XXXVI i XXXVII.
 
 Art. 325c. Dochodzenia nie prowadzi się:
 
-1) w stosunku do oskarżonego pozbawionego wolności w tej lub innej sprawie, chyba że zastosowano zatrzymanie lub tymczasowe aresztowanie wobec sprawcy ujętego na gorącym uczynku lub bezpośrednio potem; przepisu art. 259 § 3 nie stosuje się,
+1) w stosunku do oskarżonego pozbawionego wolności w tej lub innej sprawie, chyba że:
 
-2) jeżeli zachodzą okoliczności wymienione w art. 79 § 1.
+a) zastosowano zatrzymanie,
+
+b) sprawcę ujętego na gorącym uczynku lub bezpośrednio potem tymczasowo aresztowano,
+
+2) jeżeli oskarżony jest nieletni, głuchy, niemy, niewidomy lub gdy biegli lekarze psychiatrzy powołani do wydania opinii w sprawie stwierdzą, że poczytalność oskarżonego w chwili popełnienia zarzucanego mu czynu lub w czasie postępowania jest wyłączona albo w znacznym stopniu ograniczona.
 
 Art. 325d. Minister Sprawiedliwości, w porozumieniu z właściwymi ministrami, określi, w drodze rozporządzenia, organy uprawnione obok Policji do prowadzenia dochodzeń oraz organy uprawnione do wnoszenia i popierania oskarżenia przed sądem pierwszej instancji w sprawach podlegających rozpoznaniu w postępowaniu uproszczonym, jak również zakres spraw zleconych tym organom, mając na uwadze określony przez ustawę zakres kompetencji tych organów.
 
 Art. 325e. § 1. Postanowienia o wszczęciu dochodzenia, odmowie wszczęcia dochodzenia, umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw, umorzeniu dochodzenia oraz o jego zawieszeniu wydaje prowadzący postępowanie. Mogą one zostać zamieszczone w protokole, o którym mowa w art. 304a, i nie wymagają uzasadnienia.
 
-§ 2. Postanowienia, o których mowa w § 1, z wyjątkiem postanowienia o wszczęciu dochodzenia, zatwierdza prokurator. Prokurator stosuje art. 323 § 1.
+§ 2. Postanowienia, o których mowa w § 1, z wyjątkiem postanowienia o wszczęciu dochodzenia oraz umorzeniu i wpisaniu sprawy do rejestru przestępstw, zatwierdza prokurator. Prokurator stosuje art. 323; nie dotyczy to sprawy, którą po umorzeniu wpisano do rejestru przestępstw.
 
 § 3. Nie jest wymagane powiadomienie prokuratora o wszczęciu dochodzenia.
+
+§ 4. Zażalenie na postanowienie o umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw wnosi się do prokuratora właściwego do sprawowania nadzoru nad dochodzeniem. Jeżeli prokurator nie przychyli się do zażalenia, kieruje je do sądu.
 
 Art. 325f. § 1. Jeżeli dane uzyskane w toku czynności, o których mowa w art. 307 § 1 lub art. 308 § 1, lub prowadzonego przez okres co najmniej 5 dni dochodzenia, nie stwarzają dostatecznych podstaw do wykrycia sprawcy w drodze dalszych czynności procesowych, można wydać postanowienie o umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw.
 
@@ -2090,7 +2108,7 @@ Art. 325f. § 1. Jeżeli dane uzyskane w toku czynności, o których mowa w art.
 
 § 4. Na postanowienie, o którym mowa w § 1, przysługuje zażalenie na zasadach ogólnych.
 
-Art. 325g. § 1. Nie jest wymagane sporządzenie postanowienia o przedstawieniu zarzutów oraz wydanie postanowienia o zamknięciu dochodzenia, chyba że podejrzany jest zatrzymany lub tymczasowo aresztowany.
+Art. 325g. § 1. Nie jest wymagane sporządzenie postanowienia o przedstawieniu zarzutów oraz wydanie postanowienia o zamknięciu dochodzenia, chyba że podejrzany jest tymczasowo aresztowany.
 
 § 2. Przesłuchanie osoby podejrzanej zaczyna się od powiadomienia jej o treści zarzutu wpisanego do protokołu przesłuchania. Osobę tę od chwili rozpoczęcia przesłuchania uważa się za podejrzanego.
 
@@ -2098,7 +2116,7 @@ Art. 325g. § 1. Nie jest wymagane sporządzenie postanowienia o przedstawieniu 
 
 Art. 325h. Dochodzenie można ograniczyć do ustalenia, czy zachodzą wystarczające podstawy do wniesienia aktu oskarżenia lub innego zakończenia postępowania. Należy jednak dokonać czynności przewidzianych w art. 313, 314 oraz w art. 321, przesłuchać podejrzanego i pokrzywdzonego oraz przeprowadzić i utrwalić w protokołach czynności, których nie będzie można powtórzyć. Utrwalenie innych czynności dowodowych następuje w formie protokołu ograniczonego do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności; przepisu art. 148 § 2 zdanie pierwsze nie stosuje się.
 
-Art. 325i. § 1. Dochodzenie powinno być ukończone w ciągu 2 miesięcy. Prokurator może przedłużyć ten okres do 3 miesięcy. W razie niezakończenia dochodzenia we wskazanym terminie dalsze postępowanie przygotowawcze prowadzi się w formie śledztwa.
+Art. 325i. § 1. Dochodzenie powinno być ukończone w ciągu 2 miesięcy. Prokurator może przedłużyć ten okres do 3 miesięcy, a w wypadkach szczególnie uzasadnionych - na dalszy czas oznaczony.
 
 § 2. Organ prowadzący dochodzenie ma uprawnienia prokuratora, o których mowa w art. 23a.
 
@@ -2146,7 +2164,7 @@ Art. 329. § 1. Przewidzianych w ustawie czynności w postępowaniu przygotowawc
 
 Art. 330. § 1. Uchylając postanowienie o umorzeniu postępowania przygotowawczego lub odmowie jego wszczęcia, sąd wskazuje powody uchylenia, a w miarę potrzeby także okoliczności, które należy wyjaśnić, lub czynności, które należy przeprowadzić. Wskazania te są dla prokuratora wiążące.
 
-§ 2. Jeżeli prokurator nadal nie znajduje podstaw do wniesienia aktu oskarżenia, wydaje ponownie postanowienie o umorzeniu postępowania lub odmowie jego wszczęcia. Postanowienie to podlega zaskarżeniu tylko do prokuratora nadrzędnego. W razie utrzymania w mocy zaskarżonego postanowienia, pokrzywdzony, który wykorzystał uprawnienia przewidziane w art. 306 § 1 i 2, może wnieść akt oskarżenia określony w art. 55 § 1 - o czym należy go pouczyć.
+§ 2. Jeżeli prokurator nadal nie znajduje podstaw do wniesienia aktu oskarżenia, wydaje ponownie postanowienie o umorzeniu postępowania lub odmowie jego wszczęcia. W takim wypadku pokrzywdzony, który wykorzystał uprawnienia przewidziane w art. 306 § 1, może wnieść akt oskarżenia określony w art. 55 § 1 - o czym należy go pouczyć.
 
 § 3. W razie wniesienia przez pokrzywdzonego aktu oskarżenia prezes sądu przesyła jego odpis prokuratorowi, wzywając go do nadesłania w terminie 14 dni akt postępowania przygotowawczego.
 
@@ -2240,7 +2258,7 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 3) akt oskarżenia zawiera wniosek, o którym mowa w art. 335.
 
-§ 2. Jeżeli akt oskarżenia wniósł oskarżyciel posiłkowy, prezes sądu kieruje sprawę na posiedzenie w celu zbadania, czy nie zachodzi potrzeba wydania orzeczenia, o którym mowa w § 3 pkt 2, a także w art. 56 § 1.
+§ 2. (uchylony)
 
 § 3. Prezes sądu kieruje sprawę na posiedzenie także wtedy, gdy zachodzi potrzeba innego rozstrzygnięcia przekraczającego jego uprawnienia, a zwłaszcza:
 
@@ -2956,7 +2974,9 @@ Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział
 
 Art. 465. § 1. Przepisy dotyczące zażaleń na postanowienia sądu stosuje się odpowiednio do zażaleń na postanowienia prokuratora i prowadzącego postępowanie przygotowawcze.
 
-§ 2. Zażalenie na postanowienie prokuratora rozpoznaje prokurator nadrzędny, a w wypadkach przewidzianych przez ustawę - sąd.
+§ 2. Na postanowienie prokuratora przysługuje zażalenie do sądu właściwego do rozpoznania sprawy, chyba że ustawa stanowi inaczej.
+
+§ 2a. W sprawach z oskarżenia prywatnego zażalenie na postanowienie prokuratora o odmowie wszczęcia lub o umorzeniu postępowania przygotowawczego rozpoznaje prokurator nadrzędny, jeżeli postanowienie zapadło z uwagi na brak interesu społecznego w ściganiu z urzędu sprawcy.
 
 § 3. Zażalenie na postanowienie prowadzącego postępowanie przygotowawcze, jeżeli nie jest nim prokurator, rozpoznaje prokurator sprawujący nadzór nad tym postępowaniem.
 
@@ -2978,7 +2998,7 @@ Art. 467. § 1. Przepisy rozdziału niniejszego stosuje się odpowiednio do prze
 
 Art. 468. W postępowaniu uproszczonym stosuje się przepisy o postępowaniu zwyczajnym, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
 
-Art. 469. Sąd rozpoznaje w trybie uproszczonym sprawy, w których było prowadzone dochodzenie. Dokończenie postępowania przygotowawczego w formie śledztwa z przyczyn określonych w art. 325i § 1 nie stanowi przeszkody w rozpoznaniu sprawy w trybie uproszczonym.
+Art. 469. Sąd rozpoznaje w trybie uproszczonym sprawy, w których było prowadzone dochodzenie.
 
 Art. 470. (uchylony)
 
