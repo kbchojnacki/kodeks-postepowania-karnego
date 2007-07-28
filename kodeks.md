@@ -174,17 +174,19 @@ Art. 26. Sąd apelacyjny rozpoznaje środki odwoławcze od orzeczeń i zarządze
 
 Art. 27. Sąd Najwyższy rozpoznaje kasacje oraz środki odwoławcze i inne sprawy w wypadkach określonych w ustawie.
 
-Art. 28. § 1. Na rozprawie głównej sąd orzeka w składzie jednego sędziego i dwóch ławników, jeżeli ustawa nie stanowi inaczej.
+Art. 28. § 1. Na rozprawie głównej sąd orzeka w składzie jednego sędziego, jeżeli ustawa nie stanowi inaczej. Sędzia ma prawa i obowiązki przewodniczącego.
 
-§ 2. Ze względu na szczególną zawiłość sprawy sąd pierwszej instancji może postanowić o rozpoznaniu jej w składzie trzech sędziów.
+§ 2. W sprawach o zbrodnie sąd orzeka w składzie jednego sędziego i dwóch ławników.
 
-§ 3. W sprawach o przestępstwa, za które ustawa przewiduje karę dożywotniego pozbawienia wolności, sąd orzeka w składzie dwóch sędziów i trzech ławników.
+§ 3. Ze względu na szczególną zawiłość sprawy sąd pierwszej instancji może postanowić o rozpoznaniu jej w składzie trzech sędziów.
+
+§ 4. W sprawach o przestępstwa, za które ustawa przewiduje karę dożywotniego pozbawienia wolności, sąd orzeka w składzie dwóch sędziów i trzech ławników.
 
 Art. 29. § 1. Na rozprawie apelacyjnej i kasacyjnej sąd orzeka w składzie trzech sędziów, jeżeli ustawa nie stanowi inaczej.
 
 § 2. Apelację lub kasację od wyroku orzekającego karę dożywotniego pozbawienia wolności rozpoznaje sąd w składzie pięciu sędziów.
 
-Art. 30. § 1. Na posiedzeniu sąd rejonowy orzeka jednoosobowo, a sąd okręgowy, sąd apelacyjny i Sąd Najwyższy - w składzie trzech sędziów, jeżeli ustawa nie stanowi inaczej.
+Art. 30. § 1. Na posiedzeniu sąd rejonowy i sąd okręgowy orzeka jednoosobowo, a sąd apelacyjny i Sąd Najwyższy - w składzie trzech sędziów, jeżeli ustawa nie stanowi inaczej.
 
 § 2. Sąd odwoławczy na posiedzeniu orzeka w składzie trzech sędziów, jeżeli ustawa nie stanowi inaczej.
 
@@ -1800,7 +1802,7 @@ Art. 283. § 1. Wydanie listu żelaznego można uzależnić od złożenia poręc
 
 § 2. W razie odwołania listu żelaznego z powodu naruszenia warunków wymienionych w art. 282 § 1, wartości majątkowe udzielone z tytułu poręczenia ulegają przepadkowi lub ściągnięciu; orzeka o tym sąd wymieniony w art. 282 § 2.
 
-Art. 284. § 1. Postanowienia przewidziane w niniejszym rozdziale sąd wydaje jednoosobowo.
+Art. 284. § 1. (uchylony)
 
 § 2. Na postanowienia sądu wydane w trybie art. 282 § 2 i art. 283 § 2 przysługuje zażalenie.
 
@@ -2464,7 +2466,7 @@ Art. 371. § 1. Przy przesłuchaniu świadka nie powinni być świadkowie, któr
 
 Art. 372. Przewodniczący wydaje wszelkie zarządzenia niezbędne do utrzymania na sali sądowej spokoju i porządku.
 
-Art. 373. Od zarządzeń przewodniczącego wydanych na rozprawie głównej przysługuje odwołanie do składu orzekającego.
+Art. 373. Od zarządzeń przewodniczącego wydanych na rozprawie głównej przysługuje odwołanie do składu orzekającego, chyba że sąd orzeka jednoosobowo.
 
 Art. 374. § 1. Obecność oskarżonego na rozprawie głównej jest obowiązkowa, jeżeli ustawa nie stanowi inaczej.
 
@@ -3020,9 +3022,9 @@ Art. 474a. § 1. Wniosek oskarżonego, o którym mowa w art. 387 § 1, złożony
 
 Art. 475. Jeżeli akt oskarżenia odpowiada warunkom formalnym, a sprawę skierowano na rozprawę główną, odpis aktu oskarżenia można doręczyć oskarżonemu łącznie z wezwaniem na rozprawę.
 
-Art. 476. § 1. Sąd rozpoznaje sprawę jednoosobowo. Prezes sądu rejonowego może zarządzić rozpoznanie sprawy w składzie jednego sędziego i dwóch ławników, jeżeli jest to uzasadnione jej okolicznościami. Prezes sądu okręgowego może zarządzić rozpoznanie sprawy jednoosobowo, jeżeli była rozpoznana w pierwszej instancji w takim składzie.
+Art. 476. § 1. Sprawy w trybie uproszczonym sąd rozpoznaje jednoosobowo; sędzia ma prawa i obowiązki przewodniczącego. Przepisu art. 28 § 3 nie stosuje się.
 
-§ 2. Jeżeli sąd rozpoznaje sprawę jednoosobowo, sędzia ma prawa i obowiązki przewodniczącego.
+§ 2. Prezes sądu okręgowego może zarządzić rozpoznanie sprawy w postępowaniu odwoławczym w składzie jednego sędziego.
 
 Art. 477. Niestawiennictwo oskarżyciela nie tamuje toku rozprawy ani posiedzenia.
 
@@ -3042,11 +3044,11 @@ Art. 482. § 1. Wyrok zaoczny doręcza się oskarżonemu. W terminie 7 dni od do
 
 § 3. Uwzględnienie sprzeciwu powoduje ponowne rozpoznanie sprawy. Wyrok zaoczny traci moc, gdy oskarżony lub jego obrońca stawi się na rozprawę.
 
-Art. 483. Jeżeli po rozpoczęciu przewodu sądowego okaże się, że sprawa nie podlega rozpoznaniu w postępowaniu uproszczonym, sąd za zgodą oskarżonego rozpoznaje sprawę w dalszym ciągu w postępowaniu zwyczajnym w tym samym składzie.
+Art. 483. Jeżeli po rozpoczęciu przewodu sądowego okaże się, że sprawa nie podlega rozpoznaniu w postępowaniu uproszczonym, sąd za zgodą oskarżonego rozpoznaje sprawę w dalszym ciągu w postępowaniu zwyczajnym.
 
 Art. 484. § 1. Każdorazowa przerwa w rozprawie może trwać nie dłużej niż 21 dni.
 
-§ 2. Jeżeli sprawy nie można rozpoznać w terminie wskazanym w § 1, sąd rozpoznaje sprawę w dalszym ciągu w postępowaniu zwyczajnym w tym samym składzie.
+§ 2. Jeżeli sprawy nie można rozpoznać w terminie wskazanym w § 1, sąd rozpoznaje sprawę w dalszym ciągu w postępowaniu zwyczajnym.
 
 ## Rozdział 52
 
@@ -3054,9 +3056,7 @@ Art. 484. § 1. Każdorazowa przerwa w rozprawie może trwać nie dłużej niż 
 
 Art. 485. W sprawach z oskarżenia prywatnego stosuje się przepisy o postępowaniu uproszczonym, z zachowaniem przepisów niniejszego rozdziału. Przepisu art. 470 nie stosuje się.
 
-Art. 486. § 1. Sprawy z oskarżenia prywatnego sąd rejonowy rozpoznaje jednoosobowo. Prezes sądu może zarządzić rozpoznanie sprawy w składzie jednego sędziego i dwóch ławników, jeżeli ze względu na okoliczności uzna to za stosowne.
-
-§ 2. Sprawy o przestępstwa określone w art. 212 Kodeksu karnego sąd rozpoznaje w składzie jednego sędziego i dwóch ławników.
+Art. 486. (uchylony)
 
 Art. 487. Akt oskarżenia może ograniczyć się do oznaczenia osoby oskarżonego, zarzucanego mu czynu oraz wskazania dowodów, na których opiera się oskarżenie.
 
@@ -3090,7 +3090,7 @@ Art. 495. § 1. W razie niedojścia do pojednania kieruje się sprawę na rozpra
 
 § 2. Strony obecne na posiedzeniu powinny zgłosić wnioski dowodowe.
 
-§ 3. Sąd może postanowić, że ze względu na okoliczności sprawy będzie ona rozpoznana z udziałem ławników.
+§ 3. (uchylony)
 
 Art. 496. § 1. Postępowanie w sprawach z oskarżenia prywatnego umarza się za zgodą oskarżonego, jeżeli oskarżyciel prywatny odstąpi od oskarżenia przed prawomocnym zakończeniem postępowania.
 
@@ -3122,7 +3122,7 @@ Art. 500. § 1. W sprawach o przestępstwa podlegające rozpoznaniu w postępowa
 
 § 3. Sąd może wydać wyrok nakazowy, jeżeli na podstawie zebranych dowodów okoliczności czynu i wina oskarżonego nie budzą wątpliwości.
 
-§ 4. Sąd wydaje wyrok nakazowy jednoosobowo na posiedzeniu bez udziału stron.
+§ 4. Sąd wydaje wyrok nakazowy na posiedzeniu bez udziału stron.
 
 Art. 501. Wydanie wyroku nakazowego jest niedopuszczalne:
 
@@ -3504,7 +3504,7 @@ Art. 561. § 1. Prośbę o ułaskawienie przedstawia się sądowi, który wydał
 
 Art. 562. § 1. Sąd rozpoznaje prośbę o ułaskawienie w takim samym składzie, w jakim orzekał. W skład sądu powinni w miarę możności wchodzić sędziowie i ławnicy, którzy brali udział w wydaniu wyroku.
 
-§ 2. Jeżeli sąd orzekał jednoosobowo, prośbę o ułaskawienie rozpoznaje się w składzie jednego sędziego i dwóch ławników.
+§ 2. (uchylony)
 
 Art. 563. Rozpoznając prośbę o ułaskawienie sąd w szczególności ma na względzie zachowanie się skazanego po wydaniu wyroku, rozmiary wykonanej już kary, stan zdrowia skazanego i jego warunki rodzinne, naprawienie szkody wyrządzonej przestępstwem, a przede wszystkim szczególne wydarzenia, jakie nastąpiły po wydaniu wyroku.
 
@@ -4752,7 +4752,7 @@ Art. 668. § 1. Śledztwo prowadzi się w sprawach o zbrodnie, a w innych sprawa
 
 Art. 669. § 1. Ławnikiem nie może być żołnierz mający niższy stopień wojskowy niż oskarżony pełniący czynną służbę wojskową. Ograniczenia tego nie stosuje się, jeżeli ławnik ma stopień generała brygady lub kontradmirała.
 
-§ 2. W sprawie o przestępstwo inne niż określone w rozdziałach XXXIX-XLIV Kodeksu karnego, na wniosek oskarżonego złożony w terminie 7 dni od doręczenia mu zawiadomienia prokuratora wojskowego o przesłaniu aktu oskarżenia do sądu wojskowego z pouczeniem, o którym mowa w art. 668 § 2, prezes tego sadu, jeżeli nie zachodzi wypadek przewidziany w art. 28 § 2, wyznacza do składu orzekającego zamiast ławników żołnierzy - ławników odpowiedniego rzędu sądu powszechnego.
+§ 2. W sprawie o zbrodnię, na wniosek oskarżonego złożony w terminie 7 dni od doręczenia mu zawiadomienia prokuratora wojskowego o przesłaniu aktu oskarżenia do sądu wojskowego z pouczeniem, o którym mowa w art. 668 § 2, prezes tego sądu, jeżeli nie zachodzi wypadek przewidziany w art. 28 § 3, wyznacza do składu orzekającego zamiast ławników żołnierzy - ławników sądu powszechnego.
 
 § 3. Minister Sprawiedliwości w porozumieniu z Ministrem Obrony Narodowej określi, w drodze rozporządzenia, sposób postępowania w sprawach związanych z uczestnictwem ławników sądów powszechnych w składach orzekających sądów wojskowych, o których mowa w § 2, mając na uwadze konieczność zapewnienia właściwego współdziałania prezesów sądów wojskowych i powszechnych przy wyznaczaniu ławników do składu orzekającego.
 
@@ -4766,9 +4766,7 @@ Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi o
 
 § 4. W wypadkach określonych w § 1-3 stosuje się odpowiednio art. 81.
 
-Art. 671a. § 1. Sprawę o przestępstwo zagrożone karą pozbawienia wolności nieprzekraczającą 5 lat lub karą łagodniejszą, jeżeli oskarżony pozostaje na wolności, wojskowy sąd garnizonowy rozpoznaje jednoosobowo również na rozprawie głównej.
-
-§ 2. Jeżeli po rozpoczęciu przewodu sądowego okaże się, że ustały okoliczności umożliwiające stosowanie przepisu § 1, sąd rozpoznaje sprawę w dalszym ciągu w tym samym składzie.
+Art. 671a. (uchylony)
 
 Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu; nie dotyczy to wyroku uwzględniającego wniosek, o którym mowa w art. 335 lub 387.
 
