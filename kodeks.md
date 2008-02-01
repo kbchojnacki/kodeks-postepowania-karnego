@@ -698,11 +698,13 @@ Art. 117. § 1. Uprawnionego do wzięcia udziału w czynności procesowej zawiad
 
 § 2. Czynności nie przeprowadza się, jeżeli osoba uprawniona nie stawiła się, a brak dowodu, że została o niej powiadomiona, oraz jeżeli zachodzi uzasadnione przypuszczenie, że niestawiennictwo wynikło z powodu przeszkód żywiołowych lub innych wyjątkowych przyczyn, a także wtedy, gdy osoba ta usprawiedliwiła należycie niestawiennictwo i wnosi o nieprzeprowadzanie czynności bez jej obecności, chyba że ustawa stanowi inaczej.
 
-§ 2a. Usprawiedliwienie nieobecności z powodu choroby wymaga przedstawienia zaświadczenia, wystawionego przez uprawnionego lekarza, potwierdzającego niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie.
+§ 2a. Usprawiedliwienie niestawiennictwa z powodu choroby oskarżonych, świadków, obrońców, pełnomocników i innych uczestników postępowania, których obecność była obowiązkowa lub którzy wnosili o dopuszczenie do czynności, będąc uprawnionymi do wzięcia w niej udziału, wymaga przedstawienia zaświadczenia potwierdzającego niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie, wystawionego przez lekarza sądowego.
 
 § 3. W razie niestawiennictwa strony, obrońcy lub pełnomocnika, których stawiennictwo jest obowiązkowe, czynności procesowej nie przeprowadza się, chyba że ustawa stanowi inaczej.
 
-§ 4. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw zdrowia, określi, w drodze rozporządzenia, warunki i tryb usprawiedliwiania niestawiennictwa oskarżonych, świadków i innych uczestników postępowania z powodu choroby oraz sposób wyznaczania lekarzy uprawnionych do wystawiania zaświadczeń potwierdzających niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie, mając na uwadze konieczność zapewnienia nieodpłatności przeprowadzenia badania i wystawienia zaświadczenia przez lekarza oraz dostępności takich badań dla osoby badanej.
+§ 4. (uchylony)
+
+§ 5. Przepisu § 2a nie stosuje się do osób pozbawionych wolności, których zasady usprawiedliwiania niestawiennictwa regulują odrębne przepisy.
 
 Art. 117a. § 1. Jeżeli strona ma więcej niż jednego obrońcę lub pełnomocnika, czynność procesową można przeprowadzić w wypadku stawiennictwa przynajmniej jednego z nich, chyba że strona wyrazi zgodę na przeprowadzenie czynności bez udziału obrońcy lub pełnomocnika, których udział nie jest obowiązkowy.
 
@@ -4476,7 +4478,7 @@ Art. 618. § 1. Wydatki Skarbu Państwa obejmują w szczególności wypłaty dok
 
 8) kosztów postępowania mediacyjnego,
 
-9) należności biegłych lub instytucji wyznaczonych do wydania opinii lub wystawienia zaświadczenia,
+9) należności biegłych lub instytucji wyznaczonych do wydania opinii lub wystawienia zaświadczenia, w tym koszty wystawienia zaświadczenia przez lekarza sądowego,
 
 9a) kosztów obserwacji psychiatrycznej oskarżonego w zespole opieki zdrowotnej, z wyłączeniem należności biegłych psychiatrów,
 
