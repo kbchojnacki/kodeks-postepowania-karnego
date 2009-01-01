@@ -2610,7 +2610,9 @@ Art. 399. § 1. Jeżeli w toku rozprawy okaże się, że nie wychodząc poza gra
 
 § 2. Na wniosek oskarżonego można przerwać rozprawę w celu umożliwienia mu przygotowania się do obrony.
 
-Art. 400. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku przepisy Kodeksu postępowania w sprawach o wykroczenia.
+Art. 400. § 1. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku przepisy Kodeksu postępowania w sprawach o wykroczenia.
+
+§ 2. Przepis § 1 stosuje się również w sprawach o wykroczenia popełnione przez żołnierzy w czynnej służbie wojskowej.
 
 Art. 401. § 1. Przewodniczący może przerwać rozprawę główną dla sprowadzenia dowodu albo dla wypoczynku lub z innej ważnej przyczyny.
 
@@ -4732,19 +4734,31 @@ Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje 
 
 Art. 647. § 1. Orzecznictwu sądów wojskowych podlegają sprawy:
 
-1) żołnierzy w czynnej służbie wojskowej o:
+1) żołnierzy w czynnej służbie wojskowej o przestępstwa:
 
-a) przestępstwa określone w rozdziałach XXXIX-XLIV Kodeksu karnego,
+a) określone w rozdziałach XXXIX-XLIV Kodeksu karnego,
 
-b) przestępstwa popełnione przeciwko organowi wojskowemu lub innemu żołnierzowi,
+b) popełnione przeciwko organowi wojskowemu lub innemu żołnierzowi,
 
-c) przestępstwa popełnione podczas lub w związku z pełnieniem obowiązków służbowych, w obrębie obiektu wojskowego lub wyznaczonego miejsca przebywania, ze szkodą dla wojska lub z naruszeniem obowiązku wynikającego ze służby wojskowej - z wyjątkiem przestępstw popełnionych na szkodę osoby nie będącej żołnierzem,
+c) popełnione podczas lub w związku z pełnieniem obowiązków służbowych, w obrębie obiektu wojskowego lub wyznaczonego miejsca przebywania, na szkodę wojska lub z naruszeniem obowiązku wynikającego ze służby wojskowej,
 
-2) pracowników wojska o przestępstwa określone w art. 356-363 Kodeksu karnego w związku z art. 317 § 2 tego kodeksu,
+d) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. Nr 162, poz. 1117 oraz z 2004 r. Nr 210, poz. 2135),
+
+2) pracowników wojska o przestępstwa:
+
+a) określone w art. 356-363 Kodeksu karnego w związku z art. 317 § 2 tego kodeksu,
+
+b) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa.
 
 3) żołnierzy sił zbrojnych państw obcych, przebywających na terytorium Rzeczypospolitej Polskiej, oraz członków ich personelu cywilnego, o przestępstwa popełnione w związku z pełnieniem obowiązków służbowych, chyba że umowa międzynarodowa, której Rzeczpospolita Polska jest stroną, stanowi inaczej.
 
 § 2. Sprawy o przestępstwa wymienione w § 1 nie przestają podlegać orzecznictwu sądów wojskowych mimo zwolnienia żołnierza z czynnej służby wojskowej lub ustania zatrudnienia pracownika w wojsku.
+
+§ 3. W razie zwolnienia żołnierza z czynnej służby wojskowej lub ustania zatrudnienia pracownika w wojsku sprawę, o której mowa w § 1 pkt 1 lit. b lub d, oraz - jeżeli przestępstwo nie wiąże się z naruszeniem obowiązku służbowego - w § 1 pkt 2 lit. b, sąd wojskowy, najpóźniej do dnia rozpoczęcia przewodu sądowego na rozprawie głównej, może przekazać do rozpoznania sądowi powszechnemu, jeżeli dobro wymiaru sprawiedliwości temu się nie sprzeciwia.
+
+§ 4. W toku postępowania przygotowawczego uprawnienie określone w § 3 przysługuje odpowiednio prokuratorowi wojskowemu.
+
+§ 5. Na postanowienie w przedmiocie przekazania sprawy w myśl § 3 i 4 przysługuje zażalenie; zażalenie na postanowienie prokuratora wojskowego rozpoznaje sąd wojskowy właściwy do rozpoznania sprawy.
 
 Art. 648. Orzecznictwu sądów wojskowych podlegają także sprawy o:
 
@@ -4762,7 +4776,7 @@ Art. 650. § 1. Jeżeli w sprawie przeciwko dwóm lub więcej oskarżonym sąd w
 
 § 2. W toku postępowania przygotowawczego odpowiednie uprawnienia przysługują prokuratorowi wojskowemu.
 
-§ 3. Przekazanie nie może nastąpić, jeżeli sprawa dotyczy przestępstwa wskazanego w art. 647 § 1 pkt 1 lit. a) lub pkt 2 oraz w art. 648 pkt 1.
+§ 3. Przekazanie nie może nastąpić, jeżeli sprawa dotyczy przestępstwa wskazanego w art. 647 § 1 pkt 1 lit. a lub c lub pkt 2 lit. a oraz w art. 648 pkt 1.
 
 § 4. Na postanowienie w przedmiocie przekazania sprawy w myśl § 1 i 2 przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd wojskowy właściwy do rozpoznania sprawy.
 
@@ -4874,7 +4888,7 @@ Art. 667. Postępowanie przygotowawcze ma na celu również zebranie danych, o j
 
 Art. 668. § 1. Śledztwo prowadzi się w sprawach o zbrodnie, a w innych sprawach, gdy wymaga tego waga lub zawiłość sprawy.
 
-§ 2. Postępując w myśl art. 334 § 2, prokurator wojskowy poucza oskarżonego także o prawie do złożenia wniosku, o którym mowa w art. 669 § 2.
+§ 2. Postępując w myśl art. 334 § 2 prokurator wojskowy poucza oskarżonego oraz pokrzywdzonego niebędącego żołnierzem także o prawie do złożenia wniosku, o którym mowa w art. 669 § 2 i 2a.
 
 ## Rozdział 74
 
@@ -4884,19 +4898,21 @@ Art. 669. § 1. Ławnikiem nie może być żołnierz mający niższy stopień wo
 
 § 2. W sprawie o zbrodnię, na wniosek oskarżonego złożony w terminie 7 dni od doręczenia mu zawiadomienia prokuratora wojskowego o przesłaniu aktu oskarżenia do sądu wojskowego z pouczeniem, o którym mowa w art. 668 § 2, prezes tego sądu, jeżeli nie zachodzi wypadek przewidziany w art. 28 § 3, wyznacza do składu orzekającego zamiast ławników żołnierzy - ławników sądu powszechnego.
 
+§ 2a. Przepis § 2 stosuje się odpowiednio na wniosek pokrzywdzonego niebędącego żołnierzem; w wypadku określonym w art. 55 § 1 wniosek dołącza się do aktu oskarżenia.
+
 § 3. Minister Sprawiedliwości w porozumieniu z Ministrem Obrony Narodowej określi, w drodze rozporządzenia, sposób postępowania w sprawach związanych z uczestnictwem ławników sądów powszechnych w składach orzekających sądów wojskowych, o których mowa w § 2, mając na uwadze konieczność zapewnienia właściwego współdziałania prezesów sądów wojskowych i powszechnych przy wyznaczaniu ławników do składu orzekającego.
 
 Art. 670. W rozprawie lub posiedzeniu przed wojskowym sądem garnizonowym może na podstawie upoważnienia prokuratora wojskowego brać udział asesor prokuratury wojskowej.
 
 Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi odbywającemu zasadniczą służbę wojskową albo pełniącemu służbę w charakterze kandydata na żołnierza zawodowego jest obowiązkowy przed wszystkimi sądami wojskowymi.
 
-§ 1a. Udział obrońcy w rozprawie głównej jest obowiązkowy przed wszystkimi sądami wojskowymi w sprawie przeciwko żołnierzowi oskarżonemu o przestępstwo popełnione w związku z wykonywaniem przez niego obowiązków służbowych poza granicami państwa.
+§ 2. Udział obrońcy w rozprawie głównej jest obowiązkowy przed wszystkimi sądami wojskowymi w sprawie przeciwko żołnierzowi oskarżonemu o przestępstwo popełnione w związku z wykonywaniem przez niego obowiązków służbowych poza granicami państwa.
 
-§ 2. Udział obrońcy w rozprawie głównej przeciwko innemu oskarżonemu niż wymieniony w § 1 jest obowiązkowy przed wojskowym sądem okręgowym, jeżeli zachodzi wypadek przewidziany w art. 654 § 1 pkt 2.
+§ 3. Udział obrońcy w posiedzeniu sądu wojskowego przeciwko osobom wymienionym w § 1 i 2 jest obowiązkowy również w wypadkach przewidzianych w art. 339 § 1 pkt 2 i 3.
 
-§ 3. Poza wypadkami określonymi w art. 79 § 1, udział obrońcy w rozprawie apelacyjnej przed wojskowym sądem okręgowym jest obowiązkowy, jeżeli prezes sądu lub sąd uzna to za konieczne.
+§ 4. Udział obrońcy w rozprawie głównej przeciwko innemu oskarżonemu niż wymieniony w § 1 jest obowiązkowy przed wojskowym sądem okręgowym, jeżeli zachodzi wypadek przewidziany w art. 654 § 1 pkt 2.
 
-§ 4. W wypadkach określonych w § 1-3 stosuje się odpowiednio art. 81.
+§ 5. W wypadkach określonych w § 1-4 stosuje się odpowiednio art. 81.
 
 Art. 671a. (uchylony)
 
