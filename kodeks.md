@@ -1470,7 +1470,7 @@ Art. 235. Sąd dokonuje czynności przewidzianych w tym rozdziale w postępowani
 
 Art. 236. § 1. Na postanowienie dotyczące przeszukania i zatrzymania rzeczy oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone.
 
-§ 2. Zażalenie na postanowienie, o którym mowa w § 1, oraz na postanowienie w przedmiocie dowodów rzeczowych, a także inne czynności prokuratora w toku postępowania przygotowawczego, rozpoznaje prokurator nadrzędny.
+§ 2. (utracił moc)
 
 Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponenta i użytkownika urządzenia zawierającego dane informatyczne lub systemu informatycznego, w zakresie danych przechowywanych w tym urządzeniu lub systemie albo na nośniku znajdującym się w jego dyspozycji lub użytkowaniu, w tym korespondencji przesyłanej pocztą elektroniczną.
 
