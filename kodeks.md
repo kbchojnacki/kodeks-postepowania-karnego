@@ -1578,7 +1578,7 @@ Art. 246. § 1. Zatrzymanemu przysługuje zażalenie do sądu. W zażaleniu zatr
 
 § 5. W razie zbiegu zażaleń na zatrzymanie i tymczasowe aresztowanie można rozpoznać je łącznie.
 
-Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadzenie osoby podejrzanej. W tym celu wolno zarządzić przeszukanie. Przepisy art. 220-222 i 224 stosuje się odpowiednio.
+Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadzenie osoby podejrzanej, jeżeli zachodzi uzasadniona obawa, że nie stawi się ona na wezwanie w celu przeprowadzenia czynności procesowej albo jeżeli zachodzi potrzeba niezwłocznego zastosowania środka zapobiegawczego. W tym celu wolno zarządzić przeszukanie. Przepisy art. 220-222 i 224 stosuje się odpowiednio.
 
 § 2. Do zatrzymania, o którym mowa w § 1, stosuje się odpowiednio art. 246.
 
@@ -1691,6 +1691,8 @@ Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresz
 § 2. Jeżeli za względu na szczególne okoliczności sprawy nie można było ukończyć postępowania przygotowawczego w terminie określonym w § 1, na wniosek prokuratora, sąd pierwszej instancji właściwy do rozpoznania sprawy, gdy zachodzi tego potrzeba, może przedłużyć tymczasowe aresztowanie na okres, który łącznie nie może przekroczyć 12 miesięcy.
 
 § 3. Łączny okres stosowania tymczasowego aresztowania do chwili wydania pierwszego wyroku przez sąd pierwszej instancji nie może przekroczyć 2 lat.
+
+§ 3a. W przypadku zbiegu tymczasowego aresztowania z wykonywaną karą pozbawienia wolności orzeczoną w innej sprawie do okresów, o których mowa w § 2 i 3, zalicza się okres odbywania przez tymczasowo aresztowanego kary pozbawienia wolności.
 
 § 4. Przedłużenia stosowania tymczasowego aresztowania na okres oznaczony, przekraczający terminy określone w § 2 i 3 może dokonać sąd apelacyjny, w którego okręgu prowadzi się postępowanie na wniosek sądu, przed którym sprawa się toczy, a w postępowaniu przygotowawczym na wniosek właściwego prokuratora bezpośrednio przełożonego wobec prokuratora prowadzącego lub nadzorującego śledztwo - jeżeli konieczność taka powstaje w związku z zawieszeniem postępowania karnego, czynnościami zmierzającymi do ustalenia lub potwierdzenia tożsamości oskarżonego, wykonywaniem czynności dowodowych w sprawie o szczególnej zawiłości lub poza granicami kraju, a także celowym przewlekaniem postępowania przez oskarżonego.
 
