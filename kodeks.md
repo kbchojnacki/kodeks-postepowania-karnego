@@ -440,6 +440,8 @@ Art. 69. § 1. Jeżeli powództwo cywilne zostało zgłoszone w toku postępowan
 
 § 4. W razie umorzenia lub zawieszenia postępowania przygotowawczego pokrzywdzony w terminie zawitym 30 dni od daty doręczenia postanowienia może żądać przekazania sprawy sądowi właściwemu do rozpoznawania spraw cywilnych. Jeżeli pokrzywdzony w terminie tym żądania nie zgłosi, zabezpieczenie upada, a wniesiony poprzednio pozew nie wywołuje skutków prawnych.
 
+Art. 69a. Sąd karny orzekający o odpowiedzialności karnej za przestępstwo ma jurysdykcję w sprawie o roszczenia majątkowe wynikające z tego przestępstwa. Przepis ten stosuje się odpowiednio do prokuratora w postępowaniu przygotowawczym w sytuacji określonej w art. 69 § 2.
+
 Art. 70. W kwestiach dotyczących powództwa cywilnego, a nie unormowanych przez przepisy niniejszego kodeksu, stosuje się odpowiednio przepisy obowiązujące w postępowaniu cywilnym.
 
 ## Rozdział 8
