@@ -796,7 +796,7 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
+Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Celnej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
 
 § 2. Osobom pozbawionym wolności doręcza się pismo za pośrednictwem administracji odpowiedniego zakładu.
 
@@ -1978,7 +1978,7 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 1) w których rozpoznanie w pierwszej instancji należy do właściwości sądu okręgowego,
 
-2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego lub Centralnego Biura Antykorupcyjnego,
+2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Celnej lub Centralnego Biura Antykorupcyjnego,
 
 3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowego organu postępowania przygotowawczego lub organu nadrzędnego nad finansowym organem postępowania przygotowawczego, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych,
 
@@ -2002,7 +2002,7 @@ Art. 311. § 1. Śledztwo prowadzi prokurator.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
-1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego oraz Centralnego Biura Antykorupcyjnego, w zakresie ich właściwości,
+1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Służby Celnej oraz Centralnego Biura Antykorupcyjnego, w zakresie ich właściwości,
 
 2) innym organom przewidzianym w przepisach szczególnych.
 
