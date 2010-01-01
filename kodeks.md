@@ -4998,7 +4998,9 @@ Art. 658. § 1. Prokurator wojskowy odmawia wszczęcia postępowania o przestęp
 
 § 3. Przepisu art. 12 § 3 nie stosuje się do wniosku dowódcy jednostki wojskowej lub wniosku wyższego dowódcy.
 
-Art. 659. W sprawach o przestępstwa ścigane na wniosek dowódcy jednostki wojskowej uprawnienia pokrzywdzonego lub instytucji określone w art. 306, a w wypadku przewidzianym w art. 330 § 2 - również określone w art. 55 § 1, przysługują temu dowódcy.
+Art. 659. § 1. W sprawach o przestępstwa ścigane na wniosek dowódcy jednostki wojskowej uprawnienia pokrzywdzonego lub instytucji określone w art. 306, a w wypadku przewidzianym w art. 330 § 2 - również określone w art. 55 § 1, przysługują temu dowódcy.
+
+§ 2. Uprawnienia i obowiązki dowódcy jednostki wojskowej przysługują odpowiednio kierownikowi instytucji cywilnej, w której żołnierz pełni służbę wojskową.
 
 Art. 660. § 1. Prokurator wojskowy może wszcząć postępowanie karne o przestępstwo ścigane na wniosek dowódcy jednostki wojskowej, także bez wniosku, jeżeli wymagają tego ważne względy dyscypliny wojskowej.
 
