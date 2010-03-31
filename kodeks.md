@@ -296,7 +296,7 @@ Art. 45. § 1. Oskarżycielem publicznym przed wszystkimi sądami jest prokurato
 
 § 1b. Prokuratorem nadrzędnym jest prokurator kierujący jednostką organizacyjną wyższego stopnia, a także prokurator tej jednostki lub prokurator delegowany do niej w zakresie zleconych mu czynności.
 
-§ 1c. W sprawach, w których postanowienie lub zarządzenie wydał prokurator wykonujący czynności w Prokuraturze Krajowej, prokuratorem nadrzędnym jest Prokurator Generalny.
+§ 1c. (uchylony)
 
 § 2. Inny organ państwowy może być oskarżycielem publicznym z mocy szczególnych przepisów ustawy, określających zakres jego działania.
 
