@@ -350,7 +350,7 @@ Art. 54. § 1. Jeżeli akt oskarżenia wniósł oskarżyciel publiczny, pokrzywd
 
 Art. 55. § 1. W razie powtórnego wydania przez prokuratora postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu wnieść akt oskarżenia do sądu, dołączając po jednym odpisie dla każdego oskarżonego oraz dla prokuratora. Przepis art. 488 § 2 stosuje się odpowiednio. Przepisów art. 339 § 3 pkt 4 i art. 397 nie stosuje się.
 
-§ 2. Akt oskarżenia wniesiony przez pokrzywdzonego powinien być sporządzony i podpisany przez adwokata, z zachowaniem warunków określonych w art. 332 i 333 § 1; jeżeli pokrzywdzonym jest instytucja państwowa, samorządowa lub społeczna, akt oskarżenia może sporządzić także radca prawny.
+§ 2. Akt oskarżenia wniesiony przez pokrzywdzonego powinien być sporządzony i podpisany przez adwokata lub radcę prawnego, z zachowaniem warunków określonych w art. 332 i 333 § 1.
 
 § 3. Inny pokrzywdzony tym samym czynem może aż do rozpoczęcia przewodu sądowego na rozprawie głównej przyłączyć się do postępowania.
 
@@ -550,11 +550,7 @@ Art. 87. § 1. Strona inna niż oskarżony może ustanowić pełnomocnika.
 
 § 3. Sąd, a w postępowaniu przygotowawczym prokurator, może odmówić dopuszczenia do udziału w postępowaniu pełnomocnika, o którym mowa w § 2, jeżeli uzna, że nie wymaga tego obrona interesów osoby nie będącej stroną.
 
-Art. 88. § 1. Do pełnomocnika stosuje się odpowiednio art. 77, 78, 82-84 i 86 § 2.
-
-§ 2. Pełnomocnikiem instytucji państwowej, samorządowej lub społecznej może być również radca prawny.
-
-§ 3. W zakresie roszczeń majątkowych pełnomocnikiem osoby prawnej innej niż przewidziana w § 2, jednostki organizacyjnej nie mającej osobowości prawnej, a także osoby fizycznej prowadzącej działalność gospodarczą może być również radca prawny.
+Art. 88. Pełnomocnikiem może być adwokat lub radca prawny. Do pełnomocnika stosuje się odpowiednio art. 77, 78, 83, 84 i 86 § 2.
 
 Art. 89. W kwestiach dotyczących pełnomocnika, a nie unormowanych przez przepisy niniejszego kodeksu, stosuje się odpowiednio przepisy obowiązujące w postępowaniu cywilnym.
 
@@ -1264,9 +1260,11 @@ Art. 202. § 1. W celu wydania opinii o stanie zdrowia psychicznego oskarżonego
 
 § 2. Na wniosek psychiatrów do udziału w wydaniu opinii powołuje się ponadto biegłego lub biegłych innych specjalności.
 
-§ 3. Biegli nie mogą pozostawać ze sobą w związku małżeńskim ani w innym stosunku, który mógłby wywołać uzasadnioną wątpliwość co do ich samodzielności.
+§ 3. Do udziału w wydaniu opinii o stanie zdrowia psychicznego oskarżonego, w zakresie zaburzeń preferencji seksualnych, sąd, a w postępowaniu przygotowawczym prokurator, powołuje biegłego lekarza seksuologa.
 
-§ 4. Opinia psychiatrów powinna zawierać stwierdzenia dotyczące zarówno poczytalności oskarżonego w chwili popełnienia czynu, jak i jego aktualnego stanu zdrowia psychicznego oraz zdolności do udziału w postępowaniu, a w razie potrzeby co do okoliczności wymienionych w art. 93 Kodeksu karnego.
+§ 4. Biegli nie mogą pozostawać ze sobą w związku małżeńskim ani w innym stosunku, który mógłby wywołać uzasadnioną wątpliwość co do ich samodzielności.
+
+§ 5. Opinia biegłych powinna zawierać stwierdzenia dotyczące zarówno poczytalności oskarżonego w chwili popełnienia czynu, jak i jego aktualnego stanu zdrowia psychicznego oraz zdolności do udziału w postępowaniu, a w razie potrzeby co do okoliczności wymienionych w art. 93 Kodeksu karnego.
 
 Art. 203. § 1. W razie zgłoszenia przez biegłych takiej konieczności, badanie stanu zdrowia psychicznego oskarżonego może być połączone z obserwacją w zakładzie leczniczym tylko wtedy, gdy zebrane dowody wskazują na duże prawdopodobieństwo, że oskarżony popełnił przestępstwo. Przepis art. 259 § 2 stosuje się odpowiednio, chyba że oskarżony wnosi o poddanie go obserwacji.
 
@@ -1472,9 +1470,7 @@ Art. 234. Rozporządzenia przedmiotem dokonane po jego odebraniu lub zabezpiecze
 
 Art. 235. Sąd dokonuje czynności przewidzianych w tym rozdziale w postępowaniu sądowym, a prokurator w postępowaniu przygotowawczym, chyba że ustawa stanowi inaczej.
 
-Art. 236. § 1. Na postanowienie dotyczące przeszukania i zatrzymania rzeczy oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone.
-
-§ 2. (utracił moc)
+Art. 236. Na postanowienie dotyczące przeszukania, zatrzymania rzeczy i w przedmiocie dowodów rzeczowych oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone; zażalenie na postanowienie wydane lub czynność dokonaną w postępowaniu przygotowawczym rozpoznaje sąd rejonowy, w okręgu którego toczy się postępowanie.
 
 Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponenta i użytkownika urządzenia zawierającego dane informatyczne lub systemu informatycznego, w zakresie danych przechowywanych w tym urządzeniu lub systemie albo na nośniku znajdującym się w jego dyspozycji lub użytkowaniu, w tym korespondencji przesyłanej pocztą elektroniczną.
 
@@ -1582,7 +1578,7 @@ Art. 246. § 1. Zatrzymanemu przysługuje zażalenie do sądu. W zażaleniu zatr
 
 § 5. W razie zbiegu zażaleń na zatrzymanie i tymczasowe aresztowanie można rozpoznać je łącznie.
 
-Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadzenie osoby podejrzanej, jeżeli zachodzi uzasadniona obawa, że nie stawi się ona na wezwanie w celu przeprowadzenia czynności procesowej albo jeżeli zachodzi potrzeba niezwłocznego zastosowania środka zapobiegawczego. W tym celu wolno zarządzić przeszukanie. Przepisy art. 220-222 i 224 stosuje się odpowiednio.
+Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadzenie osoby podejrzanej, jeżeli zachodzi uzasadniona obawa, że nie stawi się ona na wezwanie w celu przeprowadzenia czynności procesowej, w inny bezprawny sposób będzie utrudniała przeprowadzenie tej czynności albo jeżeli zachodzi potrzeba niezwłocznego zastosowania środka zapobiegawczego. W tym celu wolno zarządzić przeszukanie. Przepisy art. 220-222 i 224 stosuje się odpowiednio.
 
 § 2. Do zatrzymania, o którym mowa w § 1, stosuje się odpowiednio art. 246.
 
@@ -1756,7 +1752,13 @@ Art. 274. Jeżeli mimo poręczenia oskarżony nie stawi się na wezwanie lub w i
 
 Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod dozór Policji, a oskarżonego żołnierza - pod dozór przełożonego wojskowego.
 
-§ 2. Oddany pod dozór ma obowiązek stosowania się do wymagań zawartych w postanowieniu sądu lub prokuratora. Obowiązek ten może polegać na zakazie opuszczania określonego miejsca pobytu, zgłaszaniu się do organu dozorującego w określonych odstępach czasu, zawiadamianiu go o zamierzonym wyjeździe oraz o terminie powrotu, a także na innych ograniczeniach jego swobody, niezbędnych do wykonywania dozoru.
+§ 2. Oddany pod dozór ma obowiązek stosowania się do wymagań zawartych w postanowieniu sądu lub prokuratora. Obowiązek ten może polegać na zakazie opuszczania określonego miejsca pobytu, zgłaszaniu się do organu dozorującego w określonych odstępach czasu, zawiadamianiu go o zamierzonym wyjeździe oraz o terminie powrotu, zakazie kontaktowania się z pokrzywdzonym lub innymi osobami, zakazie przebywania w określonych miejscach, a także na innych ograniczeniach swobody oskarżonego, niezbędnych do wykonywania dozoru.
+
+§ 3. Jeżeli zachodzą przesłanki zastosowania tymczasowego aresztowania wobec oskarżonego o przestępstwo popełnione z użyciem przemocy lub groźby bezprawnej na szkodę osoby najbliższej albo innej osoby zamieszkującej wspólnie ze sprawcą, zamiast tymczasowego aresztowania można zastosować dozór, pod warunkiem że oskarżony w wyznaczonym terminie opuści lokal zajmowany wspólnie z pokrzywdzonym oraz określi miejsce swojego pobytu.
+
+§ 4. Oddany pod dozór Policji ma obowiązek stawiania się we wskazanej jednostce organizacyjnej Policji z dokumentem stwierdzającym tożsamość, wykonywania poleceń mających na celu dokumentowanie przebiegu dozoru oraz udzielania informacji koniecznych dla ustalenia, czy stosuje się on do wymagań nałożonych w postanowieniu sądu lub prokuratora. W celu uzyskania takich informacji można wzywać oskarżonego do stawiennictwa w wyznaczonym terminie.
+
+§ 5. W wypadku niestosowania się przez oddanego pod dozór do wymagań określonych w postanowieniu organ dozorujący niezwłocznie zawiadamia o tym sąd lub prokuratora, który wydał postanowienie.
 
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów.
 
@@ -1894,9 +1896,9 @@ Art. 297. § 1. Celem postępowania przygotowawczego jest:
 
 3) zebranie danych stosownie do art. 213 i 214,
 
-4) wszechstronne wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
+4) wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
 
-5) zebranie, zabezpieczenie i utrwalenie dowodów dla sądu tak, aby rozstrzygnięcie sprawy nastąpiło na pierwszej rozprawie głównej.
+5) zebranie, zabezpieczenie i w niezbędnym zakresie utrwalenie dowodów dla sądu.
 
 § 2. W postępowaniu przygotowawczym należy dążyć także do wyjaśnienia okoliczności, które sprzyjały popełnieniu czynu.
 
@@ -1988,7 +1990,7 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 Art. 310. § 1. Śledztwo powinno być ukończone w ciągu 3 miesięcy.
 
-§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora bezpośrednio przełożonego wobec prokuratora, który prowadzi śledztwo, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator bezpośrednio przełożony wobec prokuratora nadzorującego lub prowadzącego śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
+§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora bezpośrednio przełożonego wobec prokuratora, który prowadzi śledztwo, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator nadrzędny nad prokuratorem nadzorującym lub prowadzącym śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
 
 Art. 311. § 1. Śledztwo prowadzi prokurator.
 
@@ -2222,7 +2224,7 @@ Art. 333. § 1. Akt oskarżenia powinien także zawierać:
 
 Art. 334. § 1. Z aktem oskarżenia przesyła się sądowi akta postępowania przygotowawczego wraz z załącznikami, a także po jednym odpisie aktu oskarżenia dla każdego oskarżonego.
 
-§ 2. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 335 i 387 oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o uprawnieniach związanych z dochodzeniem roszczeń majątkowych, a w razie potrzeby także o prawie do zgłoszenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
+§ 2. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 335 i 387 oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o uprawnieniach związanych z dochodzeniem roszczeń majątkowych oraz o treści przepisu art. 49a, a w razie potrzeby także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
 
 Art. 335. § 1. Prokurator może umieścić w akcie oskarżenia wniosek o wydanie wyroku skazującego i orzeczenie uzgodnionych z oskarżonym kary lub środka karnego za występek zagrożony karą nieprzekraczającą 10 lat pozbawienia wolności bez przeprowadzenia rozprawy, jeżeli okoliczności popełnienia przestępstwa nie budzą wątpliwości, a postawa oskarżonego wskazuje, że cele postępowania zostaną osiągnięte.
 
@@ -2860,7 +2862,7 @@ Art. 439. § 1. Niezależnie od granic zaskarżenia i podniesionych zarzutów or
 
 9) zachodzi jedna z okoliczności wyłączających postępowanie, określonych w art. 17 § 1 pkt 5, 6 i 8-11,
 
-10) oskarżony w postępowaniu sądowym nie miał obrońcy w wypadkach określonych w art. 79 § 1 i 2, art. 80 oraz art. 517i § 1 lub obrońca nie brał udziału w czynnościach, w których jego udział był obowiązkowy,
+10) oskarżony w postępowaniu sądowym nie miał obrońcy w wypadkach określonych w art. 79 § 1 i 2 oraz art. 80 lub obrońca nie brał udziału w czynnościach, w których jego udział był obowiązkowy,
 
 11) sprawę rozpoznano podczas nieobecności oskarżonego, którego obecność była obowiązkowa.
 
@@ -2900,7 +2902,7 @@ Art. 445. § 1. Termin do wniesienia apelacji wynosi 14 dni i biegnie dla każde
 
 § 2. Apelacja wniesiona przed upływem terminu złożenia wniosku o sporządzenie uzasadnienia wywołuje skutki określone w art. 422 i podlega rozpoznaniu; apelację taką można uzupełnić w terminie określonym w § 1.
 
-Art. 446. § 1. Apelacja od wyroku sądu okręgowego, która nie pochodzi od prokuratora lub osoby wymienionej w art. 88 § 2 i 3, powinna być sporządzona i podpisana przez adwokata.
+Art. 446. § 1. Apelacja od wyroku sądu okręgowego, która nie pochodzi od prokuratora lub pełnomocnika będącego racicą prawnym, powinna być sporządzona i podpisana przez adwokata.
 
 § 2. Do apelacji sporządzonej przez prokuratora, obrońcę lub pełnomocnika dołącza się odpowiednią liczbę odpisów dla stron przeciwnych; do apelacji wnoszonej do sądu apelacyjnego dołącza się dodatkowo jeden odpis.
 
@@ -3186,67 +3188,69 @@ Art. 507. Wyrok nakazowy, od którego nie wniesiono sprzeciwu lub sprzeciw cofni
 
 ## Postępowanie przyspieszone
 
-Art. 517a. W postępowaniu przyspieszonym stosuje się przepisy o postępowaniu zwyczajnym, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
+Art. 517a. W postępowaniu przyspieszonym stosuje się przepisy o postępowaniu uproszczonym, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
 
-Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy o przestępstwa podlegające rozpoznaniu w trybie uproszczonym, jeżeli sprawca został ujęty na gorącym uczynku popełnienia przestępstwa lub bezpośrednio potem, zatrzymany oraz w ciągu 48 godzin doprowadzony przez Policję i przekazany do dyspozycji sądu wraz z wnioskiem o rozpoznanie sprawy w postępowaniu przyspieszonym, zwanym dalej "wnioskiem o rozpoznanie".
+Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy o przestępstwa podlegające rozpoznaniu w trybie uproszczonym, jeżeli sprawca został ujęty na gorącym uczynku popełnienia przestępstwa lub bezpośrednio potem, zatrzymany oraz w ciągu 48 godzin doprowadzony przez Policję i przekazany do dyspozycji sądu wraz z wnioskiem o rozpoznanie sprawy w postępowaniu przyspieszonym, zwanym dalej "wnioskiem o rozpoznanie sprawy".
 
 § 2. Postępowanie przyspieszone toczy się w trybie publicznoskargowym także o przestępstwa ścigane z oskarżenia prywatnego, jeżeli miały one charakter chuligański.
 
-§ 3. Dochodzenia można zaniechać lub przeprowadzić je w niezbędnym zakresie. W wypadku prowadzenia dochodzenia czynności procesowych określonych w art. 303, 313 i 321 można nie dokonywać. W razie przesłuchania osoby podejrzanej w charakterze podejrzanego poucza się ją o uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do korzystania z pomocy obrońcy, jak również o obowiązkach i konsekwencjach wskazanych w art. 74, 75, 138 i 139. Otrzymanie tego pouczenia osoba przesłuchiwana potwierdza podpisem.
+§ 3. Można odstąpić od zatrzymania i przymusowego doprowadzenia do sądu sprawcy ujętego w warunkach określonych w § 1 lub zwolnić zatrzymanego, zobowiązując go do stawienia się w sądzie w wyznaczonym miejscu i czasie, w okresie nieprzekraczającym 72 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji, ze skutkiem wezwania. Wniosek o rozpoznanie sprawy przekazuje się w takim wypadku sądowi wraz z materiałem dowodowym w ciągu 48 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji, a gdy termin ten upływa w dniu wolnym od pracy - w najbliższym dniu roboczym, tak jednak aby sąd mógł przystąpić do rozpoznania sprawy przed upływem 72 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji.
 
-§ 4. Jeżeli zachodzą wystarczające podstawy do sporządzenia wniosku o rozpoznanie, funkcjonariusz Policji przedstawia ten wniosek na piśmie prokuratorowi, który go zatwierdza, a następnie kieruje do sądu; wniosek o rozpoznanie zastępuje akt oskarżenia. W razie odmowy zatwierdzenia prokurator podejmuje decyzję co do dalszego biegu sprawy.
+§ 4. W stosunku do sprawcy występku o charakterze chuligańskim przepis § 3 może być stosowany wyjątkowo, jeżeli z okoliczności wynika, że sprawca stawi się w sądzie w wyznaczonym miejscu i czasie oraz nie będzie utrudniał postępowania w inny sposób.
 
-§ 5. Przed podjęciem decyzji, o których mowa w § 4, prokurator przesłuchuje osobę podejrzaną lub - w razie wcześniejszego jej przesłuchania - podejrzanego.
+Art. 517c. § 1. Dochodzenie można ograniczyć do przesłuchania osoby podejrzanej w charakterze podejrzanego oraz zabezpieczenia dowodów w niezbędnym zakresie. W toku dochodzenia czynności procesowych określonych w art. 303 i 321 można nie dokonywać.
 
-§ 6. Wniosek o rozpoznanie powinien zawierać dane, o których mowa w art. 332 § 1 pkt 1-5; przepisy art. 333 § 1-3 i art. 334 § 1 stosuje się odpowiednio; art. 334 § 2 nie stosuje się. Policja doręcza pokrzywdzonemu pisemne pouczenie o uprawnieniach wynikających z art. 49a i 387 oraz o prawie do złożenia oświadczenia o działaniu w postępowaniu w charakterze oskarżyciela posiłkowego.
+§ 2. Podejrzanego poucza się o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do korzystania z pomocy obrońcy, do złożenia - już w toku dochodzenia - wniosku, o którym mowa w art. 387 § 1, a także o możliwości złożenia przez prokuratora wniosku, o którym mowa w art. 335 § 1, oraz o obowiązkach i konsekwencjach wskazanych w art. 74, 75, 138, 139 i 517e § 2. Pouczenie to należy wręczyć podejrzanemu na piśmie za potwierdzeniem odbioru.
 
-§ 7. Odpis wniosku o rozpoznanie prezes sądu doręcza oskarżonemu oraz jego obrońcy, oznaczając czas na przygotowanie do obrony. Oskarżonemu należy umożliwić kontakt z obrońcą bez udziału osób trzecich.
+§ 3. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1, lub gdy podejrzany złożył wniosek określony w art. 387 § 1, podejrzanego przesłuchuje prokurator.
 
-§ 8. Powództwo cywilne jest niedopuszczalne.
+Art. 517d. § 1. W razie istnienia podstaw do wystąpienia z wnioskiem o rozpoznanie sprawy, Policja sporządza taki wniosek i przekazuje go do sądu wraz ze zgromadzonym materiałem dowodowym, zawiadamiając o tym niezwłocznie prokuratora; wniosek ten zastępuje akt oskarżenia.
 
-§ 9. Zatrzymanego należy natychmiast zwolnić, gdy ustanie przyczyna zatrzymania, a także jeżeli w ciągu 48 godzin od chwili zatrzymania przez uprawniony organ nie zostanie on przekazany do dyspozycji sądu wraz z wnioskiem o rozpoznanie; należy go także zwolnić na polecenie sądu lub prokuratora. Przepisy art. 248 § 2 i 3 stosuje się.
+§ 2. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1, lub gdy podejrzany złożył wniosek określony w art. 387 § 1, Policja przedstawia wniosek o rozpoznanie sprawy prokuratorowi do zatwierdzenia. Prokurator może odmówić zatwierdzenia wniosku o rozpoznanie sprawy, podejmując decyzję co do dalszego toku sprawy; zatwierdzając wniosek o rozpoznanie sprawy, może też dołączyć do niego wniosek, o którym mowa w art. 335 § 1.
 
-§ 10. Sąd przystępuje niezwłocznie do rozpoznania sprawy; przepisów art. 335, 339 § 1 i § 3-5, art. 351 § 1 oraz art. 353 nie stosuje się.
+§ 3. Wniosek o rozpoznanie sprawy powinien zawierać dane, o których mowa w art. 332 § 1 pkt 1-5; przepisy art. 333 § 1-3 i art. 334 § 1 stosuje się odpowiednio; art. 334 § 2 nie stosuje się. Policja doręcza pokrzywdzonemu pisemne pouczenie o uprawnieniach wynikających z art. 46 § 1 Kodeksu karnego i art. 387 § 2 oraz o treści art. 49a i 474a, a także o prawie do złożenia oświadczenia o działaniu w postępowaniu w charakterze oskarżyciela posiłkowego.
 
-§ 11. Sąd rejonowy rozpoznaje sprawę jednoosobowo. W postępowaniu odwoławczym prezes sądu okręgowego może zarządzić rozpoznanie sprawy jednoosobowo, jeżeli jest to uzasadnione jej szczególnymi okolicznościami. Jeżeli sąd rozpoznaje sprawę jednoosobowo, sędzia ma prawa i obowiązki przewodniczącego.
+§ 4. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie we wskazanym terminie.
 
-§ 12. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie we wskazanym terminie.
+Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręcza oskarżonemu oraz jego obrońcy, jeżeli został ustanowiony, oznaczając czas na przygotowanie do obrony. Oskarżonemu należy umożliwić kontakt z obrońcą bez obecności osób trzecich.
 
-Art. 517c. § 1. Postępowanie przyspieszone prowadzi się również w razie jednorazowej przerwy w rozprawie trwającej nie dłużej niż 14 dni; zarządzając przerwę, sąd rozstrzyga w przedmiocie zastosowania środka zapobiegawczego. W sprawie o występek o charakterze chuligańskim sąd stosuje środek zapobiegawczy, przy czym chuligański charakter czynu stanowi samoistną podstawę zastosowania tego środka; przepisu art. 259 § 3 nie stosuje się.
+§ 2. W razie niestawiennictwa oskarżonego, o którym mowa w art. 517b § 3, jeżeli sąd uzna nieobecność oskarżonego na rozprawie za nieusprawiedliwioną, może prowadzić rozprawę pod jego nieobecność, a wydanego wyroku nie uważa się za zaoczny; w takim wypadku odpis wniosku o rozpoznanie sprawy załącza się do akt sprawy.
 
-§ 2. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi, że sprawa nie podlega rozpoznaniu w trybie przyspieszonym albo nie można jej rozpoznać w terminie 14 dni, rozpoznaje sprawę w dalszym ciągu w trybie uproszczonym w tym samym składzie. W razie niemożności rozpoznania sprawy także w trybie uproszczonym, sąd rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego.
+§ 3. Sąd przystępuje niezwłocznie do rozpoznania sprawy; przepisów art. 339 § 1 pkt 1 i 2 i § 3-5, art. 351 § 1 oraz art. 353 i 474a § 2 nie stosuje się.
 
-§ 3. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd stwierdzi, że zachodzi potrzeba uzupełnienia postępowania dowodowego, zaś dokonanie niezbędnych czynności w postępowaniu sądowym powodowałoby znaczne trudności, przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego; przed przekazaniem sprawy sąd rozstrzyga w przedmiocie środka zapobiegawczego.
+§ 4. Powództwo cywilne jest niedopuszczalne.
 
-§ 4. W razie skazania oskarżonego na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania sąd, po wysłuchaniu stron, rozstrzyga w przedmiocie środka zapobiegawczego. Chuligański charakter czynu stanowi samoistną podstawę zastosowania tego środka; przepisu art. 259 § 3 nie stosuje się.
+Art. 517f. § 1. Postępowanie przyspieszone prowadzi się również w razie potrzeby przerwania rozprawy; łączny czas zarządzonych przerw nie może przekroczyć 14 dni.
 
-Art. 517d. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd przewiduje możliwość wymierzenia kary powyżej 2 lat pozbawienia wolności, rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych; sędzia, który brał udział w wydaniu postanowienia, jest z mocy prawa wyłączony od dalszego udziału w sprawie.
+§ 2. W razie zarządzenia przerwy sąd rozstrzyga w przedmiocie zastosowania środka zapobiegawczego.
 
-Art. 517e. W postępowaniu przyspieszonym przepisów art. 98 § 2 i art. 411 § 1 nie stosuje się.
+§ 3. Przepisów art. 98 § 2 i art. 411 § 1 nie stosuje się.
 
-Art. 517f. § 1. W terminie zawitym 3 dni od daty ogłoszenia wyroku strona może złożyć wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku. Wniosek ten może być zgłoszony ustnie do protokołu albo sporządzony na piśmie. Wniosek niepochodzący od oskarżonego powinien wskazywać tego z oskarżonych, którego dotyczy.
+Art. 517g. § 1. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi, że sprawa nie podlega rozpoznaniu w trybie przyspieszonym albo nie można jej rozpoznać z zachowaniem dopuszczalnego czasu przerw w rozprawie, o którym mowa w art. 517f § 1, rozpoznaje sprawę w dalszym ciągu w trybie uproszczonym w tym samym składzie. W razie niemożności rozpoznania sprawy także w trybie uproszczonym sąd rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego.
 
-§ 2. Termin do wniesienia apelacji wynosi 7 dni i biegnie dla każdego uprawnionego od daty doręczenia mu wyroku z uzasadnieniem.
+§ 2. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd stwierdzi, że zachodzi potrzeba uzupełnienia postępowania dowodowego, zaś dokonanie niezbędnych czynności w postępowaniu sądowym powodowałoby znaczne trudności, przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego; przed przekazaniem sprawy sąd rozstrzyga w przedmiocie środka zapobiegawczego.
 
-Art. 517g. § 1. Sąd sporządza uzasadnienie wyroku w terminie 3 dni od daty złożenia wniosku o sporządzenie uzasadnienia.
+§ 3. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd przewiduje możliwość wymierzenia kary powyżej 2 lat pozbawienia wolności, rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych; sędzia, który brał udział w wydaniu postanowienia, jest z mocy prawa wyłączony od dalszego udziału w sprawie.
 
-§ 2. Akta przekazuje się niezwłocznie sądowi odwoławczemu, który rozpoznaje sprawę najpóźniej w ciągu miesiąca od otrzymania akt sprawy wraz z apelacją. Przepisu art. 448 nie stosuje się.
+§ 4. W razie skazania oskarżonego na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania sąd, po wysłuchaniu stron, rozstrzyga w przedmiocie środka zapobiegawczego.
 
-§ 3. W wypadku wniesienia apelacji przez prokuratora, obrońcę lub pełnomocnika sąd odwoławczy dołącza do zawiadomienia o terminie rozprawy apelacyjnej odpis apelacji strony przeciwnej.
+Art. 517h. § 1. Wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku może być zgłoszony ustnie do protokołu rozprawy lub posiedzenia albo złożony na piśmie w terminie zawitym 3 dni od daty ogłoszenia wyroku. Wniosek niepochodzący od oskarżonego powinien wskazywać tego z oskarżonych, którego dotyczy.
 
-Art. 517h. § 1. Jeżeli po rozpoznaniu środka odwoławczego sąd stwierdza, że zachodzi potrzeba uzupełnienia postępowania dowodowego co do istoty sprawy, może przekazać sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych.
+§ 2. Sąd sporządza uzasadnienie wyroku w terminie 3 dni od daty złożenia wniosku o sporządzenie uzasadnienia.
+
+§ 3. Termin do wniesienia apelacji wynosi 7 dni i biegnie dla każdego uprawnionego od daty doręczenia mu wyroku z uzasadnieniem.
+
+§ 4. W razie złożenia apelacji przekazuje się ją niezwłocznie wraz z aktami sądowi odwoławczemu, który rozpoznaje sprawę najpóźniej w ciągu miesiąca od daty jej wpływu do tego sądu. Przepisu art. 448 nie stosuje się.
+
+§ 5. W wypadku wniesienia apelacji przez prokuratora, obrońcę lub pełnomocnika sąd odwoławczy dołącza do zawiadomienia o terminie rozprawy apelacyjnej odpis apelacji strony przeciwnej.
+
+Art. 517i. § 1. Jeżeli po rozpoznaniu środka odwoławczego sąd stwierdza, że zachodzi potrzeba uzupełnienia postępowania dowodowego co do istoty sprawy, może - uchylając wyrok - przekazać sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych.
 
 § 2. W wypadku uchylenia wyroku i przekazania sprawy do ponownego rozpoznania dalsze postępowanie toczy się w trybie uproszczonym. W razie niemożności rozpoznania sprawy w postępowaniu uproszczonym, uchylając wyrok, sąd przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych.
 
-Art. 517i. § 1. W postępowaniu przyspieszonym przed sądem oskarżony musi mieć obrońcę. Przepis art. 79 § 3 stosuje się odpowiednio.
+Art. 517j. § 1. Dla umożliwienia oskarżonemu korzystania z pomocy obrońcy w postępowaniu przyspieszonym ustanawia się obowiązek pełnienia przez adwokatów dyżurów w czasie i miejscu ustalonym w odrębnych przepisach.
 
-§ 2. Jeżeli oskarżony nie ma obrońcy z wyboru, prezes sądu właściwego do rozpoznania sprawy wyznacza mu obrońcę z urzędu; przepis art. 81 § 2 stosuje się.
-
-§ 3. Jeżeli w sprawie, w której oskarżony korzysta z obrońcy z wyboru, obrońca lub oskarżony wypowiada stosunek obrończy, prezes sądu lub sąd wyznacza obrońcę z urzędu, o ile oskarżony nie ustanowił niezwłocznie obrońcy z wyboru.
-
-§ 4. Dla realizacji prawa oskarżonego do korzystania z pomocy obrońcy w postępowaniu przyspieszonym ustanawia się obowiązek pełnienia przez adwokatów dyżurów w czasie i miejscu ustalonym w odrębnych przepisach. Obrońcę z urzędu prezes sądu lub sąd wyznacza spośród adwokatów pełniących dyżur, a w razie braku takiej możliwości z przyczyn obiektywnych może go wyznaczyć spośród innych adwokatów.
-
-Art. 517j. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób zapewnienia oskarżonemu możliwości korzystania z pomocy obrońcy, w tym organizacji dyżurów, o których mowa w art. 517i § 4, mając na uwadze konieczność udziału obrońcy w postępowaniu przyspieszonym.
+§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób zapewnienia oskarżonemu korzystania z pomocy obrońcy i możliwości jego wyboru w postępowaniu przyspieszonym, w tym organizacji dyżurów, o których mowa w § 1, mając na uwadze prawidłowy przebieg postępowania przyspieszonego oraz konieczność zapewnienia oskarżonemu możliwości wyboru obrońcy.
 
 ## Dział XI
 
@@ -3365,6 +3369,8 @@ Art. 537. § 1. Sąd Najwyższy po rozpoznaniu sprawy oddala kasację albo zaska
 Art. 538. § 1. Z chwilą uchylenia wyroku wykonanie kary ustaje; karę już wykonaną - w wypadku późniejszego ponownego skazania - zalicza się na poczet nowo orzeczonej kary.
 
 § 2. Sąd może zastosować środek zapobiegawczy.
+
+§ 3. W razie uchylenia prawomocnego wyroku o warunkowym umorzeniu postępowania lub orzekającego karę z warunkowym zawieszeniem jej wykonania, w wypadku ponownego orzeczenia o warunkowym umorzeniu postępowania lub kary z warunkowym zawieszeniem jej wykonania, na poczet okresu próby zalicza się okres próby, który upłynął od uprawomocnienia się wyroku do daty jego uchylenia.
 
 Art. 539. Niedopuszczalna jest kasacja od orzeczenia Sądu Najwyższego zapadłego w następstwie rozpoznania kasacji.
 
@@ -4014,7 +4020,7 @@ Art. 607. § 1. Do rozstrzygania wniosków państwa obcego, dotyczących wydania
 
 ## Wystąpienie do państwa członkowskiego Unii Europejskiej o przekazanie osoby ściganej na podstawie europejskiego nakazu aresztowania
 
-Art. 607a. W razie podejrzenia, że osoba ścigana za przestępstwo popełnione na terytorium Rzeczypospolitej Polskiej przebywa na terytorium państwa członkowskiego Unii Europejskiej, właściwy miejscowo sąd okręgowy, na wniosek prokuratora, może wydać europejski nakaz aresztowania, zwany w niniejszym rozdziale "nakazem".
+Art. 607a. W razie podejrzenia, że osoba ścigana za przestępstwo podlegające jurysdykcji polskich sądów karnych może przebywać na terytorium państwa członkowskiego Unii Europejskiej, właściwy miejscowo sąd okręgowy, na wniosek prokuratora, a w postępowaniu sądowym i wykonawczym - z urzędu lub na wniosek właściwego sądu rejonowego, może wydać europejski nakaz aresztowania, zwany w niniejszym rozdziale "nakazem".
 
 Art. 607b. Wydanie nakazu jest niedopuszczalne:
 
@@ -4044,9 +4050,13 @@ Art. 607c. § 1. Nakaz powinien zawierać:
 
 § 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór nakazu, mając na uwadze konieczność udostępnienia państwu członkowskiemu Unii Europejskiej, do którego jest kierowany, danych niezbędnych do podjęcia prawidłowej decyzji w przedmiocie przekazania osoby ściganej.
 
-Art. 607d. § 1. Jeżeli miejsce pobytu osoby ściganej jest znane, sąd okręgowy, który wydał nakaz, przekazuje go bezpośrednio właściwemu organowi sądowemu państwa wykonania nakazu; odpis nakazu przekazuje się Ministrowi Sprawiedliwości.
+Art. 607d. § 1. Jeżeli istnieje podejrzenie, że osoba ścigana może przebywać na terytorium państwa członkowskiego Unii Europejskiej, a jej miejsce pobytu nie jest znane, prokurator, a w postępowaniu sądowym i wykonawczym sąd okręgowy, który wydał nakaz, przesyła jego odpis do centralnej jednostki Policji współpracującej z Interpolem z wnioskiem o wszczęcie poszukiwań międzynarodowych.
 
-§ 2. Przepis § 1 stosuje się odpowiednio w wypadku, gdy państwo wykonania nakazu zwróciło się o przedstawienie dodatkowych informacji lub dokumentów.
+§ 2. Jeżeli miejsce pobytu osoby ściganej jest znane lub zostało ustalone w wyniku poszukiwań, o których mowa w § 1, prokurator, a w postępowaniu sądowym i wykonawczym sąd okręgowy, który wydał nakaz, przekazuje go bezpośrednio organowi sądowemu państwa wykonania nakazu; odpis nakazu przekazuje się Ministrowi Sprawiedliwości.
+
+§ 3. Przepis § 2 stosuje się odpowiednio w wypadku, gdy państwo wykonania nakazu zwróciło się o przedstawienie dodatkowych informacji lub dokumentów.
+
+§ 4. Przekazanie nakazu oraz wszystkich związanych z nim informacji i dokumentów może nastąpić również z wykorzystaniem urządzeń służących do automatycznego przesyłania danych w sposób umożliwiający stwierdzenie autentyczności tych dokumentów.
 
 Art. 607e. § 1. Osoby przekazanej w wyniku wykonania nakazu nie można ścigać za przestępstwa inne niż te, które stanowiły podstawę przekazania, ani wykonać orzeczonych wobec niej za te przestępstwa kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności.
 
@@ -4068,7 +4078,7 @@ Art. 607e. § 1. Osoby przekazanej w wyniku wykonania nakazu nie można ścigać
 
 7) osoba ścigana, po jej przekazaniu, złożyła przed sądem właściwym do rozpoznania sprawy oświadczenie o zrzeczeniu się korzystania z prawa określonego w § 1 w odniesieniu do czynów popełnionych przed przekazaniem,
 
-8) organ sądowy państwa wykonania nakazu, który przekazał osobę ściganą, na wniosek sądu właściwego do rozpoznania sprawy, wyraził zgodę na ściganie lub wykonanie kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności za przestępstwa określone w pkt 1.
+8) organ sądowy państwa wykonania nakazu, który przekazał osobę ściganą, na wniosek sądu właściwego do wydania nakazu, wyraził zgodę na ściganie lub wykonanie kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności za przestępstwa określone w pkt 1.
 
 § 4. Wniosek, o którym mowa w § 3 pkt 8, powinien zawierać informacje wymienione w art. 607c § 1. Przepis art. 607c § 2 stosuje się odpowiednio.
 
@@ -4076,9 +4086,13 @@ Art. 607f. Na poczet orzeczonej lub wykonywanej kary pozbawienia wolności zalic
 
 Art. 607g. Po prawomocnym zakończeniu postępowania karnego przeciwko osobie ściganej lub wykonaniu wobec niej kary pozbawienia wolności albo innego środka polegającego na pozbawieniu wolności sąd właściwy do rozpoznania sprawy przesyła odpis orzeczenia lub zawiadomienie o wykonaniu kary albo innego środka do organu wymiaru sprawiedliwości państwa wykonania nakazu.
 
-Art. 607h. § 1. Sąd lub prokurator może wystąpić do organu wymiaru sprawiedliwości państwa wykonania nakazu o zajęcie i przekazanie przedmiotów pochodzących bezpośrednio z przestępstwa oraz przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa, także wtedy, gdy wykonanie nakazu nie jest możliwe ze względu na śmierć lub ucieczkę osoby ściganej.
+Art. 607h. § 1. Właściwy sąd lub prokurator może wystąpić do organu sądowego państwa wykonania nakazu o zajęcie i przekazanie przedmiotów pochodzących bezpośrednio z przestępstwa, przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa, lub mogących stanowić dowód w sprawie rzeczy, korespondencji, przesyłek, wykazów połączeń telekomunikacyjnych lub innych przekazów informacji lub danych przechowywanych w systemie informatycznym lub na nośniku, w tym korespondencji przesyłanej pocztą elektroniczną.
 
-§ 2. Przekazane przedmioty, o których mowa w § 1, zwraca się państwu wykonania nakazu, jeżeli przy ich przekazaniu zastrzeżono zwrot lub gdy podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi, przebywającemu na terytorium państwa wykonania nakazu.
+§ 2. Można wystąpić o zajęcie i przekazanie dowodów i przedmiotów, o których mowa w § 1, również wtedy, gdy wykonanie nakazu nie jest możliwe ze względu na śmierć lub ucieczkę osoby ściganej.
+
+§ 3. Przekazane przedmioty, o których mowa w § 1, zwraca się państwu wykonania nakazu, jeżeli przy ich przekazaniu zastrzeżono zwrot lub gdy podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi, przebywającemu na terytorium państwa wykonania nakazu.
+
+§ 4. Przepisy rozdziału 62a stosuje się odpowiednio.
 
 Art. 607i. § 1. Osoba ścigana, która w wyniku przekazania znalazła się na terytorium Rzeczypospolitej Polskiej, podlega dalszemu przekazaniu bez zgody państwa wykonania nakazu w związku z przestępstwami popełnionymi przed przekazaniem, tylko wtedy, gdy:
 
@@ -4104,7 +4118,9 @@ Art. 607k. § 1. Przekazanie z terytorium Rzeczypospolitej Polskiej osoby ściga
 
 § 2. W razie otrzymania nakazu europejskiego prokurator przesłuchuje osobę, której nakaz dotyczy, informując ją o treści nakazu europejskiego oraz o możliwości wyrażenia zgody na przekazanie lub zgody na niestosowanie przepisu art. 607e § 1, po czym wnosi sprawę do właściwego miejscowo sądu okręgowego.
 
-§ 3. Nakaz europejski może być połączony z wnioskiem o zastosowanie tymczasowego aresztowania lub innego środka zapobiegawczego.
+§ 3. Na wniosek prokuratora sąd okręgowy może zastosować tymczasowe aresztowanie, oznaczając jego termin na czas niezbędny do przekazania osoby ściganej. Łączny okres stosowania tymczasowego aresztowania nie może przekroczyć 100 dni. Samoistną podstawą zastosowania tymczasowego aresztowania jest istnienie wydanego w innym państwie członkowskim Unii Europejskiej prawomocnego wyroku skazującego lub innej decyzji stanowiącej podstawę pozbawienia wolności osoby ściganej.
+
+§ 3a. Przed wpłynięciem nakazu europejskiego sąd może zastosować wobec osoby ściganej tymczasowe aresztowanie na czas nie dłuższy niż 7 dni, jeżeli zwraca się o to właściwy organ sądowy, który wydał nakaz europejski, zapewniając, że wobec osoby ściganej zapadł prawomocny wyrok skazujący lub wydano inną decyzję będącą podstawą pozbawienia wolności.
 
 § 4. Jeżeli odrębne przepisy prawa polskiego stanowią, że ściganie osoby, wobec której wydano nakaz europejski, jest uzależnione od zezwolenia właściwej władzy, przed skierowaniem sprawy do sądu stosuje się przepis art. 13.
 
@@ -4114,11 +4130,13 @@ Art. 607l. § 1. W przedmiocie przekazania i tymczasowego aresztowania sąd orze
 
 § 2. Jeżeli osoba ścigana wyrazi taką wolę, sąd przyjmuje od niej do protokołu oświadczenie o zgodzie na przekazanie lub o zgodzie na niestosowanie przepisu art. 607e § 1. Oświadczenie nie może być cofnięte, o czym należy pouczyć osobę ściganą.
 
-§ 3. Na postanowienie sądu w przedmiocie przekazania przysługuje zażalenie. W wypadku, o którym mowa w § 2, zażalenie wnosi się w terminie 3 dni od dnia ogłoszenia postanowienia. Przepisy art. 252 stosuje się odpowiednio.
+§ 3. Na postanowienie sądu w przedmiocie przekazania przysługuje zażalenie. Zażalenie wnosi się w terminie 3 dni od dnia ogłoszenia postanowienia, a jeżeli osoba ścigana pozbawiona jest wolności i nie została sprowadzona na posiedzenie sądu - od dnia jego doręczenia. Art. 252 stosuje się odpowiednio.
 
-Art. 607m. § 1. Postanowienie w przedmiocie przekazania sąd wydaje w terminie 60 dni od dnia zatrzymania osoby ściganej. Jeżeli osoba ścigana złożyła oświadczenie, o którym mowa w art. 607l § 2, termin ten wynosi 10 dni i biegnie od dnia złożenia oświadczenia.
+Art. 607m. § 1. Postanowienie w przedmiocie przekazania sąd okręgowy wydaje w terminie 40 dni od dnia zatrzymania osoby ściganej. Jeżeli osoba ścigana złożyła oświadczenie, o którym mowa w art. 607l § 2, termin ten wynosi 3 dni i biegnie od dnia złożenia oświadczenia.
 
-§ 2. W szczególnie uzasadnionych wypadkach, gdy terminy określone w § 1 nie mogą być dotrzymane, postanowienie w przedmiocie przekazania można wydać w terminie kolejnych 30 dni od dnia upływu tych terminów. O opóźnieniu należy powiadomić organ sądowy, który wydał nakaz europejski, podając przyczynę opóźnienia.
+§ 1a. Postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie 60 dni od dnia zatrzymania osoby ściganej lub 10 dni od złożenia przez nią oświadczenia, o którym mowa w art. 607l § 2.
+
+§ 2. W szczególnie uzasadnionych wypadkach, gdy terminy określone w § 1a nie mogą być dotrzymane, postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie kolejnych 30 dni od dnia upływu tych terminów. O opóźnieniu należy powiadomić organ sądowy, który wydał nakaz europejski, podając przyczynę opóźnienia.
 
 § 3. W wypadku, określonym w art. 607k § 4, terminy, o których mowa w § 1 i 2, biegną od uzyskania zezwolenia na ściganie. Jeżeli bieg tych terminów już się rozpoczął, ulega on zawieszeniu do czasu uzyskania zezwolenia.
 
@@ -4128,7 +4146,9 @@ Art. 607n. § 1. Osobę ściganą, wobec której zapadło prawomocne postanowien
 
 § 3. Jeżeli państwo wydania nakazu europejskiego nie przejmie osoby podlegającej przekazaniu w terminach, o których mowa w § 1 albo 2, zarządza się niezwłoczne zwolnienie tej osoby, jeżeli nie jest ona pozbawiona wolności w innej sprawie.
 
-Art. 607o. Jeżeli przeciwko osobie ściganej jest prowadzone w kraju postępowanie karne o inny czyn niż wskazany w nakazie europejskim lub osoba ta ma odbyć w kraju za taki czyn karę pozbawienia wolności, sąd, wydając postanowienie o przekazaniu, odracza jego wykonanie do czasu zakończenia w kraju postępowania karnego lub do czasu wykonania w kraju kary pozbawienia wolności.
+Art. 607o. § 1. Jeżeli przeciwko osobie ściganej jest prowadzone w kraju postępowanie karne o inny czyn niż wskazany w nakazie europejskim lub osoba ta ma odbyć w kraju za taki czyn karę pozbawienia wolności, sąd, wydając postanowienie o przekazaniu, może odroczyć jego wykonanie do czasu zakończenia w kraju postępowania karnego lub do czasu wykonania w kraju kary pozbawienia wolności.
+
+§ 2. W sytuacji określonej w § 1 sąd, po powiadomieniu o jej zaistnieniu organu, który wydał nakaz europejski, może, na jego wniosek, czasowo przekazać osobę ściganą na warunkach określonych w porozumieniu zawartym z tym organem. Porozumienie takie powinno być sporządzone na piśmie i określać warunki przekazania, w tym zwłaszcza termin powrotnego przekazania osoby ściganej.
 
 Art. 607p. § 1. Odmawia się wykonania nakazu europejskiego, jeżeli:
 
@@ -4245,6 +4265,14 @@ Art. 607w. Jeżeli nakaz europejski dotyczy osoby niebędącej obywatelem polski
 32) porwania statku wodnego lub powietrznego,
 
 33) sabotażu.
+
+Art. 607 wa. § 1. Właściwy sąd lub prokurator na wniosek organu sądowego państwa wydania nakazu europejskiego dokonuje zajęcia i przekazania przedmiotów pochodzących bezpośrednio z przestępstwa, przedmiotów, które służyły lub były przeznaczone do popełnienia przestępstwa, lub mogących stanowić dowód w sprawie rzeczy, korespondencji, przesyłek, wykazów połączeń telekomunikacyjnych lub innych przekazów informacji lub danych przechowywanych w systemie informatycznym lub na nośniku, w tym korespondencji przesyłanej pocztą elektroniczną.
+
+§ 2. Zajęcia i przekazania dowodów i przedmiotów, o których mowa w § 1, należy dokonać również wtedy, gdy wykonanie nakazu europejskiego nie jest możliwe ze względu na śmierć lub ucieczkę osoby ściganej.
+
+§ 3. Przy przekazaniu przedmiotów, o których mowa w § 1, można zastrzec ich zwrot, w szczególności gdy podlegają one zwrotowi pokrzywdzonemu lub innemu uprawnionemu podmiotowi, przebywającemu na terytorium Rzeczypospolitej Polskiej.
+
+§ 4. Przepisy rozdziału 62b stosuje się odpowiednio.
 
 Art. 607x. § 1. Jeżeli przed wydaniem w pierwszej instancji postanowienia w przedmiocie przekazania wpłynie nakaz europejski dotyczący tej samej osoby, wydany przez organ sądowy innego państwa członkowskiego Unii Europejskiej, sąd rozpoznaje oba nakazy europejskie łącznie. Orzekając o przekazaniu osoby ściganej do danego państwa, sąd bierze pod uwagę okoliczności każdej ze spraw, wagę przestępstwa i miejsce jego popełnienia, kolejność wydania nakazów europejskich oraz ich cele.
 
@@ -4700,9 +4728,9 @@ Art. 611s. Ustaleń z Trybunałem, o których mowa w przepisach Statutu, innych 
 
 ## Przepisy końcowe
 
-Art. 612. § 1. O każdorazowym wypadku zastosowania tymczasowego aresztowania wobec obywatela państwa obcego zawiadamia się niezwłocznie właściwy miejscowo urząd konsularny tego państwa lub - w braku takiego urzędu - przedstawicielstwo dyplomatyczne tego państwa.
+Art. 612. § 1. O każdorazowym wypadku zastosowania tymczasowego aresztowania wobec obywatela państwa obcego, na jego prośbę, zawiadamia się niezwłocznie właściwy miejscowo urząd konsularny tego państwa lub - w braku takiego urzędu - przedstawicielstwo dyplomatyczne tego państwa.
 
-§ 2. W razie zatrzymania obywatela państwa obcego należy zatrzymanemu umożliwić na jego prośbę nawiązanie w dostępnej formie kontaktu z właściwym urzędem konsularnym lub przedstawicielstwem dyplomatycznym.
+§ 2. W razie zatrzymania obywatela państwa obcego należy zatrzymanemu umożliwić, na jego prośbę, nawiązanie w dostępnej formie kontaktu z właściwym urzędem konsularnym lub przedstawicielstwem dyplomatycznym, a w razie zatrzymania osoby nieposiadającej żadnego obywatelstwa - z przedstawicielem państwa, w którym ma ona stałe miejsce zamieszkania.
 
 Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 595 oraz w rozdziałach 62a, 62b, 65a, 65b, 66a, 66b, 66c i 66d, z mającymi siedzibę za granicą organami obcego państwa oraz z osobami wymienionymi w art. 578 oraz w art. 579, sądy i prokuratorzy każdorazowo porozumiewają się, w tym przy doręczaniu pism procesowych, za pośrednictwem Ministra Sprawiedliwości, a ten w razie potrzeby przez ministra właściwego do spraw zagranicznych.
 
