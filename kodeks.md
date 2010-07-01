@@ -2822,7 +2822,11 @@ Art. 434. § 1. Sąd odwoławczy może orzec na niekorzyść oskarżonego tylko 
 
 § 2. Środek odwoławczy wniesiony na niekorzyść oskarżonego może spowodować orzeczenie także na korzyść oskarżonego.
 
-§ 3. Określonego w § 1 zakazu orzekania na niekorzyść oskarżonego nie stosuje się w wypadkach określonych w art. 60 § 3 i 4 Kodeksu karnego lub w art. 36 § 3 Kodeksu karnego skarbowego oraz w wypadkach skazania z zastosowaniem art. 343 lub art. 387 Kodeksu postępowania karnego albo art. 156 Kodeksu karnego skarbowego.
+§ 3. Sąd odwoławczy może orzec na niekorzyść oskarżonego także w wypadku skazania z zastosowaniem art. 343 lub art. 387 Kodeksu postępowania karnego albo art. 156 Kodeksu karnego skarbowego, jeżeli środek odwoławczy wniesiono na korzyść oskarżonego, zaskarżając rozstrzygnięcie co do winy lub co do kary lub środka karnego, objęte uprzednim porozumieniem.
+
+§ 4. Określonego w § 1 zakazu orzekania na niekorzyść oskarżonego nie stosuje się, jeżeli osoba, względem której zastosowano przepis art. 60 § 3 lub 4 Kodeksu karnego, lub art. 36 § 3 Kodeksu karnego skarbowego, odwołała swoje wyjaśnienia lub zeznania.
+
+§ 5. Przepisów § 3 i 4 nie stosuje się w przypadku stwierdzenia przez sąd odwoławczy przyczyn uzasadniających uchylenie orzeczenia, określonych w art. 439 § 1.
 
 Art. 435. Sąd odwoławczy uchyla lub zmienia orzeczenie na korzyść współoskarżonych, choćby nie wnieśli środka odwoławczego, jeżeli je uchylił lub zmienił na rzecz współoskarżonego, którego środek odwoławczy dotyczył, gdy te same względy przemawiają za uchyleniem lub zmianą na rzecz tamtych.
 
@@ -2890,7 +2894,7 @@ Art. 442. § 1. Sąd któremu przekazano sprawę do ponownego rozpoznania, orzek
 
 § 3. Zapatrywania prawne i wskazania sądu odwoławczego co do dalszego postępowania są wiążące dla sądu, któremu sprawę przekazano do ponownego rozpoznania.
 
-Art. 443. W razie przekazania sprawy do ponownego rozpoznania wolno w dalszym postępowaniu wydać orzeczenie surowsze niż uchylone tylko wtedy, gdy orzeczenie to było zaskarżone na niekorzyść oskarżonego albo gdy zachodzą okoliczności określone w art. 434 § 3. Nie dotyczy to orzekania o środkach wymienionych w art. 93 i 94 Kodeksu karnego.
+Art. 443. W razie przekazania sprawy do ponownego rozpoznania wolno w dalszym postępowaniu wydać orzeczenie surowsze niż uchylone tylko wtedy, gdy orzeczenie to było zaskarżone na niekorzyść oskarżonego albo na korzyść oskarżonego w warunkach określonych w art. 434 § 3 lub 4. Nie dotyczy to orzekania o środkach wymienionych w art. 93 i 94 Kodeksu karnego.
 
 ## Rozdział 49
 
