@@ -1558,6 +1558,10 @@ Art. 243. § 1. Każdy ma prawo ująć osobę na gorącym uczynku przestępstwa 
 
 Art. 244. § 1. Policja ma prawo zatrzymać osobę podejrzaną, jeżeli istnieje uzasadnione przypuszczenie, że popełniła ona przestępstwo, a zachodzi obawa ucieczki lub ukrycia się tej osoby albo zatarcia śladów przestępstwa bądź też nie można ustalić jej tożsamości albo istnieją przesłanki do przeprowadzenia przeciwko tej osobie postępowania w trybie przyspieszonym.
 
+§ 1a. Policja ma prawo zatrzymać osobę podejrzaną, jeżeli istnieje uzasadnione przypuszczenie, że popełniła ona przestępstwo z użyciem przemocy na szkodę osoby wspólnie zamieszkującej, a zachodzi obawa, że ponownie popełni przestępstwo z użyciem przemocy wobec tej osoby, zwłaszcza gdy popełnieniem takiego przestępstwa grozi.
+
+§ 1b. Policja zatrzymuje osobę podejrzaną, jeśli przestępstwo, o którym mowa w § 1a, zostało popełnione przy użyciu broni palnej, noża lub innego niebezpiecznego przedmiotu, a zachodzi obawa, że ponownie popełni ona przestępstwo z użyciem przemocy wobec osoby wspólnie zamieszkującej, zwłaszcza gdy popełnieniem takiego przestępstwa grozi.
+
 § 2. Zatrzymanego należy natychmiast poinformować o przyczynach zatrzymania i o przysługujących mu prawach, w tym o prawie do skorzystania z pomocy adwokata, oraz wysłuchać go.
 
 § 3. Z zatrzymania sporządza się protokół, w którym należy podać imię, nazwisko i funkcję dokonującego tej czynności, imię i nazwisko osoby zatrzymanej, a w razie niemożności ustalenia tożsamości - jej rysopis oraz dzień, godzinę, miejsce i przyczynę zatrzymania z podaniem, o jakie przestępstwo się ją podejrzewa. Należy także wciągnąć do protokołu złożone przez zatrzymanego oświadczenia oraz zaznaczyć udzielenie mu informacji o przysługujących prawach. Odpis protokołu doręcza się zatrzymanemu.
@@ -1759,6 +1763,16 @@ Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod 
 § 4. Oddany pod dozór Policji ma obowiązek stawiania się we wskazanej jednostce organizacyjnej Policji z dokumentem stwierdzającym tożsamość, wykonywania poleceń mających na celu dokumentowanie przebiegu dozoru oraz udzielania informacji koniecznych dla ustalenia, czy stosuje się on do wymagań nałożonych w postanowieniu sądu lub prokuratora. W celu uzyskania takich informacji można wzywać oskarżonego do stawiennictwa w wyznaczonym terminie.
 
 § 5. W wypadku niestosowania się przez oddanego pod dozór do wymagań określonych w postanowieniu organ dozorujący niezwłocznie zawiadamia o tym sąd lub prokuratora, który wydał postanowienie.
+
+Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o przestępstwo popełnione z użyciem przemocy na szkodę osoby wspólnie zamieszkującej opuszczenie lokalu mieszkalnego zajmowanego wspólnie z pokrzywdzonym, jeżeli zachodzi uzasadniona obawa, że oskarżony ponownie popełni przestępstwo z użyciem przemocy wobec tej osoby, zwłaszcza gdy popełnieniem takiego przestępstwa groził.
+
+§ 2. W postępowaniu przygotowawczym środek przewidziany w § 1 stosuje się na wniosek Policji albo z urzędu.
+
+§ 3. Jeżeli wobec oskarżonego, zatrzymanego na podstawie art. 244 § 1a lub 1b, zachodzą podstawy do zastosowania środka zapobiegawczego przewidzianego w § 1, Policja niezwłocznie, nie później niż przed upływem 24 godzin od chwili zatrzymania, występuje z wnioskiem do prokuratora o zastosowanie tego środka zapobiegawczego; wniosek powinien być rozpoznany przed upływem 48 godzin od chwili zatrzymania oskarżonego.
+
+§ 4. Środek przewidziany w § 1 stosuje się na okres nie dłuższy niż 3 miesiące. Jeżeli nie ustały przesłanki jego stosowania sąd pierwszej instancji właściwy do rozpoznania sprawy, na wniosek prokuratora, może przedłużyć jego stosowanie na dalsze okresy, nie dłuższe niż 3 miesiące.
+
+§ 5. Wydając postanowienie o nakazie opuszczenia przez oskarżonego lokalu mieszkalnego można, na wniosek oskarżonego, wskazać mu miejsce pobytu w placówkach zapewniających miejsca noclegowe. Placówkami wskazanymi do umieszczenia oskarżonego nie mogą być placówki pobytu ofiar przemocy w rodzinie.
 
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów.
 
