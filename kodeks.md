@@ -3288,7 +3288,9 @@ Art. 520. § 1. Do wniesienia kasacji uprawnione są strony.
 
 § 3. Ograniczenie, o którym mowa w § 2, nie dotyczy uchybień wymienionych w art. 439.
 
-Art. 521. Prokurator Generalny, a także Rzecznik Praw Obywatelskich, może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie.
+Art. 521. § 1. Prokurator Generalny, a także Rzecznik Praw Obywatelskich, może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie.
+
+§ 2. Rzecznik Praw Dziecka może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie, jeżeli przez wydanie orzeczenia doszło do naruszenia praw dziecka.
 
 Art. 522. Kasację w stosunku do tego samego oskarżonego i od tego samego orzeczenia każdy uprawniony może wnieść tylko raz.
 
@@ -3306,7 +3308,7 @@ Art. 523. § 1. Kasacja może być wniesiona tylko z powodu uchybień wymieniony
 
 Art. 524. § 1. Termin do wniesienia kasacji dla stron wynosi 30 dni od daty doręczenia orzeczenia z uzasadnieniem. Wniosek o doręczenie orzeczenia z uzasadnieniem należy zgłosić w sądzie, który wydał orzeczenie, w terminie zawitym 7 dni od daty ogłoszenia orzeczenia. Przepis art. 445 § 2 stosuje się odpowiednio.
 
-§ 2. Terminu do wniesienia kasacji, wskazanego w § 1, nie stosuje się do kasacji wnoszonej przez Prokuratora Generalnego i Rzecznika Praw Obywatelskich.
+§ 2. Terminu do wniesienia kasacji, wskazanego w § 1, nie stosuje się do kasacji wnoszonej przez Prokuratora Generalnego, Rzecznika Praw Obywatelskich i Rzecznika Praw Dziecka.
 
 § 3. Niedopuszczalne jest uwzględnienie kasacji na niekorzyść oskarżonego wniesionej po upływie 6 miesięcy od daty uprawomocnienia się orzeczenia.
 
@@ -3316,7 +3318,7 @@ Art. 525. § 1. Strona wnosi kasację do Sądu Najwyższego za pośrednictwem s�
 
 Art. 526. § 1. W kasacji należy podać, na czym polega zarzucane uchybienie.
 
-§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Prokuratora Generalnego albo Rzecznika Praw Obywatelskich, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika będącego adwokatem albo radcą prawnym.
+§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Prokuratora Generalnego, Rzecznika Praw Obywatelskich albo Rzecznika Praw Dziecka, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika będącego adwokatem albo radcą prawnym.
 
 Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; nie dotyczy to prokuratora.
 
