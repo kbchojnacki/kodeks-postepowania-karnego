@@ -938,7 +938,7 @@ Art. 156. § 1. Stronom, podmiotowi określonemu w art. 416, obrońcom, pełnomo
 
 § 3. Prezes sądu może w razie uzasadnionej potrzeby zarządzić wydanie odpłatnie uwierzytelnionych odpisów z akt sprawy.
 
-§ 4. Jeżeli zachodzi niebezpieczeństwo ujawnienia tajemnicy państwowej, przeglądanie akt, sporządzanie odpisów i kserokopii odbywa się z zachowaniem rygorów określonych przez prezesa sądu lub sąd. Uwierzytelnionych odpisów i kserokopii nie wydaje się, chyba że ustawa stanowi inaczej.
+§ 4. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne", przeglądanie akt, sporządzanie odpisów i kserokopii odbywa się z zachowaniem rygorów określonych przez prezesa sądu lub sąd. Uwierzytelnionych odpisów i kserokopii nie wydaje się, chyba że ustawa stanowi inaczej.
 
 § 5. Jeżeli ustawa nie stanowi inaczej, w toku postępowania przygotowawczego stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta, umożliwia sporządzanie odpisów i kserokopii oraz wydaje odpłatnie uwierzytelnione odpisy lub kserokopie tylko za zgodą prowadzącego postępowanie przygotowawcze. Za zgodą prokuratora akta w toku postępowania przygotowawczego mogą być w wyjątkowych wypadkach udostępnione innym osobom.
 
@@ -1082,13 +1082,13 @@ Art. 178. Nie wolno przesłuchiwać jako świadków:
 
 2) duchownego co do faktów, o których dowiedział się przy spowiedzi.
 
-Art. 179. § 1. Osoby obowiązane do zachowania tajemnicy państwowej mogą być przesłuchane co do okoliczności, na które rozciąga się ten obowiązek, tylko po zwolnieniu tych osób od obowiązku zachowania tajemnicy przez uprawniony organ przełożony.
+Art. 179. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne" mogą być przesłuchane co do okoliczności, na które rozciąga się ten obowiązek, tylko po zwolnieniu tych osób od obowiązku zachowania tajemnicy przez uprawniony organ przełożony.
 
 § 2. Zwolnienia wolno odmówić tylko wtedy, gdyby złożenie zeznania wyrządzić mogło poważną szkodę państwu.
 
 § 3. Sąd lub prokurator może zwrócić się do właściwego naczelnego organu administracji rządowej o zwolnienie świadka od obowiązku zachowania tajemnicy.
 
-Art. 180. § 1. Osoby obowiązane do zachowania tajemnicy służbowej lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator zwolni te osoby od obowiązku zachowania tajemnicy.
+Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnych o klauzuli tajności "zastrzeżone" lub "poufne" lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator zwolni te osoby od obowiązku zachowania tajemnicy, jeżeli ustawy szczególne nie stanowią inaczej.
 
 § 2. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, lekarskiej lub dziennikarskiej mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. W postępowaniu przygotowawczym w przedmiocie przesłuchania lub zezwolenia na przesłuchanie decyduje sąd, na posiedzeniu bez udziału stron, w terminie nie dłuższym niż 7 dni od daty doręczenia wniosku prokuratora. Na postanowienie sądu przysługuje zażalenie.
 
@@ -1100,7 +1100,7 @@ Art. 180. § 1. Osoby obowiązane do zachowania tajemnicy służbowej lub tajemn
 
 Art. 181. § 1. W wypadkach przewidzianych w art. 179 i 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności.
 
-§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób sporządzania, przechowywania i udostępniania protokołów przesłuchań oskarżonych, świadków, biegłych i kuratorów, a także innych dokumentów lub przedmiotów, na które rozciąga się obowiązek zachowania tajemnicy państwowej, służbowej albo związanej z wykonywaniem zawodu lub funkcji, jak również dopuszczalny sposób powoływania się na takie przesłuchania, dokumenty i przedmioty w orzeczeniach i pismach procesowych, mając na uwadze konieczność zapewnienia właściwej ochrony tajemnicy przed nieuprawnionym ujawnieniem.
+§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób sporządzania, przechowywania i udostępniania protokołów przesłuchań oskarżonych, świadków, biegłych i kuratorów, a także innych dokumentów lub przedmiotów, na które rozciąga się obowiązek zachowania w tajemnicy informacji niejawnych albo zachowania tajemnicy związanej z wykonywaniem zawodu lub funkcji, jak również dopuszczalny sposób powoływania się na takie przesłuchania, dokumenty i przedmioty w orzeczeniach i pismach procesowych, mając na uwadze konieczność zapewnienia właściwej ochrony tajemnicy przed nieuprawnionym ujawnieniem.
 
 Art. 182. § 1. Osoba najbliższa dla oskarżonego może odmówić zeznań.
 
@@ -1112,7 +1112,7 @@ Art. 183. § 1. Świadek może uchylić się od odpowiedzi na pytanie, jeżeli u
 
 § 2. Świadek może żądać, aby przesłuchano go na rozprawie z wyłączeniem jawności, jeżeli treść zeznań mogłaby narazić na hańbę jego lub osobę dla niego najbliższą.
 
-Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia, zdrowia, wolności albo mienia w znacznych rozmiarach świadka lub osoby dla niego najbliższej, sąd, a w postępowaniu przygotowawczym prokurator, może wydać postanowienie o zachowaniu w tajemnicy okoliczności umożliwiających ujawnienie tożsamości świadka, w tym danych osobowych, jeżeli nie mają one znaczenia dla rozstrzygnięcia w sprawie. Postępowanie w tym zakresie toczy się bez udziału stron i objęte jest tajemnicą państwową. W postanowieniu pomija się okoliczności, o których mowa w zdaniu pierwszym.
+Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia, zdrowia, wolności albo mienia w znacznych rozmiarach świadka lub osoby dla niego najbliższej, sąd, a w postępowaniu przygotowawczym prokurator, może wydać postanowienie o zachowaniu w tajemnicy okoliczności umożliwiających ujawnienie tożsamości świadka, w tym danych osobowych, jeżeli nie mają one znaczenia dla rozstrzygnięcia w sprawie. Postępowanie w tym zakresie toczy się bez udziału stron i objęte jest tajemnicą jako informacja niejawna o klauzuli tajności "tajne" lub "ściśle tajne". W postanowieniu pomija się okoliczności, o których mowa w zdaniu pierwszym.
 
 § 2. W razie wydania postanowienia określonego w § 1 okoliczności, o których mowa w tym przepisie, pozostają wyłącznie do wiadomości sądu i prokuratora, a gdy zachodzi konieczność - również funkcjonariusza Policji prowadzącego postępowanie. Protokół przesłuchania świadka wolno udostępniać oskarżonemu lub obrońcy tylko w sposób uniemożliwiający ujawnienie okoliczności, o których mowa w § 1.
 
@@ -1120,7 +1120,7 @@ Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia
 
 § 4. W razie przesłuchania świadka przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość, w protokole czynności z udziałem specjalistów należy wskazać ich imiona, nazwiska, specjalności i rodzaj wykonywanej czynności. Przepisu art. 205 § 3 nie stosuje się.
 
-§ 5. Na postanowienie w sprawie zachowania w tajemnicy okoliczności, o których mowa w § 1, świadkowi i oskarżonemu, a w postępowaniu przed sądem także prokuratorowi, przysługuje w terminie 3 dni zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd właściwy do rozpoznania sprawy. Postępowanie dotyczące zażalenia toczy się bez udziału stron i objęte jest tajemnicą państwową.
+§ 5. Na postanowienie w sprawie zachowania w tajemnicy okoliczności, o których mowa w § 1, świadkowi i oskarżonemu, a w postępowaniu przed sądem także prokuratorowi, przysługuje w terminie 3 dni zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd właściwy do rozpoznania sprawy. Postępowanie dotyczące zażalenia toczy się bez udziału stron i jest objęte tajemnicą jako informacja niejawna o klauzuli tajności "tajne" lub "ściśle tajne".
 
 § 6. W razie uwzględnienia zażalenia protokół przesłuchania świadka podlega zniszczeniu; o zniszczeniu protokołu należy uczynić wzmiankę w aktach sprawy.
 
@@ -1420,15 +1420,15 @@ Art. 224. § 1. Osobę, u której ma nastąpić przeszukanie, należy przed rozp
 
 § 3. Jeżeli przy przeszukaniu nie ma na miejscu gospodarza lokalu, należy do przeszukania przywołać przynajmniej jednego dorosłego domownika lub sąsiada.
 
-Art. 225. § 1. Jeżeli kierownik instytucji państwowej lub samorządowej albo też osoba, u której dokonano zatrzymania rzeczy lub u której przeprowadza się przeszukanie, oświadczy, że wydane lub znalezione przy przeszukaniu pismo lub inny dokument zawiera wiadomości objęte tajemnicą państwową, służbową, zawodową lub inną chronioną ustawą albo ma charakter osobisty, organ przeprowadzający czynność przekazuje niezwłocznie pismo lub inny dokument bez jego odczytania prokuratorowi lub sądowi w opieczętowanym opakowaniu.
+Art. 225. § 1. Jeżeli kierownik instytucji państwowej lub samorządowej albo też osoba, u której dokonano zatrzymania rzeczy lub u której przeprowadza się przeszukanie, oświadczy, że wydane lub znalezione przy przeszukaniu pismo lub inny dokument zawiera informacje niejawne lub wiadomości objęte tajemnicą zawodową lub inną tajemnicą prawnie chronioną albo ma charakter osobisty, organ przeprowadzający czynność przekazuje niezwłocznie pismo lub inny dokument bez jego odczytania prokuratorowi lub sądowi w opieczętowanym opakowaniu.
 
-§ 2. Tryb wskazany w § 1 nie obowiązuje w stosunku do pism lub innych dokumentów, które dotyczą tajemnicy służbowej, zawodowej lub innej chronionej ustawą, jeżeli ich posiadaczem jest osoba podejrzana o popełnienie przestępstwa, i do pism lub innych dokumentów o charakterze osobistym, których jest ona posiadaczem, autorem lub adresatem.
+§ 2. Tryb wskazany w § 1 nie obowiązuje w stosunku do pism lub innych dokumentów, które zawierają informacje niejawne o klauzuli "zastrzeżone" lub "poufne" albo dotyczą tajemnicy zawodowej lub innej tajemnicy prawnie chronionej, jeżeli ich posiadaczem jest osoba podejrzana o popełnienie przestępstwa, ani w stosunku do pism lub innych dokumentów o charakterze osobistym, których jest ona posiadaczem, autorem lub adresatem.
 
 § 3. Jeżeli obrońca lub inna osoba, od której żąda się wydania rzeczy lub u której dokonuje się przeszukania, oświadczy, że wydane lub znalezione w toku przeszukania pisma lub inne dokumenty obejmują okoliczności związane z wykonywaniem funkcji obrońcy, organ dokonujący czynności pozostawia te dokumenty wymienionej osobie bez zapoznawania się z ich treścią lub wyglądem. Jeżeli jednak oświadczenie osoby nie będącej obrońcą budzi wątpliwości, organ dokonujący czynności przekazuje te dokumenty z zachowaniem rygorów określonych w § 1 sądowi, który po zapoznaniu się z dokumentami zwraca je w całości lub w części, z zachowaniem rygorów określonych w § 1, osobie, od której je zabrano, albo wydaje postanowienie o ich zatrzymaniu dla celów postępowania.
 
 § 4. Wydaną, odebraną lub znalezioną w toku przeszukania dokumentację psychiatryczną organ przeprowadzający czynność przekazuje, z zachowaniem rygorów określonych w § 1, sądowi lub prokuratorowi.
 
-Art. 226. W kwestii wykorzystania dokumentów zawierających tajemnicę państwową, służbową lub zawodową, jako dowodów w postępowaniu karnym, stosuje się odpowiednio zakazy i ograniczenia określone w art. 178-181. Jednakże w postępowaniu przygotowawczym o wykorzystaniu, jako dowodów, dokumentów zawierających tajemnicę lekarską decyduje prokurator.
+Art. 226. W kwestii wykorzystania dokumentów zawierających informacje niejawne lub tajemnicę zawodową, jako dowodów w postępowaniu karnym, stosuje się odpowiednio zakazy i ograniczenia określone w art. 178-181. Jednakże w postępowaniu przygotowawczym o wykorzystaniu, jako dowodów, dokumentów zawierających tajemnicę lekarską decyduje prokurator.
 
 Art. 227. Przeszukanie lub zatrzymanie rzeczy powinno być dokonane zgodnie z celem tej czynności, z zachowaniem umiaru i poszanowania godności osób, których ta czynność dotyczy, oraz bez wyrządzania niepotrzebnych szkód i dolegliwości.
 
@@ -1502,7 +1502,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 9) zamachu na konstytucyjny ustrój państwa lub jego naczelne organy, albo na jednostkę Sił Zbrojnych Rzeczypospolitej Polskiej,
 
-10) szpiegostwa lub ujawnienia tajemnicy państwowej,
+10) szpiegostwa lub ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne";
 
 11) gromadzenia broni, materiałów wybuchowych lub radioaktywnych,
 
@@ -2274,7 +2274,7 @@ Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes są
 
 § 2. Oskarżony ma prawo wniesienia, w terminie 7 dni od doręczenia mu aktu oskarżenia, pisemnej odpowiedzi na akt oskarżenia, o czym należy go pouczyć.
 
-§ 3. Jeżeli zachodzi niebezpieczeństwo ujawnienia tajemnicy państwowej, oskarżonemu doręcza się odpis aktu oskarżenia bez uzasadnienia. Uzasadnienie aktu oskarżenia udostępnia się jednak z zachowaniem rygorów określonych przez prezesa sądu lub sąd.
+§ 3. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się odpis aktu oskarżenia bez uzasadnienia. Uzasadnienie aktu oskarżenia udostępnia się jednak z zachowaniem rygorów określonych przez prezesa sądu lub sąd.
 
 Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
@@ -2446,7 +2446,7 @@ Art. 360. § 1. Sąd wyłącza jawność rozprawy w całości albo w części, j
 
 Art. 361. § 1. W razie wyłączenia jawności mogą być obecne na rozprawie, oprócz osób biorących udział w postępowaniu, po dwie osoby wskazane przez oskarżyciela publicznego, oskarżyciela posiłkowego, oskarżyciela prywatnego i oskarżonego. Jeżeli jest kilku oskarżycieli lub oskarżonych, każdy z nich może żądać pozostawienia na sali rozpraw po jednej osobie.
 
-§ 2. Przepisu § 1 nie stosuje się, jeżeli zachodzi obawa ujawnienia tajemnicy państwowej.
+§ 2. Przepisu § 1 nie stosuje się, jeżeli zachodzi obawa ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne".
 
 § 3. W razie wyłączenia jawności przewodniczący może zezwolić poszczególnym osobom na obecność na rozprawie.
 
@@ -2932,7 +2932,7 @@ Art. 447. § 1. Apelację co do winy uważa się za zwróconą przeciwko całoś
 
 Art. 448. § 1. O przyjęciu apelacji zawiadamia się prokuratora oraz obrońców i pełnomocników, a także strony, po czym akta przekazuje się niezwłocznie sądowi odwoławczemu.
 
-§ 2. W wypadku wniesienia apelacji przez prokuratora, obrońcę lub pełnomocnika dołącza się do zawiadomienia odpis apelacji strony przeciwnej, chyba że w sprawie była wyłączona jawność rozprawy ze względu na tajemnicę państwową.
+§ 2. W wypadku wniesienia apelacji przez prokuratora, obrońcę lub pełnomocnika dołącza się do zawiadomienia odpis apelacji strony przeciwnej, chyba że w sprawie była wyłączona jawność rozprawy ze względu na ochronę informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne".
 
 Art. 449. Sąd odwoławczy rozpoznaje sprawę na rozprawie, a w wypadkach przewidzianych przez ustawę - na posiedzeniu.
 
