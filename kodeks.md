@@ -2796,11 +2796,9 @@ Art. 425. § 1. Od orzeczenia wydanego w pierwszej instancji przysługuje środe
 
 § 4. Oskarżyciel publiczny ma prawo wnieść środek odwoławczy także na korzyść oskarżonego.
 
-Art. 426. § 1. Od orzeczeń wydanych przez sąd odwoławczy na skutek odwołania nie przysługuje środek odwoławczy.
+Art. 426. § 1. Od orzeczeń sądu odwoławczego oraz od orzeczeń wydanych przez Sąd Najwyższy nie przysługuje środek odwoławczy, chyba że ustawa stanowi inaczej.
 
-§ 2. Od innych orzeczeń sądu odwoławczego oraz od orzeczeń wydanych przez Sąd Najwyższy nie przysługuje środek odwoławczy, chyba że ustawa stanowi inaczej.
-
-§ 3. Od wydanych w toku postępowania odwoławczego postanowień o przeprowadzeniu obserwacji w zakładzie leczniczym, o zastosowaniu środka zapobiegawczego oraz nałożeniu kary porządkowej przysługuje zażalenie do innego równorzędnego składu sądu odwoławczego.
+§ 2. Od postanowienia o zastosowaniu tymczasowego aresztowania wydanego na skutek zażalenia, a także od wydanego w toku postępowania odwoławczego postanowienia o przeprowadzeniu obserwacji, o zastosowaniu środka zapobiegawczego lub nałożeniu kary porządkowej przysługuje zażalenie do innego równorzędnego składu sądu odwoławczego.
 
 Art. 427. § 1. Odwołujący się powinien wskazać zaskarżone rozstrzygnięcie lub ustalenie, a także podać, czego się domaga.
 
