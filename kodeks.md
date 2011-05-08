@@ -1330,6 +1330,8 @@ Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dla ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego lub przestępstwo skarbowe - w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego, dołącza się do akt postępowania odpis lub wyciąg wyroku oraz dane dotyczące odbycia kary; dokumenty te dołącza się także w sprawach o zbrodnie.
 
+§ 2a. Jeżeli organ prowadzący postępowanie powziął informację o prawomocnym skazaniu, przepis § 2 stosuje się odpowiednio do orzeczeń skazujących wydanych przez sąd innego państwa członkowskiego Unii Europejskiej.
+
 Art. 214. § 1. W razie potrzeby, a w szczególności gdy niezbędne jest ustalenie danych co do właściwości i warunków osobistych oraz dotychczasowego sposobu życia oskarżonego, sąd, a w postępowaniu przygotowawczym prokurator, zarządza w stosunku do oskarżonego przeprowadzenie wywiadu środowiskowego przez kuratora sądowego lub inny podmiot uprawniony na podstawie odrębnych przepisów, a w szczególnie uzasadnionych wypadkach przez Policję.
 
 § 2. Przeprowadzenie wywiadu środowiskowego jest obowiązkowe:
@@ -4206,7 +4208,7 @@ Art. 607s. § 1. Nie podlega wykonaniu nakaz europejski wydany w celu wykonania 
 
 § 3. Odmawiając przekazania, z przyczyn określonych w § 1 lub 2, sąd orzeka o wykonaniu kary albo środka, orzeczonych przez organ sądowy państwa wydania nakazu europejskiego.
 
-§ 4. W postanowieniu, o którym mowa w § 3, sąd określa kwalifikację prawną czynu według prawa polskiego. Sąd związany jest wymiarem orzeczonej kary. Jeżeli do nakazu europejskiego nie dołączono dokumentów lub informacji niezbędnych do wykonania kary na terytorium Rzeczypospolitej Polskiej, sąd odracza posiedzenie i zwraca się do właściwego organu państwa wydania nakazu europejskiego o nadesłanie takich dokumentów lub informacji.
+§ 4. W postanowieniu, o którym mowa w § 3, sąd określa kwalifikację prawną czynu według prawa polskiego. Jeżeli kara lub środek, orzeczone przez organ sądowy państwa wydania nakazu europejskiego, przekracza górną granicę ustawowego zagrożenia, sąd określa podlegającą wykonaniu karę lub środek według prawa polskiego, w wysokości odpowiadającej górnej granicy ustawowego zagrożenia, uwzględniając okres rzeczywistego pozbawienia wolności za granicą oraz wykonaną tam karę lub środek. Jeżeli do nakazu europejskiego nie dołączono dokumentów lub informacji niezbędnych do wykonania kary na terytorium Rzeczypospolitej Polskiej, sąd odracza posiedzenie i zwraca się do właściwego organu państwa wydania nakazu europejskiego o nadesłanie takich dokumentów lub informacji.
 
 § 5. Wykonanie kary odbywa się według przepisów prawa polskiego.
 
