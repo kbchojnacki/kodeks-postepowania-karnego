@@ -1482,7 +1482,7 @@ Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponent
 
 Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może zarządzić kontrolę i utrwalanie treści rozmów telefonicznych w celu wykrycia i uzyskania dowodów dla toczącego się postępowania lub zapobieżenia popełnieniu nowego przestępstwa.
 
-§ 2. W wypadkach niecierpiących zwłoki kontrolę i utrwalanie rozmów telefonicznych może zarządzić prokurator, który obowiązany jest zwrócić się w terminie 3 dni do sądu z wnioskiem o zatwierdzenie postanowienia. Sąd wydaje postanowienie w przedmiocie wniosku w terminie 5 dni na posiedzeniu bez udziału stron.
+§ 2. W wypadkach niecierpiących zwłoki kontrolę i utrwalanie treści rozmów telefonicznych może zarządzić prokurator, który jest obowiązany zwrócić się w terminie 3 dni do sądu z wnioskiem o zatwierdzenie postanowienia. Sąd wydaje postanowienie w przedmiocie wniosku w terminie 5 dni na posiedzeniu bez udziału stron. W wypadku niezatwierdzenia postanowienia prokuratora sąd w postanowieniu wydanym w przedmiocie wniosku zarządza zniszczenie wszystkich utrwalonych zapisów. Zaskarżenie postanowienia wstrzymuje jego wykonanie.
 
 § 3. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne tylko wtedy, gdy toczące się postępowanie lub uzasadniona obawa popełnienia nowego przestępstwa dotyczy:
 
@@ -1532,13 +1532,25 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 § 7. Prawo zapoznawania się z rejestrem przeprowadzonych kontroli rozmów telefonicznych ma sąd, a w postępowaniu przygotowawczym - prokurator.
 
+§ 8. Wykorzystanie dowodu uzyskanego podczas kontroli i utrwalania treści rozmów telefonicznych jest dopuszczalne wyłącznie w postępowaniu karnym w sprawie o przestępstwo lub przestępstwo skarbowe, w stosunku do którego jest możliwe zarządzenie takiej kontroli.
+
+Art. 237a. Jeżeli w wyniku kontroli uzyskano dowód popełnienia przestępstwa wymienionego w art. 237 § 3, popełnionego przez osobę, wobec której kontrola była stosowana, innego niż objęte zarządzeniem kontroli, albo popełnionego przez inną osobę, prokurator w czasie trwania kontroli albo nie później niż w ciągu 2 miesięcy od dnia jej zakończenia może wystąpić do sądu z wnioskiem o wyrażenie zgody na jego wykorzystanie w postępowaniu karnym. Sąd wydaje postanowienie w przedmiocie wniosku w terminie 14 dni na posiedzeniu bez udziału stron.
+
+Art. 237b. Do postanowienia wydanego na podstawie art. 237a przepisy art. 239 stosuje się odpowiednio.
+
 Art. 238. § 1. Kontrola i utrwalanie rozmów telefonicznych mogą być wprowadzone najwyżej na okres 3 miesięcy, z możliwością przedłużenia, w szczególnie uzasadnionym wypadku, na okres najwyżej dalszych 3 miesięcy.
 
 § 2. Kontrola powinna być zakończona niezwłocznie po ustaniu przyczyn wymienionych w art. 237 § 1-3, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-§ 3. Po zakończeniu kontroli sąd zarządza zniszczenie utrwalonych zapisów, jeżeli nie mają znaczenia dla postępowania karnego; zniszczenie utrwalonych zapisów następuje także wówczas, gdy sąd nie zatwierdził postanowienia prokuratora, o którym mowa w art. 237 § 2.
+§ 3. Prokurator po zakończeniu kontroli wnosi o zarządzenie zniszczenia wszystkich utrwalonych zapisów, jeżeli w całości nie mają znaczenia dla postępowania karnego. Sąd orzeka w przedmiocie wniosku niezwłocznie, na posiedzeniu bez udziału stron.
 
-Art. 239. Ogłoszenie postanowienia o kontroli i utrwalaniu rozmów telefonicznych osobie, której ono dotyczy, może być odroczone na czas niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
+§ 4. Po zakończeniu postępowania przygotowawczego prokurator wnosi o zarządzenie zniszczenia utrwalonych zapisów w części, w jakiej nie mają znaczenia dla postępowania karnego, w którym zarządzono kontrolę i utrwalanie rozmów telefonicznych, oraz nie stanowią dowodu, o którym mowa w art. 237a. Sąd orzeka w przedmiocie wniosku na posiedzeniu, w którym mogą wziąć udział strony.
+
+§ 5. Z wnioskiem o zarządzenie zniszczenia utrwalonych zapisów, nie wcześniej niż po zakończeniu postępowania przygotowawczego, może wystąpić także osoba wymieniona w art. 237 § 4. Sąd orzeka w przedmiocie wniosku na posiedzeniu, w którym mogą wziąć udział strony oraz wnioskodawca.
+
+Art. 239. § 1. Ogłoszenie postanowienia o kontroli i utrwalaniu rozmów telefonicznych osobie, której ono dotyczy, może być odroczone na czas niezbędny ze względu na dobro sprawy.
+
+§ 2. Ogłoszenie postanowienia, o którym mowa w § 1, w postępowaniu przygotowawczym może być odroczone nie później niż do czasu zakończenia tego postępowania.
 
 Art. 240. Na postanowienie dotyczące kontroli i utrwalania rozmów telefonicznych przysługuje zażalenie. Osoba, której dotyczy postanowienie, może w zażaleniu domagać się zbadania zasadności oraz legalności kontroli i utrwalania rozmów telefonicznych. Zażalenie na postanowienie prokuratora rozpoznaje sąd.
 
