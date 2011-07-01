@@ -4822,7 +4822,7 @@ Art. 618. § 1. Wydatki Skarbu Państwa obejmują w szczególności wypłaty dok
 
 9) należności biegłych lub instytucji wyznaczonych do wydania opinii lub wystawienia zaświadczenia, w tym koszty wystawienia zaświadczenia przez lekarza sądowego,
 
-9a) kosztów obserwacji psychiatrycznej oskarżonego w zespole opieki zdrowotnej, z wyłączeniem należności biegłych psychiatrów,
+9a) kosztów obserwacji psychiatrycznej oskarżonego, z wyłączeniem należności biegłych psychiatrów,
 
 10) opłat przewidzianych za udzielenie informacji z rejestru skazanych,
 
