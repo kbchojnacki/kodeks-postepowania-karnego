@@ -2134,6 +2134,8 @@ Art. 325d. Minister Sprawiedliwości, w porozumieniu z właściwymi ministrami, 
 
 Art. 325e. § 1. Postanowienia o wszczęciu dochodzenia, odmowie wszczęcia dochodzenia, umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw, umorzeniu dochodzenia oraz o jego zawieszeniu wydaje prowadzący postępowanie. Mogą one zostać zamieszczone w protokole, o którym mowa w art. 304a, i nie wymagają uzasadnienia.
 
+§ 1a. W przypadku gdy zawiadomienie o przestępstwie zostało złożone przez inspektora pracy, uzasadnienie postanowienia o odmowie wszczęcia dochodzenia oraz umorzeniu dochodzenia sporządza się na jego wniosek.
+
 § 2. Postanowienia, o których mowa w § 1, z wyjątkiem postanowienia o wszczęciu dochodzenia oraz umorzeniu i wpisaniu sprawy do rejestru przestępstw, zatwierdza prokurator. Prokurator stosuje art. 323; nie dotyczy to sprawy, którą po umorzeniu wpisano do rejestru przestępstw.
 
 § 3. Nie jest wymagane powiadomienie prokuratora o wszczęciu dochodzenia.
