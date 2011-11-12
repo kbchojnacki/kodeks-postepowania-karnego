@@ -1072,7 +1072,7 @@ Art. 176. § 1. W postępowaniu przygotowawczym oskarżonemu należy, na jego ż
 
 Art. 177. § 1. Każda osoba wezwana w charakterze świadka ma obowiązek stawić się i złożyć zeznania.
 
-§ 1a. Przesłuchanie świadka może nastąpić przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość. W postępowaniu przed sądem w czynności bierze udział sąd, o którym mowa w art. 396 § 2; przepis art. 396 § 3 stosuje się odpowiednio.
+§ 1a. Przesłuchanie świadka może nastąpić przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W postępowaniu przed sądem w czynności w miejscu przebywania świadka bierze udział referendarz sądowy, asystent sędziego lub urzędnik zatrudniony w sądzie, w którego okręgu świadek przebywa.
 
 § 2. Świadka, który nie może się stawić na wezwanie z powodu choroby, kalectwa lub innej nie dającej się pokonać przeszkody, można przesłuchać w miejscu jego pobytu.
 
@@ -2114,7 +2114,7 @@ Art. 325b. § 1. Dochodzenie prowadzi się w sprawach o przestępstwa należące
 
 1) zagrożone karą nieprzekraczającą 5 lat pozbawienia wolności, z tym że w wypadku przestępstw przeciwko mieniu tylko wówczas, gdy wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 100000 zł,
 
-2) przewidziane w art. 159 i 262 § 2 Kodeksu karnego,
+2) przewidziane w art. 159, art. 254a i art. 262 § 2 Kodeksu karnego,
 
 3) przewidziane w art. 279 § 1, art. 286 § 1 i 2 oraz w art. 289 § 2 Kodeksu karnego, jeżeli wartość przedmiotu przestępstwa albo szkoda wyrządzona lub grożąca nie przekracza 100000 zł.
 
@@ -3226,6 +3226,14 @@ Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy o
 
 § 2. Postępowanie przyspieszone toczy się w trybie publicznoskargowym także o przestępstwa ścigane z oskarżenia prywatnego, jeżeli miały one charakter chuligański.
 
+§ 2a. Można odstąpić od przymusowego doprowadzenia do sądu sprawcy ujętego w warunkach określonych w § 1, jeżeli zostanie zapewnione uczestniczenie przez sprawcę we wszystkich czynnościach sądowych, w których ma on prawo uczestniczyć, w szczególności złożenie przez niego wyjaśnień, przy użyciu urządzeń technicznych, umożliwiających przeprowadzenie tych czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W takim wypadku złożenie wniosku o rozpoznanie sprawy jest równoznaczne z przekazaniem sprawcy do dyspozycji sądu.
+
+§ 2b. W wypadku określonym w § 2a we wszystkich czynnościach sądowych przy użyciu urządzeń technicznych, umożliwiających przeprowadzenie tych czynności na odległość, bierze udział w miejscu przebywania sprawcy referendarz sądowy lub asystent sędziego zatrudniony w sądzie, w którego okręgu przebywa sprawca.
+
+§ 2c. Jeżeli w wypadku określonym w § 2a został ustanowiony obrońca, uczestniczy on w czynnościach sądowych przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tych czynności na odległość, w miejscu przebywania sprawcy.
+
+§ 2d. Jeżeli w wypadku określonym w § 2a w odniesieniu do sprawcy zachodzą okoliczności, o których mowa w art. 204 § 1, tłumacz uczestniczy w czynnościach sądowych przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tych czynności na odległość, w miejscu przebywania sprawcy.
+
 § 3. Można odstąpić od zatrzymania i przymusowego doprowadzenia do sądu sprawcy ujętego w warunkach określonych w § 1 lub zwolnić zatrzymanego, zobowiązując go do stawienia się w sądzie w wyznaczonym miejscu i czasie, w okresie nieprzekraczającym 72 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji, ze skutkiem wezwania. Wniosek o rozpoznanie sprawy przekazuje się w takim wypadku sądowi wraz z materiałem dowodowym w ciągu 48 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji, a gdy termin ten upływa w dniu wolnym od pracy - w najbliższym dniu roboczym, tak jednak aby sąd mógł przystąpić do rozpoznania sprawy przed upływem 72 godzin od chwili zatrzymania albo oddania sprawcy w ręce Policji.
 
 § 4. W stosunku do sprawcy występku o charakterze chuligańskim przepis § 3 może być stosowany wyjątkowo, jeżeli z okoliczności wynika, że sprawca stawi się w sądzie w wyznaczonym miejscu i czasie oraz nie będzie utrudniał postępowania w inny sposób.
@@ -3234,17 +3242,23 @@ Art. 517c. § 1. Dochodzenie można ograniczyć do przesłuchania osoby podejrza
 
 § 2. Podejrzanego poucza się o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do korzystania z pomocy obrońcy, do złożenia - już w toku dochodzenia - wniosku, o którym mowa w art. 387 § 1, a także o możliwości złożenia przez prokuratora wniosku, o którym mowa w art. 335 § 1, oraz o obowiązkach i konsekwencjach wskazanych w art. 74, 75, 138, 139 i 517e § 2. Pouczenie to należy wręczyć podejrzanemu na piśmie za potwierdzeniem odbioru.
 
+§ 2a. W wypadku określonym w art. 517b § 2a podejrzanego należy pouczyć ponadto o treści art. 517b § 2a i 2c, art. 517e § 1a i art. 517 ea.
+
 § 3. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1, lub gdy podejrzany złożył wniosek określony w art. 387 § 1, podejrzanego przesłuchuje prokurator.
 
 Art. 517d. § 1. W razie istnienia podstaw do wystąpienia z wnioskiem o rozpoznanie sprawy, Policja sporządza taki wniosek i przekazuje go do sądu wraz ze zgromadzonym materiałem dowodowym, zawiadamiając o tym niezwłocznie prokuratora; wniosek ten zastępuje akt oskarżenia.
+
+§ 1a. W wypadku określonym w art. 517b § 2a sporządza się odpisy wniosku o rozpoznanie sprawy dla sprawcy oraz dla jego obrońcy, jeżeli został ustanowiony, a także uwierzytelnione kopie wszystkich dokumentów materiału dowodowego przekazywanych do sądu i pozostawia w miejscu przebywania sprawcy. Po zakończeniu wszystkich czynności sądowych przeprowadzanych w trybie art. 517b § 2a kopie te włącza się do akt sprawy.
 
 § 2. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1, lub gdy podejrzany złożył wniosek określony w art. 387 § 1, Policja przedstawia wniosek o rozpoznanie sprawy prokuratorowi do zatwierdzenia. Prokurator może odmówić zatwierdzenia wniosku o rozpoznanie sprawy, podejmując decyzję co do dalszego toku sprawy; zatwierdzając wniosek o rozpoznanie sprawy, może też dołączyć do niego wniosek, o którym mowa w art. 335 § 1.
 
 § 3. Wniosek o rozpoznanie sprawy powinien zawierać dane, o których mowa w art. 332 § 1 pkt 1-5; przepisy art. 333 § 1-3 i art. 334 § 1 stosuje się odpowiednio; art. 334 § 2 nie stosuje się. Policja doręcza pokrzywdzonemu pisemne pouczenie o uprawnieniach wynikających z art. 46 § 1 Kodeksu karnego i art. 387 § 2 oraz o treści art. 49a i 474a, a także o prawie do złożenia oświadczenia o działaniu w postępowaniu w charakterze oskarżyciela posiłkowego.
 
-§ 4. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie we wskazanym terminie.
+§ 4. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie lub w miejscu przebywania sprawcy we wskazanym terminie. Art. 177 § 1a stosuje się.
 
 Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręcza oskarżonemu oraz jego obrońcy, jeżeli został ustanowiony, oznaczając czas na przygotowanie do obrony. Oskarżonemu należy umożliwić kontakt z obrońcą bez obecności osób trzecich.
+
+§ 1a. W wypadku określonym w art. 517b § 2a prezes sądu lub sąd, w sposób wskazany w art. 137, zawiadamia oskarżonego oraz jego obrońcę, jeżeli został ustanowiony, o doręczeniu wniosku o rozpoznanie sprawy i oznacza czas na przygotowanie się do obrony. Oskarżonemu oraz jego obrońcy doręcza się za pokwitowaniem przez funkcjonariusza Policji odpisy wniosku o rozpoznanie sprawy oraz udostępnia się kopie dokumentów, o których mowa w art. 517d § 1a. Zatrzymanemu oskarżonemu należy umożliwić, w miejscu jego przebywania, kontakt z obrońcą bez obecności osób trzecich.
 
 § 2. W razie niestawiennictwa oskarżonego, o którym mowa w art. 517b § 3, jeżeli sąd uzna nieobecność oskarżonego na rozprawie za nieusprawiedliwioną, może prowadzić rozprawę pod jego nieobecność, a wydanego wyroku nie uważa się za zaoczny; w takim wypadku odpis wniosku o rozpoznanie sprawy załącza się do akt sprawy.
 
@@ -3252,19 +3266,25 @@ Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręc
 
 § 4. Powództwo cywilne jest niedopuszczalne.
 
+Art. 517 ea. § 1. W wypadku określonym w art. 517b § 2a podczas czynności sądowych, w których oskarżony uczestniczy przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tych czynności na odległość, uczestnicy postępowania mogą składać wnioski oraz inne oświadczenia oraz dokonywać czynności procesowych wyłącznie ustnie do protokołu. O treści wszystkich pism procesowych, które wpłynęły do akt sprawy od chwili przekazania do sądu wniosku o rozpoznanie sprawy, sąd jest obowiązany poinformować przy najbliższej czynności procesowej oskarżonego oraz jego obrońcę. Na żądanie oskarżonego lub obrońcy sąd ma obowiązek odczytać treść tych pism.
+
+§ 2. W wypadku określonym w art. 517b § 2a pisma procesowe oskarżonego i jego obrońcy, których nie można było przekazać do sądu, mogą być przez nich odczytane na rozprawie. Z chwilą ich odczytania wywołują one skutek procesowy i są traktowane jako czynności dokonane w formie ustnej.
+
 Art. 517f. § 1. Postępowanie przyspieszone prowadzi się również w razie potrzeby przerwania rozprawy; łączny czas zarządzonych przerw nie może przekroczyć 14 dni.
 
 § 2. W razie zarządzenia przerwy sąd rozstrzyga w przedmiocie zastosowania środka zapobiegawczego.
 
 § 3. Przepisów art. 98 § 2 i art. 411 § 1 nie stosuje się.
 
-Art. 517g. § 1. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi, że sprawa nie podlega rozpoznaniu w trybie przyspieszonym albo nie można jej rozpoznać z zachowaniem dopuszczalnego czasu przerw w rozprawie, o którym mowa w art. 517f § 1, rozpoznaje sprawę w dalszym ciągu w trybie uproszczonym w tym samym składzie. W razie niemożności rozpoznania sprawy także w trybie uproszczonym sąd rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego.
+Art. 517g. § 1. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi, że sprawa nie podlega rozpoznaniu w trybie przyspieszonym albo nie można jej rozpoznać z zachowaniem dopuszczalnego czasu przerw w rozprawie, o którym mowa w art. 517f § 1, rozpoznaje sprawę w dalszym ciągu w trybie uproszczonym w tym samym składzie. Jeżeli jednak zachodzi wypadek określony w art. 517b § 2a, rozprawę należy wyznaczyć w takim terminie albo ją przerwać albo odroczyć, aby umożliwić osobiste uczestniczenie w niej oskarżonego. W razie niemożności rozpoznania sprawy także w trybie uproszczonym sąd rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego.
 
 § 2. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd stwierdzi, że zachodzi potrzeba uzupełnienia postępowania dowodowego, zaś dokonanie niezbędnych czynności w postępowaniu sądowym powodowałoby znaczne trudności, przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych, zawiadamiając o tym pokrzywdzonego; przed przekazaniem sprawy sąd rozstrzyga w przedmiocie środka zapobiegawczego.
 
 § 3. Jeżeli na podstawie okoliczności ujawnionych po rozpoczęciu przewodu sądowego sąd przewiduje możliwość wymierzenia kary powyżej 2 lat pozbawienia wolności, rozstrzyga w przedmiocie środka zapobiegawczego i przekazuje sprawę prokuratorowi w celu przeprowadzenia postępowania przygotowawczego na zasadach ogólnych; sędzia, który brał udział w wydaniu postanowienia, jest z mocy prawa wyłączony od dalszego udziału w sprawie.
 
 § 4. W razie skazania oskarżonego na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania sąd, po wysłuchaniu stron, rozstrzyga w przedmiocie środka zapobiegawczego.
+
+Art. 517 ga. W razie zarządzenia przerwy w rozprawie lub zmiany trybu postępowania w dalszym postępowaniu nie stosuje się w stosunku do oskarżonego sposobu uczestniczenia w czynnościach sądowych przewidzianego w art. 517b § 2a.
 
 Art. 517h. § 1. Wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku może być zgłoszony ustnie do protokołu rozprawy lub posiedzenia albo złożony na piśmie w terminie zawitym 3 dni od daty ogłoszenia wyroku. Wniosek niepochodzący od oskarżonego powinien wskazywać tego z oskarżonych, którego dotyczy.
 
