@@ -3454,6 +3454,14 @@ Art. 540a. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wzno
 
 2) zachodzi okoliczność określona w art. 11 § 3.
 
+Art. 540b. § 1. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wznowić na wniosek oskarżonego, złożony w terminie zawitym miesiąca od dnia, w którym dowiedział się o zapadłym wobec niego orzeczeniu, jeżeli:
+
+1) sprawę rozpoznano pod nieobecność oskarżonego, któremu nie doręczono zawiadomienia o terminie posiedzenia lub rozprawy albo doręczono je w inny sposób niż osobiście, gdy wykaże on, że nie wiedział o terminie oraz o możliwości wydania orzeczenia pod jego nieobecność,
+
+2) orzeczenia, o którym mowa w art. 100 § 2 i 3, wydanego pod nieobecność skazanego oraz orzeczenia, o którym mowa w art. 479 § 1, nie doręczono skazanemu albo doręczono w inny sposób niż osobiście, gdy wykaże on, że nie wiedział o jego treści oraz o przysługującym mu prawie, terminie i sposobie wniesienia środka zaskarżenia.
+
+§ 2. Przepisu § 1 nie stosuje się w wypadkach, o których mowa w art. 136 § 1 oraz art. 139 § 1, a także jeżeli w rozprawie lub posiedzeniu uczestniczył obrońca.
+
 Art. 541. § 1. Czyn, o którym mowa w art. 540 § 1 pkt 1, musi być ustalony prawomocnym wyrokiem skazującym, chyba że orzeczenie takie nie może zapaść z powodu przyczyn wymienionych w art. 17 § 1 pkt 3-11 lub w art. 22.
 
 § 2. W tym wypadku wniosek o wznowienie postępowania powinien wskazywać wyrok skazujący lub orzeczenie zapadłe w postępowaniu karnym, stwierdzające niemożność wydania wyroku skazującego.
@@ -4236,6 +4244,14 @@ Art. 607r. § 1. Można odmówić wykonania nakazu europejskiego, jeżeli:
 
 § 2. Przepisu § 1 pkt 1 nie stosuje się, jeżeli czyn nie stanowi przestępstwa z powodu braku lub odmiennego uregulowania w prawie polskim odpowiednich opłat, podatków, ceł lub zasad obrotu dewizowego.
 
+§ 3. Można także odmówić wykonania nakazu europejskiego, wydanego w celu wykonania kary albo środka polegającego na pozbawieniu wolności, orzeczonych pod nieobecność osoby ściganej, chyba że:
+
+a) osobę ściganą wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono o terminie i miejscu rozprawy albo posiedzenia, pouczając, że niestawiennictwo nie stanowi przeszkody dla wydania orzeczenia albo miała ona obrońcę, który był obecny na rozprawie lub posiedzeniu,
+
+b) po doręczeniu osobie ściganej odpisu orzeczenia wraz z pouczeniem o przysługującym jej prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jej udziałem nowego postępowania sądowego w tej samej sprawie, osoba ścigana w ustawowym terminie nie złożyła takiego wniosku albo oświadczyła, że nie kwestionuje orzeczenia,
+
+c) organ, który wydał nakaz europejski, zapewni, że niezwłocznie po przekazaniu osoby ściganej do państwa wydania nakazu, zostanie jej doręczony odpis orzeczenia wraz z pouczeniem o przysługującym jej prawie, terminie i sposobie złożenia wniosku o przeprowadzenie z jej udziałem nowego postępowania sądowego w tej samej sprawie.
+
 Art. 607s. § 1. Nie podlega wykonaniu nakaz europejski wydany w celu wykonania kary pozbawienia wolności lub środka polegającego na pozbawieniu wolności wobec osoby ściganej, będącej obywatelem polskim albo korzystającej w Rzeczypospolitej Polskiej z prawa azylu, jeżeli nie wyrazi ona zgody na przekazanie.
 
 § 2. Można także odmówić wykonania nakazu europejskiego, jeżeli został on wydany w celu, o którym mowa w § 1, a osoba ścigana ma miejsce zamieszkania lub stale przebywa na terytorium Rzeczypospolitej Polskiej.
@@ -4250,7 +4266,7 @@ Art. 607t. § 1. Jeżeli nakaz europejski został wydany w celu ścigania osoby,
 
 § 2. W razie skazania osoby, o której mowa w § 1, na karę pozbawienia wolności albo orzeczenia wobec niej innego środka polegającego na pozbawieniu wolności stosuje się odpowiednio przepisy art. 607s § 3-5.
 
-Art. 607u. Jeżeli nakaz europejski został wydany w celu wykonania kary albo środka zabezpieczającego, orzeczonych zaocznie, a osoba ścigana nie była wezwana do udziału w postępowaniu ani w inny sposób zawiadomiona o terminie i miejscu rozprawy albo posiedzenia, przekazanie tej osoby może się odbyć tylko wtedy, gdy organ, który wydał nakaz europejski, zapewni ją o możliwości wystąpienia w państwie wydania nakazu europejskiego z wnioskiem o przeprowadzenie z jej udziałem nowego postępowania sądowego w tej samej sprawie.
+Art. 607u. Jeżeli nakaz europejski został wydany w celu wykonania kary albo środka polegającego na pozbawieniu wolności, orzeczonych w warunkach określonych w art. 607r § 3 lit. c, osobę ściganą należy pouczyć o prawie żądania odpisu orzeczenia. Informację o zgłoszeniu żądania odpisu orzeczenia przekazuje się niezwłocznie państwu wydania nakazu europejskiego, a po otrzymaniu orzeczenia doręcza się go osobie ściganej. Zgłoszenie żądania nie wstrzymuje wykonania nakazu europejskiego.
 
 Art. 607w. Jeżeli nakaz europejski dotyczy osoby niebędącej obywatelem polskim, okoliczność, że czyn nie jest przestępstwem według prawa polskiego, nie stanowi przeszkody do wykonania nakazu europejskiego, o ile dotyczy on czynu zagrożonego w państwie jego wydania karą co najmniej 3 lat pozbawienia wolności albo czynu, za który może być orzeczony co najmniej w tym samym wymiarze inny środek polegający na pozbawieniu wolności, będącego przestępstwem:
 
@@ -4550,7 +4566,11 @@ h) określone w celu wykonania wynikających z aktów prawnych przyjętych przez
 
 9) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, iż osoba, której dotyczy orzeczenie, nie została należycie pouczona o możliwości i prawie do zaskarżenia tego orzeczenia,
 
-10) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, iż orzeczenie zostało wydane zaocznie, chyba że osobę, której dotyczy orzeczenie, wezwano do udziału w postępowaniu lub też w inny sposób zawiadomiono ją o terminie i miejscu rozprawy albo posiedzenia, lub też oświadczyła ona, że nie kwestionuje orzeczenia,
+10) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
+
+a) sprawcę wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono o terminie i miejscu rozprawy albo posiedzenia, pouczając, że niestawiennictwo nie stanowi przeszkody dla wydania orzeczenia albo sprawca miał obrońcę, który był obecny na rozprawie lub posiedzeniu,
+
+b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
 
 11) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
 
@@ -4668,7 +4688,11 @@ Art. 611 fw. § 1. Odmawia się wykonania orzeczenia przepadku korzyści majątk
 
 7) sprawca nie podlega jurysdykcji polskich sądów karnych lub też brak jest wymaganego zezwolenia na jego ściganie,
 
-8) z treści zaświadczenia, o którym mowa w art. 611 fu § 2, wynika, iż orzeczenie zostało wydane zaocznie, chyba że osobę, której dotyczy orzeczenie, wezwano do udziału w postępowaniu lub też w inny sposób zawiadomiono ją o terminie i miejscu rozprawy albo posiedzenia, lub też oświadczyła ona, że nie kwestionuje orzeczenia,
+8) z treści zaświadczenia, o którym mowa w art. 611 fu § 2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
+
+a) sprawcę wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono o terminie i miejscu rozprawy albo posiedzenia, pouczając, że niestawiennictwo nie stanowi przeszkody dla wydania orzeczenia albo sprawca miał obrońcę, który był obecny na rozprawie lub posiedzeniu,
+
+b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
 
 9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
 
