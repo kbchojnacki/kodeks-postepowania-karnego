@@ -1326,7 +1326,7 @@ Art. 212. W toku oględzin lub eksperymentu procesowego można dokonywać równi
 
 ## Wywiad środowiskowy i badanie osoby oskarżonego
 
-Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego wiek, stosunki rodzinne i majątkowe, wykształcenie, zawód i źródła dochodu oraz dane o jego karalności.
+Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL - numer i nazwę dokumentu stwierdzającego tożsamość oraz nazwę organu, który wydał dokument, a także wiek oskarżonego, jego stosunki rodzinne i majątkowe, wykształcenie, zawód i źródła dochodu oraz dane o jego karalności, a w miarę możliwości również Numer Identyfikacji Podatkowej (NIP).
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dla ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego lub przestępstwo skarbowe - w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego, dołącza się do akt postępowania odpis lub wyciąg wyroku oraz dane dotyczące odbycia kary; dokumenty te dołącza się także w sprawach o zbrodnie.
 
@@ -1887,6 +1887,10 @@ Art. 290. § 1. Postanowienia przewidziane w niniejszym rozdziale wydaje sąd, a
 Art. 291. § 1. W razie popełnienia przestępstwa, za które można orzec grzywnę, przepadek, nawiązkę lub świadczenie pieniężne albo nałożyć obowiązek naprawienia szkody lub zadośćuczynienia za doznaną krzywdę, może z urzędu nastąpić zabezpieczenie wykonania orzeczenia na mieniu oskarżonego.
 
 § 2. W razie popełnienia przestępstwa przeciwko mieniu lub wyrządzenia przestępstwem szkody w mieniu, może z urzędu nastąpić zabezpieczenie roszczeń o naprawienie szkody.
+
+§ 3. W razie popełnienia przestępstwa, z urzędu może nastąpić zabezpieczenie wykonania orzeczenia o kosztach sądowych w postępowaniu karnym na mieniu oskarżonego.
+
+§ 4. Zabezpieczenie wykonania orzeczenia zwrotu korzyści majątkowej może z urzędu nastąpić na mieniu podmiotu wymienionego w art. 52 Kodeksu karnego.
 
 Art. 292. § 1. Zabezpieczenie następuje w sposób wskazany w Kodeksie postępowania cywilnego.
 
@@ -3512,7 +3516,7 @@ Art. 548. Jeżeli postępowanie wznowiono na skutek wniosku na korzyść oskarż
 
 ## Podjęcie postępowania warunkowo umorzonego
 
-Art. 549. O podjęciu postępowania warunkowo umorzonego sąd orzeka na wniosek oskarżyciela, pokrzywdzonego lub kuratora sądowego albo z urzędu.
+Art. 549. O podjęciu postępowania warunkowo umorzonego sąd orzeka na wniosek oskarżyciela, pokrzywdzonego lub sądowego kuratora zawodowego albo z urzędu.
 
 Art. 550. § 1. W kwestii podjęcia postępowania warunkowo umorzonego orzeka sąd pierwszej instancji właściwy do rozpoznania sprawy.
 
