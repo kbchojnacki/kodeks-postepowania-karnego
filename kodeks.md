@@ -3972,6 +3972,32 @@ Art. 592. § 1. Jeżeli co do tego samego czynu tej samej osoby wszczęto postę
 
 § 3. W sprawie o przestępstwo popełnione za granicą przez obywatela polskiego przebywającego za granicą, jeżeli wymaga tego interes wymiaru sprawiedliwości, Minister Sprawiedliwości może wystąpić do właściwego organu państwa obcego o przejęcie ścigania przez organy tego państwa. Przepisy art. 591 § 2, 5 i 6 stosuje się odpowiednio.
 
+Art. 592a. § 1. Jeżeli zachodzą okoliczności wskazane w art. 590 § 1, art. 591 § 1 lub inne okoliczności nasuwające przypuszczenie, że co do tego samego czynu tej samej osoby wszczęto postępowanie karne w Rzeczypospolitej Polskiej i w innym państwie członkowskim Unii Europejskiej, sąd lub prokurator występuje do właściwego sądu lub innego organu państwa członkowskiego Unii Europejskiej z wnioskiem o udzielenie informacji o tym postępowaniu.
+
+§ 2. W razie trudności w ustaleniu właściwego sądu lub innego organu państwa członkowskiego Unii Europejskiej sąd lub prokurator może również zwracać się do właściwych jednostek organizacyjnych Europejskiej Sieci Sądowej.
+
+§ 3. Przepisu § 1 nie stosuje się, jeżeli informacje o toczącym się postępowaniu karnym w innym państwie członkowskim Unii Europejskiej powzięte zostały z urzędu.
+
+Art. 592b. § 1. W razie wystąpienia sądu lub innego organu państwa członkowskiego Unii Europejskiej o udzielenie informacji, czy toczy się postępowanie karne co do tego samego czynu tej samej osoby, sąd lub prokurator udziela odpowiedzi we wskazanym przez ten organ terminie. W razie braku takiego terminu lub w wypadku stosowania wobec oskarżonego środka polegającego na pozbawieniu wolności sąd lub prokurator udziela odpowiedzi niezwłocznie.
+
+§ 2. W wypadku niedotrzymania terminu określonego w § 1 zdanie pierwsze sąd lub prokurator niezwłocznie informuje sąd lub inny organ państwa członkowskiego Unii Europejskiej o przyczynie opóźnienia i podaje przewidywany termin udzielenia informacji.
+
+§ 3. Jeżeli sąd lub prokurator, do którego zostało skierowane wystąpienie, nie jest właściwy do nadania mu biegu, przekazuje je właściwemu sądowi lub prokuratorowi i zawiadamia o tym sąd lub inny organ państwa członkowskiego Unii Europejskiej.
+
+Art. 592c. § 1. Jeżeli co do tego samego czynu tej samej osoby wszczęto postępowanie karne w Rzeczypospolitej Polskiej i w innym państwie członkowskim Unii Europejskiej, sąd lub prokurator przeprowadza konsultacje z właściwym sądem lub innym organem państwa członkowskiego Unii Europejskiej i - jeżeli wymaga tego interes wymiaru sprawiedliwości - występuje z wnioskiem o przejęcie albo przekazanie ścigania karnego. Przepisy art. 590-592 stosuje się odpowiednio.
+
+§ 2. W trakcie konsultacji sąd lub prokurator przekazuje sądowi lub innemu organowi państwa członkowskiego Unii Europejskiej informacje o zastosowanych w postępowaniu środkach zapobiegawczych, a także inne informacje na wniosek właściwego organu.
+
+§ 3. Sąd lub prokurator może nie udzielić informacji, jeśli jej udzielenie mogłoby naruszyć bezpieczeństwo Rzeczypospolitej Polskiej lub narażałoby uczestnika postępowania na niebezpieczeństwo utraty życia lub zdrowia.
+
+Art. 592d. § 1. Jeśli w wyniku konsultacji, o których mowa w art. 592c § 1, nie ustalono, które państwo członkowskie powinno przejąć ściganie, sąd lub prokurator może wystąpić do Eurojust w sprawach o przestępstwa należące do jego kompetencji z wnioskiem o pomoc w rozstrzygnięciu, które państwo mogłoby przejąć ściganie.
+
+§ 2. Po uzyskaniu opinii Eurojust sąd lub prokurator, jeżeli wymaga tego interes wymiaru sprawiedliwości, występuje z wnioskiem o przejęcie lub przekazanie ścigania karnego. Przepisy art. 590-592 stosuje się odpowiednio.
+
+Art. 592e. W wypadkach przewidzianych w art. 592c § 1 i art. 592d § 2 sąd lub prokurator zawiadamia sąd lub inny organ państwa członkowskiego Unii Europejskiej o sposobie prawomocnego zakończenia postępowania karnego.
+
+Art. 592f. Wystąpienie, o którym mowa w art. 592a, jak również konsultacje, o których mowa w art. 592c, nie wstrzymują czynności postępowania karnego.
+
 ## Rozdział 64
 
 ## Wystąpienie o wydanie lub przewóz osób ściganych lub skazanych przebywających za granicą oraz o wydanie przedmiotów
@@ -5172,7 +5198,7 @@ Art. 612. § 1. O każdorazowym wypadku zastosowania tymczasowego aresztowania w
 
 § 2. W razie zatrzymania obywatela państwa obcego należy zatrzymanemu umożliwić, na jego prośbę, nawiązanie w dostępnej formie kontaktu z właściwym urzędem konsularnym lub przedstawicielstwem dyplomatycznym, a w razie zatrzymania osoby nieposiadającej żadnego obywatelstwa - z przedstawicielem państwa, w którym ma ona stałe miejsce zamieszkania.
 
-Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 595 oraz w rozdziałach 62a, 62b, 65a, 65b, 66a-66d, 66f-66i z mającymi siedzibę za granicą organami obcego państwa oraz z osobami wymienionymi w art. 578 oraz w art. 579, sądy i prokuratorzy każdorazowo porozumiewają się, w tym przy doręczaniu pism procesowych, za pośrednictwem Ministra Sprawiedliwości, a ten w razie potrzeby przez ministra właściwego do spraw zagranicznych.
+Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 592a-592f i w art. 595 oraz w rozdziałach 62a, 62b, 65a-65d, 66a-66d, 66f-66i z mającymi siedzibę za granicą organami obcego państwa oraz z osobami wymienionymi w art. 578 oraz w art. 579 sądy i prokuratorzy każdorazowo porozumiewają się, w tym przy doręczaniu pism procesowych, za pośrednictwem Ministra Sprawiedliwości, a ten w razie potrzeby za pośrednictwem ministra właściwego do spraw zagranicznych.
 
 § 2. Z urzędami konsularnymi obcego państwa w Rzeczypospolitej Polskiej sądy i prokuratorzy, w wypadkach określonych przez Ministra Sprawiedliwości, mogą porozumiewać się bezpośrednio.
 
