@@ -1978,7 +1978,23 @@ Art. 305. § 1. Niezwłocznie po otrzymaniu zawiadomienia o przestępstwie organ
 
 § 4. O wszczęciu, odmowie wszczęcia albo o umorzeniu śledztwa zawiadamia się osobę lub instytucję państwową, samorządową lub społeczną, która złożyła zawiadomienie o przestępstwie, oraz ujawnionego pokrzywdzonego, a o umorzeniu także podejrzanego - z pouczeniem o przysługujących im uprawnieniach.
 
-Art. 306. § 1. Pokrzywdzonemu oraz instytucji wymienionej w art. 305 § 4 przysługuje zażalenie na postanowienie o odmowie wszczęcia śledztwa, a stronom - na postanowienie o jego umorzeniu. Uprawnionym do złożenia zażalenia przysługuje prawo przejrzenia akt.
+Art. 306. § 1. Na postanowienie o odmowie wszczęcia śledztwa przysługuje zażalenie:
+
+1) pokrzywdzonemu,
+
+2) instytucji wymienionej w art. 305 § 4,
+
+3) osobie wymienionej w art. 305 § 4, jeżeli wskutek przestępstwa doszło do naruszenia jej praw.
+
+§ 1a. Na postanowienie o umorzeniu śledztwa przysługuje zażalenie:
+
+1) stronom,
+
+2) instytucji państwowej lub samorządowej, która złożyła zawiadomienie o przestępstwie,
+
+3) osobie, która złożyła zawiadomienie o przestępstwie określonym w art. 228-231, art. 233, art. 235, art. 236, art. 245, art. 270-277, art. 278-294 lub w art. 296-306 Kodeksu karnego, jeżeli postępowanie karne wszczęto w wyniku jej zawiadomienia, a wskutek tego przestępstwa doszło do naruszenia jej praw.
+
+§ 1b. Uprawnionym do złożenia zażalenia, o którym mowa w § 1 i 1a, przysługuje prawo przejrzenia akt.
 
 § 2. (uchylony)
 
@@ -2212,7 +2228,7 @@ Art. 329. § 1. Przewidzianych w ustawie czynności w postępowaniu przygotowawc
 
 Art. 330. § 1. Uchylając postanowienie o umorzeniu postępowania przygotowawczego lub odmowie jego wszczęcia, sąd wskazuje powody uchylenia, a w miarę potrzeby także okoliczności, które należy wyjaśnić, lub czynności, które należy przeprowadzić. Wskazania te są dla prokuratora wiążące.
 
-§ 2. Jeżeli prokurator nadal nie znajduje podstaw do wniesienia aktu oskarżenia, wydaje ponownie postanowienie o umorzeniu postępowania lub odmowie jego wszczęcia. W takim wypadku pokrzywdzony, który wykorzystał uprawnienia przewidziane w art. 306 § 1, może wnieść akt oskarżenia określony w art. 55 § 1 - o czym należy go pouczyć.
+§ 2. Jeżeli prokurator nadal nie znajduje podstaw do wniesienia aktu oskarżenia, wydaje ponownie postanowienie o umorzeniu postępowania lub odmowie jego wszczęcia. W takim wypadku pokrzywdzony, który wykorzystał uprawnienia przewidziane w art. 306 § 1 i 1a, może wnieść akt oskarżenia określony w art. 55 § 1 - o czym należy go pouczyć.
 
 § 3. W razie wniesienia przez pokrzywdzonego aktu oskarżenia prezes sądu przesyła jego odpis prokuratorowi, wzywając go do nadesłania w terminie 14 dni akt postępowania przygotowawczego.
 
