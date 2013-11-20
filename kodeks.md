@@ -462,9 +462,9 @@ Art. 72. § 1. Oskarżony ma prawo do korzystania z bezpłatnej pomocy tłumacza
 
 Art. 73. § 1. Oskarżony tymczasowo aresztowany może porozumiewać się ze swym obrońcą podczas nieobecności innych osób oraz korespondencyjnie.
 
-§ 2. W postępowaniu przygotowawczym prokurator udzielając zezwolenia na porozumiewanie się może w szczególnie uzasadnionym wypadku zastrzec, że będzie przy tym obecny sam lub osoba przez niego upoważniona.
+§ 2. W postępowaniu przygotowawczym prokurator, udzielając zezwolenia na porozumiewanie się, może zastrzec w szczególnie uzasadnionych wypadkach, jeżeli wymaga tego dobro postępowania przygotowawczego, że będzie przy tym obecny sam lub osoba przez niego upoważniona.
 
-§ 3. Prokurator może również zastrzec kontrolę korespondencji podejrzanego z obrońcą.
+§ 3. Jeżeli wymaga tego dobro postępowania przygotowawczego, prokurator, w szczególnie uzasadnionych wypadkach, może również zastrzec kontrolę korespondencji podejrzanego z obrońcą.
 
 § 4. Zastrzeżenia, o których mowa w § 2 i 3, nie mogą być utrzymywane ani dokonane po upływie 14 dni od dnia tymczasowego aresztowania podejrzanego.
 
@@ -1584,7 +1584,7 @@ Art. 244. § 1. Policja ma prawo zatrzymać osobę podejrzaną, jeżeli istnieje
 
 § 4. Niezwłocznie po zatrzymaniu osoby podejrzanej należy przystąpić do zebrania niezbędnych danych, a także o zatrzymaniu zawiadomić prokuratora. W razie istnienia podstaw, o których mowa w art. 258 § 1-3, należy wystąpić do prokuratora w sprawie skierowania do sądu wniosku o tymczasowe aresztowanie.
 
-Art. 245. § 1. Zatrzymanemu na jego żądanie należy niezwłocznie umożliwić nawiązanie w dostępnej formie kontaktu z adwokatem, a także bezpośrednią z nim rozmowę; zatrzymujący może zastrzec, że będzie przy niej obecny.
+Art. 245. § 1. Zatrzymanemu na jego żądanie należy niezwłocznie umożliwić nawiązanie w dostępnej formie kontaktu z adwokatem, a także bezpośrednią z nim rozmowę; w wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, zatrzymujący może zastrzec, że będzie przy niej obecny.
 
 § 2. Przepisy art. 261 § 1 i 3 stosuje się odpowiednio, z tym że zawiadomienie następuje na żądanie zatrzymanego.
 
