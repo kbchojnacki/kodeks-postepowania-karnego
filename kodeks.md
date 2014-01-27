@@ -56,7 +56,7 @@ Art. 12. § 1. W sprawach o przestępstwa ścigane na wniosek postępowanie z ch
 
 § 2. W razie złożenia wniosku o ściganie niektórych tylko sprawców obowiązek ścigania obejmuje również inne osoby, których czyny pozostają w ścisłym związku z czynem osoby wskazanej we wniosku, o czym należy uprzedzić składającego wniosek. Przepisu tego nie stosuje się do najbliższych osoby składającej wniosek.
 
-§ 3. Wniosek może być cofnięty w postępowaniu przygotowawczym za zgodą prokuratora, a w postępowaniu sądowym za zgodą sądu - do rozpoczęcia przewodu sądowego na pierwszej rozprawie głównej, chyba że chodzi o przestępstwo określone w art. 197 Kodeksu karnego. Ponowne złożenie wniosku jest niedopuszczalne.
+§ 3. Wniosek może być cofnięty w postępowaniu przygotowawczym za zgodą prokuratora, a w postępowaniu sądowym za zgodą sądu - do rozpoczęcia przewodu sądowego na pierwszej rozprawie głównej. Ponowne złożenie wniosku jest niedopuszczalne.
 
 Art. 13. Uzyskanie zezwolenia władzy, od którego ustawa uzależnia ściganie, należy do oskarżyciela.
 
@@ -866,15 +866,13 @@ Art. 146. § 1. Protokolant i stenograf ulegają wyłączeniu z tych samych powo
 
 Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadto za pomocą urządzenia rejestrującego obraz i dźwięk, o czym należy przed uruchomieniem urządzenia uprzedzić osoby uczestniczące w czynności.
 
-§ 2. Jeżeli względy techniczne nie stoją na przeszkodzie:
+§ 2. Przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk, gdy:
 
-1) przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego dźwięk, gdy:
+1) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu,
 
-a) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu,
+2) przesłuchanie następuje w trybie określonym w art. 396.
 
-b) przesłuchanie następuje w trybie określonym w art. 396,
-
-2) przesłuchanie pokrzywdzonego, o którym mowa w art. 185a, oraz świadka, o którym mowa w art. 185b, utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk.
+§ 2a. Przesłuchanie pokrzywdzonego, o którym mowa w art. 185a i art. 185c, oraz świadka, o którym mowa w art. 185b, utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk.
 
 § 3. Jeżeli czynność procesową utrwala się za pomocą urządzenia rejestrującego obraz lub dźwięk, protokół można ograniczyć do zapisu najbardziej istotnych oświadczeń osób biorących w niej udział. Zapis obrazu lub dźwięku, a także przekład zapisu dźwięku stają się załącznikami do protokołu.
 
@@ -1132,15 +1130,39 @@ Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia
 
 Art. 185. Można zwolnić od złożenia zeznania lub odpowiedzi na pytania osobę pozostającą z oskarżonym w szczególnie bliskim stosunku osobistym, jeżeli osoba taka wnosi o zwolnienie.
 
-Art. 185a. § 1. W sprawach o przestępstwa określone w rozdziałach XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub zażąda tego oskarżony, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
+Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXIII, XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub żąda tego oskarżony, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
-§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego.
+§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego, o którym mowa w § 1, ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Jeżeli oskarżony zawiadomiony o tej czynności nie posiada obrońcy z wyboru, sąd wyznacza mu obrońcę z urzędu.
 
-§ 3. Protokół przesłuchania odczytuje się na rozprawie głównej; jeżeli został sporządzony zapis obrazu i dźwięku przesłuchania, należy go odtworzyć.
+§ 3. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
-Art. 185b. § 1. Świadka, który w chwili przesłuchania nie ukończył 15 lat, można przesłuchać w warunkach określonych w art. 185a w sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub o przestępstwa określone w rozdziale XXV Kodeksu karnego, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
+§ 4. W sprawach o przestępstwa wymienione w § 1 małoletniego pokrzywdzonego, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w warunkach określonych w § 1-3, gdy zachodzi uzasadniona obawa, że przesłuchanie w innych warunkach mogłoby wywrzeć negatywny wpływ na jego stan psychiczny.
 
-§ 2. Przepisu § 1 nie stosuje się do świadka współdziałającego w popełnieniu czynu zabronionego, o który toczy się postępowanie karne.
+Art. 185b. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXV i XXVI Kodeksu karnego świadka, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w warunkach określonych w art. 185a § 1-3, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
+
+§ 2. W sprawach o przestępstwa wymienione w § 1 małoletniego świadka, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w trybie określonym w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania świadka lub wywierać negatywny wpływ na jego stan psychiczny.
+
+§ 3. Przepisów § 1 i 2 nie stosuje się do świadka współdziałającego w popełnieniu czynu zabronionego, o który toczy się postępowanie karne, lub świadka, którego czyn pozostaje w związku z czynem, o który toczy się postępowanie karne.
+
+"
+
+;
+
+4) po art. 185b dodaje się art. 185c i art. 185d w brzmieniu:
+
+"
+
+Art. 185c. § 1. W sprawach o przestępstwa określone w art. 197-199 Kodeksu karnego zawiadomienie o przestępstwie, jeżeli składa je pokrzywdzony, powinno ograniczyć się do wskazania najważniejszych faktów i dowodów.
+
+§ 2. Przesłuchanie pokrzywdzonego w charakterze świadka przeprowadza sąd na posiedzeniu, w którym mają prawo wziąć udział prokurator, obrońca oraz pełnomocnik pokrzywdzonego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
+
+§ 3. Jeżeli zajdzie konieczność ponownego przesłuchania pokrzywdzonego w charakterze świadka, na jego wniosek przesłuchanie przeprowadza się w sposób wskazany w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania pokrzywdzonego lub wywierać negatywny wpływ na jego stan psychiczny.
+
+§ 4. Jeżeli przesłuchanie odbywa się z udziałem biegłego psychologa, należy zapewnić, na wniosek pokrzywdzonego, aby był on osobą tej samej płci co pokrzywdzony, chyba że będzie to utrudniać postępowanie.
+
+Art. 185d. § 1. Przesłuchania w trybie określonym w art. 185a-185c przeprowadza się w odpowiednio przystosowanych pomieszczeniach w siedzibie sądu lub poza jego siedzibą.
+
+§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przygotowania przesłuchania w trybie, o którym mowa w § 1, oraz warunki, jakim powinny odpowiadać pomieszczenia przeznaczone do przeprowadzania takich przesłuchań, w tym ich wyposażenie techniczne, mając na względzie konieczność zapewnienia swobody wypowiedzi i poczucia bezpieczeństwa osób przesłuchiwanych.
 
 Art. 186. § 1. Osoba uprawniona do odmowy złożenia zeznań albo zwolniona na podstawie art. 185 może oświadczyć, że chce z tego prawa skorzystać, nie później jednak niż przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym; poprzednio złożone zeznanie tej osoby nie może wówczas służyć za dowód ani być odtworzone.
 
