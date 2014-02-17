@@ -1866,7 +1866,7 @@ Art. 283. § 1. Wydanie listu żelaznego można uzależnić od złożenia poręc
 
 Art. 284. § 1. (uchylony)
 
-§ 2. Na postanowienia sądu wydane w trybie art. 282 § 2 i art. 283 § 2 przysługuje zażalenie.
+§ 2. Na postanowienie o odmowie wydania listu żelaznego oraz na postanowienia wydane w trybie art. 282 § 2 i art. 283 § 2 przysługuje zażalenie.
 
 ## Rozdział 31
 
