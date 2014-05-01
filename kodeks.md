@@ -5026,7 +5026,7 @@ Art. 611t. § 1. W razie prawomocnego orzeczenia przez sąd polski wobec obywate
 
 1) państwa wykonania orzeczenia, którego skazany jest obywatelem i w którym posiada stałe lub czasowe miejsce pobytu,
 
-2) państwa wykonania orzeczenia, do którego skazany będzie wydalony po odbyciu kary lub zwolnieniu z zakładu karnego, na podstawie prawomocnej decyzji o wydaleniu,
+2) państwa wykonania orzeczenia, do którego skazany będzie wydalony po odbyciu kary lub zwolnieniu z zakładu karnego na podstawie prawomocnej decyzji o zobowiązaniu cudzoziemca do powrotu,
 
 3) państwa wykonania orzeczenia, do którego skazany zbiegł z obawy przed toczącym się na terytorium Rzeczypospolitej Polskiej postępowaniem karnym lub obowiązkiem odbycia orzeczonej kary.
 
