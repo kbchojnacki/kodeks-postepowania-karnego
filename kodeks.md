@@ -16,7 +16,7 @@ Art. 2. § 1. Przepisy niniejszego kodeksu mają na celu takie ukształtowanie p
 
 2) przez trafne zastosowanie środków przewidzianych w prawie karnym oraz ujawnienie okoliczności sprzyjających popełnieniu przestępstwa osiągnięte zostały zadania postępowania karnego nie tylko w zwalczaniu przestępstw, lecz również w zapobieganiu im oraz w umacnianiu poszanowania prawa i zasad współżycia społecznego,
 
-3) uwzględnione zostały prawnie chronione interesy pokrzywdzonego,
+3) zostały uwzględnione prawnie chronione interesy pokrzywdzonego przy jednoczesnym poszanowaniu jego godności,
 
 4) rozstrzygnięcie sprawy nastąpiło w rozsądnym terminie.
 
@@ -334,9 +334,9 @@ Art. 51. § 1. Za pokrzywdzonego, który nie jest osobą fizyczną, czynności p
 
 § 3. Jeżeli pokrzywdzonym jest osoba nieporadna, w szczególności ze względu na wiek lub stan zdrowia, jego prawa może wykonywać osoba, pod której pieczą pokrzywdzony pozostaje.
 
-Art. 52. § 1. W razie śmierci pokrzywdzonego prawa, które by mu przysługiwały, mogą wykonywać osoby najbliższe, a w wypadku ich braku lub nieujawnienia - prokurator, działając z urzędu.
+Art. 52. § 1. W razie śmierci pokrzywdzonego prawa, które by mu przysługiwały, mogą wykonywać osoby najbliższe lub osoby pozostające na jego utrzymaniu, a w wypadku ich braku lub nieujawnienia - prokurator, działając z urzędu.
 
-§ 2. W wypadku gdy organ prowadzący postępowanie dysponuje informacjami o osobach najbliższych dla pokrzywdzonego, powinien pouczyć o przysługujących uprawnieniach co najmniej jedną z nich.
+§ 2. W przypadku gdy organ prowadzący postępowanie dysponuje informacjami o osobach najbliższych dla pokrzywdzonego lub osobach pozostających na jego utrzymaniu, poucza o przysługujących uprawnieniach co najmniej jedną z nich.
 
 ## Rozdział 5
 
@@ -364,11 +364,13 @@ Art. 56. § 1. Sąd może ograniczyć liczbę oskarżycieli posiłkowych występ
 
 § 4. Oskarżyciel posiłkowy, który nie bierze udziału w postępowaniu z przyczyn określonych w § 1, może przedstawić sądowi na piśmie swoje stanowisko w terminie 7 dni od daty doręczenia postanowienia.
 
+Art. 56a. Oskarżycielowi posiłkowemu, który nie włada w wystarczającym stopniu językiem polskim, orzeczenie podlegające zaskarżeniu lub kończące postępowanie doręcza się wraz z tłumaczeniem; za zgodą oskarżyciela posiłkowego można poprzestać na ogłoszeniu przetłumaczonego orzeczenia kończącego postępowanie, jeżeli nie podlega ono zaskarżeniu.
+
 Art. 57. § 1. W razie odstąpienia oskarżyciela posiłkowego od oskarżenia nie może on ponownie przyłączyć się do postępowania.
 
 § 2. O odstąpieniu oskarżyciela posiłkowego od oskarżenia w sprawie, w której oskarżyciel publiczny nie bierze udziału, sąd zawiadamia prokuratora. Nieprzystąpienie przez niego do oskarżenia w terminie 14 dni od doręczenia zawiadomienia powoduje umorzenie postępowania.
 
-Art. 58. § 1. Śmierć oskarżyciela posiłkowego nie tamuje biegu postępowania; osoby najbliższe mogą przystąpić do postępowania w charakterze oskarżyciela posiłkowego w każdym stadium postępowania.
+Art. 58. § 1. Śmierć oskarżyciela posiłkowego nie tamuje biegu postępowania; osoby najbliższe lub osoby pozostające na jego utrzymaniu mogą przystąpić do postępowania w charakterze oskarżyciela posiłkowego w każdym stadium postępowania.
 
 § 2. W razie śmierci oskarżyciela posiłkowego, który samodzielnie popierał oskarżenie, stosuje się odpowiednio art. 61.
 
@@ -388,7 +390,9 @@ Art. 60. § 1. W sprawach o przestępstwa ścigane z oskarżenia prywatnego prok
 
 § 4. Pokrzywdzony, który nie wniósł oskarżenia, może w terminie zawitym 14 dni od daty powiadomienia go o odstąpieniu prokuratora od oskarżenia złożyć akt oskarżenia lub oświadczenie, że podtrzymuje oskarżenie jako prywatne, a jeżeli takiego oświadczenia nie złoży, sąd umarza postępowanie.
 
-Art. 61. § 1. W razie śmierci oskarżyciela prywatnego postępowanie zawiesza się, a osoby najbliższe mogą wstąpić w prawa zmarłego.
+Art. 60a. Oskarżycielowi prywatnemu, który nie włada w wystarczającym stopniu językiem polskim, orzeczenie podlegające zaskarżeniu lub kończące postępowanie doręcza się wraz z tłumaczeniem; za zgodą oskarżyciela prywatnego można poprzestać na ogłoszeniu przetłumaczonego orzeczenia kończącego postępowanie, jeżeli nie podlega ono zaskarżeniu.
+
+Art. 61. § 1. W razie śmierci oskarżyciela prywatnego postępowanie zawiesza się, a osoby najbliższe lub osoby pozostające na utrzymaniu zmarłego mogą wstąpić w jego prawa.
 
 § 2. Jeżeli w terminie zawitym 3 miesięcy od dnia śmierci oskarżyciela prywatnego osoba uprawniona nie wstąpi w prawa zmarłego, sąd umarza postępowanie.
 
@@ -892,6 +896,12 @@ Art. 148. § 1. Protokół powinien zawierać:
 
 § 2. Wyjaśnienia, zeznania, oświadczenia i wnioski oraz stwierdzenia określonych okoliczności przez organ prowadzący postępowanie zamieszcza się w protokole z możliwą dokładnością. Osoby biorące udział w czynności mają prawo żądać zamieszczenia w protokole z pełną dokładnością wszystkiego, co dotyczy ich praw lub interesów.
 
+§ 2a. W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków uczestniczących w czynności. Dane te zamieszcza się w załączniku do protokołu. Nie dotyczy to miejsca pracy świadka, będącego funkcjonariuszem publicznym składającego zeznania w związku z pełnioną funkcją, chyba że dla dobra postępowania karnego nie powinno ono zostać ujawnione w protokole.
+
+§ 2b. Załącznik do protokołu, o którym mowa w § 2a, oraz inne dokumenty w całości lub w części, w jakiej zawierają dane dotyczące miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków, przechowuje się w odrębnym załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.
+
+§ 2c. Sąd lub prokurator może ujawnić w niezbędnym zakresie dane, o których mowa w § 2a lub oryginały dokumentów, o których mowa w § 2b, jeżeli mają one znaczenie dla rozstrzygnięcia sprawy.
+
 § 3. W protokole nie wolno zastępować zapisu treści zeznań lub wyjaśnień odwoływaniem się do innych protokołów.
 
 § 4. Osoby biorące udział w czynności mają prawo żądać odczytania fragmentów ich wypowiedzi wciągniętych do protokołu.
@@ -943,6 +953,8 @@ Art. 156. § 1. Stronom, podmiotowi określonemu w art. 416, obrońcom, pełnomo
 § 5a. W toku postępowania przygotowawczego podejrzanemu i jego obrońcy udostępnia się akta sprawy w części zawierającej dowody wskazane we wniosku o zastosowanie albo przedłużenie tymczasowego aresztowania oraz wymienione w postanowieniu o zastosowaniu albo przedłużeniu tymczasowego aresztowania. Prokurator może odmówić zgody na udostępnienie akt w tej części tylko wówczas, gdy zachodzi uzasadniona obawa, że narażałoby to na niebezpieczeństwo utraty życia lub zdrowia pokrzywdzonego lub innego uczestnika postępowania, groziłoby zniszczeniem lub ukryciem dowodów albo tworzeniem dowodów fałszywych, groziłoby uniemożliwieniem ustalenia i ujęcia współsprawcy czynu zarzucanego podejrzanemu lub sprawców innych czynów ujawnionych w toku postępowania, ujawniałoby prowadzone czynności operacyjno-rozpoznawcze lub zagrażałoby utrudnieniem postępowania przygotowawczego w inny bezprawny sposób.
 
 § 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, wysokość opłaty za wydanie kserokopii dokumentów oraz uwierzytelnionych odpisów z akt sprawy, mając na uwadze koszty wykonania takich kserokopii.
+
+Art. 156a. Dane lub oryginały dokumentów znajdujące się w załączniku adresowym udostępnia się wyłącznie organom państwowym oraz organom samorządu terytorialnego na ich żądanie. Można je udostępnić także na wniosek innych instytucji lub osób, jeżeli przemawia za tym ich ważny interes.
 
 Art. 157. § 1. Oskarżonemu na jego żądanie należy wydać bezpłatnie jeden uwierzytelniony odpis każdego orzeczenia. Odpis wydaje się z uzasadnieniem, jeżeli je sporządzono.
 
@@ -1196,11 +1208,15 @@ Art. 190. § 1. Przed rozpoczęciem przesłuchania należy uprzedzić świadka o
 
 § 2. W postępowaniu przygotowawczym świadek podpisuje oświadczenie, że został uprzedzony o tej odpowiedzialności.
 
-Art. 191. § 1. Przesłuchanie rozpoczyna się od zapytania świadka o imię, nazwisko, wiek, zajęcie, miejsce zamieszkania, karalność za fałszywe zeznanie lub oskarżenie oraz stosunek do stron.
+Art. 191. § 1. Przesłuchanie rozpoczyna się od zapytania świadka o imię, nazwisko, wiek, zajęcie, karalność za fałszywe zeznanie lub oskarżenie oraz stosunek do stron.
+
+§ 1a. Miejsce zamieszkania świadka ustala się na podstawie dokumentu tożsamości lub pisemnego oświadczenia świadka.
+
+§ 1b. Pytania zadawane świadkowi nie mogą zmierzać do ujawnienia jego miejsca zamieszkania ani miejsca pracy, chyba że ma to znaczenie dla rozstrzygnięcia sprawy.
 
 § 2. Świadka należy uprzedzić o treści art. 182, a o treści art. 183 oraz art. 185, jeżeli ujawnią się okoliczności objęte tymi przepisami.
 
-§ 3. Jeżeli zachodzi uzasadniona obawa użycia przemocy lub groźby bezprawnej wobec świadka lub osoby najbliższej w związku z jego czynnościami, może on zastrzec dane dotyczące miejsca zamieszkania do wyłącznej wiadomości prokuratora lub sądu. Pisma procesowe doręcza się wówczas do instytucji, w której świadek jest zatrudniony, lub na inny wskazany przez niego adres.
+§ 3. (uchylony)
 
 Art. 192. § 1. Jeżeli karalność czynu zależy od stanu zdrowia pokrzywdzonego, nie może on sprzeciwić się oględzinom i badaniom nie połączonym z zabiegiem chirurgicznym lub obserwacją w zakładzie leczniczym.
 
@@ -1246,7 +1262,9 @@ Art. 197. § 1. Biegły składa przyrzeczenia następującej treści: "Świadomy
 
 § 2. Biegły sądowy powołuje się na przyrzeczenie złożone przy ustanowieniu go w tym charakterze.
 
-§ 3. Do biegłego stosuje się odpowiednio przepisy art. 177, 179-181, 187, 188 § 2 i 4, art. 190 oraz art. 191 § 1 i 3.
+§ 2a. Jeżeli zachodzi uzasadniona obawa użycia przemocy lub groźby bezprawnej wobec biegłego lub osoby najbliższej w związku z jego czynnościami, może on zastrzec dane dotyczące miejsca zamieszkania do wyłącznej wiadomości prokuratora lub sądu. Pisma procesowe doręcza się wówczas do instytucji, w której biegły jest zatrudniony, lub na inny wskazany przez niego adres.
+
+§ 3. Do biegłego stosuje się odpowiednio przepisy art. 177, art. 179-181, art. 187, art. 188 § 2 i 4, art. 190 oraz art. 191 § 1.
 
 Art. 198. § 1. W miarę potrzeby udostępnia się biegłemu akta sprawy w zakresie niezbędnym do wydania opinii i wzywa się go do udziału w przeprowadzeniu dowodów.
 
@@ -1670,7 +1688,9 @@ Art. 253. § 1. Środek zapobiegawczy należy niezwłocznie uchylić lub zmieni�
 
 § 2. Zastosowany przez sąd środek zapobiegawczy może być w postępowaniu przygotowawczym uchylony lub zmieniony na łagodniejszy również przez prokuratora.
 
-§ 3. Sąd lub prokurator niezwłocznie zawiadamia pokrzywdzonego, jego przedstawiciela ustawowego lub osobę, pod której stałą pieczą pokrzywdzony pozostaje, o uchyleniu, nieprzedłużeniu lub zmianie tymczasowego aresztowania na inny środek zapobiegawczy, chyba że pokrzywdzony oświadczy, iż z takiego uprawnienia rezygnuje.
+§ 3. Sąd lub prokurator niezwłocznie zawiadamia pokrzywdzonego, jego przedstawiciela ustawowego lub osobę, pod której stałą pieczą pokrzywdzony pozostaje, o uchyleniu, nieprzedłużeniu lub zmianie tymczasowego aresztowania na inny środek zapobiegawczy, jak również o ucieczce oskarżonego z aresztu śledczego, chyba że pokrzywdzony oświadczy, iż z takiego uprawnienia rezygnuje.
+
+§ 4. W uzasadnionych przypadkach zawiadomienie, o którym mowa w § 3, przekazuje się również świadkowi.
 
 Art. 254. § 1. Oskarżony może składać w każdym czasie wniosek o uchylenie lub zmianę środka zapobiegawczego; w przedmiocie wniosku rozstrzyga, najpóźniej w ciągu 3 dni, prokurator, a po wniesieniu aktu oskarżenia do sądu - sąd, przed którym sprawa się toczy.
 
@@ -1968,6 +1988,10 @@ Art. 299. § 1. W postępowaniu przygotowawczym pokrzywdzony i podejrzany są st
 
 § 3. W czynnościach sądowych w postępowaniu przygotowawczym prokuratorowi przysługują prawa strony.
 
+Art. 299a. § 1. Podczas czynności z udziałem pokrzywdzonego w postępowaniu przygotowawczym może być obecna osoba przez niego wskazana, jeżeli nie uniemożliwia to przeprowadzenia czynności albo nie utrudnia jej w istotny sposób.
+
+§ 2. Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym, sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem.
+
 Art. 300. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do składania wniosków o dokonanie czynności śledztwa lub dochodzenia, do korzystania z pomocy obrońcy, do końcowego zaznajomienia z materiałami postępowania, jak również o uprawnieniu określonym w art. 301 oraz o obowiązkach i konsekwencjach wskazanych w art. 74, 75, 138 i 139. Pouczenie to należy wręczyć podejrzanemu na piśmie; podejrzany otrzymanie pouczenia potwierdza podpisem.
 
 Art. 301. Na żądanie podejrzanego należy przesłuchać go z udziałem ustanowionego obrońcy. Niestawiennictwo obrońcy nie tamuje przesłuchania.
@@ -1984,7 +2008,7 @@ Art. 302. § 1. Osobom nie będącym stronami przysługuje zażalenie na postano
 
 Art. 303. Jeżeli zachodzi uzasadnione podejrzenie popełnienia przestępstwa, wydaje się z urzędu lub na skutek zawiadomienia o przestępstwie postanowienie o wszczęciu śledztwa, w którym określa się czyn będący przedmiotem postępowania oraz jego kwalifikację prawną.
 
-Art. 304. § 1. Każdy dowiedziawszy się o popełnieniu przestępstwa ściganego z urzędu ma społeczny obowiązek zawiadomić o tym prokuratora lub Policję. Przepis art. 191 § 3 stosuje się odpowiednio.
+Art. 304. § 1. Każdy dowiedziawszy się o popełnieniu przestępstwa ściganego z urzędu ma społeczny obowiązek zawiadomić o tym prokuratora lub Policję. Przepisy art. 148 § 2a-2c oraz art. 156a stosuje się odpowiednio.
 
 § 2. Instytucje państwowe i samorządowe, które w związku ze swą działalnością dowiedziały się o popełnieniu przestępstwa ściganego z urzędu, są obowiązane niezwłocznie zawiadomić o tym prokuratora lub Policję oraz przedsięwziąć niezbędne czynności do czasu przybycia organu powołanego do ścigania przestępstw lub do czasu wydania przez ten organ stosownego zarządzenia, aby nie dopuścić do zatarcia śladów i dowodów przestępstwa.
 
@@ -2176,7 +2200,7 @@ b) sprawcę ujętego na gorącym uczynku lub bezpośrednio potem tymczasowo ares
 
 Art. 325d. Minister Sprawiedliwości, w porozumieniu z właściwymi ministrami, określi, w drodze rozporządzenia, organy uprawnione obok Policji do prowadzenia dochodzeń oraz organy uprawnione do wnoszenia i popierania oskarżenia przed sądem pierwszej instancji w sprawach podlegających rozpoznaniu w postępowaniu uproszczonym, jak również zakres spraw zleconych tym organom, mając na uwadze określony przez ustawę zakres kompetencji tych organów.
 
-Art. 325e. § 1. Postanowienia o wszczęciu dochodzenia, odmowie wszczęcia dochodzenia, umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw, umorzeniu dochodzenia oraz o jego zawieszeniu wydaje prowadzący postępowanie. Mogą one zostać zamieszczone w protokole, o którym mowa w art. 304a, i nie wymagają uzasadnienia.
+Art. 325e. § 1. Postanowienia o wszczęciu dochodzenia, odmowie wszczęcia dochodzenia, umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw, umorzeniu dochodzenia oraz o jego zawieszeniu wydaje prowadzący postępowanie. Mogą one zostać zamieszczone w protokole, o którym mowa w art. 304a, i nie wymagają uzasadnienia. Na wniosek strony organ prowadzący dochodzenie podaje ustnie najważniejsze powody rozstrzygnięcia.
 
 § 1a. W przypadku gdy zawiadomienie o przestępstwie zostało złożone przez inspektora pracy lub Najwyższą Izbę Kontroli, uzasadnienie postanowienia o odmowie wszczęcia dochodzenia oraz umorzeniu dochodzenia sporządza się na ich wniosek. Przepisy art. 422 i art. 423 stosuje się odpowiednio. Zażalenie wnosi się w terminie 7 dni od daty doręczenia postanowienia z uzasadnieniem.
 
@@ -2641,6 +2665,8 @@ Art. 389. § 1. Jeżeli oskarżony odmawia wyjaśnień lub wyjaśnia odmiennie n
 Art. 390. § 1. Oskarżony ma prawo być obecny przy wszystkich czynnościach postępowania dowodowego.
 
 § 2. W wyjątkowych wypadkach, gdy należy się obawiać, że obecność oskarżonego mogłaby oddziaływać krępująco na wyjaśnienia współoskarżonego albo na zeznania świadka lub biegłego, przewodniczący może zarządzić, aby na czas przesłuchania danej osoby oskarżony opuścił salę sądową. Przepis art. 375 § 2 stosuje się odpowiednio.
+
+§ 3. W wypadkach przewidzianych w § 2 przewodniczący może również przeprowadzić przesłuchanie przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W miejscu składania wyjaśnień lub zeznań w czynności bierze udział referendarz sądowy, asystent sędziego lub urzędnik sądowy.
 
 Art. 391. § 1. Jeżeli świadek bezpodstawnie odmawia zeznań, zeznaje odmiennie niż poprzednio albo oświadczy, że pewnych okoliczności nie pamięta, albo przebywa za granicą lub nie można mu było doręczyć wezwania, albo nie stawił się z powodu niedających się usunąć przeszkód lub prezes sądu zaniechał wezwania świadka na podstawie art. 333 § 2, a także wtedy, gdy świadek zmarł, wolno odczytywać w odpowiednim zakresie protokoły złożonych poprzednio przez niego zeznań w postępowaniu przygotowawczym lub przed sądem w tej lub innej sprawie albo w innym postępowaniu przewidzianym przez ustawę.
 
@@ -4508,7 +4534,7 @@ Art. 607 zh. § 1. W razie wystąpienia państwa członkowskiego Unii Europejski
 
 8) powstrzymania się od prowadzenia określonego rodzaju pojazdów
 
-- orzeczenie to podlega wykonaniu przez prokuratora prokuratury rejonowej, na której obszarze działania osoba ta posiada legalne stałe miejsce pobytu.
+- orzeczenie to podlega wykonaniu przez prokuratora właściwego miejscowo ze względu na legalne stałe miejsce pobytu tej osoby.
 
 § 2. Do orzeczenia, o którym mowa w § 1, lub jego odpisu poświadczonego za zgodność z oryginałem powinno być dołączone zaświadczenie zawierające informacje umożliwiające jego prawidłowe wykonanie.
 
@@ -5358,6 +5384,96 @@ Art. 611 ui. O treści postanowienia w przedmiocie wykonania orzeczenia, o któr
 
 Art. 611 uj. Koszty związane z wykonaniem orzeczenia, o którym mowa w art. 611 ud § 1, ponosi Skarb Państwa.
 
+## Rozdział 66j
+
+## Wystąpienie do państwa członkowskiego Unii Europejskiej o wykonanie europejskiego nakazu ochrony
+
+Art. 611w. § 1. W razie orzeczenia lub wykonywania przez polski sąd lub prokuratora środka zapobiegawczego, środka karnego lub obowiązku związanego z poddaniem sprawcy próbie, polegającego na powstrzymaniu się od przebywania w określonych środowiskach lub miejscach lub kontaktowania się z określonymi osobami, lub zbliżania się do określonych osób, oraz gdy jest to niezbędne dla ochrony praw pokrzywdzonego, sąd lub prokurator może, na wniosek pokrzywdzonego, wystąpić o wykonanie tego środka lub obowiązku do właściwego sądu lub innego organu państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wykonania nakazu", w którym pokrzywdzony przebywa lub oświadczy, że zamierza tam przebywać, wydając europejski nakaz ochrony.
+
+§ 2. W razie potrzeby sąd lub prokurator kieruje nakaz do więcej niż jednego państwa wykonania nakazu.
+
+§ 3. Nakaz zawiera informacje umożliwiające jego prawidłowe wykonanie, dotyczące orzeczenia, pokrzywdzonego, oskarżonego i środka lub obowiązku, o których mowa w § 1. Do nakazu dołącza się poświadczony za zgodność z oryginałem odpis orzeczenia, o którym mowa w § 1.
+
+§ 4. Nakaz powinien zostać przetłumaczony na język urzędowy państwa wykonania nakazu albo na inny język wskazany przez to państwo.
+
+§ 5. Przekazanie odpisu nakazu oraz orzeczenia może nastąpić również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności tych dokumentów. Na żądanie właściwego sądu lub innego organu państwa wykonania nakazu sąd lub prokurator przekazuje odpis orzeczenia oraz oryginał nakazu.
+
+§ 6. W razie trudności w ustaleniu właściwego sądu lub innego organu państwa wykonania nakazu sąd lub prokurator może również zwracać się do właściwych jednostek organizacyjnych Europejskiej Sieci Sądowej lub Eurojust.
+
+§ 7. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór europejskiego nakazu ochrony, mając na uwadze konieczność udostępnienia państwu wykonania nakazu wszelkich niezbędnych informacji umożliwiających podjęcie prawidłowej decyzji w przedmiocie wykonania nakazu.
+
+Art. 611 wa. Wystąpienie o wykonanie europejskiego nakazu ochrony nie wstrzymuje wykonywania środka lub obowiązku, o którym mowa w art. 611w § 1.
+
+Art. 611 wb. § 1. W razie zmiany lub uchylenia środka lub obowiązku, o którym mowa w art. 611w § 1, sąd lub prokurator niezwłocznie zawiadamia o tym właściwy sąd lub inny organ państwa wykonania nakazu.
+
+§ 2. Zawiadomienie, o którym mowa w § 1, może zostać przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
+
+Art. 611 wc. Na postanowienie sądu lub prokuratora w przedmiocie europejskiego nakazu ochrony zażalenie nie przysługuje.
+
+## Rozdział 66k
+
+## Wystąpienie państwa członkowskiego Unii Europejskiej o wykonanie europejskiego nakazu ochrony
+
+Art. 611 wd. § 1. W razie wystąpienia państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wydania nakazu", o wykonanie europejskiego nakazu ochrony, wydanego na podstawie orzeczenia nakładającego na osobę, przeciwko której jest lub było prowadzone postępowanie karne, obowiązek polegający na powstrzymaniu się od przebywania w określonych środowiskach lub miejscach lub kontaktowania się z określonymi osobami, lub zbliżania się do określonych osób, nakaz ten podlega wykonaniu przez prokuratora właściwego miejscowo ze względu na miejsce pobytu osoby podlegającej ochronie.
+
+§ 2. Nakaz powinien zawierać informacje umożliwiające jego prawidłowe wykonanie. Do nakazu powinno być dołączone orzeczenie, o którym mowa w § 1, lub jego odpis poświadczony za zgodność z oryginałem. W odniesieniu do zawartych w nakazie danych dotyczących miejsca pobytu i pracy osoby podlegającej ochronie stosuje się odpowiednio art. 148 § 2b i 2c.
+
+§ 3. Jeżeli prokurator, do którego został skierowany nakaz, nie jest właściwy do nadania mu biegu, przekazuje go właściwemu prokuratorowi i zawiadamia o tym właściwy sąd lub inny organ państwa wydania nakazu.
+
+§ 4. Jeżeli wniosek o wydanie nakazu został skierowany przez osobę podlegającą ochronie na podstawie orzeczenia wydanego w innym państwie członkowskim Unii Europejskiej bezpośrednio do polskiego prokuratora, z pominięciem właściwego organu, prokurator przekazuje wniosek właściwemu sądowi lub innemu organowi w państwie, w którym wydano orzeczenie wobec osoby, przeciwko której jest lub było prowadzone postępowanie karne.
+
+§ 5. Jeżeli przepisy niniejszego rozdziału nie stanowią inaczej, przy wykonywaniu nakazu stosuje się przepisy prawa polskiego.
+
+Art. 611 we. § 1. Jeżeli państwo wydania nakazu nie przekazało wszystkich informacji potrzebnych do podjęcia decyzji w przedmiocie wykonania europejskiego nakazu ochrony, prokurator wzywa właściwy sąd lub inny organ państwa wydania nakazu do ich uzupełnienia we wskazanym terminie. W razie niedotrzymania terminu postanowienie w przedmiocie wykonania nakazu wydaje się w oparciu o posiadane informacje.
+
+§ 2. Jeżeli rodzaj albo sposób wykonania obowiązków są nieznane ustawie, prokurator określa obowiązek według prawa polskiego, z uwzględnieniem różnic na korzyść osoby, przeciwko której jest lub było prowadzone postępowanie karne.
+
+Art. 611 wf. § 1. Na postanowienie prokuratora w przedmiocie wykonania europejskiego nakazu ochrony przysługuje zażalenie do sądu rejonowego, w którego okręgu wydano to postanowienie. Sąd rozpoznaje zażalenie na posiedzeniu, w którym ma prawo wziąć udział prokurator, osoba, przeciwko której jest lub było prowadzone postępowanie karne, i osoba podlegająca ochronie, jeżeli przebywają na terytorium Rzeczypospolitej Polskiej, oraz obrońca i pełnomocnik, jeżeli stawią się na nie. Jeżeli osoba, przeciwko której jest lub było prowadzone postępowanie karne, nie przebywa na terytorium Rzeczypospolitej Polskiej ani nie posiada obrońcy, prezes sądu właściwego do rozpoznania zażalenia może jej wyznaczyć obrońcę z urzędu.
+
+§ 2. Do wykonania nakazu prokurator przystępuje niezwłocznie.
+
+Art. 611 wg. § 1. Odmawia się wykonania europejskiego nakazu ochrony, jeżeli osoba podlegająca ochronie nie przebywa na terytorium Rzeczypospolitej Polskiej, chyba że istnieją podstawy do uznania, że zamierza na nim przebywać.
+
+§ 2. Można odmówić wykonania nakazu, jeżeli:
+
+1) czyn, w związku z którym nałożono obowiązek, nie stanowi przestępstwa według prawa polskiego,
+
+2) pomimo wezwania przez prokuratora do uzupełnienia informacji we wskazanym terminie do nakazu nie dołączono orzeczenia, o którym mowa w art. 611 wd § 1, albo jest on niekompletny lub w sposób oczywisty niezgodny z treścią orzeczenia,
+
+3) orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a osoba ta odbywa lub odbyła karę albo kara nie może zostać wykonana według prawa państwa, w którym zapadł wyrok skazujący,
+
+4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich,
+
+5) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+
+6) osoba, przeciwko której jest lub było prowadzone postępowanie karne, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyn będący podstawą wydania orzeczenia,
+
+7) osoba, przeciwko której jest lub było prowadzone postępowanie karne, korzysta z immunitetu, zgodnie z którym jest niemożliwy nadzór nad przestrzeganiem nałożonych obowiązków,
+
+8) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 611 wd § 1,
+
+9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii.
+
+Art. 611 wh. § 1. W razie otrzymania od właściwego sądu lub innego organu państwa wydania nakazu informacji o tym, iż europejski nakaz ochrony nie podlega dalszemu wykonaniu, prokurator niezwłocznie wydaje postanowienie o zaprzestaniu jego wykonywania.
+
+§ 2. Jeżeli dalsze wykonywanie nakazu nie jest możliwe z przyczyn faktycznych lub prawnych, prokurator niezwłocznie wydaje postanowienie o zaprzestaniu jego wykonywania i zawiadamia o tym właściwy sąd lub inny organ państwa wydania nakazu, osobę, przeciwko której jest lub było prowadzone postępowanie karne, oraz osobę podlegającą ochronie, jeżeli przebywają na terytorium Rzeczypospolitej Polskiej.
+
+§ 3. W razie otrzymania od właściwego sądu lub innego organu państwa wydania nakazu informacji o zmianie obowiązku nałożonego na osobę, przeciwko której jest lub było prowadzone postępowanie karne, prokurator rozpoznaje sprawę wykonania zmienionego nakazu na zasadach określonych w niniejszym rozdziale. Przepisu art. 611 wg nie stosuje się, z wyjątkiem § 1 i § 2 pkt 2 i 8.
+
+Art. 611 wi. § 1. O treści postanowienia w przedmiocie wykonania europejskiego nakazu ochrony, o wniesieniu środka odwoławczego od tego postanowienia, o istotnych orzeczeniach zapadłych w trakcie postępowania, jak również o zmianie miejsca pobytu osoby, przeciwko której jest lub było prowadzone postępowanie karne, albo osoby podlegającej ochronie zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania nakazu.
+
+§ 2. Prokurator zawiadamia niezwłocznie właściwy sąd lub inny organ państwa wydania nakazu o wszelkich okolicznościach mających wpływ na jego wykonanie, w szczególności o naruszeniu nałożonego obowiązku. Zawiadomienie o naruszeniu tego obowiązku następuje w formie zaświadczenia zawierającego informacje dotyczące osoby, przeciwko której jest lub było prowadzone postępowanie karne, oraz naruszonego obowiązku.
+
+§ 3. W razie uzyskania informacji o naruszeniu nałożonego obowiązku prokurator może przedsięwziąć osobiście lub zlecić Policji sprawdzenie faktów w tym zakresie. Za zgodą osoby podlegającej ochronie prokurator może również wystąpić do właściwego komendanta Policji z wnioskiem o zastosowanie środków ochrony i pomocy przewidzianych w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21).
+
+§ 4. W razie ustania przyczyn nałożenia obowiązku lub powstania przyczyn uzasadniających jego uchylenie lub zmianę prokurator może wystąpić do właściwego sądu lub innego organu państwa wydania nakazu o uchylenie lub zmianę nakazu.
+
+§ 5. Zawiadomienia, o których mowa w § 1 i 2, oraz wystąpienie, o którym mowa w § 4, mogą zostać przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
+
+§ 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór zaświadczenia, o którym mowa w § 2, mając na uwadze konieczność udostępnienia państwu wydania nakazu wszelkich niezbędnych informacji umożliwiających podjęcie prawidłowej decyzji.
+
+Art. 611 wj. Koszty związane z wykonaniem nakazu ponosi Skarb Państwa.
+
 ## Rozdział 67
 
 ## Przepisy końcowe
@@ -5366,7 +5482,7 @@ Art. 612. § 1. O każdorazowym wypadku zastosowania tymczasowego aresztowania w
 
 § 2. W razie zatrzymania obywatela państwa obcego należy zatrzymanemu umożliwić, na jego prośbę, nawiązanie w dostępnej formie kontaktu z właściwym urzędem konsularnym lub przedstawicielstwem dyplomatycznym, a w razie zatrzymania osoby nieposiadającej żadnego obywatelstwa - z przedstawicielem państwa, w którym ma ona stałe miejsce zamieszkania.
 
-Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 592a-592f i w art. 595 oraz w rozdziałach 62a, 62b, 65a-65d, 66a-66d, 66f-66i z mającymi siedzibę za granicą organami obcego państwa oraz z osobami wymienionymi w art. 578 oraz w art. 579 sądy i prokuratorzy każdorazowo porozumiewają się, w tym przy doręczaniu pism procesowych, za pośrednictwem Ministra Sprawiedliwości, a ten w razie potrzeby za pośrednictwem ministra właściwego do spraw zagranicznych.
+Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 592a-592f i w art. 595 oraz w rozdziałach 62a, 62b, 65a-65d, 66a-66d i 66f-66k z mającymi siedzibę za granicą organami obcego państwa oraz z osobami wymienionymi w art. 578 oraz w art. 579 sądy i prokuratorzy każdorazowo porozumiewają się, w tym przy doręczaniu pism procesowych, za pośrednictwem Ministra Sprawiedliwości, a ten w razie potrzeby za pośrednictwem ministra właściwego do spraw zagranicznych.
 
 § 2. Z urzędami konsularnymi obcego państwa w Rzeczypospolitej Polskiej sądy i prokuratorzy, w wypadkach określonych przez Ministra Sprawiedliwości, mogą porozumiewać się bezpośrednio.
 
