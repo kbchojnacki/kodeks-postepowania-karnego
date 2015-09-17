@@ -464,7 +464,7 @@ Art. 77. Oskarżony może mieć jednocześnie nie więcej niż trzech obrońców
 
 Art. 78. § 1. Podejrzany, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
 
-§ 2. Sąd może cofnąć wyznaczenie obrońcy, jeżeli okaże się, że nie istnieją okoliczności, na podstawie których go wyznaczono.
+§ 2. Sąd może cofnąć wyznaczenie obrońcy, jeżeli okaże się, że nie istnieją okoliczności, na podstawie których go wyznaczono. Na postanowienie o cofnięciu wyznaczenia obrońcy przysługuje zażalenie do innego równorzędnego składu tego sądu.
 
 Art. 79. § 1. W postępowaniu karnym oskarżony musi mieć obrońcę, jeżeli:
 
@@ -490,7 +490,13 @@ Art. 80a. § 1. Na wniosek oskarżonego, który nie ma obrońcy z wyboru, prezes
 
 § 3. Ponowne wyznaczenie obrońcy w trybie, o którym mowa w § 1 i 2, jest dopuszczalne jedynie w szczególnie uzasadnionych wypadkach.
 
+§ 4. Na zarządzenie prezesa sądu o odmowie ponownego wyznaczenia obrońcy przysługuje zażalenie do sądu właściwego do rozpoznania sprawy, a na postanowienie sądu o odmowie ponownego wyznaczenia obrońcy - zażalenie do innego równorzędnego składu tego sądu.
+
 Art. 81. § 1. Jeżeli w sytuacji określonej w art. 78 § 1, art. 79 § 1 i 2 oraz art. 80 oskarżony nie ma obrońcy z wyboru, prezes lub referendarz sądowy sądu właściwego do rozpoznania sprawy wyznacza mu obrońcę z urzędu.
+
+§ 1a. Na zarządzenie prezesa sądu o odmowie wyznaczenia obrońcy przysługuje zażalenie do sądu właściwego do rozpoznania sprawy, a na postanowienie sądu o odmowie wyznaczenia obrońcy - zażalenie do innego równorzędnego składu tego sądu.
+
+§ 1b. Ponowny wniosek o wyznaczenie obrońcy, oparty na tych samych okolicznościach, pozostawia się bez rozpoznania.
 
 § 2. Na uzasadniony wniosek oskarżonego lub jego obrońcy prezes lub referendarz sądowy sądu właściwego do rozpoznania sprawy może wyznaczyć nowego obrońcę w miejsce dotychczasowego.
 
@@ -538,7 +544,7 @@ Art. 87. § 1. Strona inna niż oskarżony może ustanowić pełnomocnika.
 
 § 3. Sąd, a w postępowaniu przygotowawczym prokurator, może odmówić dopuszczenia do udziału w postępowaniu pełnomocnika, o którym mowa w § 2, jeżeli uzna, że nie wymaga tego obrona interesów osoby nie będącej stroną.
 
-Art. 87a. § 1. Na wniosek strony innej niż oskarżony, która nie ma pełnomocnika z wyboru, prezes sądu, sąd lub referendarz sądowy wyznacza w postępowaniu sądowym pełnomocnika z urzędu.
+Art. 87a. § 1. Na wniosek strony innej niż oskarżony, która nie ma pełnomocnika z wyboru, prezes sądu, sąd lub referendarz sądowy wyznacza w postępowaniu sądowym pełnomocnika z urzędu. Przepisy art. 81 § 1a i 1b stosuje się odpowiednio.
 
 § 2. Przepis § 1 stosuje się odpowiednio do wyznaczenia pełnomocnika w celu dokonania określonej czynności procesowej w toku postępowania sądowego.
 
