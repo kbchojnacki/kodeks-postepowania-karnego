@@ -2112,6 +2112,8 @@ Art. 304. § 1. Każdy dowiedziawszy się o popełnieniu przestępstwa ściganeg
 
 Art. 304a. Sporządza się wspólny protokół z przyjęcia ustnego zawiadomienia o przestępstwie i przesłuchania w charakterze świadka osoby zawiadamiającej; w protokole tym można również zamieścić wniosek o ściganie.
 
+Art. 304b. Na wniosek pokrzywdzonego składającego zawiadomienie o przestępstwie wydaje mu się potwierdzenie złożenia zawiadomienia, zawierające datę oraz miejsce jego przyjęcia, wskazanie organu przyjmującego wraz z danymi do kontaktu, sygnaturę sprawy, dane określające tożsamość pokrzywdzonego, czas i miejsce popełnienia czynu, którego dotyczy zawiadomienie, oraz zwięzły opis czynu i wyrządzonej szkody. O prawie tym należy pokrzywdzonego pouczyć.
+
 Art. 305. § 1. Niezwłocznie po otrzymaniu zawiadomienia o przestępstwie organ powołany do prowadzenia postępowania przygotowawczego obowiązany jest wydać postanowienie o wszczęciu bądź o odmowie wszczęcia śledztwa.
 
 § 2. (uchylony)
