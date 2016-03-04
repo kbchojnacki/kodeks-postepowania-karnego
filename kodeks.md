@@ -302,7 +302,7 @@ Art. 45. § 1. Oskarżycielem publicznym przed wszystkimi sądami jest prokurato
 
 § 1a. W wypadkach określonych w ustawie czynności procesowe wykonuje prokurator bezpośrednio przełożony lub prokurator nadrzędny.
 
-§ 1b. Prokuratorem nadrzędnym jest prokurator kierujący jednostką organizacyjną wyższego stopnia, a także prokurator tej jednostki lub prokurator delegowany do niej w zakresie zleconych mu czynności.
+§ 1b. (uchylony)
 
 § 1c. (uchylony)
 
@@ -3540,7 +3540,7 @@ Art. 520. § 1. Do wniesienia kasacji uprawnione są strony.
 
 § 3. Ograniczenie, o którym mowa w § 2, nie dotyczy uchybień wymienionych w art. 439.
 
-Art. 521. § 1. Minister Sprawiedliwości, Prokurator Generalny, a także Rzecznik Praw Obywatelskich może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie.
+Art. 521. § 1. Minister Sprawiedliwości - Prokurator Generalny, a także Rzecznik Praw Obywatelskich może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie.
 
 § 2. Rzecznik Praw Dziecka może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie, jeżeli przez wydanie orzeczenia doszło do naruszenia praw dziecka.
 
@@ -3562,7 +3562,7 @@ Art. 523. § 1. Kasacja może być wniesiona tylko z powodu uchybień wymieniony
 
 Art. 524. § 1. Termin do wniesienia kasacji dla stron wynosi 30 dni od daty doręczenia orzeczenia z uzasadnieniem. Wniosek o doręczenie orzeczenia z uzasadnieniem należy zgłosić w sądzie, który wydał orzeczenie, w terminie zawitym 7 dni od daty ogłoszenia orzeczenia, a jeżeli ustawa przewiduje doręczenie orzeczenia, od daty jego doręczenia. Przepis art. 445 § 2 stosuje się odpowiednio.
 
-§ 2. Terminu do wniesienia kasacji, wskazanego w § 1, nie stosuje się do kasacji wnoszonej przez Ministra Sprawiedliwości, Prokuratora Generalnego, Rzecznika Praw Obywatelskich i Rzecznika Praw Dziecka.
+§ 2. Terminu do wniesienia kasacji wskazanego w § 1 nie stosuje się do kasacji wnoszonej przez Ministra Sprawiedliwości - Prokuratora Generalnego, Rzecznika Praw Obywatelskich i Rzecznika Praw Dziecka.
 
 § 3. Niedopuszczalne jest uwzględnienie kasacji na niekorzyść oskarżonego wniesionej po upływie 6 miesięcy od daty uprawomocnienia się orzeczenia.
 
@@ -3572,7 +3572,7 @@ Art. 525. § 1. Strona wnosi kasację do Sądu Najwyższego za pośrednictwem s�
 
 Art. 526. § 1. W kasacji należy podać, na czym polega zarzucane uchybienie.
 
-§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Prokuratora Generalnego, Rzecznika Praw Obywatelskich albo Rzecznika Praw Dziecka, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika.
+§ 2. Jeżeli kasacja nie pochodzi od prokuratora, Ministra Sprawiedliwości - Prokuratora Generalnego, Rzecznika Praw Obywatelskich albo Rzecznika Praw Dziecka, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika będącego adwokatem albo radcą prawnym.
 
 Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; nie dotyczy to prokuratora.
 
@@ -5930,9 +5930,9 @@ b) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczyposp
 
 § 3. W razie zwolnienia żołnierza z czynnej służby wojskowej lub ustania zatrudnienia pracownika w wojsku sprawę, o której mowa w § 1 pkt 1 lit. b lub d, oraz - jeżeli przestępstwo nie wiąże się z naruszeniem obowiązku służbowego - w § 1 pkt 2 lit. b, sąd wojskowy, najpóźniej do dnia rozpoczęcia przewodu sądowego na rozprawie głównej, może przekazać do rozpoznania sądowi powszechnemu, jeżeli dobro wymiaru sprawiedliwości temu się nie sprzeciwia.
 
-§ 4. W toku postępowania przygotowawczego uprawnienie określone w § 3 przysługuje odpowiednio prokuratorowi wojskowemu.
+§ 4. (uchylony)
 
-§ 5. Na postanowienie w przedmiocie przekazania sprawy w myśl § 3 i 4 przysługuje zażalenie; zażalenie na postanowienie prokuratora wojskowego rozpoznaje sąd wojskowy właściwy do rozpoznania sprawy.
+§ 5. Na postanowienie w przedmiocie przekazania sprawy w myśl § 3 przysługuje zażalenie.
 
 Art. 648. Orzecznictwu sądów wojskowych podlegają także sprawy o:
 
@@ -5948,11 +5948,11 @@ Art. 649. § 1. Jeżeli sprawca przestępstwa podlegającego orzecznictwu sądó
 
 Art. 650. § 1. Jeżeli w sprawie przeciwko dwóm lub więcej oskarżonym sąd wojskowy nie byłby właściwy do jej rozpoznania w całości bądź ze względu na rodzaj jednego z czynów, bądź ze względu na osobę jednego z oskarżonych, a dobro wymiaru sprawiedliwości tego wymaga, sąd wojskowy może rozpoznać sprawę łącznie lub przekazać ją w tym celu sądowi powszechnemu.
 
-§ 2. W toku postępowania przygotowawczego odpowiednie uprawnienia przysługują prokuratorowi wojskowemu.
+§ 2. (uchylony)
 
 § 3. Przekazanie nie może nastąpić, jeżeli sprawa dotyczy przestępstwa wskazanego w art. 647 § 1 pkt 1 lit. a lub c lub pkt 2 lit. a oraz w art. 648 pkt 1.
 
-§ 4. Na postanowienie w przedmiocie przekazania sprawy w myśl § 1 i 2 przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd wojskowy właściwy do rozpoznania sprawy.
+§ 4. Na postanowienie w przedmiocie przekazania sprawy w myśl § 1 przysługuje zażalenie.
 
 Art. 651. § 1. W sprawach o przestępstwa wymienione w art. 647 § 1 pkt 1 i 2 orzeka sąd wojskowy, obejmujący swoją właściwością jednostkę wojskową, w której żołnierz pełnił służbę wojskową lub pracownik był zatrudniony.
 
@@ -6008,11 +6008,13 @@ Art. 656. § 1. W sprawie dwu lub więcej oskarżonych, należącej do właściw
 
 § 2. Jeżeli jednak sprawa należy do właściwości sądów wojskowych różnego rzędu, rozpoznaje ją sąd wyższego rzędu.
 
-Art. 657. § 1. Uprawnienia procesowe Prokuratora Generalnego i prokuratora apelacyjnego przysługują również Naczelnemu Prokuratorowi Wojskowemu, jeżeli ustawa nie stanowi inaczej, a uprawnienia prokuratora okręgowego przysługują odpowiednio wojskowemu prokuratorowi okręgowemu.
+Art. 657. § 1. Uprawnienia procesowe Prokuratora Generalnego przysługują również Zastępcy Prokuratora Generalnego do Spraw Wojskowych, jeżeli ustawa nie stanowi inaczej, a uprawnienia prokuratora okręgowego przysługują odpowiednio zastępcy prokuratora okręgowego do spraw wojskowych.
 
-§ 2. Jeżeli niniejszy kodeks mówi o oskarżycielu publicznym lub prokuratorze, należy rozumieć przez to prokuratora wojskowego.
+§ 2. Jeżeli niniejszy kodeks mówi o oskarżycielu publicznym lub prokuratorze, należy przez to rozumieć prokuratora powszechnej jednostki organizacyjnej prokuratury.
 
 § 3. Przepisu art. 45 § 2 nie stosuje się.
+
+§ 4. Jeżeli niniejszy kodeks mówi o prokuratorze wojskowym, należy przez to rozumieć prokuratora powszechnej jednostki organizacyjnej prokuratury wykonującego czynności w komórce organizacyjnej do spraw wojskowych.
 
 Art. 658. § 1. Prokurator wojskowy odmawia wszczęcia postępowania o przestępstwo ścigane na wniosek dowódcy jednostki wojskowej, jeżeli wobec sprawcy zastosowano już środki przewidziane w wojskowych przepisach dyscyplinarnych.
 
@@ -6078,7 +6080,7 @@ Art. 669. § 1. Ławnikiem nie może być żołnierz mający niższy stopień wo
 
 § 3. Minister Sprawiedliwości w porozumieniu z Ministrem Obrony Narodowej określi, w drodze rozporządzenia, sposób postępowania w sprawach związanych z uczestnictwem ławników sądów powszechnych w składach orzekających sądów wojskowych, o których mowa w § 2, mając na uwadze konieczność zapewnienia właściwego współdziałania prezesów sądów wojskowych i powszechnych przy wyznaczaniu ławników do składu orzekającego.
 
-Art. 670. W rozprawie lub posiedzeniu przed wojskowym sądem garnizonowym może na podstawie upoważnienia prokuratora wojskowego brać udział asesor prokuratury wojskowej.
+Art. 670. (uchylony)
 
 Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi odbywającemu zasadniczą służbę wojskową albo pełniącemu służbę w charakterze kandydata na żołnierza zawodowego jest obowiązkowy przed wszystkimi sądami wojskowymi.
 
@@ -6094,6 +6096,6 @@ Art. 671a. (uchylony)
 
 Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu; nie dotyczy to wyroku uwzględniającego wniosek, o którym mowa w art. 335 lub 387.
 
-Art. 672a. Kasację, o której mowa w art. 521, do Izby Wojskowej Sądu Najwyższego może wnieść również Naczelny Prokurator Wojskowy.
+Art. 672a. Kasację, o której mowa w art. 521, do Izby Wojskowej Sądu Najwyższego może wnieść również Zastępca Prokuratora Generalnego do Spraw Wojskowych.
 
 Art. 673. W kwestii wznowienia postępowania orzeka w składzie trzech sędziów wojskowy sąd okręgowy, a w sprawach zakończonych orzeczeniem tego sądu lub Sądu Najwyższego - Izba Wojskowa Sądu Najwyższego.
