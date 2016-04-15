@@ -12,7 +12,7 @@ Art. 1. Postępowanie karne w sprawach należących do właściwości sądów to
 
 Art. 2. § 1. Przepisy niniejszego kodeksu mają na celu takie ukształtowanie postępowania karnego, aby:
 
-1) sprawca przestępstwa został wykryty i pociągnięty do odpowiedzialności karnej, a osoba, której nie udowodniono winy, nie poniosła tej odpowiedzialności,
+1) sprawca przestępstwa został wykryty i pociągnięty do odpowiedzialności karnej, a osoba niewinna nie poniosła tej odpowiedzialności,
 
 2) przez trafne zastosowanie środków przewidzianych w prawie karnym oraz ujawnienie okoliczności sprzyjających popełnieniu przestępstwa osiągnięte zostały zadania postępowania karnego nie tylko w zwalczaniu przestępstw, lecz również w zapobieganiu im oraz w umacnianiu poszanowania prawa i zasad współżycia społecznego,
 
@@ -28,7 +28,7 @@ Art. 4. Organy prowadzące postępowanie karne są obowiązane badać oraz uwzgl
 
 Art. 5. § 1. Oskarżonego uważa się za niewinnego, dopóki wina jego nie zostanie udowodniona i stwierdzona prawomocnym wyrokiem.
 
-§ 2. Wątpliwości, których nie usunięto w postępowaniu dowodowym, rozstrzyga się na korzyść oskarżonego.
+§ 2. Niedające się usunąć wątpliwości rozstrzyga się na korzyść oskarżonego.
 
 Art. 6. Oskarżonemu przysługuje prawo do obrony, w tym prawo do korzystania z pomocy obrońcy, o czym należy go pouczyć.
 
@@ -152,7 +152,7 @@ Art. 23a. § 1. Sąd lub referendarz sądowy, a w postępowaniu przygotowawczym 
 
 § 8. Minister Sprawiedliwości określi, w drodze rozporządzenia, szczegółowy tryb przeprowadzania postępowania mediacyjnego, warunki, jakim powinny odpowiadać instytucje i osoby uprawnione do jego przeprowadzenia, sposób ich powoływania i odwoływania, zakres i warunki udostępniania im akt sprawy oraz formę i zakres sprawozdania z wyników postępowania mediacyjnego, mając na uwadze potrzebę skutecznego przeprowadzenia tego postępowania.
 
-Art. 23b. § 1. W razie złożenia wniosku, o którym mowa w art. 59a Kodeksu karnego, w przedmiocie tego wniosku rozstrzyga prokurator, a gdy złożono go po wniesieniu aktu oskarżenia - sąd. § 2. Na postanowienie w przedmiocie wniosku, o którym mowa w § 1, przysługuje zażalenie.
+Art. 23b. (uchylony)
 
 ## Dział II
 
@@ -196,7 +196,7 @@ Art. 29. § 1. Na rozprawie apelacyjnej i kasacyjnej sąd orzeka w składzie trz
 
 Art. 30. § 1. Na posiedzeniu sąd orzeka jednoosobowo, chyba że ustawa stanowi inaczej albo ze względu na szczególną zawiłość sprawy lub jej wagę prezes sądu zarządzi jej rozpoznanie w składzie trzech sędziów.
 
-§ 2. Sąd odwoławczy na posiedzeniu orzeka jednoosobowo, a w składzie trzech sędziów wówczas, gdy zaskarżone orzeczenie wydano w składzie innym niż jednoosobowy, chyba że ustawa stanowi inaczej.
+§ 2. Sąd odwoławczy na posiedzeniu orzeka jednoosobowo, a w składzie trzech sędziów wówczas, gdy zaskarżone orzeczenie wydano w składzie innym niż jednoosobowy albo ze względu na szczególną zawiłość sprawy lub jej wagę prezes sądu zarządzi jej rozpoznanie w składzie trzech sędziów, chyba że ustawa stanowi inaczej.
 
 Art. 31. § 1. Miejscowo właściwy do rozpoznania sprawy jest sąd, w którego okręgu popełniono przestępstwo.
 
@@ -274,15 +274,21 @@ Art. 40. § 1. Sędzia jest z mocy prawa wyłączony od udziału w sprawie, jeż
 
 § 3. Sędzia, który brał udział w wydaniu orzeczenia objętego wnioskiem o wznowienie lub zaskarżonego w trybie kasacji, nie może orzekać co do tego wniosku lub tej kasacji.
 
+Art. 40a. § 1. Sędzia wyznaczony z naruszeniem sposobu wskazanego w art. 351 ulega wyłączeniu na zgłoszony przed rozpoczęciem przewodu sądowego wniosek strony. Wniosek zgłoszony po rozpoczęciu przewodu sądowego pozostawia się bez rozpoznania.
+
+§ 2. Przed rozpoczęciem przewodu sądowego należy pouczyć obecne na rozprawie strony o możliwości złożenia wniosku, o którym mowa w § 1.
+
 Art. 41. § 1. Sędzia ulega wyłączeniu, jeżeli istnieje okoliczność tego rodzaju, że mogłaby wywołać uzasadnioną wątpliwość co do jego bezstronności w danej sprawie.
 
 § 2. Wniosek o wyłączenie sędziego, zgłoszony na podstawie § 1 po rozpoczęciu przewodu sądowego, pozostawia się bez rozpoznania, chyba że przyczyna wyłączenia powstała lub stała się stronie wiadoma dopiero po rozpoczęciu przewodu.
+
+Art. 41a. Wniosek o wyłączenie sędziego oparty na tych samych podstawach faktycznych co wniosek wcześniej rozpoznany pozostawia się bez rozpoznania; przepisu art. 42 § 3 nie stosuje się.
 
 Art. 42. § 1. Wyłączenie następuje na żądanie sędziego, z urzędu albo na wniosek strony.
 
 § 2. Jeżeli sędzia uznaje, że zachodzi przyczyna wyłączająca go z mocy art. 40, wyłącza się, składając oświadczenie na piśmie do akt, a na jego miejsce wstępuje inny sędzia.
 
-§ 3. Sędzia, co do którego zgłoszono wniosek o wyłączenie na podstawie art. 41, może złożyć do akt stosowne oświadczenie na piśmie i powstrzymuje się od udziału w sprawie; jest jedna obowiązany przedsięwziąć czynności nie cierpiące zwłoki.
+§ 3. Sędzia, co do którego zgłoszono wniosek o wyłączenie na podstawie art. 41, może złożyć do akt stosowne oświadczenie na piśmie. Wniosek rozpoznaje się niezwłocznie. Z chwilą wyłączenia sędziego czynności procesowe dokonane z jego udziałem po złożeniu wniosku stają się bezskuteczne.
 
 § 4. Poza wypadkiem określonym w § 2 o wyłączeniu orzeka sąd, przed którym toczy się postępowanie; w składzie orzekającym w kwestii wyłączenia nie może brać udziału sędzia, którego dotyczy wyłączenie. W razie niemożności utworzenia takiego składu sądu, w kwestii wyłączenia orzeka sąd wyższego rzędu.
 
@@ -308,9 +314,11 @@ Art. 45. § 1. Oskarżycielem publicznym przed wszystkimi sądami jest prokurato
 
 § 2. Inny organ państwowy może być oskarżycielem publicznym z mocy szczególnych przepisów ustawy, określających zakres jego działania.
 
-Art. 46. W sprawach o przestępstwa ścigane z oskarżenia publicznego udział prokuratora w rozprawie jest obowiązkowy, jeżeli ustawa nie stanowi inaczej.
+Art. 46. § 1. W sprawach o przestępstwa ścigane z oskarżenia publicznego udział oskarżyciela publicznego w rozprawie jest obowiązkowy, jeżeli ustawa nie stanowi inaczej.
 
-Art. 47. § 1. Przepisy art. 40 § 1 pkt 1-4, 6 i 10, § 2 oraz art. 41 i 42 stosuje się odpowiednio do prokuratora, innych osób prowadzących postępowanie przygotowawcze oraz innych oskarżycieli publicznych.
+§ 2. Jeżeli postępowanie przygotowawcze zakończyło się w formie dochodzenia, niestawiennictwo oskarżyciela publicznego na rozprawie nie tamuje jej toku. Przewodniczący lub sąd mogą uznać obecność oskarżyciela publicznego za obowiązkową.
+
+Art. 47. § 1. Przepisy art. 40 § 1 pkt 1-4, 6 i 10, § 2 oraz art. 41, art. 41a i art. 42 stosuje się odpowiednio do prokuratora, innych osób prowadzących postępowanie przygotowawcze oraz innych oskarżycieli publicznych.
 
 § 2. Osoby wymienione w § 1 ulegają również wyłączeniu, jeżeli brały udział w sprawie jako obrońca, pełnomocnik, przedstawiciel społeczny albo przedstawiciel ustawowy strony.
 
@@ -338,7 +346,7 @@ Art. 49. § 1. Pokrzywdzonym jest osoba fizyczna lub prawna, której dobro prawn
 
 Art. 49a. Jeżeli nie wytoczono powództwa cywilnego, pokrzywdzony, a także prokurator, może aż do zamknięcia przewodu sądowego na rozprawie głównej złożyć wniosek, o którym mowa w art. 46 § 1 Kodeksu karnego.
 
-Art. 50. W postępowaniu sądowym z uprawnień pokrzywdzonego określonych w art. 53 i 62 nie może korzystać osoba występująca w tej samej sprawie w charakterze oskarżonego, z wyjątkiem przewidzianym w art. 497 i 498 § 3.
+Art. 50. W postępowaniu sądowym z uprawnień pokrzywdzonego określonych w art. 53 nie może korzystać osoba występująca w tej samej sprawie w charakterze oskarżonego, z wyjątkiem przewidzianym w art. 497 i art. 498 § 3.
 
 Art. 51. § 1. Za pokrzywdzonego, który nie jest osobą fizyczną, czynności procesowych dokonuje organ uprawniony do działania w jego imieniu.
 
@@ -360,13 +368,13 @@ Art. 54. § 1. Jeżeli akt oskarżenia wniósł oskarżyciel publiczny, pokrzywd
 
 § 2. Cofnięcie aktu oskarżenia przez oskarżyciela publicznego nie pozbawia uprawnień oskarżyciela posiłkowego. Pokrzywdzony, który uprzednio nie korzystał z uprawnień oskarżyciela posiłkowego, może w terminie 14 dni od powiadomienia go o cofnięciu przez oskarżyciela publicznego aktu oskarżenia oświadczyć, że przystępuje do postępowania jako oskarżyciel posiłkowy.
 
-Art. 55. § 1. W razie powtórnego wydania przez prokuratora postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu wnieść akt oskarżenia do sądu, dołączając po jednym odpisie dla każdego oskarżonego oraz dla prokuratora. Przepis art. 488 § 2 stosuje się odpowiednio.
+Art. 55. § 1. W razie powtórnego wydania postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu wnieść akt oskarżenia do sądu, dołączając po jednym odpisie dla każdego oskarżonego oraz dla prokuratora. Przepis art. 488 § 2 stosuje się odpowiednio. Przepisów art. 339 § 3 pkt 3a i art. 396a nie stosuje się.
 
 § 2. Akt oskarżenia wniesiony przez pokrzywdzonego powinien być sporządzony i podpisany przez pełnomocnika, z zachowaniem warunków określonych w art. 332 i art. 333 § 1.
 
 § 3. Inny pokrzywdzony tym samym czynem może aż do rozpoczęcia przewodu sądowego na rozprawie głównej przyłączyć się do postępowania.
 
-§ 4. W sprawie wszczętej na podstawie aktu oskarżenia wniesionego przez oskarżyciela posiłkowego może brać udział również prokurator.
+§ 4. Do sprawy wszczętej na podstawie aktu oskarżenia wniesionego przez oskarżyciela posiłkowego może w każdym czasie wstąpić prokurator, stając się oskarżycielem publicznym. Postępowanie toczy się wówczas z oskarżenia publicznego, a pokrzywdzony, który wniósł akt oskarżenia, korzysta z praw oskarżyciela posiłkowego, o którym mowa w art. 54. Cofnięcie aktu oskarżenia przez oskarżyciela publicznego jest dopuszczalne jedynie za zgodną pokrzywdzonego, który wniósł akt oskarżenia.
 
 Art. 56. § 1. Sąd może ograniczyć liczbę oskarżycieli posiłkowych występujących w sprawie, jeżeli jest to konieczne dla zabezpieczenia prawidłowego toku postępowania. Sąd orzeka, że oskarżyciel posiłkowy nie może brać udziału w postępowaniu, gdy bierze w nim już udział określona przez sąd liczba oskarżycieli.
 
@@ -418,7 +426,7 @@ Art. 61. § 1. W razie śmierci oskarżyciela prywatnego postępowanie zawiesza 
 
 Art. 71. § 1. Za podejrzanego uważa się osobę, co do której wydano postanowienie o przedstawieniu zarzutów albo której bez wydania takiego postanowienia postawiono zarzut w związku z przystąpieniem do przesłuchania w charakterze podejrzanego.
 
-§ 2. Za oskarżonego uważa się osobę, przeciwko której wniesiono oskarżenie do sądu, a także osobę, co do której prokurator złożył wniosek o warunkowe umorzenie postępowania.
+§ 2. Za oskarżonego uważa się osobę, przeciwko której wniesiono oskarżenie do sądu, a także osobę, co do której prokurator złożył wniosek wskazany w art. 335 § 1 lub wniosek o warunkowe umorzenie postępowania.
 
 § 3. Jeżeli kodeks niniejszy używa w znaczeniu ogólnym określenia "oskarżony", odpowiednie przepisy mają zastosowanie także do podejrzanego.
 
@@ -452,7 +460,7 @@ Art. 74. § 1. Oskarżony nie ma obowiązku dowodzenia swej niewinności ani obo
 
 § 4. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe warunki i sposób poddawania oskarżonego oraz osoby podejrzanej badaniom, a także wykonywania z ich udziałem czynności, o których mowa w § 2 pkt 1 i 3 oraz § 3, mając na uwadze, aby gromadzenie, utrwalanie i analiza materiału dowodowego były dokonywane zgodnie z aktualną wiedzą w zakresie kryminalistyki i medycyny sądowej.
 
-Art. 75. § 1. Oskarżony jest obowiązany zawiadamiać organ prowadzący postępowanie o każdej zmianie miejsca swego zamieszkania lub pobytu trwającego dłużej niż 7 dni, w tym także z powodu pozbawienia wolności w innej sprawie, a jeżeli pozostaje na wolności, jest obowiązany ponadto stawić się na każde wezwanie w toku postępowania karnego, o czym należy oskarżonego uprzedzić przy pierwszym przesłuchaniu.
+Art. 75. § 1. Oskarżony jest obowiązany zawiadamiać organ prowadzący postępowanie o każdej zmianie miejsca swojego zamieszkania lub pobytu trwającego dłużej niż 7 dni, w tym także z powodu pozbawienia wolności w innej sprawie, jak również o każdej zmianie danych umożliwiających kontaktowanie się, wskazanych w art. 213 § 1, o których wie, że są znane organowi prowadzącemu postępowanie. Oskarżony jest obowiązany ponadto stawić się na każde wezwanie w toku postępowania karnego. O powyższych obowiązkach należy oskarżonego uprzedzić przy pierwszym przesłuchaniu.
 
 § 2. W razie nie usprawiedliwionego niestawiennictwa oskarżonego można zatrzymać go i sprowadzić przymusowo.
 
@@ -462,7 +470,9 @@ Art. 76. Jeżeli oskarżony jest nieletni lub ubezwłasnowolniony, jego przedsta
 
 Art. 77. Oskarżony może mieć jednocześnie nie więcej niż trzech obrońców.
 
-Art. 78. § 1. Podejrzany, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
+Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
+
+§ 1a. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony żąda wyznaczenia obrońcy z urzędu w celu dokonania określonej czynności procesowej.
 
 § 2. Sąd może cofnąć wyznaczenie obrońcy, jeżeli okaże się, że nie istnieją okoliczności, na podstawie których go wyznaczono. Na postanowienie o cofnięciu wyznaczenia obrońcy przysługuje zażalenie do innego równorzędnego składu tego sądu.
 
@@ -484,15 +494,9 @@ Art. 79. § 1. W postępowaniu karnym oskarżony musi mieć obrońcę, jeżeli:
 
 Art. 80. Oskarżony musi mieć obrońcę w postępowaniu przed sądem okręgowym, jeżeli zarzucono mu zbrodnię. W takim wypadku udział obrońcy w rozprawie głównej jest obowiązkowy.
 
-Art. 80a. § 1. Na wniosek oskarżonego, który nie ma obrońcy z wyboru, prezes sądu, sąd lub referendarz sądowy wyznacza w postępowaniu sądowym obrońcę z urzędu, chyba że ma zastosowanie art. 79 § 1 lub 2 albo art. 80. W takim wypadku udział obrońcy w rozprawie głównej jest obowiązkowy.
+Art. 80a. (uchylony)
 
-§ 2. Przepis § 1 zdanie pierwsze stosuje się odpowiednio do wyznaczenia obrońcy w celu dokonania określonej czynności procesowej w toku postępowania sądowego.
-
-§ 3. Ponowne wyznaczenie obrońcy w trybie, o którym mowa w § 1 i 2, jest dopuszczalne jedynie w szczególnie uzasadnionych wypadkach.
-
-§ 4. Na zarządzenie prezesa sądu o odmowie ponownego wyznaczenia obrońcy przysługuje zażalenie do sądu właściwego do rozpoznania sprawy, a na postanowienie sądu o odmowie ponownego wyznaczenia obrońcy - zażalenie do innego równorzędnego składu tego sądu.
-
-Art. 81. § 1. Jeżeli w sytuacji określonej w art. 78 § 1, art. 79 § 1 i 2 oraz art. 80 oskarżony nie ma obrońcy z wyboru, prezes lub referendarz sądowy sądu właściwego do rozpoznania sprawy wyznacza mu obrońcę z urzędu.
+Art. 81. § 1. Jeżeli w sytuacji określonej w art. 78 § 1 lub 1a, art. 79 § 1 i 2 oraz art. 80 oskarżony nie ma obrońcy z wyboru, prezes lub referendarz sądowy sądu właściwego do rozpoznania sprawy wyznacza mu obrońcę z urzędu.
 
 § 1a. Na zarządzenie prezesa sądu o odmowie wyznaczenia obrońcy przysługuje zażalenie do sądu właściwego do rozpoznania sprawy, a na postanowienie sądu o odmowie wyznaczenia obrońcy - zażalenie do innego równorzędnego składu tego sądu.
 
@@ -526,7 +530,7 @@ Art. 84. § 1. Ustanowienie obrońcy lub wyznaczenie obrońcy z urzędu uprawnia
 
 § 2. Wyznaczenie obrońcy z urzędu nakłada na niego obowiązek podejmowania czynności procesowych do prawomocnego zakończenia postępowania. Jeżeli jednak czynności należy dokonać poza siedzibą lub miejscem zamieszkania obrońcy z urzędu, prezes sądu, przed którym ma być dokonana czynność, lub referendarz sądowy tego sądu, a w postępowaniu przygotowawczym prezes sądu rejonowego miejsca czynności lub referendarz sądowy tego sądu, na uzasadniony wniosek dotychczasowego obrońcy może wyznaczyć do dokonania tej czynności innego obrońcę spośród miejscowych adwokatów lub radców prawnych.
 
-§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji lub wniosku o wznowienie postępowania. Jeżeli kasacja lub wniosek zostaną wniesione, obrońca ten jest uprawniony do udziału w toczącym się postępowaniu.
+§ 3. Obrońca wyznaczony z urzędu w postępowaniu kasacyjnym, w postępowaniu o uchylenie wyroku sądu odwoławczego uchylającego wyrok sądu pierwszej instancji i przekazującego sprawę do ponownego rozpoznania lub w postępowaniu o wznowienie postępowania powinien sporządzić i podpisać kasację, skargę od wyroku sądu odwoławczego uchylającego wyrok sądu pierwszej instancji i przekazującego sprawę do ponownego rozpoznania lub wniosek o wznowienie postępowania albo poinformować na piśmie sąd, że nie stwierdził podstaw do wniesienia kasacji, skargi lub wniosku o wznowienie postępowania. Jeżeli kasacja, skarga lub wniosek zostaną wniesione, obrońca ten jest uprawniony do udziału w toczącym się postępowaniu.
 
 Art. 85. § 1. Obrońca może bronić kilku oskarżonych, jeżeli ich interesy nie pozostają w sprzeczności.
 
@@ -544,13 +548,7 @@ Art. 87. § 1. Strona inna niż oskarżony może ustanowić pełnomocnika.
 
 § 3. Sąd, a w postępowaniu przygotowawczym prokurator, może odmówić dopuszczenia do udziału w postępowaniu pełnomocnika, o którym mowa w § 2, jeżeli uzna, że nie wymaga tego obrona interesów osoby nie będącej stroną.
 
-Art. 87a. § 1. Na wniosek strony innej niż oskarżony, która nie ma pełnomocnika z wyboru, prezes sądu, sąd lub referendarz sądowy wyznacza w postępowaniu sądowym pełnomocnika z urzędu. Przepisy art. 81 § 1a i 1b stosuje się odpowiednio.
-
-§ 2. Przepis § 1 stosuje się odpowiednio do wyznaczenia pełnomocnika w celu dokonania określonej czynności procesowej w toku postępowania sądowego.
-
-§ 3. O uprawnieniu do złożenia wniosku oraz o tym, że w zależności od wyniku procesu strona taka może być obciążona kosztami wyznaczenia pełnomocnika z urzędu, należy pouczyć ją przy doręczeniu zawiadomienia o terminie rozprawy albo posiedzenia, o którym mowa w art. 341 § 1, art. 343 § 5 oraz art. 343a.
-
-§ 4. Ponowne wyznaczenie pełnomocnika w trybie, o którym mowa w § 1 i 2, dopuszczalne jest jedynie w szczególnie uzasadnionych wypadkach.
+Art. 87a. (uchylony)
 
 Art. 88. Pełnomocnikiem może być adwokat lub radca prawny. Do pełnomocnika stosuje się odpowiednio art. 77, art. 78, art. 81a § 1-3, art. 83, art. 84, art. 86 § 2 oraz przepisy wydane na podstawie art. 81a § 4.
 
@@ -618,7 +616,7 @@ Art. 95a. § 1. Posiedzenie odbywa się z wyłączeniem jawności, chyba że ust
 
 § 3. Do posiedzeń, które odbywają się jawnie, przepisy rozdziału 42 stosuje się odpowiednio.
 
-Art. 96. § 1. Strony oraz osoby niebędące stronami, jeżeli ma to znaczenie dla ochrony ich praw lub interesów, mają prawo wziąć udział w posiedzeniu wówczas, gdy ustawa tak stanowi, chyba że ich udział jest obowiązkowy.
+Art. 96. § 1. Strony oraz osoby niebędące stronami, jeżeli ma to znaczenie dla ochrony ich praw lub interesów, mają prawo wziąć udział w posiedzeniu wówczas, gdy ustawa tak stanowi, chyba że ich udział jest obowiązkowy. Przepis art. 451 stosuje się odpowiednio.
 
 § 2. W pozostałych wypadkach mają one prawo wziąć udział w posiedzeniu, jeżeli się stawią, chyba że ustawa stanowi inaczej.
 
@@ -638,17 +636,19 @@ Art. 100. § 1. Orzeczenie lub zarządzenie wydane na rozprawie lub posiedzeniu,
 
 § 2. Orzeczenie lub zarządzenie wydane na innym posiedzeniu ogłasza się ustnie, jeżeli bierze w nim udział strona.
 
-§ 3. Wyrok wydany na rozprawie doręcza się stronom, a w wypadku wyroku warunkowo umarzającego postępowanie wydanego na posiedzeniu także pokrzywdzonemu, chyba że byli obecni przy jego ogłoszeniu.
+§ 3. Wyrok doręcza się podmiotom uprawnionym do wniesienia środka odwoławczego, jeżeli ustawa tak stanowi.
 
-§ 4. Postanowienie albo zarządzenie, od którego przysługuje środek odwoławczy, doręcza się podmiotom uprawnionym do wniesienia tego środka, a postanowienie kończące postępowanie jego stronom, chyba że byli obecni przy ogłoszeniu postanowienia albo zarządzenia.
+§ 4. Postanowienie albo zarządzenie wydane poza rozprawą, od którego przysługuje środek odwoławczy, doręcza się podmiotom uprawnionym do wniesienia tego środka, a postanowienie kończące postępowanie jego stronom, chyba że byli obecni przy ogłoszeniu postanowienia albo zarządzenia. Stronom doręcza się również postanowienie wraz z uzasadnieniem w wypadku wskazanym w art. 98 § 2.
 
-§ 5. O treści innych postanowień i zarządzeń należy strony powiadomić.
+§ 5. Strony należy powiadomić o treści innych postanowień i zarządzeń wydanych poza rozprawą i posiedzeniem, a także wydanych na posiedzeniu, o którego terminie strona nie była zawiadomiona.
 
-§ 6. Jeżeli ustawa nie zwalnia od równoczesnego sporządzenia uzasadnienia, orzeczenie doręcza się lub ogłasza wraz z uzasadnieniem. W wypadku określonym w art. 98 § 2 po ogłoszeniu postanowienia podaje się stronie najważniejsze powody rozstrzygnięcia, zaś doręczenie postanowienia następuje wraz z uzasadnieniem.
+§ 6. Jeżeli ustawa nie zwalnia od równoczesnego sporządzenia uzasadnienia, orzeczenie i zarządzenie doręcza się lub ogłasza wraz z uzasadnieniem. W wypadku określonym w art. 98 § 2 po ogłoszeniu postanowienia podaje się ustnie najważniejsze powody rozstrzygnięcia.
 
 § 7. Jeżeli sprawę rozpoznano z wyłączeniem jawności ze względu na ważny interes państwa, zamiast uzasadnienia doręcza się zawiadomienie, że uzasadnienie zostało sporządzone.
 
-§ 8. Po ogłoszeniu lub przy doręczeniu orzeczenia należy pouczyć uczestników postępowania o przysługującym im prawie, terminie i sposobie wniesienia środka zaskarżenia lub o tym, że orzeczenie nie podlega zaskarżeniu.
+§ 8. Po ogłoszeniu lub przy doręczeniu orzeczenia i zarządzenia należy pouczyć uczestników postępowania o przysługującym im prawie, terminie i sposobie wniesienia środka zaskarżenia lub o tym, że orzeczenie lub zarządzenie nie podlega zaskarżeniu.
+
+§ 9. W razie skazania z zastosowaniem art. 60 § 3 lub 4 Kodeksu karnego lub art. 36 § 3 Kodeksu karnego skarbowego po ogłoszeniu lub przy doręczeniu wyroku należy pouczyć oskarżonego o treści art. 434 § 4 oraz art. 443.
 
 Art. 101. (uchylony)
 
@@ -666,7 +666,7 @@ Art. 105. § 1. Oczywiste omyłki pisarskie i rachunkowe oraz w obliczeniu termi
 
 § 4. Na postanowienie lub zarządzenie co do sprostowania wydane w pierwszej instancji służy zażalenie.
 
-Art. 106. Przepisy art. 100 § 2, 4-6 stosuje się odpowiednio w postępowaniu przygotowawczym.
+Art. 106. Przepisy art. 100 § 4-8 stosuje się odpowiednio w postępowaniu przygotowawczym.
 
 Art. 107. § 1. Sąd lub referendarz sądowy nadaje na żądanie osoby uprawnionej klauzulę wykonalności orzeczeniu podlegającemu wykonaniu w drodze egzekucji.
 
@@ -714,7 +714,7 @@ Art. 115. § 1. Uzasadnienie orzeczenia podpisują osoby, które orzeczenie wyda
 
 ## Porządek czynności procesowych
 
-Art. 116. Jeżeli ustawa nie stanowi inaczej, strony mogą składać wnioski i inne oświadczenia na piśmie albo ustnie do protokołu.
+Art. 116. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do wzięcia udziału w czynności procesowej mogą składać wnioski i inne oświadczenia na piśmie albo ustnie do protokołu.
 
 Art. 117. § 1. Uprawnionego do wzięcia udziału w czynności procesowej zawiadamia się o jej czasie i miejscu, chyba że ustawa stanowi inaczej.
 
@@ -816,7 +816,7 @@ Art. 132. § 1. Pismo doręcza się adresatowi osobiście.
 
 § 3. Pismo może być także doręczone za pośrednictwem telefaksu lub poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.
 
-§ 4. Przepisów § 2 i 3 oraz art. 133 § 3 nie stosuje się do doręczenia oskarżonemu zawiadomienia o terminie pierwszej rozprawy głównej, terminie posiedzenia, o którym mowa w art. 341 § 1, art. 343 § 5, art. 343a, art. 420 § 1, oraz doręczenia wyroku wydanego na posiedzeniu, o którym mowa w art. 341, art. 343 i art. 343a, oraz wyroku, o którym mowa w art. 500 § 1.
+§ 4. Przepisów § 2 i 3 oraz art. 133 § 3 nie stosuje się do doręczenia oskarżonemu zawiadomienia o pierwszym terminie rozprawy głównej, terminie posiedzenia, o którym mowa w art. 341 § 1, art. 343 § 5, art. 343a i art. 420 § 1, oraz doręczenia wyroku, o którym mowa w art. 500 § 1.
 
 Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art. 132, pismo przesłane za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe pozostawia się w najbliższej placówce pocztowej tego operatora pocztowego, a przesłane w inny sposób w najbliższej jednostce Policji albo we właściwym urzędzie gminy.
 
@@ -842,13 +842,15 @@ Art. 138. Strona, a także osoba niebędąca stroną, której prawa zostały nar
 
 Art. 139. § 1. Jeżeli strona, nie podając nowego adresu, zmienia miejsce zamieszkania lub nie przebywa pod wskazanym przez siebie adresem, w tym także z powodu pozbawienia wolności w innej sprawie, pismo wysłane pod tym adresem uważa się za doręczone.
 
+§ 1a. Przepis § 1 stosuje się do pokrzywdzonego także wtedy, gdy nie jest stroną.
+
 § 2. (uchylony)
 
 § 3. Przepis § 1 nie dotyczy pism wysłanych po raz pierwszy po prawomocnym uniewinnieniu oskarżonego.
 
 Art. 140. Jeżeli ustawa nie stanowi inaczej, orzeczenia, zarządzenia, zawiadomienia i odpisy, które ustawa nakazuje doręczać stronom, doręcza się również obrońcom, pełnomocnikom i ustawowym przedstawicielom.
 
-Art. 141. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw łączności, określi, w drodze rozporządzenia, szczegółowe zasady i tryb doręczania pism sądowych, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także właściwej realizacji gwarancji procesowych jego uczestników.
+Art. 141. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności określi, w drodze rozporządzenia, szczegółowe zasady i tryb doręczania pism organów procesowych, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także właściwej realizacji gwarancji procesowych jego uczestników.
 
 Art. 142. Doręczenie bez zachowania przepisów niniejszego rozdziału uważa się za dokonane, jeżeli osoba, dla której pismo było przeznaczone, oświadczy, że pismo to otrzymała.
 
@@ -872,7 +874,7 @@ Art. 143. § 1. Spisania protokołu wymagają:
 
 7) otwarcie korespondencji i przesyłki oraz odtworzenie utrwalonych zapisów,
 
-8) końcowe zapoznanie się podejrzanego, pokrzywdzonego oraz obrońców i pełnomocników z materiałami postępowania przygotowawczego,
+8) zaznajomienie podejrzanego z materiałami zebranymi w postępowaniu przygotowawczym,
 
 9) przyjęcie poręczenia,
 
@@ -896,7 +898,7 @@ Art. 146. § 1. Protokolant i stenograf ulegają wyłączeniu z tych samych powo
 
 § 2. O wyłączeniu orzeka w toku rozprawy lub posiedzenia sąd, a w innych wypadkach osoba, która przeprowadza czynność protokołowaną.
 
-Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadto za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, o czym należy przed uruchomieniem urządzenia uprzedzić osoby uczestniczące w czynności.
+Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadto za pomocą urządzenia rejestrującego obraz lub dźwięk, o czym należy przed uruchomieniem urządzenia uprzedzić osoby uczestniczące w czynności.
 
 § 2. Przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk, gdy:
 
@@ -912,11 +914,11 @@ Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadt
 
 § 3. Jeżeli czynność procesową inną niż rozprawa utrwala się za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, protokół można ograniczyć do zapisu najbardziej istotnych oświadczeń osób biorących w niej udział.
 
-§ 3a. Zapis dźwięku albo obrazu i dźwięku stają się załącznikami do protokołu. W wypadku ograniczenia protokołu do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności sporządza się przekład zapisu dźwięku, który również staje się załącznikiem do protokołu.
+§ 3a. Zapis obrazu lub dźwięku staje się załącznikiem do protokołu. W wypadku ograniczenia protokołu do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności sporządza się przekład zapisu dźwięku, który również staje się załącznikiem do protokołu.
 
-§ 4. Strona, obrońca, pełnomocnik i przedstawiciel ustawowy ma prawo otrzymać odpłatnie jedną kopię zapisu dźwięku albo obrazu i dźwięku. Nie dotyczy to przebiegu rozprawy odbywającej się z wyłączeniem jawności albo czynności w postępowaniu przygotowawczym. Z ważnych przyczyn, uzasadnionych ochroną interesu prywatnego osób biorących udział w rozprawie, prezes sądu może nie wyrazić zgody na sporządzenie dla stron, obrońców, pełnomocników i przedstawicieli ustawowych kopii zapisu obrazu z rozprawy.
+§ 4. Strona, obrońca, pełnomocnik i przedstawiciel ustawowy ma prawo otrzymać odpłatnie jedną kopię zapisu obrazu lub dźwięku. Nie dotyczy to przebiegu rozprawy lub innej czynności odbywającej się z wyłączeniem jawności albo czynności w postępowaniu przygotowawczym. Z ważnych przyczyn, uzasadnionych ochroną interesu prywatnego osób biorących udział w rozprawie, prezes sądu może nie wyrazić zgody na sporządzenie dla stron, obrońców, pełnomocników i przedstawicieli ustawowych kopii zapisu obrazu z rozprawy.
 
-§ 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, rodzaje urządzeń i środków technicznych służących do utrwalania dźwięku albo obrazu i dźwięku dla celów procesowych, sposób przechowywania, odtwarzania i kopiowania zapisów, sposób i tryb udostępniania stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym zapisu dźwięku albo obrazu i dźwięku oraz przekazywania im kopii zapisu dźwięku albo obrazu i dźwięku, jak również wysokość opłaty za sporządzenie i przekazanie kopii zapisu dźwięku albo obrazu i dźwięku, mając na uwadze konieczność właściwego zabezpieczenia utrwalonego dźwięku albo obrazu i dźwięku przed utratą dowodu, jego zniekształceniem lub nieuprawnionym ujawnieniem, konieczność niezwłocznego dostępu uczestników postępowania do zapisu dźwięku albo obrazu i dźwięku oraz uzyskania kopii zapisu z akt sprawy, a także zapewnienia, by wysokość opłaty odpowiadała rzeczywistym kosztom sporządzenia i przekazania kopii zapisu dźwięku albo obrazu i dźwięku.
+§ 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, rodzaje urządzeń i środków technicznych służących do utrwalania obrazu lub dźwięku dla celów procesowych, sposób przechowywania, odtwarzania i kopiowania zapisów, sposób i tryb udostępniania stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym zapisu obrazu lub dźwięku oraz przekazywania im kopii zapisu obrazu lub dźwięku, jak również wysokość opłaty za sporządzenie i przekazanie kopii zapisu obrazu lub dźwięku oraz zakładanie kont w systemie informatycznym w celu przekazywania kopii zapisu obrazu lub dźwięku, mając na uwadze konieczność właściwego zabezpieczenia utrwalonego obrazu lub dźwięku przed utratą dowodu, jego zniekształceniem lub nieuprawnionym ujawnieniem, konieczność niezwłocznego dostępu uczestników postępowania do zapisu obrazu lub dźwięku oraz uzyskania kopii zapisu z akt sprawy, a także zapewnienia, aby wysokość opłaty odpowiadała rzeczywistym kosztom sporządzenia i przekazania kopii zapisu obrazu lub dźwięku.
 
 Art. 148. § 1. Protokół powinien zawierać:
 
@@ -930,7 +932,7 @@ Art. 148. § 1. Protokół powinien zawierać:
 
 § 2. Wyjaśnienia, zeznania, oświadczenia i wnioski oraz stwierdzenia określonych okoliczności przez organ prowadzący postępowanie zamieszcza się w protokole z możliwą dokładnością. Osoby biorące udział w czynności mają prawo żądać zamieszczenia w protokole z pełną dokładnością wszystkiego, co dotyczy ich praw lub interesów.
 
-§ 2a. W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków uczestniczących w czynności. Dane te zamieszcza się w załączniku do protokołu. Nie dotyczy to miejsca pracy świadka, będącego funkcjonariuszem publicznym składającego zeznania w związku z pełnioną funkcją, chyba że dla dobra postępowania karnego nie powinno ono zostać ujawnione w protokole.
+§ 2a. (uchylony)
 
 § 2b. Załącznik do protokołu, o którym mowa w § 2a, oraz inne dokumenty w całości lub w części, w jakiej zawierają dane dotyczące miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków, przechowuje się w odrębnym załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.
 
@@ -939,6 +941,22 @@ Art. 148. § 1. Protokół powinien zawierać:
 § 3. W protokole nie wolno zastępować zapisu treści zeznań lub wyjaśnień odwoływaniem się do innych protokołów.
 
 § 4. Osoby biorące udział w czynności mają prawo żądać odczytania fragmentów ich wypowiedzi wciągniętych do protokołu.
+
+Art. 148a. § 1. W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.
+
+§ 2. Przepis § 1 zdanie pierwsze nie dotyczy miejsca pracy świadka będącego funkcjonariuszem publicznym, składającego zeznania w związku z pełnioną funkcją, chyba że przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu orzekającego przeprowadzającego czynność uzna, iż dla dobra postępowania karnego nie powinno ono zostać zamieszczone w protokole.
+
+§ 3. Jeżeli dane dotyczące miejsca zamieszkania i miejsca pracy pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.
+
+§ 4. Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu - w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów - organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:
+
+1) jeżeli dane dotyczące miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka są oskarżonemu znane,
+
+2) w odniesieniu do danych dotyczących miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka, jeżeli miejsca te stanowią równocześnie miejsce prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i dane te zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji,
+
+3) z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka z uwagi na charakter sprawy.
+
+§ 5. Sąd lub organ prowadzący postępowanie przygotowawcze może ujawnić w niezbędnym zakresie dane, o których mowa w § 1, lub oryginały dokumentów, o których mowa w § 3, jeżeli mają one znaczenie dla rozstrzygnięcia sprawy.
 
 Art. 149. § 1. Protokół rozprawy oraz posiedzenia podpisują niezwłocznie przewodniczący i protokolant.
 
@@ -954,17 +972,19 @@ Art. 151. § 1. Skreślenia oraz poprawki i uzupełnienia poczynione w protokole
 
 § 2. Jeżeli protokół nie został należycie podpisany bezpośrednio po zakończeniu czynności, brakujące podpisy mogą być złożone później, ze wskazaniem daty ich złożenia i przyczyn opóźnienia.
 
-Art. 152. Strony oraz osoby mające w tym interes prawny mogą złożyć wniosek o sprostowanie protokołu rozprawy i posiedzenia, wskazując na nieścisłości i opuszczenia.
+Art. 152. Strony oraz osoby mające w tym interes prawny mogą złożyć wniosek o sprostowanie protokołu rozprawy i posiedzenia lub przekładu zapisu dźwięku, wskazując na nieścisłości i opuszczenia.
 
-Art. 153. § 1. Przewodniczący po wysłuchaniu protokolanta może przychylić się do wniosku i wydać zarządzenie o sprostowaniu protokołu; w przeciwnym razie w przedmiocie sprostowania protokołu orzeka, po wysłuchaniu protokolanta, sąd w składzie, który rozpoznawał sprawę.
+Art. 153. § 1. Przewodniczący po wysłuchaniu protokolanta lub osoby, która sporządziła przekład zapisu dźwięku, oraz po odtworzeniu zapisu dźwięku albo obrazu i dźwięku może przychylić się do wniosku i wydać zarządzenie o sprostowaniu protokołu lub przekładu zapisu dźwięku; w przeciwnym razie w przedmiocie sprostowania orzeka, po wysłuchaniu protokolanta lub osoby, która sporządziła przekład zapisu dźwięku, sąd w składzie, który rozpoznawał sprawę.
 
-§ 2. Jeżeli nie można utworzyć tego samego składu, postanowienie nie zapada, a poszczególni jego członkowie oraz protokolant składają do akt sprawy oświadczenie co do zasadności wniosku.
+§ 2. Jeżeli nie można utworzyć tego samego składu, postanowienie nie zapada, a poszczególni jego członkowie oraz protokolant lub osoba, która sporządziła przekład zapisu dźwięku, składają do akt sprawy oświadczenie co do zasadności wniosku.
 
-§ 3. W razie uwzględnienia wniosku należy w sprostowanym protokole umieścić odpowiednią wzmiankę, którą podpisują przewodniczący i protokolant.
+§ 3. W razie uwzględnienia wniosku należy w sprostowanym protokole i przekładzie zapisu dźwięku umieścić odpowiednią wzmiankę, którą podpisują przewodniczący i protokolant lub osoba, która sporządziła przekład zapisu dźwięku.
 
-§ 4. Wniosek o sprostowanie protokołu rozprawy lub posiedzenia pozostawia się bez rozpoznania, jeżeli został złożony po wysłaniu akt sprawy do wyższej instancji.
+§ 4. Jeżeli nieścisłość lub opuszczenie w przekładzie zapisu dźwięku wynika z niedającego się usunąć zniekształcenia lub braku zapisu dźwięku, stosowną wzmiankę należy zamieścić w protokole i przekładzie zapisu dźwięku.
 
-Art. 154. Sprostowanie oczywistych omyłek pisarskich lub rachunkowych w protokole może nastąpić na wniosek lub z urzędu w każdym czasie; przepis art. 153 stosuje się odpowiednio.
+§ 5. Wniosek o sprostowanie protokołu rozprawy i posiedzenia lub przekładu zapisu dźwięku pozostawia się bez rozpoznania, jeżeli został złożony po wysłaniu akt sprawy do wyższej instancji.
+
+Art. 154. Sprostowanie oczywistych omyłek pisarskich lub rachunkowych w protokole lub przekładzie zapisu dźwięku może nastąpić na wniosek lub z urzędu w każdym czasie; przepisy art. 153 stosuje się odpowiednio.
 
 Art. 155. § 1. O treści sprostowania zawiadamia się strony, a o odmowie sprostowania osobę, która zgłosiła wniosek o sprostowanie.
 
@@ -974,9 +994,9 @@ Art. 155. § 1. O treści sprostowania zawiadamia się strony, a o odmowie spros
 
 ## Przeglądanie akt i sporządzanie odpisów
 
-Art. 156. § 1. Stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta sprawy sądowej i daje możność sporządzenia ich kopii. Za zgodą prezesa sądu akta te mogą być udostępnione również innym osobom.
+Art. 156. § 1. Stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta sprawy sądowej oraz daje możność sporządzenia z nich odpisów lub kopii. Za zgodą prezesa sądu akta te mogą być udostępnione również innym osobom. Informacje o aktach sprawy mogą być udostępnione także za pomocą systemu teleinformatycznego, jeżeli względy techniczne nie stoją temu na przeszkodzie.
 
-§ 1a. Podmiotom wskazanym w § 1 w toku postępowania sądowego udostępnia się na ich wniosek akta postępowania przygotowawczego w części, w jakiej nie zostały przekazane sądowi, także w celu utrwalenia ich w postaci elektronicznej.
+§ 1a. (uchylony)
 
 § 2. Na wniosek oskarżonego lub jego obrońcy wydaje się odpłatnie kopie dokumentów z akt sprawy. Kopie takie wydaje się odpłatnie, na wniosek, również innym stronom, pełnomocnikom i przedstawicielom ustawowym. Zarządzenie w przedmiocie wniosku może wydać również referendarz sądowy. Od kopii wykonanej samodzielnie nie pobiera się opłaty.
 
@@ -984,13 +1004,13 @@ Art. 156. § 1. Stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym 
 
 § 4. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne", przeglądanie akt, sporządzanie odpisów i kopii odbywa się z zachowaniem rygorów określonych przez prezesa sądu lub sąd. Uwierzytelnionych odpisów i kopii nie wydaje się, chyba że ustawa stanowi inaczej.
 
-§ 5. Jeżeli nie zachodzi potrzeba zabezpieczenia prawidłowego toku postępowania lub ochrony ważnego interesu państwa, w toku postępowania przygotowawczego stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta, umożliwia sporządzanie odpisów lub kopii oraz wydaje odpłatnie uwierzytelnione odpisy lub kopie; prawo to przysługuje stronom także po zakończeniu postępowania przygotowawczego. W przedmiocie udostępnienia akt, sporządzenia odpisów lub kopii lub wydania uwierzytelnionych odpisów lub kopii prowadzący postępowanie przygotowawcze wydaje zarządzenie. Za zgodą prokuratora akta w toku postępowania przygotowawczego mogą być w wyjątkowych wypadkach udostępnione innym osobom.
+§ 5. Jeżeli nie zachodzi potrzeba zabezpieczenia prawidłowego toku postępowania lub ochrony ważnego interesu państwa, w toku postępowania przygotowawczego stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta, umożliwia sporządzanie odpisów lub kopii oraz wydaje odpłatnie uwierzytelnione odpisy lub kopie; prawo to przysługuje stronom także po zakończeniu postępowania przygotowawczego. W przedmiocie udostępnienia akt, sporządzenia odpisów lub kopii lub wydania uwierzytelnionych odpisów lub kopii prowadzący postępowanie przygotowawcze wydaje zarządzenie. W wypadku odmowy udostępnienia akt pokrzywdzonemu na jego wniosek należy poinformować go o możliwości udostępnienia mu akt w późniejszym terminie. Z chwilą powiadomienia podejrzanego lub obrońcy o terminie końcowego zaznajomienia z materiałami postępowania przygotowawczego pokrzywdzonemu, jego pełnomocnikowi lub przedstawicielowi ustawowemu nie można odmówić udostępnienia akt, umożliwienia sporządzania odpisów lub kopii oraz wydania odpisów lub kopii. Za zgodą prokuratora akta w toku postępowania przygotowawczego mogą być w wyjątkowych wypadkach udostępnione innym osobom. Prokurator może udostępnić akta w postaci elektronicznej.
 
-§ 5a. W razie złożenia w toku postępowania przygotowawczego wniosku o zastosowanie albo przedłużenie tymczasowego aresztowania podejrzanemu i jego obrońcy udostępnia się niezwłocznie akta sprawy w części zawierającej treść dowodów wskazanych we wniosku.
+§ 5a. W razie złożenia w toku postępowania przygotowawczego wniosku o zastosowanie albo przedłużenie tymczasowego aresztowania podejrzanemu i jego obrońcy udostępnia się niezwłocznie akta sprawy w części zawierającej treść dowodów dołączonych do wniosku, z wyłączeniem dowodów z zeznań świadków, o których mowa w art. 250 § 2b.
 
 § 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, wysokość opłaty za wydanie kopii dokumentów oraz uwierzytelnionych odpisów z akt sprawy, mając na uwadze koszt wykonania takich kopii i odpisów.
 
-Art. 156a. Dane lub oryginały dokumentów znajdujące się w załączniku adresowym udostępnia się wyłącznie organom państwowym oraz organom samorządu terytorialnego na ich żądanie. Można je udostępnić także na wniosek innych instytucji lub osób, jeżeli przemawia za tym ich ważny interes.
+Art. 156a. Dane lub oryginały dokumentów znajdujące się w załączniku adresowym udostępnia się wyłącznie organom państwowym oraz organom samorządu terytorialnego na ich wniosek, jeżeli jest to niezbędne dla wykonywania ustawowych zadań tych organów. Można je udostępnić także na wniosek innych instytucji lub osób, jeżeli przemawia za tym ich ważny interes.
 
 Art. 157. § 1. Stronom oraz osobom, których orzeczenie bezpośrednio dotyczy, należy na ich żądanie nieodpłatnie wydać jeden uwierzytelniony odpis każdego orzeczenia. Odpis wydaje się z uzasadnieniem, jeżeli je sporządzono.
 
@@ -1040,13 +1060,13 @@ Art. 166. Jeżeli akta sprawy prawomocnie nie ukończonej nie mogą być odtworz
 
 ## Przepisy ogólne
 
-Art. 167. § 1. W postępowaniu przed sądem, które zostało wszczęte z inicjatywy strony, dowody przeprowadzane są przez strony po ich dopuszczeniu przez prezesa sądu, przewodniczącego lub sąd. W razie niestawiennictwa strony, na której wniosek dowód został dopuszczony, a także w wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, dowód przeprowadza sąd w granicach tezy dowodowej. W wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, sąd może dopuścić i przeprowadzić dowód z urzędu.
-
-§ 2. W innym postępowaniu przed sądem niż wymienione w § 1 oraz w postępowaniu przygotowawczym dowody przeprowadzane są przez organ procesowy prowadzący postępowanie. Nie wyłącza to prawa do zgłoszenia wniosku dowodowego przez stronę.
+Art. 167. Dowody przeprowadza się na wniosek stron albo z urzędu.
 
 Art. 168. Fakty powszechnie znane nie wymagają dowodu. To samo dotyczy faktów znanych z urzędu, należy jednak zwrócić na nie uwagę stron. Nie wyłącza to dowodu przeciwnego.
 
-Art. 168a. Niedopuszczalne jest przeprowadzenie i wykorzystanie dowodu uzyskanego do celów postępowania karnego za pomocą czynu zabronionego, o którym mowa w art. 1 § 1 Kodeksu karnego.
+Art. 168a. Dowodu nie można uznać za niedopuszczalny wyłącznie na tej podstawie, że został uzyskany z naruszeniem przepisów postępowania lub za pomocą czynu zabronionego, o którym mowa w art. 1 § 1 Kodeksu karnego, chyba że dowód został uzyskany w związku z pełnieniem przez funkcjonariusza publicznego obowiązków służbowych, w wyniku: zabójstwa, umyślnego spowodowania uszczerbku na zdrowiu lub pozbawienia wolności.
+
+Art. 168b. Jeżeli w wyniku kontroli operacyjnej zarządzonej na wniosek uprawnionego organu na podstawie przepisów szczególnych uzyskano dowód popełnienia przez osobę, wobec której kontrola operacyjna była stosowana, innego przestępstwa ściganego z urzędu lub przestępstwa skarbowego niż przestępstwo objęte zarządzeniem kontroli operacyjnej lub przestępstwa ściganego z urzędu lub przestępstwa skarbowego popełnionego przez inną osobę niż objętą zarządzeniem kontroli operacyjnej, prokurator podejmuje decyzję w przedmiocie wykorzystania tego dowodu w postępowaniu karnym.
 
 Art. 169. § 1. We wniosku dowodowym należy podać oznaczenie dowodu oraz okoliczności, które mają być udowodnione. Można także określić sposób przeprowadzenia dowodu.
 
@@ -1072,7 +1092,7 @@ Art. 170. § 1. Oddala się wniosek dowodowy, jeżeli:
 
 Art. 171. § 1. Osobie przesłuchiwanej należy umożliwić swobodne wypowiedzenie się w granicach określonych celem danej czynności, a dopiero następnie można zadawać pytania zmierzające do uzupełnienia, wyjaśnienia lub kontroli wypowiedzi.
 
-§ 2. Prawo zadawania pytań mają, oprócz podmiotu przesłuchującego, strony, obrońcy, pełnomocnicy, biegli oraz w wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, członkowie składu orzekającego. Pytania zadaje się osobie przesłuchiwanej bezpośrednio, chyba że sąd lub prokurator zarządzi inaczej.
+§ 2. Prawo zadawania pytań mają, oprócz organu przesłuchującego, strony, obrońcy, pełnomocnicy oraz biegli. Pytania zadaje się osobie przesłuchiwanej bezpośrednio, chyba że organ przesłuchujący zarządzi inaczej.
 
 § 3. Jeżeli osoba przesłuchiwana nie ukończyła 15 lat, czynności z jej udziałem powinny być, w miarę możliwości, przeprowadzone w obecności przedstawiciela ustawowego lub faktycznego opiekuna, chyba że dobro postępowania stoi temu na przeszkodzie.
 
@@ -1408,9 +1428,9 @@ Art. 212. W toku oględzin lub eksperymentu procesowego można dokonywać równi
 
 ## Wywiad środowiskowy i badanie osoby oskarżonego
 
-Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL - numer i nazwę dokumentu stwierdzającego tożsamość oraz nazwę organu, który wydał dokument, a także wiek oskarżonego, jego stosunki rodzinne i majątkowe, wykształcenie, zawód i źródła dochodu oraz dane o jego karalności, a w miarę możliwości również Numer Identyfikacji Podatkowej (NIP).
+Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku osoby nieposiadającej numeru PESEL - numer i nazwę dokumentu stwierdzającego tożsamość oraz nazwę organu, który wydał dokument, a także wiek oskarżonego, jego stosunki rodzinne i majątkowe, wykształcenie, zawód i źródła dochodu, dane o jego karalności, a w miarę możliwości numer telefonu lub adres poczty elektronicznej umożliwiające kontaktowanie się z oskarżonym oraz numer identyfikacji podatkowej (NIP). Odnośnie do oskarżonego będącego funkcjonariuszem publicznym w chwili popełnienia czynu lub w czasie postępowania należy ponadto zebrać dane dotyczące przebiegu służby publicznej, wyróżnień oraz ukarań dyscyplinarnych.
 
-§ 1a. W postępowaniu należy także uzyskać informację z systemu teleinformatycznego ministra właściwego do spraw finansów publicznych, dotyczące stosunków majątkowych i źródeł dochodu oskarżonego, w tym prowadzonych i zakończonych postępowań podatkowych, na podstawie aktualnych danych znajdujących się w tym systemie. Informację uzyskuje się drogą elektroniczną.
+§ 1a. W razie potrzeby prokurator, inny organ prowadzący postępowanie przygotowawcze lub sąd uzyskuje informację z systemu teleinformatycznego ministra właściwego do spraw finansów publicznych dotyczącą stosunków majątkowych i źródeł dochodu oskarżonego, w tym prowadzonych i zakończonych postępowań podatkowych, na podstawie aktualnych danych znajdujących się w tym systemie. Informację uzyskuje się drogą elektroniczną.
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dla ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego lub przestępstwo skarbowe - w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego, dołącza się do akt postępowania odpis lub wyciąg wyroku oraz dane dotyczące odbycia kary; dokumenty te dołącza się także w sprawach o zbrodnie.
 
@@ -1526,17 +1546,17 @@ Art. 228. § 1. Przedmioty wydane lub znalezione w czasie przeszukania należy p
 
 § 3. Osobom zainteresowanym należy natychmiast wręczyć pokwitowanie stwierdzające, jakie przedmioty i przez kogo zostały zatrzymane.
 
-Art. 229. Protokół zatrzymania rzeczy lub przeszukania powinien, oprócz wymagań wymienionych w art. 148, zawierać oznaczenie sprawy, z którą zatrzymanie rzeczy lub przeszukanie ma związek, oraz podanie dokładnej godziny rozpoczęcia i zakończenia czynności, dokładną listę zatrzymanych rzeczy i w miarę potrzeby ich opis, a nadto wskazanie polecenia sądu lub prokuratora. Jeżeli polecenie nie zostało uprzednio wydane, zamieszcza się w protokole wzmiankę o poinformowaniu osoby, u której czynność przeprowadzono, że na jej wniosek otrzyma postanowienie w przedmiocie zatwierdzenia czynności.
+Art. 229. Protokół zatrzymania rzeczy lub przeszukania powinien, oprócz wymagań wymienionych w art. 148 i art. 148a, zawierać oznaczenie sprawy, z którą zatrzymanie rzeczy lub przeszukanie ma związek, oraz podanie dokładnej godziny rozpoczęcia i zakończenia czynności, dokładną listę zatrzymanych rzeczy i w miarę potrzeby ich opis, a nadto wskazanie polecenia sądu lub prokuratora. Jeżeli polecenie nie zostało uprzednio wydane, zamieszcza się w protokole wzmiankę o poinformowaniu osoby, u której czynność przeprowadzono, że na jej wniosek otrzyma postanowienie w przedmiocie zatwierdzenia czynności.
 
 Art. 230. § 1. Jeżeli zatrzymanie rzeczy lub przeszukanie nastąpiło bez uprzedniego polecenia sądu lub prokuratora, a w ciągu 7 dni od dnia czynności nie nastąpiło jej zatwierdzenie, należy niezwłocznie zwrócić zatrzymane rzeczy osobie uprawnionej, chyba że nastąpiło dobrowolne wydanie, a osoba ta nie złożyła wniosku, o którym mowa w art. 217 § 4.
 
 § 2. Należy również zwrócić osobie uprawnionej zatrzymane rzeczy niezwłocznie po stwierdzeniu ich zbędności dla postępowania karnego. Jeżeli wyniknie spór co do własności rzeczy, a nie ma dostatecznych danych do niezwłocznego rozstrzygnięcia, odsyła się osoby zainteresowane na drogę procesu cywilnego.
 
-§ 3. Rzeczy, których posiadanie jest zabronione, przekazuje się właściwemu urzędowi lub instytucji.
+§ 3. Rzeczy, których posiadanie jest zabronione, przekazuje się właściwemu urzędowi lub instytucji. Jeżeli rzeczy mają wartość naukową, artystyczną lub historyczną, na wniosek lub za zgodą muzeum, można je przekazać temu muzeum.
 
 Art. 231. § 1. Jeżeli powstaje wątpliwość, komu należy wydać zatrzymaną rzecz, sąd, referendarz sądowy lub prokurator składa ją do depozytu sądowego albo oddaje osobie godnej zaufania aż do wyjaśnienia uprawnienia do odbioru. Przepisy o likwidacji depozytów i nieodebranych rzeczy stosuje się odpowiednio.
 
-§ 2. Przedmioty o wartości artystycznej lub historycznej oddaje się na przechowanie właściwej instytucji.
+§ 2. Przedmioty o wartości naukowej, artystycznej lub historycznej oddaje się na przechowanie muzeum lub innej właściwej instytucji.
 
 Art. 232. § 1. Przedmioty ulegające szybkiemu zniszczeniu lub takie, których przechowywanie byłoby połączone z niewspółmiernymi kosztami lub nadmiernymi trudnościami albo powodowałoby znaczne obniżenie wartości rzeczy, można sprzedać według trybu określonego dla właściwych organów postępowania wykonawczego. Postanowienie w przedmiocie sprzedaży w postępowaniu przygotowawczym może wydać prokurator, a w postępowaniu sądowym sąd lub referendarz sądowy.
 
@@ -1560,7 +1580,9 @@ Art. 234. Rozporządzenia przedmiotem dokonane po jego odebraniu lub zabezpiecze
 
 Art. 235. Sąd lub referendarz sądowy dokonuje czynności przewidzianych w tym rozdziale w postępowaniu sądowym, a prokurator w postępowaniu przygotowawczym, chyba że ustawa stanowi inaczej.
 
-Art. 236. Na postanowienie sądu lub prokuratora dotyczące przeszukania, zatrzymania rzeczy i w przedmiocie dowodów rzeczowych oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone; zażalenie na postanowienie wydane lub czynność dokonaną w postępowaniu przygotowawczym rozpoznaje sąd rejonowy, w okręgu którego prowadzone jest postępowanie.
+Art. 236. § 1. Na postanowienie dotyczące przeszukania, zatrzymania rzeczy i w przedmiocie dowodów rzeczowych oraz na inne czynności przysługuje zażalenie osobom, których prawa zostały naruszone; zażalenie na postanowienie wydane lub czynność dokonaną w postępowaniu przygotowawczym rozpoznaje sąd rejonowy, w okręgu którego prowadzone jest postępowanie.
+
+§ 2. Jeżeli jednak postanowienie albo zarządzenie wydał referendarz sądowy, stosuje się art. 93a § 3 i 4.
 
 Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponenta i użytkownika urządzenia zawierającego dane informatyczne lub systemu informatycznego, w zakresie danych przechowywanych w tym urządzeniu lub systemie albo na nośniku znajdującym się w jego dyspozycji lub użytkowaniu, w tym korespondencji przesyłanej pocztą elektroniczną.
 
@@ -1620,11 +1642,11 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 § 7. Prawo zapoznawania się z rejestrem przeprowadzonych kontroli rozmów telefonicznych ma sąd, a w postępowaniu przygotowawczym - prokurator.
 
-§ 8. Wykorzystanie dowodu uzyskanego podczas kontroli i utrwalania treści rozmów telefonicznych jest dopuszczalne wyłącznie w postępowaniu karnym w sprawie o przestępstwo lub przestępstwo skarbowe, w stosunku do którego jest możliwe zarządzenie takiej kontroli.
+§ 8. (uchylony)
 
-Art. 237a. Jeżeli w wyniku kontroli uzyskano dowód popełnienia przestępstwa wymienionego w art. 237 § 3, popełnionego przez osobę, wobec której kontrola była stosowana, innego niż objęte zarządzeniem kontroli, albo popełnionego przez inną osobę, prokurator w czasie trwania kontroli albo nie później niż w ciągu 2 miesięcy od dnia jej zakończenia może wystąpić do sądu z wnioskiem o wyrażenie zgody na jego wykorzystanie w postępowaniu karnym. Sąd wydaje postanowienie w przedmiocie wniosku w terminie 14 dni na posiedzeniu bez udziału stron.
+Art. 237a. Jeżeli w wyniku kontroli uzyskano dowód popełnienia przez osobę, wobec której kontrola była stosowana, innego przestępstwa ściganego z urzędu lub przestępstwa skarbowego niż przestępstwo objęte zarządzeniem kontroli, lub przestępstwa ściganego z urzędu lub przestępstwa skarbowego popełnionego przez inną osobę niż objętą zarządzeniem kontroli, prokurator podejmuje decyzję w przedmiocie wykorzystania tego dowodu w postępowaniu karnym.
 
-Art. 237b. Do postanowienia wydanego na podstawie art. 237a przepisy art. 239 stosuje się odpowiednio.
+Art. 237b. (uchylony)
 
 Art. 238. § 1. Kontrola i utrwalanie rozmów telefonicznych mogą być wprowadzone najwyżej na okres 3 miesięcy, z możliwością przedłużenia, w szczególnie uzasadnionym wypadku, na okres najwyżej dalszych 3 miesięcy.
 
@@ -1724,13 +1746,21 @@ Art. 249. § 1. Środki zapobiegawcze można stosować w celu zabezpieczenia pra
 
 § 5. Prokurator i obrońca mają prawo wziąć udział w posiedzeniu sądu dotyczącym przedłużenia stosowania tymczasowego aresztowania oraz rozpoznania zażalenia na zastosowanie lub przedłużenie tego środka zapobiegawczego. Na żądanie oskarżonego, który nie ma obrońcy, wyznacza się do tej czynności obrońcę z urzędu. Zarządzenie może wydać także referendarz sądowy. Niestawiennictwo obrońcy lub prokuratora należycie zawiadomionych o terminie nie tamuje rozpoznania sprawy.
 
-Art. 249a. Podstawę orzeczenia o zastosowaniu lub przedłużeniu tymczasowego aresztowania mogą stanowić jedynie ustalenia poczynione na podstawie dowodów jawnych dla oskarżonego i jego obrońcy. Sąd uwzględnia z urzędu także okoliczności, których prokurator nie ujawnił, po ich ujawnieniu na posiedzeniu, jeżeli są one korzystne dla oskarżonego.
+Art. 249a. § 1. Podstawę orzeczenia o zastosowaniu lub przedłużeniu tymczasowego aresztowania mogą stanowić ustalenia poczynione na podstawie:
+
+1) dowodów jawnych dla oskarżonego i jego obrońcy,
+
+2) dowodów z zeznań świadków, o których mowa w art. 250 § 2b.
+
+§ 2. Sąd, uprzedzając o tym prokuratora, uwzględnia z urzędu także okoliczności, których prokurator nie ujawnił, po ich ujawnieniu na posiedzeniu, jeżeli są one korzystne dla oskarżonego.
 
 Art. 250. § 1. Tymczasowe aresztowanie może nastąpić tylko na mocy postanowienia sądu.
 
 § 2. Tymczasowe aresztowanie stosuje w postępowaniu przygotowawczym na wniosek prokuratora sąd rejonowy, w którego okręgu prowadzi się postępowanie, a w wypadkach nie cierpiących zwłoki także inny sąd rejonowy. Po wniesieniu aktu oskarżenia tymczasowe aresztowanie stosuje sąd, przed którym sprawa się toczy.
 
 § 2a. We wniosku o zastosowanie tymczasowego aresztowania wymienia się dowody wskazujące na duże prawdopodobieństwo, że oskarżony popełnił przestępstwo, okoliczności przemawiające za istnieniem zagrożeń dla prawidłowego toku postępowania lub możliwości popełnienia przez oskarżonego nowego, ciężkiego przestępstwa lub określonej podstawy stosowania tego środka zapobiegawczego i konieczności jego stosowania.
+
+§ 2b. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia, zdrowia albo wolności świadka lub osoby dla niego najbliższej, prokurator dołącza do wniosku, o którym mowa w § 2a, w wyodrębnionym zbiorze dokumentów, dowody z zeznań świadka, których nie udostępnia się oskarżonemu i jego obrońcy.
 
 § 3. Prokurator, przesyłając wraz z aktami sprawy wniosek, o którym mowa w § 2, poucza podejrzanego o przysługujących mu w wypadku zastosowania tymczasowego aresztowania uprawnieniach oraz zarządza jednocześnie doprowadzenie go do sądu.
 
@@ -1760,7 +1790,7 @@ Art. 253. § 1. Środek zapobiegawczy należy niezwłocznie uchylić lub zmieni�
 
 Art. 254. § 1. Oskarżony może składać w każdym czasie wniosek o uchylenie lub zmianę środka zapobiegawczego; w przedmiocie wniosku rozstrzyga, najpóźniej w ciągu 3 dni, prokurator, a po wniesieniu aktu oskarżenia do sądu - sąd, przed którym sprawa się toczy.
 
-§ 2. Na postanowienie w przedmiocie wniosku o uchylenie lub zmianę tymczasowego aresztowania oskarżonemu przysługuje zażalenie tylko wtedy, gdy wniosek został złożony po upływie co najmniej 3 miesięcy od dnia wydania postanowienia w przedmiocie tymczasowego aresztowania.
+§ 2. Na postanowienie w przedmiocie wniosku oskarżonemu zażalenie przysługuje tylko wtedy, gdy wniosek został złożony po upływie co najmniej 3 miesięcy od dnia wydania postanowienia w przedmiocie środka zapobiegawczego.
 
 § 3. Zażalenie na postanowienie sądu rozpoznaje ten sam sąd w składzie trzech sędziów.
 
@@ -1778,7 +1808,7 @@ Art. 258. § 1. Tymczasowe aresztowanie i pozostałe środki zapobiegawcze możn
 
 2) uzasadniona obawa, że oskarżony będzie nakłaniał do składania fałszywych zeznań lub wyjaśnień albo w inny bezprawny sposób utrudniał postępowanie karne.
 
-§ 2. Wobec oskarżonego, któremu zarzucono popełnienie zbrodni lub występku zagrożonego karą pozbawienia wolności, której górna granica wynosi co najmniej 8 lat, albo którego sąd pierwszej instancji skazał na karę pozbawienia wolności wyższą niż 3 lata, obawy utrudniania prawidłowego toku postępowania, o których mowa w § 1, uzasadniające stosowanie środka zapobiegawczego, mogą wynikać także z surowości grożącej oskarżonemu kary.
+§ 2. Jeżeli oskarżonemu zarzuca się popełnienie zbrodni lub występku zagrożonego karą pozbawienia wolności, której górna granica wynosi co najmniej 8 lat, albo gdy sąd pierwszej instancji skazał go na karę pozbawienia wolności nie niższą niż 3 lata, potrzeba zastosowania tymczasowego aresztowania w celu zabezpieczenia prawidłowego toku postępowania może być uzasadniona grożącą oskarżonemu surową karą.
 
 § 3. Środek zapobiegawczy można wyjątkowo zastosować także wtedy, gdy zachodzi uzasadniona obawa, że oskarżony, któremu zarzucono popełnienie zbrodni lub umyślnego występku, popełni przestępstwo przeciwko życiu, zdrowiu lub bezpieczeństwu powszechnemu, zwłaszcza gdy popełnieniem takiego przestępstwa groził.
 
@@ -1792,7 +1822,7 @@ Art. 259. § 1. Jeżeli szczególne względy nie stoją temu na przeszkodzie, na
 
 § 2. Tymczasowego aresztowania nie stosuje się, gdy na podstawie okoliczności sprawy można przewidywać, że sąd orzeknie w stosunku do oskarżonego karę pozbawienia wolności z warunkowym zawieszeniem jej wykonania lub karę łagodniejszą albo że okres tymczasowego aresztowania przekroczy przewidywany wymiar kary pozbawienia wolności bez warunkowego zawieszenia.
 
-§ 3. Tymczasowe aresztowanie nie może być stosowane, jeżeli przestępstwo jest zagrożone karą pozbawienia wolności nieprzekraczającą 2 lat.
+§ 3. Tymczasowe aresztowanie nie może być stosowane, jeżeli przestępstwo zagrożone jest karą pozbawienia wolności nieprzekraczającą roku.
 
 § 4. Ograniczenia przewidziane w § 2 i 3 nie mają zastosowania, gdy oskarżony ukrywa się, uporczywie nie stawia się na wezwania lub w inny bezprawny sposób utrudnia postępowanie albo nie można ustalić jego tożsamości.
 
@@ -1926,6 +1956,8 @@ Art. 279. § 1. Jeżeli oskarżony, w stosunku do którego wydano postanowienie 
 
 § 3. W razie ujęcia i zatrzymania osoby ściganej listem gończym należy niezwłocznie doprowadzić ją do sądu, który wydał postanowienie o tymczasowym aresztowaniu, w celu rozstrzygnięcia przez sąd o utrzymaniu, zmianie lub uchyleniu tego środka, chyba że prokurator po przesłuchaniu zatrzymanego zmienił już środek zapobiegawczy lub uchylił tymczasowe aresztowanie. Przepis art. 344 zdanie drugie stosuje się odpowiednio.
 
+§ 4. W razie ujęcia i zatrzymania osoby ściganej więcej niż jednym listem gończym wystarczające jest doprowadzenie jej w trybie § 3 do jednego z sądów, które wydały postanowienia o tymczasowym aresztowaniu.
+
 Art. 280. § 1. W liście gończym podaje się:
 
 1) sąd lub prokuratora, który wydał postanowienie o poszukiwaniu listem gończym,
@@ -1940,7 +1972,7 @@ Art. 280. § 1. W liście gończym podaje się:
 
 § 2. W liście gończym można wyznaczyć nagrodę za ujęcie lub przyczynienie się do ujęcia poszukiwanego, a także udzielić zapewnienia o utrzymaniu tajemnicy co do osoby informującej.
 
-§ 3. List gończy rozpowszechnia się, zależnie od potrzeby, przez rozesłanie, rozplakatowanie lub opublikowanie, w szczególności za pomocą prasy, radia i telewizji.
+§ 3. List gończy rozpowszechnia się, zależnie od potrzeby, przez rozesłanie, rozplakatowanie lub opublikowanie, w szczególności za pomocą prasy, radia, telewizji i Internetu.
 
 ## Rozdział 30
 
@@ -1970,7 +2002,7 @@ Art. 284. § 1. (uchylony)
 
 ## Kary porządkowe
 
-Art. 285. § 1. Na świadka, biegłego, tłumacza lub specjalistę, który bez należytego usprawiedliwienia nie stawił się na wezwanie organu prowadzącego postępowanie albo bez zezwolenia tego organu wydalił się z miejsca czynności przed jej zakończeniem, można nałożyć karę pieniężną w wysokości do 10000 złotych.
+Art. 285. § 1. Na świadka, biegłego, tłumacza lub specjalistę, który bez należytego usprawiedliwienia nie stawił się na wezwanie organu prowadzącego postępowanie albo bez zezwolenia tego organu wydalił się z miejsca czynności przed jej zakończeniem, można nałożyć karę pieniężną w wysokości do 3000 złotych.
 
 § 1a. Przepis § 1 stosuje się odpowiednio do obrońcy lub pełnomocnika, w wypadkach szczególnych ze względu na ich wpływ na przebieg czynności; w postępowaniu przygotowawczym karę pieniężną, na wniosek prokuratora, nakłada sąd rejonowy, w którego okręgu prowadzi się postępowanie.
 
@@ -1980,7 +2012,7 @@ Art. 286. Karę pieniężną należy uchylić, jeżeli ukarany dostatecznie uspr
 
 Art. 287. § 1. Przepis art. 285 § 1 stosuje się odpowiednio do osoby, która bezpodstawnie uchyla się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty, złożenia przyrzeczenia, wydania przedmiotu, dopełnienia obowiązków poręczyciela albo spełnienia innego ciążącego na niej obowiązku w toku postępowania, jak również do przedstawiciela lub kierownika instytucji, osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej obowiązanej udzielić pomocy organowi prowadzącemu postępowanie karne, która bezpodstawnie nie udziela pomocy w wyznaczonym terminie.
 
-§ 2. W razie uporczywego uchylania się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty oraz wydania przedmiotu można zastosować, niezależnie od kary pieniężnej, aresztowanie na czas nie przekraczający 30 dni.
+§ 2. W razie uporczywego uchylania się od złożenia zeznania, wykonania czynności biegłego, tłumacza lub specjalisty oraz wydania przedmiotu można zastosować, niezależnie od kary pieniężnej, aresztowanie na czas nieprzekraczający 30 dni. Przepis ten stosuje się odpowiednio w razie uporczywego niestawiennictwa na wezwanie organu prowadzącego postępowanie, jeżeli zarządzenie zatrzymania i przymusowego doprowadzenia, o którym mowa w art. 285 § 2, nie jest wystarczające dla zapewnienia stawiennictwa osoby wezwanej.
 
 § 3. Aresztowanie należy uchylić, jeżeli osoba aresztowana spełni obowiązek albo postępowanie przygotowawcze lub postępowanie w danej instancji ukończono.
 
@@ -2026,11 +2058,11 @@ Art. 293. § 1. Postanowienie o zabezpieczeniu majątkowym wydaje sąd, a w post
 
 § 3. Na postanowienie w przedmiocie zabezpieczenia przysługuje zażalenie.
 
-§ 4. Jeżeli postanowienie wydał prokurator, a postępowanie przygotowawcze prowadzone jest w okręgu innego sądu niż sąd miejscowo i rzeczowo właściwy, zażalenie przysługuje do sądu właściwego do rozpoznania tej sprawy w pierwszej instancji.
+§ 4. Jeżeli postanowienie wydał prokurator, a postępowanie przygotowawcze prowadzone jest w okręgu innego sądu niż sąd miejscowo i rzeczowo właściwy, zażalenie przysługuje do sądu rzeczowo właściwego do rozpoznania tej sprawy w pierwszej instancji, w którego okręgu prowadzone jest postępowanie przygotowawcze.
 
-§ 5. Klauzulę wykonalności postanowieniu o zabezpieczeniu nadaje referendarz sądowy lub sąd pierwszej instancji właściwy do rozpoznania sprawy, w której wydano to postanowienie, a gdy wydano je w postępowaniu przygotowawczym prowadzonym w okręgu innego sądu niż sąd rzeczowo i miejscowo właściwy, sąd, który jest właściwy na zasadach ogólnych, lub referendarz tego sądu. Nadanie klauzuli postanowieniu, o którym mowa w art. 291 § 1, jest nieodpłatne.
+§ 5. Postanowienie o zabezpieczeniu majątkowym z chwilą wydania stanowi tytuł wykonawczy.
 
-§ 6. Jeżeli zabezpieczenie nastąpiło na rzeczach, które uprzednio oskarżony wydał organowi procesowemu lub które zatrzymano w wyniku czynności, o których mowa w rozdziale 25, nie podejmuje się czynności egzekucyjnych dla uzyskania klauzuli wykonalności i wykonania postanowienia o zabezpieczeniu.
+§ 6. Jeżeli zabezpieczenie nastąpiło na rzeczach, które uprzednio oskarżony wydał organowi procesowemu lub które zatrzymano w wyniku czynności, o których mowa w rozdziale 25, nie podejmuje się czynności egzekucyjnych dla wykonania postanowienia o zabezpieczeniu.
 
 Art. 294. § 1. Zabezpieczenie upada, gdy nie zostaną prawomocnie orzeczone: grzywna, przepadek, nawiązka, świadczenie pieniężne lub nie zostanie nałożony obowiązek naprawienia szkody lub zadośćuczynienia za doznaną krzywdę, a powództwo o te roszczenia nie zostanie wytoczone przed upływem 3 miesięcy od daty uprawomocnienia się orzeczenia.
 
@@ -2064,7 +2096,7 @@ Art. 297. § 1. Celem postępowania przygotowawczego jest:
 
 4) wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
 
-5) zebranie, zabezpieczenie i utrwalenie dowodów w zakresie niezbędnym do stwierdzenia zasadności wniesienia aktu oskarżenia albo innego zakończenia postępowania, jak również do przedstawienia wniosku o dopuszczenie tych dowodów i przeprowadzenie ich przed sądem.
+5) zebranie, zabezpieczenie i w niezbędnym zakresie utrwalenie dowodów dla sądu.
 
 § 2. (uchylony)
 
@@ -2082,9 +2114,9 @@ Art. 299a. § 1. Podczas czynności z udziałem pokrzywdzonego w postępowaniu p
 
 § 2. Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym, sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem.
 
-Art. 300. § 1. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do informacji o treści zarzutów i ich zmianach, do składania wniosków o dokonanie czynności śledztwa lub dochodzenia, do korzystania z pomocy obrońcy, w tym do wystąpienia o obrońcę z urzędu w wypadku określonym w art. 78, do końcowego zapoznania się z materiałami postępowania przygotowawczego, jak również o uprawnieniach określonych w art. 23a § 1, art. 72 § 1, art. 301, art. 335, art. 338a i art. 387 oraz o obowiązkach i konsekwencjach wskazanych w art. 74, art. 75, art. 133 § 2, art. 138 i art. 139, a także o treści przepisów art. 59a i art. 60a Kodeksu karnego. Pouczenie należy wręczyć podejrzanemu na piśmie; podejrzany otrzymanie pouczenia potwierdza podpisem.
+Art. 300. § 1. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do informacji o treści zarzutów i ich zmianach, do składania wniosków o dokonanie czynności śledztwa lub dochodzenia, do korzystania z pomocy obrońcy, w tym do wystąpienia o obrońcę z urzędu w wypadku określonym w art. 78, do końcowego zaznajomienia z materiałami postępowania przygotowawczego, jak również o uprawnieniach określonych w art. 23a § 1, art. 72 § 1, art. 156 § 5 i 5a, art. 301, art. 335, art. 338a i art. 387 oraz o obowiązkach i konsekwencjach wskazanych w art. 74, art. 75, art. 133 § 2, art. 138 i art. 139. Pouczenie należy wręczyć podejrzanemu na piśmie; podejrzany otrzymanie pouczenia potwierdza podpisem.
 
-§ 2. Przed pierwszym przesłuchaniem poucza się pokrzywdzonego o posiadaniu statusu strony procesowej w postępowaniu przygotowawczym oraz o wynikających z tego uprawnieniach, w szczególności: do składania wniosków o dokonanie czynności śledztwa lub dochodzenia i warunkach uczestniczenia w tych czynnościach, określonych w art. 51, art. 52 i art. 315-318, do korzystania z pomocy pełnomocnika, w tym do złożenia wniosku o wyznaczenie pełnomocnika z urzędu w okolicznościach wskazanych w art. 78, do końcowego zapoznania się z materiałami postępowania przygotowawczego, jak również o uprawnieniach określonych w art. 23a § 1, art. 87a, art. 204 i art. 306 oraz o obowiązkach i konsekwencjach wskazanych w art. 138 i art. 139, a także o treści przepisu art. 59a Kodeksu karnego. Pouczenie obejmuje również informację o: możliwościach naprawienia szkody przez oskarżonego lub uzyskania kompensaty państwowej, dostępie do pomocy prawnej, dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21), możliwości wydania europejskiego nakazu ochrony, organizacjach wsparcia pokrzywdzonych oraz możliwości zwrotu kosztów poniesionych w związku z udziałem w postępowaniu. Pouczenie należy wręczyć pokrzywdzonemu na piśmie; pokrzywdzony otrzymanie pouczenia potwierdza podpisem.
+§ 2. Przed pierwszym przesłuchaniem poucza się pokrzywdzonego o posiadaniu statusu strony procesowej w postępowaniu przygotowawczym oraz o wynikających z tego uprawnieniach, w szczególności: do składania wniosków o dokonanie czynności śledztwa lub dochodzenia i warunkach uczestniczenia w tych czynnościach, określonych w art. 51, art. 52 i art. 315-318, do korzystania z pomocy pełnomocnika, w tym do złożenia wniosku o wyznaczenie pełnomocnika z urzędu w okolicznościach wskazanych w art. 78, jak również o uprawnieniach określonych w art. 23a § 1, art. 156, art. 204 i art. 306 oraz o obowiązkach i konsekwencjach wskazanych w art. 138 i art. 139. Pouczenie obejmuje również informację o: możliwościach naprawienia szkody przez oskarżonego lub uzyskania kompensaty państwowej, dostępie do pomocy prawnej, dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21), pomocy przewidzianej w art. 43 § 8 Kodeksu karnego wykonawczego, możliwości wydania europejskiego nakazu ochrony, organizacjach wsparcia pokrzywdzonych, treści art. 337a oraz możliwości zwrotu kosztów poniesionych w związku z udziałem w postępowaniu. Pouczenie należy wręczyć pokrzywdzonemu na piśmie; pokrzywdzony otrzymanie pouczenia potwierdza podpisem.
 
 § 3. Przed pierwszym przesłuchaniem poucza się świadka o jego uprawnieniach i obowiązkach określonych w art. 177-192a oraz dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka.
 
@@ -2104,7 +2136,7 @@ Art. 302. § 1. Osobom nie będącym stronami przysługuje zażalenie na postano
 
 Art. 303. Jeżeli zachodzi uzasadnione podejrzenie popełnienia przestępstwa, wydaje się z urzędu lub na skutek zawiadomienia o przestępstwie postanowienie o wszczęciu śledztwa, w którym określa się czyn będący przedmiotem postępowania oraz jego kwalifikację prawną.
 
-Art. 304. § 1. Każdy dowiedziawszy się o popełnieniu przestępstwa ściganego z urzędu ma społeczny obowiązek zawiadomić o tym prokuratora lub Policję. Przepisy art. 148 § 2a-2c oraz art. 156a stosuje się odpowiednio.
+Art. 304. § 1. Każdy, dowiedziawszy się o popełnieniu przestępstwa ściganego z urzędu, ma społeczny obowiązek zawiadomić o tym prokuratora lub Policję. Przepisy art. 148a oraz art. 156a stosuje się odpowiednio.
 
 § 2. Instytucje państwowe i samorządowe, które w związku ze swą działalnością dowiedziały się o popełnieniu przestępstwa ściganego z urzędu, są obowiązane niezwłocznie zawiadomić o tym prokuratora lub Policję oraz przedsięwziąć niezbędne czynności do czasu przybycia organu powołanego do ścigania przestępstw lub do czasu wydania przez ten organ stosownego zarządzenia, aby nie dopuścić do zatarcia śladów i dowodów przestępstwa.
 
@@ -2138,7 +2170,7 @@ Art. 306. § 1. Na postanowienie o odmowie wszczęcia śledztwa przysługuje za�
 
 3) osobie, która złożyła zawiadomienie o przestępstwie określonym w art. 228-231, art. 233, art. 235, art. 236, art. 245, art. 270-277, art. 278-294 lub w art. 296-306 Kodeksu karnego, jeżeli postępowanie karne wszczęto w wyniku jej zawiadomienia, a wskutek tego przestępstwa doszło do naruszenia jej praw.
 
-§ 1b. Uprawnionym do złożenia zażalenia, o którym mowa w § 1 i 1a, przysługuje prawo przejrzenia akt.
+§ 1b. Uprawnionym do złożenia zażalenia, o którym mowa w § 1 i 1a, przysługuje prawo przejrzenia akt. W celu przejrzenia akt prokurator może udostępnić akta w postaci elektronicznej.
 
 § 2. (uchylony)
 
@@ -2190,13 +2222,13 @@ Art. 311. § 1. Śledztwo prowadzi prokurator.
 
 § 2. Prokurator może powierzyć Policji przeprowadzenie śledztwa w całości lub w określonym zakresie albo dokonanie poszczególnych czynności śledztwa; w wypadkach określonych w art. 309 pkt 2 i 3 można powierzyć Policji jedynie dokonanie poszczególnych czynności śledztwa.
 
-§ 3. Utrwalanie przesłuchania świadków przez Policję następuje w formie protokołu ograniczonego do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności. Przepisu art. 148 § 2 zdanie pierwsze nie stosuje się.
+§ 3. Powierzenie przewidziane w § 2 nie może obejmować czynności związanych z przedstawieniem zarzutów, zmianą lub uzupełnieniem postanowienia o przedstawieniu zarzutów oraz zamknięciem śledztwa; może jednak mieć zastosowanie art. 308 § 2.
 
 § 4. W sytuacji, o której mowa w § 2, Policja może dokonać innych czynności, jeżeli wyłoni się taka potrzeba.
 
-§ 5. W sytuacji, o której mowa w § 4, Policja utrwala wypowiedzi świadka w formie notatki urzędowej. W wypadkach niecierpiących zwłoki Policja może sporządzić protokół, o którym mowa w § 3.
+§ 5. Prokurator może zastrzec do osobistego wykonania jakąkolwiek czynność śledztwa, a w szczególności czynności wymagające postanowienia.
 
-§ 6. Prokurator może zastrzec do osobistego wykonania jakąkolwiek czynność śledztwa.
+§ 6. (uchylony)
 
 § 7. W toku powierzonego śledztwa, Policja występuje z wnioskiem do prokuratora o przesłuchanie świadka, jeżeli jego zeznania mogą mieć szczególne znaczenie dla procesu.
 
@@ -2210,7 +2242,7 @@ Art. 313. § 1. Jeżeli dane istniejące w chwili wszczęcia śledztwa lub zebra
 
 § 2. Postanowienie o przedstawieniu zarzutów zawiera wskazanie podejrzanego, dokładne określenie zarzucanego mu czynu i jego kwalifikacji prawnej.
 
-§ 3. Podejrzany może do czasu zawiadomienia go o terminie zapoznania się z materiałami śledztwa żądać podania mu ustnie podstaw zarzutów, a także sporządzenia uzasadnienia na piśmie, o czym należy go pouczyć. Uzasadnienie doręcza się podejrzanemu i ustanowionemu obrońcy w terminie 14 dni.
+§ 3. Podejrzany może do czasu zawiadomienia go o terminie zaznajomienia z materiałami śledztwa żądać podania mu ustnie podstaw zarzutów, a także sporządzenia uzasadnienia na piśmie, o czym należy go pouczyć. Uzasadnienie doręcza się podejrzanemu i ustanowionemu obrońcy w terminie 14 dni.
 
 § 4. W uzasadnieniu należy w szczególności wskazać, jakie fakty i dowody zostały przyjęte za podstawę zarzutów.
 
@@ -2240,17 +2272,17 @@ Art. 320. (uchylony)
 
 ## Zamknięcie śledztwa
 
-Art. 321. § 1. Jeżeli istnieją podstawy do zamknięcia śledztwa, na wniosek podejrzanego, pokrzywdzonego, obrońcy lub pełnomocnika o umożliwienie końcowego zapoznania się z materiałami postępowania, prowadzący postępowanie powiadamia wnioskującego o możliwości przejrzenia akt i wyznacza mu termin do zapoznania się z nimi, zapewniając udostępnienie mu akt sprawy wraz z informacją, jakie materiały z tych akt, stosownie do wymogów określonych w art. 334 § 1, będą przekazane sądowi wraz z aktem oskarżenia, i pouczeniem go o uprawnieniu wskazanym w § 5, co odnotowuje się w protokole końcowego zapoznania się strony, obrońcy lub pełnomocnika z materiałami postępowania.
+Art. 321. § 1. Jeżeli istnieją podstawy do zamknięcia śledztwa, na wniosek podejrzanego lub jego obrońcy o końcowe zaznajomienie z materiałami postępowania, prowadzący postępowanie powiadamia podejrzanego i obrońcę o terminie końcowego zaznajomienia, pouczając ich o prawie uprzedniego przejrzenia akt w terminie odpowiednim do wagi lub zawiłości sprawy, określonym przez organ procesowy. W celu przejrzenia akt prokurator może udostępnić akta w postaci elektronicznej.
 
-§ 2. Prokurator może ograniczyć liczbę pokrzywdzonych, którym umożliwi końcowe zapoznanie się z materiałami postępowania, o którym mowa w § 1, jeżeli jest to konieczne dla zabezpieczenia prawidłowego toku postępowania. Przepis § 1 stosuje się odpowiednio, przy czym nie sporządza się protokołu.
+§ 2. Termin zaznajomienia podejrzanego z materiałami postępowania powinien być tak wyznaczony, aby od daty doręczenia zawiadomienia o nim podejrzanemu i jego obrońcy upłynęło co najmniej 7 dni.
 
-§ 3. Termin zapoznania się strony, obrońcy i pełnomocnika z materiałami śledztwa powinien być tak wyznaczony, aby od dnia doręczenia zawiadomienia o możliwości takiego zapoznania się upłynęło co najmniej 7 dni.
+§ 3. W czynnościach zaznajomienia podejrzanego z materiałami postępowania ma prawo uczestniczyć obrońca.
 
-§ 4. Nieusprawiedliwione niestawiennictwo podejrzanego, pokrzywdzonego, obrońcy i pełnomocnika w wyznaczonym terminie mimo prawidłowego doręczenia im zawiadomienia nie tamuje dalszego postępowania.
+§ 4. Nieusprawiedliwione niestawiennictwo podejrzanego lub jego obrońcy nie tamuje dalszego postępowania.
 
-§ 5. W terminie 3 dni od dnia zapoznania się z materiałami postępowania strony, obrońcy lub pełnomocnicy mogą składać wnioski o uzupełnienie śledztwa, a także o uzupełnienie materiału dowodowego, który ma być przekazany sądowi wraz z aktem oskarżenia, o określone dokumenty zawarte w aktach sprawy.
+§ 5. W terminie 3 dni od daty zaznajomienia podejrzanego z materiałami postępowania strony mogą składać wnioski o uzupełnienie śledztwa. Przepis art. 315 § 2 stosuje się odpowiednio.
 
-§ 6. Jeżeli nie zachodzi potrzeba uzupełnienia śledztwa, wydaje się postanowienie o jego zamknięciu.
+§ 6. Jeżeli nie zachodzi potrzeba uzupełnienia śledztwa, wydaje się postanowienie o jego zamknięciu i ogłasza się je lub o jego treści zawiadamia się podejrzanego oraz jego obrońcę.
 
 Art. 322. § 1. Jeżeli postępowanie nie dostarczyło podstaw do wniesienia aktu oskarżenia, a nie zachodzą warunki określone w art. 324, umarza się śledztwo bez konieczności uprzedniego zaznajomienia z materiałami postępowania i jego zamknięcia.
 
@@ -2278,7 +2310,7 @@ Art. 325. Postanowienie o zawieszeniu śledztwa, jeżeli nie zostało wydane prz
 
 ## Dochodzenie
 
-Art. 325a. § 1. Dochodzenie prowadzi Policja lub organy, o których mowa w art. 312, chyba że ze względu na wagę lub zawiłość sprawy prokurator postanowi o prowadzeniu w sprawie własnego dochodzenia.
+Art. 325a. § 1. Dochodzenie prowadzi Policja lub organy, o których mowa w art. 312, chyba że prowadzi je prokurator.
 
 § 2. Przepisy dotyczące śledztwa stosuje się odpowiednio do dochodzenia, jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
 
@@ -2302,11 +2334,11 @@ Art. 325e. § 1. Postanowienia o wszczęciu dochodzenia, odmowie wszczęcia doch
 
 § 1b. W razie złożenia wniosku, o którym mowa w art. 59a Kodeksu karnego, postanowienie o umorzeniu dochodzenia wydaje prokurator.
 
-§ 2. Postanowienia, o których mowa w § 1, nie wymagają zatwierdzenia przez prokuratora, z wyjątkiem postanowienia o umorzeniu dochodzenia prowadzonego przeciwko osobie i postanowienia o zawieszeniu postępowania. Prokurator stosuje art. 323; nie dotyczy to sprawy, którą po umorzeniu wpisano do rejestru przestępstw.
+§ 2. Postanowienia, o których mowa w § 1, z wyjątkiem postanowienia o wszczęciu dochodzenia oraz umorzeniu i wpisaniu sprawy do rejestru przestępstw, zatwierdza prokurator. Przepisy art. 323 stosuje prokurator, a w sprawie, którą po umorzeniu wpisano do rejestru przestępstw - Policja.
 
 § 3. (uchylony)
 
-§ 4. Zażalenie na postanowienie o odmowie wszczęcia dochodzenia oraz o umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw wnosi się do prokuratora właściwego do sprawowania nadzoru nad dochodzeniem. Jeżeli prokurator nie przychyli się do zażalenia, kieruje je do sądu.
+§ 4. Zażalenie na postanowienie o umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw wnosi się do prokuratora właściwego do sprawowania nadzoru nad dochodzeniem. Jeżeli prokurator nie przychyli się do zażalenia, kieruje je do sądu.
 
 Art. 325f. § 1. Jeżeli dane uzyskane w toku czynności, o których mowa w art. 307 § 1 lub art. 308 § 1, lub prowadzonego przez okres co najmniej 5 dni dochodzenia, nie stwarzają dostatecznych podstaw do wykrycia sprawcy w drodze dalszych czynności procesowych, można wydać postanowienie o umorzeniu dochodzenia i wpisaniu sprawy do rejestru przestępstw.
 
@@ -2324,11 +2356,11 @@ Art. 325g. § 1. Nie jest wymagane sporządzenie postanowienia o przedstawieniu 
 
 Art. 325h. Dochodzenie można ograniczyć do ustalenia, czy zachodzą wystarczające podstawy do wniesienia aktu oskarżenia lub innego zakończenia postępowania. Należy jednak dokonać czynności przewidzianych w art. 313, 314 oraz w art. 321, przesłuchać podejrzanego i pokrzywdzonego oraz przeprowadzić i utrwalić w protokołach czynności, których nie będzie można powtórzyć. Utrwalenie innych czynności dowodowych następuje w formie protokołu ograniczonego do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności; przepisu art. 148 § 2 zdanie pierwsze nie stosuje się.
 
-Art. 325i. § 1. Dochodzenie powinno być ukończone w ciągu 2 miesięcy. Prokurator może przedłużyć ten okres do 3 miesięcy, a w uzasadnionych wypadkach - na dalszy czas oznaczony, nie dłuższy jednak niż rok. W wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, prokurator bezpośrednio przełożony nad prokuratorem prowadzącym lub nadzorującym dochodzenie może przedłużyć jego okres na dalszy czas oznaczony.
+Art. 325i. § 1. Dochodzenie powinno być ukończone w ciągu 2 miesięcy. Prokurator może przedłużyć ten okres do 3 miesięcy, a w wypadkach szczególnie uzasadnionych - na dalszy czas oznaczony.
 
 § 2. (uchylony)
 
-§ 3. Uprawnienia prokuratora określone w art. 335 § 1, art. 336 i 387 § 2 przysługują także organom, o których mowa w art. 325d.
+§ 3. Uprawnienia prokuratora określone w art. 335, art. 336 i art. 387 § 2 przysługują także innym niż prokurator organom uprawnionym do wnoszenia i popierania oskarżenia w sprawach o przestępstwa ścigane z oskarżenia publicznego.
 
 ## Rozdział 37
 
@@ -2360,7 +2392,7 @@ Art. 327. § 1. Umorzone postępowanie przygotowawcze może być w każdym czasi
 
 Art. 328. § 1. Prokurator Generalny może uchylić prawomocne postanowienie o umorzeniu postępowania przygotowawczego w stosunku do osoby, która występowała w charakterze podejrzanego, jeżeli stwierdzi, że umorzenie postępowania było niezasadne. Nie dotyczy to wypadku, w którym sąd utrzymał w mocy postanowienie o umorzeniu.
 
-§ 2. Po upływie 6 miesięcy od daty uprawomocnienia się postanowienia o umorzeniu Prokurator Generalny może uchylić lub zmienić postanowienie albo jego uzasadnienie jedynie na korzyść podejrzanego.
+§ 2. Po upływie roku od daty uprawomocnienia się postanowienia o umorzeniu Prokurator Generalny może uchylić lub zmienić postanowienie albo jego uzasadnienie jedynie na korzyść podejrzanego.
 
 ## Rozdział 38
 
@@ -2398,19 +2430,19 @@ Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
 4) wskazanie przepisów ustawy karnej, pod które zarzucany czyn podpada,
 
-5) wskazanie sądu właściwego do rozpoznania sprawy i trybu postępowania,
+5) wskazanie sądu właściwego do rozpoznania sprawy.
 
-6) informację o złożeniu przez pokrzywdzonego wniosku, o którym mowa w art. 59a Kodeksu karnego.
+6) (uchylony)
 
-§ 2. Do aktu oskarżenia można dołączyć jego uzasadnienie, w którym przytacza się fakty i dowody, na których oskarżenie się opiera, a w miarę potrzeby wyjaśnia podstawę prawną oskarżenia i omawia okoliczności, na które powołuje się oskarżony w swej obronie.
+§ 2. Do aktu oskarżenia dołącza się jego uzasadnienie, przytaczające fakty i dowody, na których oskarżenie się opiera, a w miarę potrzeby wyjaśniające podstawę prawną oskarżenia i omawiające okoliczności, na które powołuje się oskarżony w swej obronie.
 
-Art. 333. § 1. Akt oskarżenia powinien także zawierać wykaz dowodów, o których przeprowadzenie podczas rozprawy głównej oskarżyciel wnosi, wraz z określeniem dla każdego dowodu, jakie okoliczności mają być udowodnione, a w razie potrzeby także wraz ze wskazaniem sposobu i kolejności przeprowadzenia dowodów. Wykaz powinien być usystematyzowany według rodzajów czynności dowodowych, w szczególności zawierać odrębne listy:
+§ 3. Jeżeli postępowanie przygotowawcze zakończyło się w formie dochodzenia, akt oskarżenia może nie zawierać uzasadnienia.
 
-1) osób, których wezwania na rozprawę oskarżyciel żąda,
+Art. 333. § 1. Akt oskarżenia powinien także zawierać:
 
-2) dokumentów, których odczytania, odtworzenia bądź ujawnienia domaga się oskarżyciel,
+1) listę osób, których wezwania oskarżyciel żąda,
 
-3) dowodów rzeczowych, podlegających oględzinom.
+2) wykaz innych dowodów, których przeprowadzenia na rozprawie głównej domaga się oskarżyciel.
 
 § 2. Prokurator może wnieść o zaniechanie wezwania i odczytanie na rozprawie zeznań świadków przebywających za granicą lub mających stwierdzić okoliczności, którym oskarżony w wyjaśnieniach swych nie zaprzeczył, a okoliczności te nie są tak doniosłe, aby konieczne było bezpośrednie przesłuchanie świadków na rozprawie. Nie dotyczy to osób wymienionych w art. 182.
 
@@ -2418,35 +2450,31 @@ Art. 333. § 1. Akt oskarżenia powinien także zawierać wykaz dowodów, o któ
 
 § 4. Jeżeli dane uzyskane w toku postępowania przygotowawczego wskazują na istnienie podstaw do nałożenia na określony podmiot zobowiązania, o którym mowa w art. 52 Kodeksu karnego, prokurator dołącza do aktu oskarżenia wniosek o takie zobowiązanie, wnosząc też o zawiadomienie tego podmiotu o terminie rozprawy. Wniosek powinien zawierać uzasadnienie.
 
-Art. 334. § 1. Z aktem oskarżenia przekazuje się sądowi jedynie materiały postępowania przygotowawczego związane z kwestią odpowiedzialności osób wskazanych w tym akcie za czyny w nim zarzucane, obejmujące:
+Art. 334. § 1. Z aktem oskarżenia przesyła się sądowi akta postępowania przygotowawczego wraz z załącznikami.
 
-1) postanowienia i zarządzenia dotyczące tych osób wydane w toku postępowania,
+§ 2. Do aktu oskarżenia dołącza się także:
 
-2) protokoły z czynności dowodowych i załączniki do nich przewidziane przez ustawę,
+1) załącznik adresowy do akt sprawy,
 
-3) opinie i dokumenty urzędowe i prywatne uzyskane lub złożone do akt sprawy.
+2) po jednym odpisie tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego.
 
-§ 2. Na żądanie strony, zgłoszone w trybie wskazanym w art. 321 § 5, oskarżyciel publiczny dołącza do aktu oskarżenia również inne, wskazane w tym żądaniu, materiały postępowania przygotowawczego.
-
-§ 3. Protokoły przesłuchania świadków, których wezwania na rozprawę żąda oskarżyciel, przekazuje się sądowi w wyodrębnionym zbiorze dokumentów.
-
-§ 4. Do aktu oskarżenia dołącza się także po jednym odpisie tego aktu dla każdego oskarżonego.
-
-§ 5. Jeżeli do aktu oskarżenia dołączono wniosek, o którym mowa w art. 333 § 4, dołącza się do niego także po jednym odpisie tego wniosku dla podmiotu, którego on dotyczy, oraz dla oskarżonego, któremu zarzuca się przestępstwo, z którego podmiot ten miał uzyskać korzyść majątkową, a także odpis aktu oskarżenia dla podmiotu, którego ten wniosek dotyczy.
-
-§ 6. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 335, art. 338a i art. 387 oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o uprawnieniach związanych z dochodzeniem roszczeń majątkowych oraz o treści przepisu art. 49a, a w razie potrzeby także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
+§ 3. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 343 i art. 343a oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o treści przepisu art. 49a, a także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
 
 Art. 335. § 1. Jeżeli oskarżony przyznaje się do winy, a w świetle jego wyjaśnień okoliczności popełnienia przestępstwa i wina nie budzą wątpliwości, a postawa oskarżonego wskazuje, że cele postępowania zostaną osiągnięte, można zaniechać przeprowadzenia dalszych czynności. Jeżeli zachodzi potrzeba oceny wiarygodności złożonych wyjaśnień, czynności dowodowych dokonuje się jedynie w niezbędnym do tego zakresie. W każdym jednak wypadku, jeżeli jest to konieczne dla zabezpieczenia śladów i dowodów przestępstwa przed ich utratą, zniekształceniem lub zniszczeniem, należy przeprowadzić w niezbędnym zakresie czynności procesowe, a zwłaszcza dokonać oględzin, w razie potrzeby z udziałem biegłego, przeszukania lub czynności wymienionych w art. 74 § 2 pkt 1 w stosunku do osoby podejrzanej, a także przedsięwziąć wobec niej inne niezbędne czynności, nie wyłączając pobrania krwi, włosów i wydzielin organizmu. Prokurator, zamiast z aktem oskarżenia, występuje do sądu z wnioskiem o wydanie na posiedzeniu wyroku skazującego i orzeczenie uzgodnionych z oskarżonym kar lub innych środków przewidzianych za zarzucany mu występek, uwzględniających również prawnie chronione interesy pokrzywdzonego. Uzgodnienie może obejmować także wydanie określonego rozstrzygnięcia w przedmiocie poniesienia kosztów procesu.
 
-§ 2. Prokurator może dołączyć do aktu oskarżenia wniosek o wydanie na posiedzeniu wyroku skazującego i orzeczenie uzgodnionych z oskarżonym kar lub innych środków przewidzianych za zarzucany mu występek, uwzględniających też prawnie chronione interesy pokrzywdzonego, jeżeli okoliczności popełnienia przestępstwa i wina oskarżonego nie budzą wątpliwości, a oświadczenia dowodowe złożone przez oskarżonego nie są sprzeczne z dokonanymi ustaleniami. Do wniosku stosuje się odpowiednio § 1 zdanie piąte i § 3 zdanie drugie. Do aktu oskarżenia nie stosuje się przepisów art. 333 § 1 i 2.
+§ 1a. Do wniosku, o którym mowa w § 1, stosuje się odpowiednio przepisy dotyczące aktu oskarżenia zawarte w rozdziale 40, z wyjątkiem art. 344a.
 
-§ 3. Wniosek, o którym mowa w § 1, powinien zawierać dane wskazane w art. 332 § 1 pkt 1-5. Uzasadnienie wniosku ogranicza się do wskazania dowodów świadczących o tym, że okoliczności popełnienia czynu i wina oskarżonego nie budzą wątpliwości oraz że cele postępowania zostaną osiągnięte bez przeprowadzenia rozprawy. Z wnioskiem przekazuje się do sądu materiały postępowania przygotowawczego. Stronom, obrońcom i pełnomocnikom przysługuje prawo do przejrzenia akt sprawy, o czym należy ich pouczyć.
+§ 2. Prokurator może dołączyć do aktu oskarżenia wniosek o wydanie na posiedzeniu wyroku skazującego i orzeczenie uzgodnionych z oskarżonym kar lub innych środków przewidzianych za zarzucany mu występek, uwzględniających też prawnie chronione interesy pokrzywdzonego, jeżeli okoliczności popełnienia przestępstwa i wina oskarżonego nie budzą wątpliwości, oświadczenia dowodowe złożone przez oskarżonego nie są sprzeczne z dokonanymi ustaleniami, a postawa oskarżonego wskazuje, że cele postępowania zostaną osiągnięte. Do wniosku stosuje się odpowiednio przepisy § 1 zdanie piąte i § 3 zdanie drugie. Do aktu oskarżenia nie stosuje się przepisów art. 333 § 1 i 2.
+
+§ 2a. Prokurator, uzgadniając z oskarżonym treść wniosku, o którym mowa w § 1 lub 2, poucza go o treści art. 447 § 5. O pouczeniu zamieszcza się adnotację w aktach sprawy.
+
+§ 3. Wniosek, o którym mowa w § 1, powinien zawierać dane wskazane w art. 332 § 1. Uzasadnienie wniosku ogranicza się do wskazania dowodów świadczących o tym, że okoliczności popełnienia czynu i wina oskarżonego nie budzą wątpliwości oraz że cele postępowania zostaną osiągnięte bez przeprowadzenia rozprawy. Przepisy art. 333 § 3 i art. 334 stosuje się odpowiednio. Stronom, obrońcom i pełnomocnikom przysługuje prawo do przejrzenia akt sprawy, o czym należy ich pouczyć.
 
 § 4. W wypadku gdy sąd, nie uwzględniając wniosku, o którym mowa w § 1, zwrócił sprawę prokuratorowi, ponowne wystąpienie z takim wnioskiem jest możliwe, jeżeli zwrot nastąpił z przyczyn wskazanych w art. 343 § 1, 2 lub 3. Zwrot sprawy nie stoi też na przeszkodzie wystąpieniu następnie z wnioskiem, o którym mowa w § 2.
 
 Art. 336. § 1. Jeżeli spełnione są przesłanki uzasadniające warunkowe umorzenie postępowania, prokurator może zamiast aktu oskarżenia sporządzić i skierować do sądu wniosek o takie umorzenie.
 
-§ 2. Do wniosku stosuje się odpowiednio przepisy art. 332 § 1 pkt 1, 2 i 4-6. Uzasadnienie wniosku można ograniczyć do wskazania dowodów świadczących o tym, że wina oskarżonego nie budzi wątpliwości, a nadto okoliczności przemawiających za warunkowym umorzeniem.
+§ 2. Do wniosku stosuje się odpowiednio przepisy art. 332 § 1 pkt 1, 2, 4 i 5. Uzasadnienie wniosku można ograniczyć do wskazania dowodów świadczących o tym, że wina oskarżonego nie budzi wątpliwości, a ponadto okoliczności przemawiających za warunkowym umorzeniem.
 
 § 3. Prokurator może wskazać proponowany okres próby, obowiązki, które należy nałożyć na oskarżonego i, stosownie do okoliczności, wnioski co do dozoru.
 
@@ -2462,19 +2490,23 @@ Art. 336. § 1. Jeżeli spełnione są przesłanki uzasadniające warunkowe umor
 
 ## Wstępna kontrola oskarżenia
 
-Art. 337. § 1. Jeżeli akt oskarżenia nie odpowiada warunkom formalnym wymienionym w art. 119, art. 332, art. 333 lub art. 335, a także gdy nie zostały spełnione warunki wymienione w art. 334, prezes sądu zwraca go oskarżycielowi w celu usunięcia braków w terminie 7 dni od jego doręczenia. Jeżeli do aktu oskarżenia dołączono wniosek, o którym mowa w art. 333 § 4, a wniosek ten nie odpowiada warunkom formalnym określonym w tym przepisie albo w art. 119, prezes sądu zwraca go oskarżycielowi publicznemu w celu usunięcia tych braków w terminie 7 dni od jego doręczenia.
+Art. 337. § 1. Jeżeli akt oskarżenia nie odpowiada warunkom formalnym wymienionym w art. 119, art. 332, art. 333 lub art. 335, a także jeżeli nie zostały spełnione warunki wymienione w art. 334, prezes sądu zwraca go oskarżycielowi w celu usunięcia braków w terminie 7 dni.
 
-§ 1a. Jeżeli nie dokonano czynności, o których mowa w art. 321, prezes sądu zwraca akt oskarżenia oskarżycielowi publicznemu wraz z aktami sprawy, wskazując termin do ich wykonania.
+§ 1a. (uchylony)
 
-§ 2. Na zarządzenie, o którym mowa w § 1 i 1a, oskarżycielowi przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.
+§ 2. Na zarządzenie, o którym mowa w § 1, oskarżycielowi przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.
 
 § 3. Oskarżyciel publiczny, który nie wnosi zażalenia, jest obowiązany wnieść w terminie wskazanym w § 1 poprawiony lub uzupełniony akt oskarżenia.
 
-§ 4. Oskarżyciel publiczny, który nie wnosi zażalenia, jest obowiązany wnieść w terminie wskazanym w § 1a akt oskarżenia uzupełniony o wzmiankę o wykonaniu czynności, o których mowa w art. 321, lub wystąpić o przedłużenie terminu do ich wykonania.
+§ 4. (uchylony)
 
-Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie jego odpisu oskarżonemu, wzywając do składania wniosków dowodowych w terminie 7 dni od doręczenia mu aktu oskarżenia, a także pouczając o prawie do złożenia wniosku o zobowiązanie prokuratora do uzupełnienia materiałów postępowania przygotowawczego dołączonych do aktu oskarżenia o określone dokumenty zawarte w aktach tego postępowania, gdy ma to znaczenie dla interesu oskarżonego.
+Art. 337a. § 1. Na wniosek pokrzywdzonego należy poinformować go o dacie i miejscu rozprawy albo posiedzenia, o którym mowa w art. 339 § 3 pkt 1 i 2, art. 341 lub art. 343, oraz o zarzutach oskarżenia i ich kwalifikacji prawnej.
 
-§ 1a. Oskarżonego poucza się również o treści przepisów art. 80a, art. 291 § 3, art. 338a, art. 341 § 1, art. 349 § 8, art. 374, art. 376, art. 377 i art. 422 oraz o tym, że w zależności od wyniku procesu oskarżony może być obciążony kosztami wyznaczenia obrońcy z urzędu.
+§ 2. Jeżeli wnioski, o których mowa w § 1, złożyło tylu pokrzywdzonych, że ich indywidualne poinformowanie spowodowałoby poważne utrudnienie w prowadzeniu postępowania, informację zamieszcza się przez ogłoszenie na stronie internetowej sądu. W informacji wskazuje się sygnaturę akt sprawy, a nie podaje się danych osobowych zawartych w zarzutach.
+
+Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie jego odpisu oskarżonemu, wzywając do składania wniosków dowodowych w terminie 7 dni od daty doręczenia mu aktu oskarżenia.
+
+§ 1a. Oskarżonego poucza się również o treści przepisów art. 291 § 3, art. 338a, art. 341 § 1, art. 349 § 8, art. 374, art. 376, art. 377 i art. 422 oraz o tym, że wniosek o wyznaczenie obrońcy z urzędu powinien być złożony najpóźniej w terminie 7 dni od daty doręczenia wezwania albo zawiadomienia o terminie rozprawy albo posiedzenia, o którym mowa w art. 341 lub art. 343, jak również o tym, że w zależności od wyniku procesu oskarżony może być obciążony kosztami wyznaczenia obrońcy z urzędu.
 
 § 1b. Jeżeli akt oskarżenia zawiera wniosek, o którym mowa w art. 335 § 1, jego odpis doręcza się ujawnionemu pokrzywdzonemu.
 
@@ -2484,7 +2516,7 @@ Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes są
 
 § 4. Jeżeli do aktu oskarżenia dołączono wniosek, o którym mowa w art. 333 § 4, a akt oskarżenia i wniosek odpowiadają warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie odpisu aktu oskarżenia i wniosku podmiotowi, którego wniosek ten dotyczy, pouczając go o treści art. 156 § 1 i wzywając do składania wniosków dowodowych w terminie 7 dni od doręczenia mu tych dokumentów.
 
-Art. 338a. Oskarżony może przed doręczeniem mu zawiadomienia o terminie rozprawy złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego bez przeprowadzenia postępowania dowodowego.
+Art. 338a. Oskarżony, któremu zarzucono przestępstwo zagrożone karą nieprzekraczającą 15 lat pozbawienia wolności, może przed doręczeniem mu zawiadomienia o terminie rozprawy złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego, orzeczenie przepadku lub środka kompensacyjnego bez przeprowadzenia postępowania dowodowego. Wniosek może również dotyczyć wydania określonego rozstrzygnięcia w przedmiocie poniesienia kosztów procesu.
 
 Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
@@ -2492,11 +2524,11 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 2) zachodzi potrzeba rozważenia kwestii warunkowego umorzenia postępowania,
 
-3) akt oskarżenia zawiera wniosek, o którym mowa w art. 335,
+3) do aktu oskarżenia dołączono wniosek, o którym mowa w art. 335 § 2,
 
 3a) prokurator złożył wniosek, o którym mowa w art. 335 § 1,
 
-4) oskarżony, któremu zarzucono występek, przed doręczeniem mu zawiadomienia o wyznaczeniu rozprawy złożył wniosek, o którym mowa w art. 338a,
+4) (uchylony)
 
 5) zachodzi potrzeba rozważenia kwestii umorzenia postępowania wskutek złożenia wniosku, o którym mowa w art. 59a Kodeksu karnego.
 
@@ -2510,6 +2542,8 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 3) wydania postanowienia o niewłaściwości sądu lub o zmianie wskazanego w akcie oskarżenia trybu postępowania,
 
+3a) zwrotu sprawy prokuratorowi w celu usunięcia istotnych braków postępowania przygotowawczego,
+
 4) (uchylony)
 
 5) wydania postanowienia o zawieszeniu postępowania,
@@ -2517,6 +2551,8 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 6) wydania postanowienia w przedmiocie tymczasowego aresztowania lub innego środka przymusu,
 
 7) wydania wyroku nakazowego.
+
+§ 3a. Prezes sądu może skierować sprawę na posiedzenie, jeżeli oskarżony, któremu zarzucono przestępstwo zagrożone karą nieprzekraczającą 15 lat pozbawienia wolności, przed doręczeniem mu zawiadomienia o wyznaczeniu rozprawy złożył wniosek, o którym mowa w art. 338a, a prezes sądu uzna, że cele postępowania nie sprzeciwiają się rozpoznaniu sprawy na posiedzeniu.
 
 § 4. Prezes sądu kieruje sprawę na posiedzenie ponadto, gdy zachodzi potrzeba rozważenia możliwości przekazania jej do postępowania mediacyjnego; przepis art. 23a stosuje się odpowiednio.
 
@@ -2544,13 +2580,13 @@ W terminie 7 dni prokurator dokonuje czynności określonych w art. 333 § 1-2.
 
 Art. 342. § 1. W wyroku warunkowo umarzającym postępowanie należy dokładnie określić czyn oskarżonego, wskazać przepis ustawy karnej, pod który czyn podpada, oraz oznaczyć okres próby.
 
-§ 2. W wyroku sąd określa także nałożone na oskarżonego obowiązki oraz sposób i termin ich wykonania, a w razie uznania za celowe - również dozór kuratora, osoby godnej zaufania albo instytucji lub organizacji społecznej.
+§ 2. W wyroku sąd określa także nałożone na oskarżonego obowiązki oraz sposób i termin ich wykonania albo zamiast tych obowiązków orzeka nawiązkę, a w razie uznania za celowe - orzeka świadczenie pieniężne lub zakaz prowadzenia pojazdów, dozór kuratora, osoby godnej zaufania albo instytucji lub organizacji społecznej.
 
 § 3. Wyrok powinien w razie potrzeby zawierać rozstrzygnięcie co do dowodów rzeczowych. Sąd stosuje odpowiednio art. 230 § 2 i 3 oraz art. 231-233, uwzględniając potrzebę zabezpieczenia dowodów na wypadek podjęcia postępowania.
 
 § 4. Zawarte w wyroku rozstrzygnięcie, o którym mowa w § 3, może być zaskarżone zażaleniem przez osoby wskazane w art. 323 § 2.
 
-§ 5. Wyrok doręcza się także pokrzywdzonemu.
+§ 5. (uchylony)
 
 Art. 343. § 1. Uwzględniając wniosek, o którym mowa w art. 335, sąd może zastosować nadzwyczajne złagodzenie kary, warunkowo zawiesić jej wykonanie albo odstąpić od wymierzenia kary, orzekając środek karny wymieniony w art. 39 Kodeksu karnego.
 
@@ -2572,17 +2608,27 @@ Art. 343. § 1. Uwzględniając wniosek, o którym mowa w art. 335, sąd może z
 
 § 5. Prokurator, oskarżony i pokrzywdzony, a gdy do aktu oskarżenia dołączono wniosek, o którym mowa w art. 333 § 4, także podmiot, którego ten wniosek dotyczy, mają prawo wziąć udział w posiedzeniu. Pokrzywdzony może najpóźniej na tym posiedzeniu złożyć oświadczenie, o którym mowa w art. 54 § 1. Udział podmiotów wskazanych w zdaniu pierwszym w posiedzeniu jest obowiązkowy, jeżeli prezes sądu lub sąd tak zarządzi.
 
+§ 5a. Przed uwzględnieniem wniosku, o którym mowa w art. 335, sąd poucza oskarżonego o treści art. 447 § 5.
+
 § 6. Sąd, uwzględniając wniosek, skazuje oskarżonego wyrokiem.
 
 § 7. Jeżeli sąd uzna, że nie zachodzą podstawy do uwzględnienia wniosku, sprawa podlega rozpoznaniu na zasadach ogólnych. W terminie 7 dni od dnia posiedzenia prokurator dokonuje czynności określonych w art. 333 § 1 i 2.
 
 Art. 343a. § 1. W wypadku złożenia przez oskarżonego, któremu zarzucono występek, wniosku, o którym mowa w art. 338a, o terminie posiedzenia zawiadamia się strony i pokrzywdzonego, przesyłając im odpis wniosku.
 
-§ 2. Sąd uwzględnia wniosek, jeżeli okoliczności popełnienia przestępstwa nie budzą wątpliwości, a postawa oskarżonego wskazuje, że cele postępowania zostaną osiągnięte. Uwzględnienie wniosku jest możliwe tylko wówczas, gdy nie sprzeciwi się temu prokurator. Przepis art. 343 stosuje się odpowiednio.
+§ 2. Sąd może uwzględnić wniosek, jeżeli okoliczności popełnienia przestępstwa i wina nie budzą wątpliwości, a postawa oskarżonego wskazuje, że cele postępowania zostaną osiągnięte. Uwzględnienie wniosku jest możliwe tylko wówczas, gdy nie sprzeciwi się temu prokurator. Przepis art. 343 stosuje się odpowiednio.
 
 § 3. W razie złożenia kolejnego wniosku podlega on rozpoznaniu na rozprawie.
 
 Art. 344. Jeżeli oskarżony jest tymczasowo aresztowany, sąd z urzędu rozstrzyga o utrzymaniu, zmianie lub uchyleniu tego środka. W razie potrzeby orzeka także o innych środkach zapobiegawczych.
+
+Art. 344a. § 1. Sąd przekazuje sprawę prokuratorowi w celu uzupełnienia śledztwa lub dochodzenia, jeżeli akta sprawy wskazują na istotne braki tego postępowania, zwłaszcza na potrzebę poszukiwania dowodów, zaś dokonanie niezbędnych czynności przez sąd powodowałoby znaczne trudności.
+
+§ 2. Przekazując sprawę prokuratorowi, sąd wskazuje kierunek uzupełnienia, a w razie potrzeby także odpowiednie czynności, jakie należy przedsięwziąć.
+
+§ 3. Na postanowienie, o którym mowa w § 1, służy stronom zażalenie.
+
+Art. 344b. Po uzupełnieniu śledztwa lub dochodzenia oskarżyciel publiczny składa nowy akt oskarżenia lub podtrzymuje poprzedni, kieruje do sądu wniosek o warunkowe umorzenie postępowania albo postępowanie umarza.
 
 Art. 345. (uchylony)
 
@@ -2608,7 +2654,7 @@ Art. 349. § 1. Jeżeli przewidywany zakres postępowania dowodowego uzasadnia p
 
 § 6. Stanowisko w przedmiocie planowania i organizacji rozprawy głównej obejmuje wnioski dowodowe oraz informacje i oświadczenia, w szczególności o proponowanych terminach rozpraw i ich przedmiocie, terminach usprawiedliwionej nieobecności uczestników procesu, a także oświadczenia wskazujące na potrzebę wezwania na rozprawę główną biegłych, kuratora sądowego, sprawdzenia danych o karalności oskarżonego oraz inne oświadczenia dotyczące okoliczności istotnych dla sprawnego przeprowadzenia dalszego postępowania.
 
-§ 7. Na posiedzeniu przewodniczący składu orzekającego, biorąc pod uwagę stanowiska w przedmiocie planowania i organizacji rozprawy głównej przedstawione przez strony, pełnomocników i obrońców, rozstrzyga w przedmiocie wniosków dowodowych i kolejności ich przeprowadzenia, przebiegu i organizacji rozprawy głównej oraz wyznacza jej terminy, a także podejmuje inne niezbędne rozstrzygnięcia. Przepisy art. 350 § 2 i 3 stosuje się odpowiednio.
+§ 7. Na posiedzeniu sąd rozstrzyga w przedmiocie wniosków dowodowych, a przewodniczący składu orzekającego, biorąc pod uwagę stanowiska w przedmiocie planowania i organizacji rozprawy głównej przedstawione przez strony, pełnomocników i obrońców, rozstrzyga w przedmiocie kolejności przeprowadzenia dowodów, przebiegu i organizacji rozprawy głównej oraz wyznacza jej terminy, a także podejmuje inne niezbędne rozstrzygnięcia. Przepisy art. 350 § 2-4 stosuje się odpowiednio.
 
 § 8. Ogłoszenie zarządzenia o wyznaczeniu terminów rozprawy ma skutek równoznaczny z wezwaniem obecnych uczestników postępowania do udziału w rozprawie albo zawiadomieniem o jej terminach.
 
@@ -2624,23 +2670,41 @@ Art. 350. § 1. W sprawach, w których nie wyznaczono posiedzenia, o którym mow
 
 § 3. Co do oskarżonego pozbawionego wolności należy wydać zarządzenie o doprowadzeniu go na rozprawę w celu udziału w czynnościach, o których mowa w art. 374 § 1a, a także jeśli złożył on wniosek, o którym mowa w art. 353 § 3, albo gdy jego obecność na rozprawie została uznana za obowiązkową.
 
-Art. 351. § 1. Sędziego albo sędziów powołanych do orzekania w sprawie wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów danego sądu lub wydziału. Odstępstwo od tej kolejności jest dopuszczalne tylko z powodu choroby sędziego lub z innej ważnej przyczyny, co należy zaznaczyć w zarządzeniu o wyznaczeniu rozprawy.
+Art. 351. § 1. Sędziego powołanego do orzekania w sprawie w składzie jednoosobowym albo sędziego sprawozdawcę wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów orzekających w danym sądzie lub wydziale. Odstępstwo od tej kolejności jest dopuszczalne tylko w formie pominięcia sędziego z powodu jego dłuższej choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych, bądź też ważnej przyczyny wynikającej z organizacji pracy w sądzie, co należy zaznaczyć w zarządzeniu o wyznaczeniu sędziego albo członków składu orzekającego.
 
-§ 2. Gdy w akcie oskarżenia zarzuca się popełnienie zbrodni zagrożonej karą 25 lat pozbawienia wolności albo dożywotniego pozbawienia wolności, wyznaczenia składu orzekającego dokonuje się na wniosek prokuratora lub obrońcy w drodze losowania, przy którym mają oni prawo być obecni. Prokurator może złożyć wniosek nie później niż w ciągu 7 dni po wniesieniu do sądu aktu oskarżenia, a obrońca w ciągu 7 dni od dnia doręczenia mu odpisu aktu oskarżenia.
+§ 2. Jeżeli do orzekania w sprawie należy powołać więcej niż jednego sędziego, kolejnego albo kolejnych sędziów wyznacza się w drodze losowania. Sędzia wyznaczony w drodze losowania podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie niniejszego paragrafu, aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1.
 
-§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, szczegółowe zasady wyznaczania i losowania składu orzekającego, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału.
+§ 3. Gdy w akcie oskarżenia zarzuca się popełnienie zbrodni zagrożonej karą 25 lat pozbawienia wolności albo dożywotniego pozbawienia wolności, wyznaczenia składu orzekającego dokonuje się na wniosek prokuratora lub obrońcy w drodze losowania. Sędzia wyznaczony w drodze losowania podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie niniejszego paragrafu aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1. Prokurator może złożyć wniosek w akcie oskarżenia, a obrońca w ciągu 3 dni od dnia doręczenia mu odpisu aktu oskarżenia.
 
-Art. 352. Przewodniczący składu orzekającego po rozważeniu wniosków stron dopuszcza dowody i zarządza ich sprowadzenie na rozprawę. Przepis art. 368 stosuje się odpowiednio.
+§ 4. Jeżeli sędzia wyznaczony w myśl przepisów § 1-3 nie może orzekać w sprawie z powodu przeszkody procesowej, przeszkody wynikającej z przepisów prawa o ustroju sądów, jego długotrwałej choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych, do orzekania w sprawie w jego miejsce wyznacza się innego sędziego w drodze losowania.
+
+§ 5. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 1 podlega z tego powodu jednokrotnemu pominięciu w kolejności wyznaczania do orzekania w trybie § 1. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 2 podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie § 4 w celu zastąpienia sędziego wyznaczonego w myśl § 2 aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 3 podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie § 4 w celu zastąpienia sędziego wyznaczonego w myśl § 3 aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1.
+
+§ 6. Jeżeli po wyznaczeniu składu orzekającego w myśl art. 349 § 1 albo art. 350 § 1 sprawa, zgodnie z przepisami postępowania, ma być rozpoznana w składzie złożonym z większej liczby sędziów, do orzekania w tej sprawie wyznacza się sędziego lub sędziów w drodze losowania. W takim wypadku sędzia wyznaczony do orzekania w sprawie podlega z tego powodu jednokrotnemu pominięciu w kolejności wyznaczania do orzekania w trybie § 1.
+
+§ 7. Od udziału w losowaniach wskazanych w § 2-6 wyłączeni są sędziowie, o których mowa w § 1 zdanie drugie.
+
+§ 8. Minister Sprawiedliwości określi, w drodze rozporządzenia:
+
+1) tryb wyznaczania i losowania składu orzekającego, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału oraz zapewnienia obiektywizmu przy przeprowadzaniu losowania, w szczególności poprzez udział w tej czynności osób niemających interesu prawnego ani faktycznego w wyniku losowania, możliwość wyznaczania i losowania składu orzekającego przy użyciu systemu informatycznego oraz możliwość rejestrowania obrazu albo obrazu i dźwięku z przebiegu losowania, warunki tego rejestrowania oraz przechowywania i udostępniania zapisów nagrań;
+
+2) warunki uznania choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych za dłuższą lub długotrwałą oraz ważne przyczyny wynikające z organizacji pracy w sądzie dopuszczające pominięcie sędziego do orzekania w sprawie, mając na uwadze konieczność zapewnienia prawidłowego toku postępowania oraz prawidłowego wyznaczania sędziego do orzekania w sprawie.
+
+§ 9. Przepisy § 1-8 stosuje się do sędziów sądów powszechnych i wojskowych.
+
+Art. 352. Przewodniczący składu orzekającego po rozważeniu wniosków stron albo sąd z urzędu dopuszcza dowody, a przewodniczący zarządza ich sprowadzenie na rozprawę. Przepis art. 368 stosuje się odpowiednio.
 
 Art. 353. § 1. Pomiędzy doręczeniem zawiadomienia a terminem rozprawy głównej powinno upłynąć co najmniej 7 dni.
 
 § 2. W razie niezachowania tego terminu w stosunku do oskarżonego lub jego obrońcy rozprawa na ich wniosek, zgłoszony przed rozpoczęciem przewodu sądowego, ulega odroczeniu.
 
-§ 3. Doręczając oskarżonemu pozbawionemu wolności, którego obecność na rozprawie nie jest obowiązkowa, zawiadomienie o terminie rozprawy, należy pouczyć go o prawie do złożenia wniosku o doprowadzenie go na rozprawę.
+§ 3. Doręczając oskarżonemu pozbawionemu wolności, którego obecność na rozprawie nie jest obowiązkowa, zawiadomienie o terminie rozprawy, należy pouczyć go o prawie do złożenia w terminie 7 dni od daty doręczenia tego zawiadomienia wniosku o doprowadzenie go na rozprawę.
 
-§ 4. Doręczając oskarżonemu wezwanie na rozprawę albo zawiadomienie o jej terminie, poucza się go o treści przepisów art. 374, art. 376, art. 377, art. 422, art. 427 § 4 i art. 447 § 5.
+§ 4. Doręczając oskarżonemu wezwanie na rozprawę albo zawiadomienie o jej terminie, poucza się go o treści przepisów art. 374, art. 376, art. 377, art. 422 i art. 447 § 5.
 
-§ 5. Wniosek, o którym mowa w § 3, jak również wniosek o wyznaczenie obrońcy z urzędu na podstawie art. 80a § 1 powinien być złożony w terminie 7 dni od daty doręczenia wezwania lub zawiadomienia. Wnioski złożone po terminie podlegają rozpoznaniu, jeżeli nie powoduje to konieczności odroczenia rozprawy.
+§ 4a. Doręczając stronie zawiadomienie o terminie rozprawy, poucza się ją o treści art. 402 § 1 zdanie trzecie.
+
+§ 5. Wniosek, o którym mowa w § 3, jak również wniosek o wyznaczenie obrońcy z urzędu, powinien być złożony w terminie 7 dni od daty doręczenia wezwania lub zawiadomienia. Wnioski złożone po terminie podlegają rozpoznaniu, jeżeli nie powoduje to konieczności zmiany terminu rozprawy albo posiedzenia, o którym mowa w art. 341 lub art. 343.
 
 Art. 354. W wypadku wniosku prokuratora o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środków zabezpieczających stosuje się odpowiednio przepisy niniejszego rozdziału z następującymi zmianami:
 
@@ -2652,11 +2716,11 @@ Art. 354. W wypadku wniosku prokuratora o umorzenie postępowania z powodu niepo
 
 Art. 354a. § 1. Przed orzeczeniem środka zabezpieczającego, o którym mowa w art. 93a § 1 Kodeksu karnego, albo nakazu lub zakazów, o których mowa w art. 39 pkt 2-3 Kodeksu karnego, orzeczonych tytułem środka zabezpieczającego, sąd wysłuchuje:
 
-1) psychologa,
+1) biegłego psychologa,
 
-2) w sprawach osób niepoczytalnych, o ograniczonej poczytalności lub z zaburzeniami osobowości albo gdy sąd uzna to za wskazane - ponadto lekarzy psychiatrów,
+2) w sprawach osób niepoczytalnych, o ograniczonej poczytalności lub z zaburzeniami osobowości albo gdy sąd uzna to za wskazane - ponadto biegłych lekarzy psychiatrów,
 
-3) w sprawach osób z zaburzeniami preferencji seksualnych - biegłych wskazanych w pkt 1 i 2 oraz lekarza seksuologa lub psychologa seksuologa.
+3) w sprawach osób z zaburzeniami preferencji seksualnych - biegłych wskazanych w pkt 1 i 2 oraz biegłego lekarza seksuologa lub biegłego psychologa seksuologa.
 
 W sprawach osób uzależnionych można również wysłuchać biegłego w przedmiocie uzależnienia.
 
@@ -2720,7 +2784,7 @@ Art. 364. § 1. Ogłoszenie wyroku odbywa się jawnie.
 
 Art. 365. Rozprawa odbywa się ustnie.
 
-Art. 366. § 1. Przewodniczący kieruje rozprawą i czuwa nad jej prawidłowym przebiegiem.
+Art. 366. § 1. Przewodniczący kieruje rozprawą i czuwa nad jej prawidłowym przebiegiem, bacząc, aby zostały wyjaśnione wszystkie istotne okoliczności sprawy.
 
 § 2. Przewodniczący powinien dążyć do tego, aby rozstrzygnięcie sprawy nastąpiło na pierwszej rozprawie głównej.
 
@@ -2728,19 +2792,19 @@ Art. 367. § 1. Przewodniczący umożliwia stronom wypowiedzenie się co do każ
 
 § 2. Jeżeli w jakiejkolwiek kwestii jedna ze stron zabiera głos, prawo głosu przysługuje również wszystkim innym stronom. Obrońcy oskarżonego i oskarżonemu przysługuje głos ostatni.
 
-Art. 367a. § 1. Oskarżony, jego obrońca, oskarżyciel posiłkowy, oskarżyciel prywatny lub ich pełnomocnicy mogą wystąpić z wnioskiem do sądu o zarządzenie przez sąd dostarczenia przez odpowiedni organ dokumentów, których strona sama nie może uzyskać, albo o zwolnienie lub o wystąpienie o zwolnienie określonej osoby od zachowania tajemnicy dla potrzeb złożenia wniosku dowodowego. Przepis art. 170 § 1 stosuje się odpowiednio.
-
-§ 2. Wniosek, o którym mowa w § 1, w tym również złożony przed rozprawą, sąd może rozpoznać na posiedzeniu.
+Art. 367a. (uchylony)
 
 Art. 368. O przychylnym załatwieniu wniosku dowodowego strony, któremu inna strona nie sprzeciwiła się, rozstrzyga ostatecznie przewodniczący; w innych wypadkach sąd wydaje postanowienie.
 
 Art. 369. Dowody na poparcie oskarżenia powinny być w miarę możności przeprowadzone przed dowodami służącymi do obrony.
 
-Art. 370. § 1. Na wezwanie przewodniczącego, po swobodnym wypowiedzeniu się osoby przesłuchiwanej, stosownie do art. 171 § 1, zadają jej pytania w następującym porządku: oskarżyciel publiczny, oskarżyciel posiłkowy, pełnomocnik oskarżyciela posiłkowego, oskarżyciel prywatny, pełnomocnik oskarżyciela prywatnego, powód cywilny, pełnomocnik powoda cywilnego, biegły, podmiot odpowiedzialny za zwrot Skarbowi Państwa korzyści uzyskanej z przestępstwa zarzucanego oskarżonemu, pełnomocnik tego podmiotu, obrońca, oskarżony, członkowie składu orzekającego.
+Art. 370. § 1. Po swobodnym wypowiedzeniu się osoby przesłuchiwanej na wezwanie przewodniczącego, stosownie do art. 171 § 1, mogą zadawać jej pytania w następującym porządku: oskarżyciel publiczny, oskarżyciel posiłkowy, pełnomocnik oskarżyciela posiłkowego, oskarżyciel prywatny, pełnomocnik oskarżyciela prywatnego, biegły, obrońca, oskarżony, członkowie składu orzekającego.
 
-§ 2. Strona przeprowadzająca dowód zadaje jako pierwsza pytania osobie przesłuchiwanej.
+§ 2. Strona, na której wniosek świadek został dopuszczony, zadaje pytania przed pozostałymi stronami.
 
-§ 3. W przypadku dowodu przeprowadzanego przez sąd pytania osobie przesłuchiwanej jako pierwsi zadają członkowie składu orzekającego.
+§ 2a. W razie potrzeby członkowie składu orzekającego mogą zadawać dodatkowe pytania poza kolejnością.
+
+§ 3. W przypadku dopuszczenia dowodu z urzędu pytania jako pierwsi zadają członkowie składu orzekającego.
 
 § 4. Przewodniczący uchyla pytania, o których mowa w art. 171 § 6, lub gdy z innych powodów uznaje je za niestosowne.
 
@@ -2764,9 +2828,9 @@ Art. 375. § 1. Jeżeli oskarżony pomimo upomnienia go przez przewodniczącego 
 
 Art. 376. § 1. Jeżeli oskarżony, którego obecność na rozprawie jest obowiązkowa, złożył już wyjaśnienia i opuścił salę rozprawy bez zezwolenia przewodniczącego, sąd może prowadzić rozprawę w dalszym ciągu pomimo nieobecności oskarżonego. Sąd zarządza zatrzymanie i przymusowe doprowadzenie oskarżonego, jeżeli uznaje jego obecność za niezbędną. Na postanowienie w przedmiocie zatrzymania i przymusowego doprowadzenia przysługuje zażalenie do innego równorzędnego składu tego sądu.
 
-§ 2. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony, którego obecność na rozprawie jest obowiązkowa, zawiadomiony o terminie rozprawy odroczonej lub przerwanej nie stawił się na tę rozprawę bez usprawiedliwienia.
+§ 2. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony, którego obecność na rozprawie jest obowiązkowa, po złożeniu wyjaśnień, zawiadomiony o terminie rozprawy odroczonej lub przerwanej nie stawił się na tę rozprawę bez usprawiedliwienia.
 
-§ 3. Jeżeli na rozprawę odroczoną lub przerwaną nie stawił się współoskarżony, którego obecność jest obowiązkowa, sąd może prowadzić rozprawę w zakresie niedotyczącym bezpośrednio tego oskarżonego.
+§ 3. Jeżeli na rozprawę odroczoną lub przerwaną nie stawił się współoskarżony, który usprawiedliwił swoje niestawiennictwo, sąd może prowadzić rozprawę w zakresie niedotyczącym bezpośrednio nieobecnego oskarżonego, jeżeli nie ograniczy to jego prawa do obrony.
 
 Art. 377. § 1. Jeżeli oskarżony wprawił się ze swej winy w stan powodujący niezdolność do udziału w rozprawie lub w posiedzeniu, w których jego udział jest obowiązkowy, sąd może postanowić o prowadzeniu postępowania pomimo jego nieobecności, nawet jeżeli nie złożył jeszcze wyjaśnień.
 
@@ -2792,9 +2856,7 @@ Art. 380. Przepisy dotyczące oskarżonego stosuje się odpowiednio do osoby, kt
 
 ## Rozpoczęcie rozprawy głównej
 
-Art. 381. § 1. Rozprawę główną rozpoczyna wywołanie sprawy. Następnie przewodniczący sprawdza, czy wszyscy wezwani stawili się oraz czy nie ma przeszkód do rozpoznania sprawy.
-
-§ 2. Do czasu rozpoczęcia przewodu sądowego strony, obrońcy i pełnomocnicy mogą wnosić o zobowiązanie prokuratora do uzupełnienia materiałów postępowania przygotowawczego dołączonych do aktu oskarżenia o określone dokumenty zawarte w aktach tego postępowania. W przedmiocie tego wniosku sąd rozstrzyga w miarę możności jeszcze przed otwarciem przewodu sądowego.
+Art. 381. Rozprawę główną rozpoczyna wywołanie sprawy. Następnie przewodniczący sprawdza, czy wszyscy wezwani stawili się oraz czy nie ma przeszkód do rozpoznania sprawy.
 
 Art. 382. W razie nieusprawiedliwionego niestawiennictwa oskarżonego, którego obecność jest obowiązkowa, przewodniczący zarządza jego natychmiastowe zatrzymanie i doprowadzenie lub przerywa w tym celu rozprawę albo też sąd ją odracza. Przepis art. 376 § 1 zdanie trzecie stosuje się.
 
@@ -2814,6 +2876,8 @@ Art. 384. § 1. Po sprawdzeniu obecności przewodniczący zarządza opuszczenie 
 
 Art. 385. § 1. Przewód sądowy rozpoczyna się od zwięzłego przedstawienia przez oskarżyciela zarzutów oskarżenia.
 
+§ 1a. Jeżeli w rozprawie nie bierze udziału oskarżyciel, przewodniczący dokonuje zwięzłego przedstawienia zarzutów oskarżenia.
+
 § 2. Jeśli wniesiono odpowiedź na akt oskarżenia, przewodniczący informuje o jej treści.
 
 Art. 386. § 1. Jeżeli oskarżony bierze udział w rozprawie głównej, przewodniczący, po przedstawieniu zarzutów oskarżenia, poucza go o prawie składania wyjaśnień, odmowy wyjaśnień lub odpowiedzi na pytania, składania wniosków dowodowych i konsekwencjach nieskorzystania z tego uprawnienia oraz o treści przepisów art. 100 § 3 i 4, art. 376, art. 377, art. 419 § 1 i art. 422, po czym pyta go, czy przyznaje się do zarzucanego mu czynu oraz czy chce złożyć wyjaśnienia i jakie.
@@ -2822,13 +2886,15 @@ Art. 386. § 1. Jeżeli oskarżony bierze udział w rozprawie głównej, przewod
 
 § 3. Przepisy § 1 i 2 stosuje się odpowiednio do oskarżonego, który stawi się po raz pierwszy na kolejnej rozprawie głównej.
 
-Art. 387. § 1. Do chwili zakończenia pierwszego przesłuchania wszystkich oskarżonych na rozprawie głównej oskarżony może złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego bez przeprowadzenia postępowania dowodowego.
+Art. 387. § 1. Do chwili zakończenia pierwszego przesłuchania wszystkich oskarżonych na rozprawie głównej oskarżony, któremu zarzucono przestępstwo zagrożone karą nieprzekraczającą 15 lat pozbawienia wolności, może złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego, orzeczenie przepadku lub środka kompensacyjnego bez przeprowadzania postępowania dowodowego. Wniosek może również dotyczyć wydania określonego rozstrzygnięcia w przedmiocie poniesienia kosztów procesu. Jeżeli oskarżony nie ma obrońcy z wyboru, sąd może, na jego wniosek, wyznaczyć mu obrońcę z urzędu.
+
+§ 1a. Przed uwzględnieniem wniosku o wydanie wyroku skazującego sąd poucza oskarżonego o treści art. 447 § 5.
 
 § 2. Sąd może uwzględnić wniosek o wydanie wyroku skazującego, gdy okoliczności popełnienia przestępstwa i wina nie budzą wątpliwości, a cele postępowania zostaną osiągnięte mimo nieprzeprowadzenia rozprawy w całości; uwzględnienie wniosku jest możliwe jedynie wówczas, gdy nie sprzeciwia się temu prokurator, a także pokrzywdzony należycie powiadomiony o terminie rozprawy oraz pouczony o możliwości zgłoszenia przez oskarżonego takiego wniosku.
 
 § 3. Sąd może uzależnić uwzględnienie wniosku oskarżonego od dokonania w nim wskazanej przez siebie zmiany. Przepis art. 341 § 3 stosuje się odpowiednio.
 
-§ 4. Uwzględniając wniosek, sąd może zastosować nadzwyczajne złagodzenie kary niezależnie od podstaw przewidzianych w art. 60 § 1-4 Kodeksu karnego. W sprawach o zbrodnie nadzwyczajne złagodzenie kary może nastąpić tylko wówczas, gdy wniosek został złożony przed doręczeniem oskarżonemu zawiadomienia o terminie rozprawy.
+§ 4. (uchylony)
 
 § 5. Przychylając się do wniosku, sąd może uznać za ujawnione dowody wymienione w akcie oskarżenia lub dokumenty przedłożone przez stronę.
 
@@ -2836,7 +2902,7 @@ Art. 388. Za zgodą obecnych stron sąd może przeprowadzić postępowanie dowod
 
 Art. 389. § 1. Jeżeli oskarżony nie stawił się na rozprawę, odmawia wyjaśnień lub wyjaśnia odmiennie niż poprzednio albo oświadcza, że pewnych okoliczności nie pamięta, wolno na rozprawie odczytywać tylko w odpowiednim zakresie protokoły jego wyjaśnień złożonych poprzednio w charakterze oskarżonego w tej lub innej sprawie w postępowaniu przygotowawczym lub przed sądem albo w innym postępowaniu przewidzianym przez ustawę.
 
-§ 2. Po odczytaniu protokołu przewodniczący umożliwia oskarżonemu biorącemu udział w rozprawie wypowiedzenie się co do jego treści i wyjaśnienie zachodzących sprzeczności.
+§ 2. Po odczytaniu protokołu przewodniczący zwraca się do oskarżonego o wypowiedzenie się co do jego treści i o wyjaśnienie zachodzących sprzeczności.
 
 § 3. Wolno na rozprawie odczytać wyjaśnienia współoskarżonego, który zmarł.
 
@@ -2846,9 +2912,9 @@ Art. 390. § 1. Oskarżony ma prawo być obecny przy wszystkich czynnościach po
 
 § 3. W wypadkach przewidzianych w § 2 przewodniczący może również przeprowadzić przesłuchanie przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W miejscu składania wyjaśnień lub zeznań w czynności bierze udział referendarz sądowy, asystent sędziego lub urzędnik sądowy.
 
-Art. 391. § 1. Jeżeli świadek bezpodstawnie odmawia zeznań, zeznaje odmiennie niż poprzednio albo oświadczy, że pewnych okoliczności nie pamięta, strona może jedynie w niezbędnym zakresie, odczytywać treść protokołów złożonych poprzednio przez niego zeznań w postępowaniu przygotowawczym lub przed sądem w tej lub innej sprawie albo w innym postępowaniu przewidzianym przez ustawę. Po odczytaniu odpowiedniego fragmentu protokołu strona umożliwia świadkowi wypowiedzenie się co do jego treści i wyjaśnienie zachodzących sprzeczności. Przepisu art. 394 § 2 nie stosuje się.
+Art. 391. § 1. Jeżeli świadek bezpodstawnie odmawia zeznań, zeznaje odmiennie niż poprzednio albo oświadczy, że pewnych okoliczności nie pamięta, albo przebywa za granicą lub nie można mu było doręczyć wezwania, albo nie stawił się z powodu niedających się usunąć przeszkód lub przewodniczący zaniechał wezwania świadka na podstawie art. 333 § 2, a także wtedy, gdy świadek zmarł, wolno odczytywać w odpowiednim zakresie protokoły złożonych poprzednio przez niego zeznań w postępowaniu przygotowawczym lub przed sądem w tej lub innej sprawie albo w innym postępowaniu przewidzianym przez ustawę.
 
-§ 1a. Jeżeli świadek przebywa za granicą, nie można mu było doręczyć wezwania, nie stawił się z powodu niedających się usunąć przeszkód lub prezes sądu zaniechał wezwania świadka na podstawie art. 333 § 2, a także wtedy, gdy świadek zmarł, strona może, jedynie w niezbędnym zakresie, odczytywać treść protokołów złożonych poprzednio przez niego zeznań w postępowaniu przygotowawczym lub przed sądem w tej lub innej sprawie albo w innym postępowaniu przewidzianym przez ustawę.
+§ 1a. (uchylony)
 
 § 1b. W wyjątkowym wypadku, uzasadnionym szczególnymi okolicznościami, o którym mowa w art. 171 § 2, jeżeli okoliczność będąca przedmiotem przesłuchania nie może być ustalona w inny sposób, sąd, zadając pytanie, może odczytać protokół w zakresie, o którym mowa w § 1.
 
@@ -2864,7 +2930,7 @@ Art. 392. § 1. Wolno odczytywać na rozprawie głównej protokoły przesłuchan
 
 § 2. Sprzeciw strony, której zeznania lub wyjaśnienia nie dotyczą, nie stoi na przeszkodzie odczytaniu protokołu.
 
-Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukania i zatrzymania rzeczy, opinie biegłych, instytutów, zakładów lub instytucji, dane o karalności, wyniki wywiadu środowiskowego oraz wszelkie dokumenty urzędowe złożone w postępowaniu przygotowawczym lub sądowym albo w innym postępowaniu przewidzianym przez ustawę. Nie wolno jednak odczytywać notatek dotyczących czynności, z których wymagane jest sporządzenie protokołu, a także notatek, o których mowa w art. 311 § 5.
+Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukania i zatrzymania rzeczy, opinie biegłych, instytutów, zakładów lub instytucji, dane o karalności, wyniki wywiadu środowiskowego oraz wszelkie dokumenty urzędowe złożone w postępowaniu przygotowawczym lub sądowym albo w innym postępowaniu przewidzianym przez ustawę. Nie wolno jednak odczytywać notatek dotyczących czynności, z których wymagane jest sporządzenie protokołu.
 
 § 2. Wolno również odczytywać zawiadomienie o przestępstwie, chyba że zostało złożone do protokołu, o którym mowa w art. 304a.
 
@@ -2872,11 +2938,11 @@ Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukani
 
 § 4. Wolno odczytywać na rozprawie protokoły zeznań świadka przesłuchanego w warunkach określonych w art. 184. Rozprawa jest wówczas niejawna; przepisu art. 361 § 1 nie stosuje się.
 
-Art. 393a. W warunkach określonych w art. 389 § 1, art. 391 § 1-1c i 2, art. 392 i art. 393 wolno również odczytywać i odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 3.
+Art. 393a. W warunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
 
 Art. 394. § 1. Dane dotyczące osoby oskarżonego oraz wyniki wywiadu środowiskowego uznaje się za ujawnione bez odczytywania. Należy je jednak odczytać na żądanie oskarżonego lub obrońcy.
 
-§ 1a. Sąd z urzędu zwraca się o informację wskazaną w art. 213 § 1a, jeżeli od dnia otrzymania poprzedniej informacji upłynęło przynajmniej 12 miesięcy.
+§ 1a. (uchylony)
 
 § 2. Protokoły i dokumenty podlegające odczytaniu na rozprawie można uznać bez ich odczytania za ujawnione w całości lub w części. Należy jednak je odczytać, jeżeli wnosi o to strona, która nie miała możliwości zapoznania się z ich treścią. Przepis art. 392 § 2 stosuje się odpowiednio.
 
@@ -2889,6 +2955,14 @@ Art. 396. § 1. Jeżeli zapoznanie się z dowodem rzeczowym lub przeprowadzenie 
 § 3. W czynnościach wskazanych w § 1 i 2 mają prawo brać udział strony, obrońcy i pełnomocnicy. Oskarżonego pozbawionego wolności sprowadza się tylko wtedy, gdy sąd uzna to za konieczne.
 
 § 4. Sędzia wyznaczony lub sąd wezwany może przeprowadzić także inny dowód, którego potrzeba wyłoni się w toku czynności wskazanej w § 1 lub 2.
+
+Art. 396a. § 1. Jeżeli dopiero w toku rozprawy ujawnią się istotne braki postępowania przygotowawczego, a ich usunięcie przez sąd uniemożliwiałoby wydanie prawidłowego orzeczenia w rozsądnym terminie, zaś przeszkód tych nie można usunąć, stosując przepis art. 396, sąd może przerwać albo odroczyć rozprawę, zakreślając oskarżycielowi publicznemu termin do przedstawienia dowodów, których przeprowadzenie pozwoliłoby na usunięcie dostrzeżonych braków.
+
+§ 2. Oskarżyciel publiczny w celu zebrania dowodów, o których mowa w § 1, może przedsięwziąć osobiście, a prokurator także zlecić Policji dokonanie niezbędnych czynności dowodowych.
+
+§ 3. Oskarżyciel publiczny w wypadku niemożności dotrzymania zakreślonego terminu może zwrócić się do sądu o jego przedłużenie.
+
+§ 4. Jeżeli oskarżyciel publiczny w wyznaczonym terminie nie przedstawi stosownych dowodów, sąd rozstrzyga na korzyść oskarżonego wątpliwości wynikające z nieprzeprowadzenia tych dowodów.
 
 Art. 397. (uchylony)
 
@@ -2910,6 +2984,8 @@ Art. 401. § 1. Przewodniczący może przerwać rozprawę główną w celu przyg
 
 Art. 402. § 1. Jeżeli przewodniczący, zarządzając przerwę, oznaczy jednocześnie czas i miejsce dalszego ciągu rozprawy, osoby obecne na rozprawie przerwanej, których obecność była obowiązkowa, są obowiązane stawić się w nowym terminie bez wezwania. Przepis art. 285 stosuje się odpowiednio. Osoby uprawnione do stawiennictwa nie muszą być zawiadamiane o nowym terminie, nawet jeśli nie uczestniczyły w rozprawie przerwanej.
 
+§ 1a. Oskarżonego, którego obecność jest obowiązkowa, nie wzywa się w sytuacjach określonych w art. 376 lub art. 377, jeżeli okres przerwy uniemożliwia jego wezwanie oraz stawienie się na rozprawę po przerwie.
+
 § 2. Rozprawę przerwaną prowadzi się po przerwie w dalszym ciągu, a od początku - jeżeli skład sądu uległ zmianie albo sąd uzna to za konieczne.
 
 § 3. W razie przekroczenia terminu przerwy rozprawę uważa się za odroczoną.
@@ -2922,7 +2998,7 @@ Art. 404. § 1. Sąd może odroczyć rozprawę tylko wtedy, gdy zarządzenie prz
 
 § 3. W wypadku podjęcia postępowania zawieszonego przepis § 2 stosuje się odpowiednio.
 
-Art. 404a. W czasie przerwy albo odroczenia rozprawy oskarżyciel publiczny może dokonać niezbędnych czynności w celu przedstawienia dowodów przed sądem, chyba że określona czynność zastrzeżona jest do właściwości sądu. Prokurator może również zlecić dokonanie niezbędnych czynności przez Policję.
+Art. 404a. (uchylony)
 
 Art. 405. Po przeprowadzeniu dowodów dopuszczonych w sprawie przewodniczący zapytuje strony, czy wnoszą o uzupełnienie postępowania dowodowego i w razie odpowiedzi przeczącej - zamyka przewód sądowy.
 
@@ -2972,7 +3048,7 @@ Art. 413. § 1. Każdy wyrok powinien zawierać:
 
 1) dokładne określenie przypisanego oskarżonemu czynu oraz jego kwalifikację prawną,
 
-2) rozstrzygnięcia co do kary i środków karnych, środków kompensacyjnych i przepadku, a w razie potrzeby - co do zaliczenia na ich poczet tymczasowego aresztowania i zatrzymania oraz środków zapobiegawczych wymienionych w art. 276.
+2) rozstrzygnięcia co do kary i środków karnych, środków kompensacyjnych i przepadku, a w razie potrzeby - co do zaliczenia na ich poczet okresów wskazanych w art. 63 Kodeksu karnego.
 
 Art. 414. § 1. W razie stwierdzenia po rozpoczęciu przewodu sądowego okoliczności wyłączającej ściganie lub danych przemawiających za warunkowym umorzeniem postępowania, sąd wyrokiem umarza postępowanie albo umarza je warunkowo. Jednakże w razie stwierdzenia okoliczności wymienionych w art. 17 § 1 pkt 1 i 2 sąd wydaje wyrok uniewinniający, chyba że sprawca w chwili czynu był niepoczytalny.
 
@@ -3006,7 +3082,7 @@ Art. 418. § 1. Po podpisaniu wyroku przewodniczący ogłasza go publicznie; w c
 
 § 3. Po ogłoszeniu przewodniczący lub jeden z członków składu orzekającego podaje ustnie najważniejsze powody wyroku.
 
-Art. 418a. W wypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole posiedzenia.
+Art. 418a. W wypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole lub notatce urzędowej z posiedzenia.
 
 Art. 419. § 1. Niestawiennictwo stron, ich obrońców i pełnomocników nie stoi na przeszkodzie ogłoszeniu wyroku.
 
@@ -3022,9 +3098,11 @@ Art. 420. § 1. Jeżeli wyrok nie zawiera rozstrzygnięcia co do przepadku, zali
 
 Art. 421. Osobie nie będącej oskarżonym, która zgłasza roszczenie do mienia objętego przepadkiem przedmiotów, przysługuje prawo dochodzenia swych roszczeń tylko w drodze postępowania cywilnego.
 
-Art. 422. § 1. W terminie zawitym 7 dni od daty ogłoszenia, a w odniesieniu do wyroku wydanego na rozprawie, gdy ustawa przewiduje doręczenie wyroku, od daty jego doręczenia, strona, a w wypadku wyroku warunkowo umarzającego postępowanie, wydanego na posiedzeniu, także pokrzywdzony, mogą złożyć wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku. Sporządzenie uzasadnienia z urzędu nie zwalnia strony oraz pokrzywdzonego od złożenia wniosku o doręczenie uzasadnienia. Wniosek składa się na piśmie. Wniosek niepochodzący od oskarżonego powinien wskazywać tego z oskarżonych, którego dotyczy.
+Art. 422. § 1. W terminie zawitym 7 dni od daty ogłoszenia wyroku, strona, a w wypadku wyroku warunkowo umarzającego postępowanie, wydanego na posiedzeniu, także pokrzywdzony, mogą złożyć wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku. Sporządzenie uzasadnienia z urzędu nie zwalnia strony oraz pokrzywdzonego od złożenia wniosku o doręczenie uzasadnienia. Wniosek składa się na piśmie.
 
 § 2. Prezes sądu odmawia przyjęcia wniosku złożonego przez osobę nieuprawnioną lub po terminie. Na zarządzenie przysługuje zażalenie.
+
+§ 2a. Dla oskarżonego pozbawionego wolności, który nie ma obrońcy i - pomimo złożenia wniosku o doprowadzenie go na termin rozprawy, na którym ogłoszono wyrok - nie był obecny podczas ogłoszenia wyroku, termin wymieniony w § 1 biegnie od daty doręczenia mu wyroku.
 
 § 3. Zarządzenie, o którym mowa w § 2, może wydać także referendarz sądowy.
 
@@ -3042,7 +3120,7 @@ Art. 424. § 1. Uzasadnienie powinno zawierać zwięzłe:
 
 § 2. W uzasadnieniu wyroku należy ponadto przytoczyć okoliczności, które sąd miał na względzie przy wymiarze kary, a zwłaszcza przy zastosowaniu nadzwyczajnego złagodzenia kary, środków zabezpieczających, uwzględnieniu powództwa cywilnego oraz przy innych rozstrzygnięciach zawartych w wyroku.
 
-§ 3. W wypadku złożenia wniosku o uzasadnienie wyroku wydanego w trybie art. 343, art. 343a lub art. 387 sąd może ograniczyć zakres uzasadnienia do wyjaśnienia podstawy prawnej tego wyroku oraz wymiaru kary.
+§ 3. W wypadku złożenia wniosku o uzasadnienie wyroku jedynie co do rozstrzygnięcia o karze i o innych konsekwencjach prawnych czynu albo o uzasadnienie wyroku wydanego w trybie art. 343, art. 343a lub art. 387 uzasadnienie powinno zawierać co najmniej wyjaśnienie podstawy prawnej tego wyroku oraz wskazanych rozstrzygnięć.
 
 ## Dział IX
 
@@ -3054,7 +3132,7 @@ Art. 424. § 1. Uzasadnienie powinno zawierać zwięzłe:
 
 Art. 425. § 1. Od orzeczenia wydanego w pierwszej instancji przysługuje środek odwoławczy stronom oraz innym osobom wskazanym w przepisach ustawy.
 
-§ 2. Orzeczenie można zaskarżyć w całości lub w części. Można także zaskarżyć samo uzasadnienie orzeczenia.
+§ 2. Orzeczenie można zaskarżyć w całości lub w części. Można także zaskarżyć brak określonego rozstrzygnięcia. Przedmiotem zaskarżenia może być również samo uzasadnienie orzeczenia.
 
 § 3. Odwołujący się może skarżyć jedynie rozstrzygnięcia lub ustalenia naruszające jego prawa lub szkodzące jego interesom. Ograniczenie to nie dotyczy oskarżyciela publicznego.
 
@@ -3062,15 +3140,15 @@ Art. 425. § 1. Od orzeczenia wydanego w pierwszej instancji przysługuje środe
 
 Art. 426. § 1. Od orzeczeń sądu odwoławczego oraz od orzeczeń wydanych przez Sąd Najwyższy nie przysługuje środek odwoławczy, chyba że ustawa stanowi inaczej.
 
-§ 2. Od postanowienia o zastosowaniu tymczasowego aresztowania wydanego na skutek zażalenia, a także od wydanego w toku postępowania odwoławczego postanowienia o przeprowadzeniu obserwacji, zastosowaniu środka zapobiegawczego, nałożeniu kary porządkowej oraz w przedmiocie kosztów procesu, o których po raz pierwszy orzekał sąd odwoławczy, przysługuje zażalenie do innego równorzędnego składu sądu odwoławczego.
+§ 2. Od postanowienia o zastosowaniu tymczasowego aresztowania wydanego na skutek zażalenia, a także od wydanego w toku postępowania odwoławczego postanowienia o przeprowadzeniu obserwacji, zastosowaniu środka zapobiegawczego, nałożeniu kary porządkowej oraz w przedmiocie kosztów procesu, o których po raz pierwszy orzekał sąd odwoławczy, przysługuje zażalenie do innego równorzędnego składu sądu odwoławczego. Jeżeli zaskarżone postanowienie wydał sąd w składzie jednego sędziego, zażalenie rozpoznaje sąd odwoławczy w składzie trzech sędziów.
 
-Art. 427. § 1. Odwołujący się powinien wskazać zaskarżone rozstrzygnięcie lub ustalenie, sformułować zarzuty stawiane rozstrzygnięciu, a także podać, czego się domaga.
+Art. 427. § 1. Odwołujący się powinien wskazać zaskarżone rozstrzygnięcie lub ustalenie, a także podać, czego się domaga.
 
-§ 2. Jeżeli środek odwoławczy pochodzi od oskarżyciela publicznego, obrońcy lub pełnomocnika, powinien ponadto zawierać uzasadnienie.
+§ 2. Jeżeli środek odwoławczy pochodzi od oskarżyciela publicznego, obrońcy lub pełnomocnika, powinien ponadto zawierać wskazanie zarzutów stawianych rozstrzygnięciu oraz uzasadnienie.
 
 § 3. Odwołujący się może również wskazać nowe fakty lub dowody, jeżeli nie mógł powołać ich w postępowaniu przed sądem pierwszej instancji.
 
-§ 4. W środku odwoławczym nie można podnosić zarzutu nieprzeprowadzenia przez sąd określonego dowodu, jeżeli strona nie składała w tym zakresie wniosku dowodowego, ani też zarzutu przeprowadzenia dowodu pomimo braku wniosku strony w tym przedmiocie lub poza zakresem wniosku.
+§ 4. (uchylony)
 
 Art. 428. § 1. Środek odwoławczy wnosi się na piśmie do sądu, który wydał zaskarżone orzeczenie.
 
@@ -3092,13 +3170,19 @@ Art. 431. § 1. Środek odwoławczy można cofnąć.
 
 Art. 432. Cofnięty środek odwoławczy sąd odwoławczy pozostawia bez rozpoznania, chyba że zachodzi jedna z przyczyn wymienionych w art. 439 lub art. 440.
 
-Art. 433. § 1. Sąd odwoławczy rozpoznaje sprawę w granicach zaskarżenia i podniesionych zarzutów, uwzględniając treść art. 447 § 1-3, a w zakresie szerszym w wypadkach wskazanych w art. 435, art. 439 § 1, art. 440 i art. 455.
+Art. 433. § 1. Sąd odwoławczy rozpoznaje sprawę w granicach zaskarżenia, a jeżeli w środku odwoławczym zostały wskazane zarzuty stawiane rozstrzygnięciu - również w granicach podniesionych zarzutów, uwzględniając treść art. 447 § 1-3, a w zakresie szerszym w wypadkach wskazanych w art. 435, art. 439 § 1, art. 440 i art. 455.
 
 § 2. Sąd odwoławczy jest obowiązany rozważyć wszystkie wnioski i zarzuty wskazane w środku odwoławczym, chyba że ustawa stanowi inaczej.
 
-Art. 434. § 1. Sąd odwoławczy może orzec na niekorzyść oskarżonego tylko wtedy, gdy wniesiono na jego niekorzyść środek odwoławczy. Sąd odwoławczy może orzec tylko w granicach zaskarżenia i tylko w razie stwierdzenia uchybień podniesionych w środku odwoławczym, chyba że ustawa nakazuje wydanie orzeczenia niezależnie od granic zaskarżenia i podniesionych zarzutów.
+Art. 434. § 1. Sąd odwoławczy może orzec na niekorzyść oskarżonego jedynie:
 
-§ 2. Środek odwoławczy wniesiony na niekorzyść oskarżonego może spowodować orzeczenie także na korzyść oskarżonego, jeżeli zachodzą przesłanki określone w art. 440.
+1) wtedy, gdy wniesiono na jego niekorzyść środek odwoławczy, oraz
+
+2) w granicach zaskarżenia, chyba że ustawa nakazuje wydanie orzeczenia niezależnie od granic zaskarżenia, oraz
+
+3) w razie stwierdzenia uchybień podniesionych w środku odwoławczym, chyba że środek odwoławczy nie pochodzi od oskarżyciela publicznego lub pełnomocnika i nie podniesiono w nim zarzutów albo ustawa nakazuje wydanie orzeczenia niezależnie od podniesionych zarzutów.
+
+§ 2. Środek odwoławczy wniesiony na niekorzyść oskarżonego może spowodować orzeczenie także na korzyść oskarżonego, jeżeli zachodzą przesłanki określone w art. 440 lub art. 455.
 
 § 3. (uchylony)
 
@@ -3128,6 +3212,8 @@ Art. 439. § 1. Niezależnie od granic zaskarżenia i podniesionych zarzutów or
 
 1) w wydaniu orzeczenia brała udział osoba nieuprawniona lub niezdolna do orzekania bądź podlegająca wyłączeniu na podstawie art. 40,
 
+1a) w wydaniu orzeczenia brał udział sędzia lub sędziowie wyznaczeni z pominięciem sposobu wskazanego w art. 351, co do których nie uwzględniono wniosku o wyłączenie złożonego zgodnie z art. 40a,
+
 2) sąd był nienależycie obsadzony lub którykolwiek z jego członków nie był obecny na całej rozprawie,
 
 3) sąd powszechny orzekł w sprawie należącej do właściwości sądu szczególnego albo sąd szczególny orzekł w sprawie należącej do właściwości sądu powszechnego,
@@ -3154,7 +3240,7 @@ Art. 439. § 1. Niezależnie od granic zaskarżenia i podniesionych zarzutów or
 
 Art. 439a. Orzeczenia w sprawie o wykroczenie nie uchyla się z tego tylko powodu, że sąd orzekł w postępowaniu karnym zamiast w postępowaniu w sprawach o wykroczenia.
 
-Art. 440. Jeżeli utrzymanie orzeczenia w mocy byłoby rażąco niesprawiedliwe, podlega ono zmianie na korzyść oskarżonego albo uchyleniu niezależnie od granic zaskarżenia i podniesionych zarzutów.
+Art. 440. Jeżeli utrzymanie orzeczenia w mocy byłoby rażąco niesprawiedliwe, podlega ono niezależnie od granic zaskarżenia i podniesionych zarzutów zmianie na korzyść oskarżonego albo w sytuacji określonej w art. 437 § 2 zdanie drugie uchyleniu.
 
 Art. 441. § 1. Jeżeli przy rozpoznawaniu środka odwoławczego wyłoni się zagadnienie prawne wymagające zasadniczej wykładni ustawy, sąd odwoławczy może odroczyć rozpoznanie sprawy i przekazać zagadnienie do rozstrzygnięcia Sądowi Najwyższemu.
 
@@ -3178,27 +3264,21 @@ Art. 443. W razie przekazania sprawy do ponownego rozpoznania wolno w dalszym po
 
 ## Apelacja
 
-Art. 444. § 1. Od wyroku sądu pierwszej instancji stronom, a pokrzywdzonemu od wyroku warunkowo umarzającego postępowanie wydanego na posiedzeniu przysługuje apelacja, chyba że ustawa stanowi inaczej.
-
-§ 2. Podmiot odpowiedzialny za zwrot Skarbowi Państwa korzyści majątkowej uzyskanej z przestępstwa przypisanego oskarżonemu może wnieść apelację tylko z powodu nałożenia tego obowiązku, a z powodu skazania oskarżonego - tylko wtedy, gdy podważa skazanie jako podstawę swej odpowiedzialności za zwrot tej korzyści.
-
-§ 3. O uprawnieniu do złożenia wniosku o wyznaczenie obrońcy w celu sporządzenia apelacji oraz o możliwości obciążenia wnioskującego kosztami wyznaczenia takiego obrońcy należy oskarżonego nieposiadającego obrońcy ponownie pouczyć przy ogłoszeniu lub doręczeniu wyroku, niezależnie od pouczenia udzielonego na podstawie art. 338 § 1a.
-
-§ 4. Przepis § 3 stosuje się odpowiednio w stosunku do pokrzywdzonego w wypadku wydania na posiedzeniu wyroku warunkowo umarzającego postępowanie.
+Art. 444. Od wyroku sądu pierwszej instancji stronom, a pokrzywdzonemu od wyroku warunkowo umarzającego postępowanie, wydanego na posiedzeniu przysługuje apelacja.
 
 Art. 445. § 1. Termin do wniesienia apelacji wynosi 14 dni i biegnie dla każdego uprawnionego od daty doręczenia mu wyroku z uzasadnieniem.
 
 § 2. Apelacja wniesiona przed upływem terminu złożenia wniosku o sporządzenie uzasadnienia wywołuje skutki określone w art. 422 i podlega rozpoznaniu; apelację taką można uzupełnić w terminie określonym w § 1.
 
-Art. 446. § 1. Apelacja od wyroku sądu okręgowego, która nie pochodzi od prokuratora, powinna być sporządzona i podpisana przez adwokata lub radcę prawnego.
+Art. 446. § 1. Apelacja od wyroku sądu okręgowego, która nie pochodzi od prokuratora, powinna być sporządzona i podpisana przez obrońcę lub pełnomocnika.
 
-§ 2. Do apelacji sporządzonej przez prokuratora, obrońcę lub pełnomocnika dołącza się odpowiednią liczbę odpisów dla stron przeciwnych; do apelacji wnoszonej do sądu apelacyjnego dołącza się dodatkowo jeden odpis.
+§ 2. Do apelacji dołącza się odpowiednią liczbę odpisów dla stron przeciwnych; do apelacji wnoszonej do sądu apelacyjnego dołącza się dodatkowo jeden odpis.
 
 Art. 447. § 1. Apelację co do winy uważa się za zwróconą przeciwko całości wyroku.
 
 § 2. Apelację co do kary uważa się za zwróconą przeciwko całości rozstrzygnięcia o karze i środkach karnych.
 
-§ 3. Apelację co do środka karnego uważa się za zwróconą przeciwko całości rozstrzygnięcia o środkach karnych. Zaskarżyć można również brak rozstrzygnięcia w przedmiocie środka karnego.
+§ 3. Apelację co do środka karnego, środka kompensacyjnego albo przepadku uważa się za zwróconą odpowiednio przeciwko całości rozstrzygnięcia o środkach karnych albo o środkach kompensacyjnych albo o przepadku.
 
 § 4. W apelacji można podnosić zarzuty, które nie stanowiły lub nie mogły stanowić przedmiotu zażalenia.
 
@@ -3210,15 +3290,15 @@ Art. 447. § 1. Apelację co do winy uważa się za zwróconą przeciwko całoś
 
 Art. 448. § 1. O przyjęciu apelacji zawiadamia się prokuratora oraz obrońców i pełnomocników, a także strony, po czym akta przekazuje się niezwłocznie sądowi odwoławczemu.
 
-§ 2. W wypadku wniesienia apelacji przez prokuratora, obrońcę lub pełnomocnika dołącza się do zawiadomienia odpis apelacji strony przeciwnej, chyba że w sprawie była wyłączona jawność rozprawy ze względu na ochronę informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne".
+§ 2. Do zawiadomienia dołącza się odpis apelacji strony przeciwnej, chyba że w sprawie była wyłączona jawność rozprawy ze względu na ochronę informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne".
 
 Art. 449. § 1. Sąd odwoławczy rozpoznaje sprawę na rozprawie, a w wypadkach przewidzianych przez ustawę - na posiedzeniu.
 
 § 2. Jeśli postępowanie przygotowawcze zakończyło się w formie dochodzenia, sąd odwoławczy orzeka na rozprawie jednoosobowo, chyba że prezes sądu lub sąd postanowi inaczej.
 
-Art. 449a. W wypadkach określonych w art. 423 § 1a i art. 424 § 3 przed wydaniem orzeczenia sąd odwoławczy może zwrócić sprawę sądowi pierwszej instancji w celu sporządzenia uzasadnienia zaskarżonego wyroku w niezbędnym zakresie, jeżeli ma to zapewnić prawidłowe wyrokowanie w sprawie.
+Art. 449a. § 1. Jeżeli jest to niezbędne dla prawidłowego wyrokowania w sprawie, sąd odwoławczy przed wydaniem orzeczenia może zwrócić akta sprawy sądowi pierwszej instancji w celu uzupełnienia uzasadnienia zaskarżonego wyroku, jednocześnie szczegółowo wskazując kwestie, o które należy uzupełnić uzasadnienie.
 
-Art. 450. § 1. Udział w rozprawie prokuratora, a obrońcy w wypadkach określonych w art. 79, art. 80 i art. 80a § 1 jest obowiązkowy.
+Art. 450. § 1. Udział w rozprawie prokuratora, a obrońcy w wypadkach określonych w art. 79 i art. 80 jest obowiązkowy.
 
 § 2. Udział w rozprawie innych stron i ich pełnomocników oraz obrońcy w wypadkach nie wymienionych w § 1 jest obowiązkowy wtedy, gdy prezes sądu lub sąd uzna to za konieczne.
 
@@ -3228,7 +3308,7 @@ Art. 451. Sąd odwoławczy, na wniosek oskarżonego pozbawionego wolności zło�
 
 Art. 452. § 1. (uchylony)
 
-§ 2. Sąd odwoławczy, uznając potrzebę uzupełnienia przewodu sądowego, przeprowadza dowody na rozprawie, jeżeli przyczyni się to do przyspieszenia postępowania, a nie jest konieczne przeprowadzenie na nowo przewodu w całości. Dowody można dopuścić również przed rozprawą.
+§ 2. Sąd odwoławczy oddala wniosek dowodowy, jeżeli przeprowadzenie dowodu przez ten sąd byłoby niecelowe z przyczyn określonych w art. 437 § 2 zdanie drugie.
 
 Art. 453. § 1. Przewód sądowy w sądzie odwoławczym rozpoczyna ustne sprawozdanie, w którym sędzia sprawozdawca przedstawia przebieg i wyniki dotychczasowego postępowania, a w szczególności treść zaskarżonego wyroku oraz zarzuty i wnioski apelacyjne, jak również kwestie wymagające rozstrzygnięcia z urzędu. W miarę potrzeby odczytuje się z akt poszczególne ich części.
 
@@ -3268,9 +3348,9 @@ Art. 459. § 1. Zażalenie przysługuje na postanowienia sądu zamykające drog�
 
 Art. 460. Zażalenie lub sprzeciw wnosi się w terminie 7 dni od daty ogłoszenia postanowienia, a jeżeli ustawa nakazuje doręczenie postanowienia - od daty doręczenia. Dotyczy to również zażalenia na zawarte w wyroku rozstrzygnięcie w przedmiocie kosztów lub opłat; jeżeli jednak odwołujący się złoży wniosek o sporządzenie na piśmie oraz doręczenie uzasadnienia wyroku, zażalenie można wnieść w terminie przewidzianym do wniesienia apelacji.
 
-Art. 461. § 1. Do zażalenia na postanowienie kończące postępowanie, sporządzonego przez prokuratora, obrońcę lub pełnomocnika, dołącza się odpowiednią liczbę odpisów dla osób, których dotyczy zaskarżone postanowienie. Odpisy te doręcza się tym osobom niezwłocznie.
+Art. 461. § 1. Do zażalenia na postanowienie kończące postępowanie dołącza się odpowiednią liczbę odpisów dla osób, których dotyczy zaskarżone postanowienie. Odpisy te doręcza się tym osobom niezwłocznie.
 
-§ 2. Jeżeli zażalenie lub sprzeciw pochodzi od osób niewymienionych w § 1, o jego wniesieniu zawiadamia się osoby, których dotyczy zaskarżone postanowienie.
+§ 2. O wniesieniu zażalenia na postanowienie inne niż wymienione w § 1 oraz sprzeciwu zawiadamia się osoby, których dotyczy zaskarżone postanowienie.
 
 Art. 462. § 1. Jeżeli ustawa nie stanowi inaczej, zażalenie nie wstrzymuje wykonania zaskarżonego postanowienia; sąd jednak, który je wydał, lub sąd powołany do rozpoznania zażalenia może wstrzymać wykonanie postanowienia.
 
@@ -3280,11 +3360,11 @@ Art. 463. § 1. Sąd, na którego postanowienie złożono zażalenie, może je u
 
 § 2. Zażalenie na postanowienie w przedmiocie tymczasowego aresztowania oraz zabezpieczenia majątkowego powinno być przekazane do rozpoznania w ciągu 48 godzin.
 
-Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział w posiedzeniu sądu odwoławczego rozpoznającego zażalenie na postanowienie kończące postępowanie oraz na zatrzymanie. Mają oni prawo do udziału w posiedzeniu sądu odwoławczego także wtedy, gdy przysługuje im prawo udziału w posiedzeniu sądu pierwszej instancji.
+Art. 464. § 1. Strony oraz obrońcy i pełnomocnicy mają prawo wziąć udział w posiedzeniu sądu odwoławczego rozpoznającego zażalenie na postanowienie kończące postępowanie, na postanowienie w przedmiocie środka zapobiegawczego innego niż tymczasowe aresztowanie, na postanowienie w przedmiocie zabezpieczenia majątkowego oraz na zatrzymanie. Mają oni prawo do udziału w posiedzeniu sądu odwoławczego także wtedy, gdy przysługuje im prawo udziału w posiedzeniu sądu pierwszej instancji.
 
 § 2. W innych wypadkach sąd odwoławczy może zezwolić stronom lub obrońcy albo pełnomocnikowi na wzięcie udziału w posiedzeniu.
 
-§ 3. Przepis art. 451 stosuje się odpowiednio, gdy przedmiotem posiedzenia ma być rozpoznanie zażalenia na postanowienie kończące postępowanie oraz na zatrzymanie.
+§ 3. (uchylony)
 
 Art. 465. § 1. Przepisy dotyczące zażaleń na postanowienia sądu stosuje się odpowiednio do zażaleń na postanowienia prokuratora i prowadzącego postępowanie przygotowawcze.
 
@@ -3394,11 +3474,11 @@ Art. 501. Wydanie wyroku nakazowego jest niedopuszczalne:
 
 4) jeżeli do aktu oskarżenia dołączono wniosek, o którym mowa w art. 333 § 4.
 
-Art. 502. § 1. Wyrokiem nakazowym można orzec karę ograniczenia wolności lub grzywnę w wysokości do 100 stawek dziennych albo do 200000 złotych.
+Art. 502. § 1. Wyrokiem nakazowym można orzec karę ograniczenia wolności lub grzywnę w wysokości do 200 stawek dziennych albo do 200000 złotych.
 
-§ 2. Obok kary określonej w § 1 można, w wypadkach przewidzianych w ustawie, orzec środek karny.
+§ 2. Obok kary określonej w § 1 można, w wypadkach przewidzianych w ustawie, orzec środek karny, przepadek lub środek kompensacyjny.
 
-§ 3. Sąd może poprzestać na orzeczeniu środka karnego, jeżeli zachodzą warunki orzeczenia tylko tego środka.
+§ 3. Sąd może poprzestać na orzeczeniu środka karnego, przepadku lub środka kompensacyjnego, jeżeli zachodzą warunki orzeczenia tylko tego środka.
 
 Art. 503. (uchylony)
 
@@ -3458,7 +3538,7 @@ Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy, 
 
 Art. 517c. § 1. Dochodzenie można ograniczyć do przesłuchania osoby podejrzanej w charakterze podejrzanego oraz zabezpieczenia dowodów w niezbędnym zakresie. W toku dochodzenia czynności procesowych określonych w art. 303 i 321 można nie dokonywać.
 
-§ 2. Podejrzanego poucza się o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do korzystania z pomocy obrońcy, do złożenia - już w toku dochodzenia - wniosku, o którym mowa w art. 338a, a także o możliwości złożenia przez prokuratora wniosku, o którym mowa w art. 335 § 1, oraz o obowiązkach i konsekwencjach wskazanych w art. 74, art. 75, art. 138 i art. 139. Pouczenie to należy wręczyć podejrzanemu na piśmie za potwierdzeniem odbioru.
+§ 2. Podejrzanego poucza się o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do korzystania z pomocy obrońcy, do złożenia - już w toku dochodzenia - wniosku, o którym mowa w art. 338a, a także o możliwości złożenia przez prokuratora wniosku, o którym mowa w art. 335 § 1 lub 2, oraz o obowiązkach i konsekwencjach wskazanych w art. 74, art. 75, art. 138 i art. 139. Pouczenie to należy wręczyć podejrzanemu na piśmie za potwierdzeniem odbioru.
 
 § 2a. W wypadku określonym w art. 517b § 2a podejrzanego należy pouczyć ponadto o treści art. 517b § 2a i 2c, art. 517e § 1a i art. 517 ea.
 
@@ -3468,9 +3548,9 @@ Art. 517d. § 1. W razie istnienia podstaw do wystąpienia z wnioskiem o rozpozn
 
 § 1a. W wypadku określonym w art. 517b § 2a sporządza się odpisy wniosku o rozpoznanie sprawy dla sprawcy oraz dla jego obrońcy, jeżeli został ustanowiony, a także uwierzytelnione kopie wszystkich dokumentów materiału dowodowego przekazywanych do sądu i pozostawia w miejscu przebywania sprawcy. Po zakończeniu wszystkich czynności sądowych przeprowadzanych w trybie art. 517b § 2a kopie te włącza się do akt sprawy.
 
-§ 2. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1, lub gdy podejrzany złożył wniosek określony w art. 338a, Policja przedstawia wniosek o rozpoznanie sprawy prokuratorowi do zatwierdzenia. Prokurator może odmówić zatwierdzenia wniosku o rozpoznanie sprawy, podejmując decyzję co do dalszego toku sprawy; zatwierdzając wniosek o rozpoznanie sprawy, może też dołączyć do niego wniosek, o którym mowa w art. 335 § 1.
+§ 2. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1 lub 2, lub gdy podejrzany złożył wniosek określony w art. 338a, Policja przedstawia wniosek o rozpoznanie sprawy prokuratorowi do zatwierdzenia. Prokurator może odmówić zatwierdzenia wniosku o rozpoznanie sprawy, podejmując decyzję co do dalszego toku sprawy; zatwierdzając wniosek o rozpoznanie sprawy, może też dołączyć do niego wniosek, o którym mowa w art. 335 § 2, albo wystąpić z wnioskiem, o którym mowa w art. 335 § 1.
 
-§ 3. Wniosek o rozpoznanie sprawy powinien zawierać dane, o których mowa w art. 332 § 1; przepisy art. 333 § 1-3 i art. 334 § 1 stosuje się odpowiednio. Policja doręcza pokrzywdzonemu pisemne pouczenie o uprawnieniach wynikających z art. 46 § 1 Kodeksu karnego, art. 343 § 3a i art. 387 § 2 oraz o treści art. 49a i art. 338a, a także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
+§ 3. Wniosek o rozpoznanie sprawy powinien zawierać dane, o których mowa w art. 332 § 1; przepisy art. 333 § 1-3 i art. 334 § 1 i 2 stosuje się odpowiednio. Policja doręcza pokrzywdzonemu pisemne pouczenie o uprawnieniach wynikających z art. 46 § 1 Kodeksu karnego, art. 343 § 3a i art. 387 § 2 oraz o treści art. 49a i art. 338a, a także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
 
 § 4. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie lub w miejscu przebywania sprawcy we wskazanym terminie. Art. 177 § 1a stosuje się.
 
@@ -3504,7 +3584,7 @@ Art. 517g. § 1. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi
 
 Art. 517 ga. W razie zarządzenia przerwy w rozprawie lub zmiany trybu postępowania w dalszym postępowaniu nie stosuje się w stosunku do oskarżonego sposobu uczestniczenia w czynnościach sądowych przewidzianego w art. 517b § 2a.
 
-Art. 517h. § 1. Wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku może być zgłoszony ustnie do protokołu rozprawy lub posiedzenia albo złożony na piśmie w terminie zawitym 3 dni od daty doręczenia wyroku. Wniosek niepochodzący od oskarżonego powinien wskazywać tego z oskarżonych, którego dotyczy.
+Art. 517h. § 1. Wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku może być zgłoszony ustnie do protokołu rozprawy lub posiedzenia albo złożony na piśmie w terminie zawitym 3 dni od daty doręczenia wyroku.
 
 § 2. Sąd sporządza uzasadnienie wyroku w terminie 3 dni od daty złożenia wniosku o sporządzenie uzasadnienia.
 
@@ -3548,11 +3628,13 @@ Art. 521. § 1. Minister Sprawiedliwości - Prokurator Generalny, a także Rzecz
 
 Art. 522. Kasację w stosunku do tego samego oskarżonego i od tego samego orzeczenia każdy uprawniony może wnieść tylko raz.
 
-Art. 523. § 1. Kasacja może być wniesiona tylko z powodu uchybień wymienionych w art. 439 lub innego rażącego naruszenia prawa, jeżeli mogło ono mieć istotny wpływ na treść orzeczenia; kasacja nie może być wniesiona wyłącznie z powodu niewspółmierności kary. Strona nie może również wnieść kasacji na podstawie zarzutu naruszenia art. 440.
+Art. 523. § 1. Kasacja może być wniesiona tylko z powodu uchybień wymienionych w art. 439 lub innego rażącego naruszenia prawa, jeżeli mogło ono mieć istotny wpływ na treść orzeczenia; kasacja nie może być wniesiona wyłącznie z powodu niewspółmierności kary.
+
+§ 1a. W sprawach o zbrodnie Minister Sprawiedliwości - Prokurator Generalny może wnieść kasację wyłącznie z powodu niewspółmierności kary.
 
 § 2. Kasację na korzyść można wnieść jedynie w razie skazania oskarżonego za przestępstwo lub przestępstwo skarbowe na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania.
 
-§ 3. Kasację na niekorzyść można wnieść jedynie w razie uniewinnienia oskarżonego albo umorzenia postępowania z przyczyn wskazanych w art. 17 § 1 pkt 3 i 4 oraz z powodu niepoczytalności sprawcy.
+§ 3. Kasację na niekorzyść można wnieść jedynie w razie uniewinnienia oskarżonego albo umorzenia postępowania.
 
 § 4. Ograniczenia przewidziane w § 2 i 3 nie dotyczą kasacji:
 
@@ -3564,7 +3646,7 @@ Art. 524. § 1. Termin do wniesienia kasacji dla stron wynosi 30 dni od daty dor
 
 § 2. Terminu do wniesienia kasacji wskazanego w § 1 nie stosuje się do kasacji wnoszonej przez Ministra Sprawiedliwości - Prokuratora Generalnego, Rzecznika Praw Obywatelskich i Rzecznika Praw Dziecka.
 
-§ 3. Niedopuszczalne jest uwzględnienie kasacji na niekorzyść oskarżonego wniesionej po upływie 6 miesięcy od daty uprawomocnienia się orzeczenia.
+§ 3. Niedopuszczalne jest uwzględnienie kasacji na niekorzyść oskarżonego wniesionej po upływie roku od daty uprawomocnienia się orzeczenia.
 
 Art. 525. § 1. Strona wnosi kasację do Sądu Najwyższego za pośrednictwem sądu odwoławczego.
 
@@ -3640,13 +3722,39 @@ Art. 537. § 1. Sąd Najwyższy po rozpoznaniu sprawy oddala kasację albo zaska
 
 § 2. Uchylając zaskarżone orzeczenie Sąd Najwyższy przekazuje sprawę właściwemu sądowi do ponownego rozpoznania albo umarza postępowanie, a jeżeli skazanie jest oczywiście niesłuszne - uniewinnia oskarżonego.
 
-Art. 538. § 1. Z chwilą uchylenia wyroku wykonanie kary i środka karnego ustaje; karę i środek karny już wykonane - w wypadku późniejszego ponownego skazania - zalicza się odpowiednio na poczet nowo orzeczonej kary lub środka karnego.
+Art. 538. § 1. Z chwilą uchylenia wyroku wykonanie kary, środka karnego, przepadku i środka kompensacyjnego ustaje; karę, środek karny, przepadek i środek kompensacyjny już wykonane - w wypadku późniejszego ponownego skazania - zalicza się odpowiednio na poczet nowo orzeczonej kary, środka karnego, przepadku i środka kompensacyjnego.
 
 § 2. Sąd Najwyższy, uchylając orzeczenie, może zastosować środek zapobiegawczy. Na postanowienie o zastosowaniu tymczasowego aresztowania służy zażalenie do równorzędnego składu Sądu Najwyższego.
 
 § 3. W razie uchylenia prawomocnego wyroku o warunkowym umorzeniu postępowania lub orzekającego karę z warunkowym zawieszeniem jej wykonania, w wypadku ponownego orzeczenia o warunkowym umorzeniu postępowania lub kary z warunkowym zawieszeniem jej wykonania, na poczet okresu próby zalicza się okres próby, który upłynął od uprawomocnienia się wyroku do daty jego uchylenia.
 
 Art. 539. Niedopuszczalna jest kasacja od orzeczenia Sądu Najwyższego zapadłego w następstwie rozpoznania kasacji.
+
+## Rozdział 55a
+
+## Skarga na wyrok sądu odwoławczego
+
+Art. 539a. § 1. Od wyroku sądu odwoławczego uchylającego wyrok sądu pierwszej instancji i przekazującego sprawę do ponownego rozpoznania stronom przysługuje skarga do Sądu Najwyższego.
+
+§ 2. Wyrok można zaskarżyć w całości lub w części.
+
+§ 3. Skarga może być wniesiona wyłącznie z powodu naruszenia art. 437 lub z powodu uchybień określonych w art. 439 § 1.
+
+Art. 539b. § 1. Skargę wnosi się w terminie 7 dni od daty doręczenia wyroku z uzasadnieniem. Przepisy art. 524 § 1 zdanie drugie i trzecie stosuje się odpowiednio.
+
+§ 2. Wniesienie skargi powoduje wstrzymanie wykonania zaskarżonego wyroku.
+
+Art. 539c. § 1. Do skargi dołącza się odpowiednią liczbę odpisów dla pozostałych stron.
+
+§ 2. Prezes sądu, doręczając odpis skargi pozostałym stronom, poucza o prawie wniesienia pisemnej odpowiedzi na skargę w terminie 7 dni od daty doręczenia odpisu skargi. Po upływie tego terminu prezes sądu niezwłocznie przesyła akta Sądowi Najwyższemu.
+
+Art. 539d. Po przekazaniu sprawy do Sądu Najwyższego orzeka on w razie potrzeby w przedmiocie środka zapobiegawczego. Na postanowienie o zastosowaniu tymczasowego aresztowania służy zażalenie do równorzędnego składu Sądu Najwyższego.
+
+Art. 539e. § 1. Sąd Najwyższy rozpoznaje skargę na posiedzeniu bez udziału stron.
+
+§ 2. Sąd Najwyższy postanowieniem oddala skargę albo wyrokiem uchyla zaskarżony wyrok w całości lub w części i przekazuje sprawę właściwemu sądowi odwoławczemu do ponownego rozpoznania.
+
+Art. 539f. Przepisy art. 425 § 3 i 4, art. 428 § 1, art. 431, art. 432, art. 435, art. 436, art. 442 § 1 i 3, art. 457 § 1 i 3, art. 525 § 1, art. 526, art. 527 § 1-4, art. 528 § 1, art. 530 § 2 i 3, art. 531, art. 534 § 1 i art. 536, a także przepisy wydane na podstawie art. 527 § 5 stosuje się odpowiednio.
 
 ## Rozdział 56
 
@@ -3680,11 +3788,7 @@ Art. 540a. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wzno
 
 2) zachodzi okoliczność określona w art. 11 § 3.
 
-Art. 540b. § 1. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wznowić na wniosek oskarżonego, złożony w terminie zawitym miesiąca od dnia, w którym dowiedział się o zapadłym wobec niego orzeczeniu, jeżeli:
-
-1) sprawę rozpoznano pod nieobecność oskarżonego, któremu nie doręczono zawiadomienia o terminie posiedzenia lub rozprawy albo doręczono je w inny sposób niż osobiście, gdy wykaże on, że nie wiedział o terminie oraz o możliwości wydania orzeczenia pod jego nieobecność,
-
-2) orzeczenia, o którym mowa w art. 100 § 3 i 4, wydanego pod nieobecność skazanego nie doręczono skazanemu albo doręczono w inny sposób niż osobiście, gdy wykaże on, że nie wiedział o jego treści oraz o przysługującym mu prawie, terminie i sposobie wniesienia środka zaskarżenia.
+Art. 540b. § 1. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wznowić na wniosek oskarżonego, złożony w terminie zawitym miesiąca od dnia, w którym dowiedział się o zapadłym wobec niego orzeczeniu, jeżeli sprawę rozpoznano pod nieobecność oskarżonego, któremu nie doręczono zawiadomienia o terminie posiedzenia lub rozprawy albo doręczono je w inny sposób niż osobiście, gdy wykaże on, że nie wiedział o terminie oraz o możliwości wydania orzeczenia pod jego nieobecność.
 
 § 2. Przepisu § 1 nie stosuje się w wypadkach, o których mowa w art. 133 § 2, art. 136 § 1 oraz art. 139 § 1, a także jeżeli w rozprawie lub posiedzeniu uczestniczył obrońca.
 
@@ -3700,7 +3804,7 @@ Art. 542. § 1. Wznowienie postępowania może nastąpić na wniosek strony lub 
 
 § 4. Wznowienie nie może nastąpić z przyczyn wymienionych w § 3, jeżeli były one przedmiotem rozpoznania w trybie kasacji.
 
-§ 5. Niedopuszczalne jest wznowienie postępowania z urzędu na niekorzyść oskarżonego po upływie 6 miesięcy od daty uprawomocnienia się orzeczenia.
+§ 5. Niedopuszczalne jest wznowienie postępowania z urzędu na niekorzyść oskarżonego po upływie roku od daty uprawomocnienia się orzeczenia.
 
 Art. 543. (uchylony)
 
@@ -3750,47 +3854,37 @@ Art. 551. W razie podjęcia postępowania warunkowo umorzonego, sprawa toczy si�
 
 ## Rozdział 58
 
-## Odszkodowanie i zadośćuczynienie za niesłuszne skazanie oraz niesłuszne stosowanie środków przymusu
+## Odszkodowanie za niesłuszne skazanie, tymczasowe aresztowanie lub zatrzymanie
 
-Art. 552. § 1. Oskarżonemu, który w wyniku kasacji lub wznowienia postępowania został uniewinniony lub wobec którego orzeczono łagodniejszą karę lub środek karny albo środek związany z poddaniem sprawcy próbie, przysługuje od Skarbu Państwa odszkodowanie za poniesioną szkodę oraz zadośćuczynienie za doznaną krzywdę, wynikłe z wykonania względem niego w całości lub w części kary lub środka, których nie powinien był ponieść, oraz wykonywania wobec niego środka przymusu określonego w dziale VI. W razie ponownego skazania oskarżonego odszkodowanie i zadośćuczynienie przysługuje za niezasadne wykonywanie środków przymusu w zakresie, w jakim nie zostały zaliczone na poczet orzeczonych kar lub środków.
+Art. 552. § 1. Oskarżonemu, który w wyniku wznowienia postępowania lub kasacji został uniewinniony lub skazany na łagodniejszą karę, służy od Skarbu Państwa odszkodowanie za poniesioną szkodę oraz zadośćuczynienie za doznaną krzywdę, wynikłe z wykonania względem niego w całości lub w części kary, której nie powinien był ponieść.
 
 § 2. Przepis § 1 stosuje się także, jeżeli po uchyleniu skazującego orzeczenia postępowanie umorzono wskutek okoliczności, których nie uwzględniono we wcześniejszym postępowaniu.
 
 § 3. Prawo do odszkodowania i zadośćuczynienia powstaje również w związku z zastosowaniem środka zabezpieczającego w warunkach określonych w § 1 i 2.
 
-§ 4. Prawo do odszkodowania i zadośćuczynienia z racji niesłusznego wykonania kary lub środka karnego przysługuje również, jeżeli w wyniku kasacji lub wznowienia postępowania stwierdzono, że zarządzenie wykonania kary, której wykonanie warunkowo zawieszono lub z której wykonania warunkowo zwolniono, albo podjęcie warunkowo umorzonego postępowania i orzeczenie wobec sprawcy kary lub środka karnego było niewątpliwie niezasadne.
+§ 4. Odszkodowanie i zadośćuczynienie przysługuje również w wypadku niewątpliwie niesłusznego tymczasowego aresztowania lub zatrzymania.
 
-Art. 552a. § 1. W razie uniewinnienia oskarżonego lub umorzenia wobec niego postępowania w wypadkach innych niż określone w art. 552 § 1-3 oskarżonemu przysługuje od Skarbu Państwa odszkodowanie za poniesioną szkodę i zadośćuczynienie za doznaną krzywdę, wynikłe z wykonywania wobec niego w tym postępowaniu środków przymusu, o których mowa w dziale VI.
+Art. 552a. (uchylony)
 
-§ 2. Roszczenie o odszkodowanie lub zadośćuczynienie, o którym mowa w § 1, przysługuje także oskarżonemu w razie skazania z tytułu niezasadnego wykonywania środków zapobiegawczych lub zabezpieczenia majątkowego w zakresie, w jakim z uwagi na rodzaj i rozmiar orzeczonych kar lub środków karnych nie można było zaliczyć na ich poczet okresów wykonywania odpowiednich środków zapobiegawczych podlegających takiemu zaliczeniu lub w pełni wykorzystać zastosowanego zabezpieczenia majątkowego.
+Art. 552b. (uchylony)
 
-§ 3. Przepis § 2 stosuje się odpowiednio w razie orzeczenia o warunkowym umorzeniu postępowania.
+Art. 553. § 1. Roszczenie o odszkodowanie lub zadośćuczynienie nie przysługuje temu, kto w zamiarze wprowadzenia w błąd sądu lub organu ścigania złożył fałszywe zawiadomienie o popełnieniu przestępstwa lub fałszywe wyjaśnienie i spowodował tym niekorzystne dla siebie orzeczenie w przedmiocie skazania, tymczasowego aresztowania, zastosowania środka zabezpieczającego albo zatrzymanie.
 
-Art. 552b. Prawo do odszkodowania i zadośćuczynienia przysługuje również osobie innej niż oskarżony w razie niewątpliwie niesłusznego zatrzymania w związku z postępowaniem karnym.
+§ 2. Przepisu § 1 nie stosuje się do osób składających oświadczenie w warunkach określonych w art. 171 § 4, 5 i 7, jak również gdy szkoda lub krzywda powstała na skutek przekroczenia uprawnień lub niedopełnienia obowiązku przez funkcjonariusza publicznego.
 
-Art. 553. § 1. Roszczenie o odszkodowanie lub zadośćuczynienie nie przysługuje temu, kto w zamiarze wprowadzenia w błąd organu ścigania lub sądu złożył fałszywe zawiadomienie o przestępstwie lub fałszywe wyjaśnienia i spowodował tym niekorzystne dla siebie orzeczenie w przedmiocie skazania, warunkowego umorzenia postępowania, zastosowania środka zabezpieczającego albo wykonania środka przymusu.
+§ 3. W wypadku przyczynienia się przez oskarżonego do wydania orzeczenia, o którym mowa w § 1, przepis art. 362 Kodeksu cywilnego stosuje się odpowiednio.
 
-§ 2. Roszczenie o odszkodowanie lub zadośćuczynienie z tytułu wykonywania środka przymusu nie przysługuje, jeżeli jego zastosowanie nastąpiło z powodu bezprawnego utrudniania postępowania przez oskarżonego.
+Art. 553a. Ustalając wysokość odszkodowania, sąd uwzględnia zaliczenie oskarżonemu okresu niesłusznego stosowania kar, środków zabezpieczających, tymczasowego aresztowania lub zatrzymania, których dotyczy wniosek o odszkodowanie, na poczet kar lub środków zabezpieczających orzeczonych w innym postępowaniu.
 
-§ 3. Roszczenie o odszkodowanie lub zadośćuczynienie z tytułu wykonywania środka zapobiegawczego zastosowanego na podstawie art. 258 § 3 nie przysługuje, jeżeli umorzenie postępowania nastąpiło z uwagi na niepoczytalność.
+Art. 554. § 1. Żądanie odszkodowania należy zgłosić w sądzie okręgowym, w którego okręgu wydano orzeczenie w pierwszej instancji, a w wypadku określonym w art. 552 § 4 - w sądzie okręgowym właściwym ze względu na miejsce, w którym nastąpiło zwolnienie tymczasowo aresztowanego lub zwolnienie zatrzymanego.
 
-§ 4. Roszczenie o odszkodowanie nie przysługuje również, jeżeli przed wystąpieniem z tym roszczeniem okres wykonywania kar, środków karnych, środków zabezpieczających lub środków przymusu, których dotyczy wniosek o odszkodowanie, został zaliczony oskarżonemu na poczet kar, środków karnych lub środków zabezpieczających w innym postępowaniu, co nie wyklucza dochodzenia roszczeń o zadośćuczynienie z powodu ich wykonania.
+§ 2. Sąd okręgowy orzeka wyrokiem na rozprawie w składzie jednego sędziego.
 
-§ 5. Przepisu § 1 nie stosuje się do osób składających oświadczenie w warunkach określonych w art. 171 § 4, 5 i 7, jak również gdy szkoda lub krzywda powstała na skutek przekroczenia uprawnień lub niedopełnienia obowiązku przez funkcjonariusza publicznego.
-
-§ 6. W wypadku przyczynienia się przez oskarżonego do wydania orzeczenia, o którym mowa w § 1 lub 2, przepis art. 362 Kodeksu cywilnego stosuje się odpowiednio.
-
-Art. 553a. Ustalając wysokość odszkodowania, sąd uwzględnia zaliczenie oskarżonemu okresu niesłusznego stosowania kar, środków karnych, środków zabezpieczających lub środków przymusu, których dotyczy wniosek o odszkodowanie, na poczet kar, środków karnych lub środków zabezpieczających orzeczonych w innym postępowaniu.
-
-Art. 554. § 1. Żądanie odszkodowania i zadośćuczynienia należy złożyć w sądzie okręgowym, w którego okręgu wydano orzeczenie w pierwszej instancji, a w wypadku określonym w art. 552b - w sądzie okręgowym właściwym ze względu na miejsce, w którym nastąpiło zwolnienie zatrzymanego.
-
-§ 2. Sąd okręgowy orzeka wyrokiem na rozprawie w składzie jednego sędziego i dwóch ławników.
-
-§ 3. O terminie rozprawy zawiadamia się organ uprawniony do reprezentowania Skarbu Państwa oraz prokuratora, przesyłając odpis wniosku.
+§ 3. O terminie rozprawy zawiadamia się prokuratora, przesyłając odpis wniosku.
 
 § 4. Postępowanie jest wolne od kosztów sądowych. W razie uwzględnienia roszczeń choćby w części wnioskodawcy przysługuje od Skarbu Państwa zwrot uzasadnionych wydatków, w tym z tytułu ustanowienia jednego pełnomocnika.
 
-Art. 555. Roszczenia przewidziane w niniejszym rozdziale przedawniają się po upływie 3 lat od daty uprawomocnienia się orzeczenia dającego podstawę do odszkodowania i zadośćuczynienia, a w wypadku określonym w art. 552b - po upływie 3 lat od daty zwolnienia.
+Art. 555. Roszczenia przewidziane w niniejszym rozdziale przedawniają się po upływie roku od daty uprawomocnienia się orzeczenia dającego podstawę do odszkodowania i zadośćuczynienia, w wypadku tymczasowego aresztowania - od daty uprawomocnienia się orzeczenia kończącego postępowanie w sprawie, w razie zaś zatrzymania - od daty zwolnienia.
 
 Art. 556. § 1. W razie śmierci oskarżonego prawo do odszkodowania przysługuje temu, kto wskutek wykonania kary lub niewątpliwie niesłusznego tymczasowego aresztowania utracił:
 
@@ -3804,11 +3898,11 @@ Art. 556. § 1. W razie śmierci oskarżonego prawo do odszkodowania przysługuj
 
 § 4. Upoważnienie do obrony udzielone obrońcy w sprawie zachowuje moc jako upoważnienie do działania w charakterze pełnomocnika.
 
-Art. 557. § 1. W razie naprawienia szkody oraz zadośćuczynienia za krzywdę Skarb Państwa ma roszczenie zwrotne do osób, które swym bezprawnym zachowaniem spowodowały niesłuszne skazanie, zastosowanie środka zabezpieczającego lub środka przymusu albo niesłuszne zarządzenie wykonania kary warunkowo zawieszonej lub kary, z której wykonania zwolniono oskarżonego, albo niewątpliwie niesłuszne zatrzymanie osoby, wobec której nie prowadzono postępowania karnego.
+Art. 557. § 1. W razie naprawienia szkody oraz zadośćuczynienia za krzywdę Skarb Państwa ma roszczenie zwrotne do osób, które swoim bezprawnym działaniem spowodowały niesłuszne skazanie, zastosowanie środka zabezpieczającego, niewątpliwie niesłuszne tymczasowe aresztowanie lub zatrzymanie.
 
 § 2. Powództwo dotyczące roszczeń, o których mowa w § 1, może wytoczyć w postępowaniu cywilnym prokurator lub organ, który jest powołany do reprezentowania Skarbu Państwa. Jeżeli prokurator nie dopatrzy się podstaw do wytoczenia powództwa, wydaje w tej kwestii postanowienie i zawiadamia o tym uprawniony organ.
 
-Art. 558. W sprawach o odszkodowanie i zadośćuczynienie za niesłuszne skazanie i niesłuszne stosowanie środków przymusu przepisy Kodeksu postępowania cywilnego stosuje się tylko w kwestiach nieuregulowanych w niniejszym kodeksie.
+Art. 558. W sprawach o odszkodowanie za niesłuszne skazanie, tymczasowe aresztowanie lub zatrzymanie przepisy Kodeksu postępowania cywilnego stosuje się tylko w kwestiach nieuregulowanych w niniejszym kodeksie.
 
 Art. 559. (uchylony)
 
@@ -5430,7 +5524,7 @@ Art. 611 ts. Koszty związane z wykonaniem orzeczenia, o którym mowa w art. 611
 
 ## Wystąpienie do państwa członkowskiego Unii Europejskiej o wykonanie orzeczenia skazującego na karę pozbawienia wolności z warunkowym zawieszeniem jej wykonania, karę ograniczenia wolności, samoistnie orzeczony środek karny, a także orzeczenia o warunkowym zwolnieniu oraz warunkowym umorzeniu postępowania karnego
 
-Art. 611u. § 1. W razie prawomocnego orzeczenia przez sąd polski wobec obywatela polskiego lub cudzoziemca kary pozbawienia wolności z warunkowym zawieszeniem jej wykonania, kary ograniczenia wolności, samoistnie orzeczonego środka karnego, a także w razie warunkowego zwolnienia lub warunkowego umorzenia postępowania karnego, jeżeli orzeczenie nakłada na sprawcę obowiązki określone w art. 34 § 2, art. 39 pkt 2-2d, art. 46 § 1 lub 2, art. 67 § 2, art. 72 § 1 pkt 1, 3-7a i 8 lub art. 72 § 2 Kodeksu karnego lub oddaje skazanego pod dozór kuratora lub instytucji publicznej, sąd może wystąpić o wykonanie orzeczenia do właściwego sądu lub innego organu państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wykonania orzeczenia", w którym sprawca posiada legalne stałe miejsce pobytu, o ile sprawca przebywa w tym państwie lub oświadczy, że zamierza tam powrócić.
+Art. 611u. § 1. W razie prawomocnego orzeczenia przez sąd polski wobec obywatela polskiego lub cudzoziemca kary pozbawienia wolności z warunkowym zawieszeniem jej wykonania, kary ograniczenia wolności, samoistnie orzeczonego środka karnego, a także w razie warunkowego zwolnienia lub warunkowego umorzenia postępowania karnego, jeżeli orzeczenie nakłada na sprawcę obowiązki określone w art. 34 § 1a pkt 1, art. 39 pkt 2-2d, art. 46 § 1 lub 2, art. 67 § 2, art. 72 § 1 pkt 1, 3-7a i 8 lub art. 72 § 2 Kodeksu karnego lub oddaje skazanego pod dozór kuratora lub instytucji publicznej, sąd może wystąpić o wykonanie orzeczenia do właściwego sądu lub innego organu państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wykonania orzeczenia", w którym sprawca posiada legalne stałe miejsce pobytu, o ile sprawca przebywa w tym państwie lub oświadczy, że zamierza tam powrócić.
 
 § 2. Wystąpienie, o którym mowa w § 1, może być na wniosek sprawcy skierowane również do innego państwa członkowskiego Unii Europejskiej niż państwo legalnego stałego miejsca pobytu sprawcy, za zgodą właściwego sądu lub innego organu tego państwa.
 
@@ -5608,7 +5702,7 @@ Art. 611 wc. Na postanowienie sądu lub prokuratora w przedmiocie europejskiego 
 
 Art. 611 wd. § 1. W razie wystąpienia państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wydania nakazu", o wykonanie europejskiego nakazu ochrony, wydanego na podstawie orzeczenia nakładającego na osobę, przeciwko której jest lub było prowadzone postępowanie karne, obowiązek polegający na powstrzymaniu się od przebywania w określonych środowiskach lub miejscach lub kontaktowania się z określonymi osobami, lub zbliżania się do określonych osób, nakaz ten podlega wykonaniu przez prokuratora właściwego miejscowo ze względu na miejsce pobytu osoby podlegającej ochronie.
 
-§ 2. Nakaz powinien zawierać informacje umożliwiające jego prawidłowe wykonanie. Do nakazu powinno być dołączone orzeczenie, o którym mowa w § 1, lub jego odpis poświadczony za zgodność z oryginałem. W odniesieniu do zawartych w nakazie danych dotyczących miejsca pobytu i pracy osoby podlegającej ochronie stosuje się odpowiednio art. 148 § 2b i 2c.
+§ 2. Nakaz powinien zawierać informacje umożliwiające jego prawidłowe wykonanie. Do nakazu powinno być dołączone orzeczenie, o którym mowa w § 1, lub jego odpis poświadczony za zgodność z oryginałem. W odniesieniu do zawartych w nakazie danych dotyczących miejsca pobytu i pracy osoby podlegającej ochronie stosuje się odpowiednio art. 148a.
 
 § 3. Jeżeli prokurator, do którego został skierowany nakaz, nie jest właściwy do nadania mu biegu, przekazuje go właściwemu prokuratorowi i zawiadamia o tym właściwy sąd lub inny organ państwa wydania nakazu.
 
@@ -5780,6 +5874,10 @@ Art. 618f. § 1. Biegłemu i specjaliście nie będącemu funkcjonariuszem organ
 
 § 4. Wynagrodzenie biegłego i specjalisty nie będącego funkcjonariuszem organów procesowych, będących podatnikami obowiązanymi do rozliczenia podatku od towarów i usług, podwyższa się o kwotę podatku od towarów i usług, określoną zgodnie ze stawką tego podatku obowiązującą w dniu orzekania o tym wynagrodzeniu.
 
+§ 4a. Jeżeli opinia jest fałszywa, wynagrodzenie oraz zwrot jakichkolwiek kosztów poniesionych przez biegłego związanych z jej sporządzeniem lub złożeniem nie przysługują.
+
+§ 4b. Jeżeli opinia jest nierzetelna lub została sporządzona lub złożona ze znacznym nieusprawiedliwionym opóźnieniem, wynagrodzenie ulega odpowiedniemu obniżeniu; można również odstąpić od przyznania wynagrodzenia lub zwrotu jakichkolwiek kosztów poniesionych przez biegłego związanych z jej sporządzeniem lub złożeniem.
+
 § 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, stawki wynagrodzenia biegłych za wykonaną pracę oraz taryfy zryczałtowane, o których mowa w § 3, mając na uwadze nakład pracy i kwalifikacje biegłego oraz poziom wynagrodzeń uzyskiwanych przez pracowników wykonujących podobne zawody, stopień złożoności problemu będącego przedmiotem opinii oraz warunki, w jakich opracowano opinię, a także sposób dokumentowania wydatków niezbędnych dla wydania opinii.
 
 Art. 618g. Do biegłego, tłumacza i specjalisty nie będącego funkcjonariuszem organów procesowych powołanych przez sąd lub organ postępowania przygotowawczego stosuje się odpowiednio art. 618a. Dotyczy to również sytuacji, gdy sąd lub organ postępowania przygotowawczego nie skorzystał z usług takiego biegłego, tłumacza lub specjalisty.
@@ -5860,9 +5958,17 @@ Art. 632. Jeżeli ustawa nie stanowi inaczej, w razie uniewinnienia oskarżonego
 
 1) w sprawach z oskarżenia prywatnego - oskarżyciel prywatny, a w razie pojednania się stron - oskarżyciel i oskarżony w zakresie przez siebie poniesionym, jeżeli strony w zawartej ugodzie nie uregulowały tego inaczej,
 
-2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności z tytułu udziału adwokata lub radcy prawnego w charakterze pełnomocnika pokrzywdzonego, oskarżyciela posiłkowego albo innej osoby, a także z tytułu obrony oskarżonego w sprawie, w której oskarżony skierował przeciwko sobie podejrzenie popełnienia czynu zabronionego.
+2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności z tytułu udziału adwokata lub radcy prawnego w charakterze pełnomocnika pokrzywdzonego, oskarżyciela posiłkowego albo innej osoby.
 
-Art. 632a. W wyjątkowych wypadkach, w razie umorzenia postępowania, sąd może orzec, że koszty procesu ponosi w całości lub w części oskarżony, a w sprawach z oskarżenia prywatnego oskarżony lub Skarb Państwa.
+Art. 632a. § 1. W wyjątkowych wypadkach, w razie umorzenia postępowania, sąd może orzec, że koszty procesu ponosi w całości lub w części oskarżony, a w sprawach z oskarżenia prywatnego oskarżony lub Skarb Państwa.
+
+§ 2. W razie uniewinnienia oskarżonego lub umorzenia postępowania sąd orzeka, że koszty procesu ponosi w całości lub w części oskarżony, jeżeli:
+
+1) oskarżony skierował przeciwko sobie podejrzenie popełnienia czynu zabronionego,
+
+2) ukrywanie się oskarżonego przyczyniło się do przedawnienia karalności zarzucanego mu czynu,
+
+3) umorzono przeciwko oskarżonemu postępowanie na podstawie art. 11 § 1.
 
 Art. 632b. Jeżeli w sprawach, o których mowa w art. 632 pkt 2, przyczyny umorzenia powstały w toku postępowania, sąd może orzec od Skarbu Państwa zwrot należności z tytułu ustanowienia jednego pełnomocnika.
 
@@ -6094,7 +6200,7 @@ Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi o
 
 Art. 671a. (uchylony)
 
-Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu; nie dotyczy to wyroku uwzględniającego wniosek, o którym mowa w art. 335 lub 387.
+Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu; nie dotyczy to wyroku uwzględniającego wnioski, o których mowa w art. 335 § 1 lub 2 oraz art. 387.
 
 Art. 672a. Kasację, o której mowa w art. 521, do Izby Wojskowej Sądu Najwyższego może wnieść również Zastępca Prokuratora Generalnego do Spraw Wojskowych.
 
