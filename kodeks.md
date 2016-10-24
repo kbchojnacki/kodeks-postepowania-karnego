@@ -1,8 +1,6 @@
-# DU/1997/555
+# DU/2016/1749
 
-## Ustawa z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
-
-## Treść ustawy
+## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
 ## Dział I
 
@@ -12,11 +10,11 @@ Art. 1. Postępowanie karne w sprawach należących do właściwości sądów to
 
 Art. 2. § 1. Przepisy niniejszego kodeksu mają na celu takie ukształtowanie postępowania karnego, aby:
 
-1) sprawca przestępstwa został wykryty i pociągnięty do odpowiedzialności karnej, a osoba niewinna nie poniosła tej odpowiedzialności,
+1) sprawca przestępstwa został wykryty i pociągnięty do odpowiedzialności karnej, a osoba niewinna nie poniosła tej odpowiedzialności;
 
-2) przez trafne zastosowanie środków przewidzianych w prawie karnym oraz ujawnienie okoliczności sprzyjających popełnieniu przestępstwa osiągnięte zostały zadania postępowania karnego nie tylko w zwalczaniu przestępstw, lecz również w zapobieganiu im oraz w umacnianiu poszanowania prawa i zasad współżycia społecznego,
+2) przez trafne zastosowanie środków przewidzianych w prawie karnym oraz ujawnienie okoliczności sprzyjających popełnieniu przestępstwa osiągnięte zostały zadania postępowania karnego nie tylko w zwalczaniu przestępstw, lecz również w zapobieganiu im oraz w umacnianiu poszanowania prawa i zasad współżycia społecznego;
 
-3) zostały uwzględnione prawnie chronione interesy pokrzywdzonego przy jednoczesnym poszanowaniu jego godności,
+3) zostały uwzględnione prawnie chronione interesy pokrzywdzonego przy jednoczesnym poszanowaniu jego godności;
 
 4) rozstrzygnięcie sprawy nastąpiło w rozsądnym terminie.
 
@@ -76,29 +74,29 @@ Art. 16. § 1. Jeżeli organ prowadzący postępowanie jest obowiązany pouczyć
 
 Art. 17. § 1. Nie wszczyna się postępowania, a wszczęte umarza, gdy:
 
-1) czynu nie popełniono albo brak jest danych dostatecznie uzasadniających podejrzenie jego popełnienia,
+1) czynu nie popełniono albo brak jest danych dostatecznie uzasadniających podejrzenie jego popełnienia;
 
-2) czyn nie zawiera znamion czynu zabronionego albo ustawa stanowi, że sprawca nie popełnia przestępstwa,
+2) czyn nie zawiera znamion czynu zabronionego albo ustawa stanowi, że sprawca nie popełnia przestępstwa;
 
-3) społeczna szkodliwość czynu jest znikoma,
+3) społeczna szkodliwość czynu jest znikoma;
 
-4) ustawa stanowi, że sprawca nie podlega karze,
+4) ustawa stanowi, że sprawca nie podlega karze;
 
-5) oskarżony zmarł,
+5) oskarżony zmarł;
 
-6) nastąpiło przedawnienie karalności,
+6) nastąpiło przedawnienie karalności;
 
-7) postępowanie karne co do tego samego czynu tej samej osoby zostało prawomocnie zakończone albo wcześniej wszczęte toczy się,
+7) postępowanie karne co do tego samego czynu tej samej osoby zostało prawomocnie zakończone albo wcześniej wszczęte toczy się;
 
-8) sprawca nie podlega orzecznictwu polskich sądów karnych,
+8) sprawca nie podlega orzecznictwu polskich sądów karnych;
 
-9) brak skargi uprawnionego oskarżyciela,
+9) brak skargi uprawnionego oskarżyciela;
 
-10) brak wymaganego zezwolenia na ściganie lub wniosku o ściganie pochodzącego od osoby uprawnionej, chyba że ustawa stanowi inaczej,
+10) brak wymaganego zezwolenia na ściganie lub wniosku o ściganie pochodzącego od osoby uprawnionej, chyba że ustawa stanowi inaczej;
 
 11) zachodzi inna okoliczność wyłączająca ściganie.
 
-§ 2. Do chwili otrzymania wniosku lub zezwolenia władzy, od których ustawa uzależnia ściganie, organy procesowe dokonują tylko czynności nie cierpiących zwłoki w celu zabezpieczenia śladów i dowodów, a także czynności zmierzających do wyjaśnienia, czy wniosek będzie złożony lub zezwolenie będzie wydane.
+§ 2. Do chwili otrzymania wniosku lub zezwolenia władzy, od których ustawa uzależnia ściganie, organy procesowe dokonują tylko czynności niecierpiących zwłoki w celu zabezpieczenia śladów i dowodów, a także czynności zmierzających do wyjaśnienia, czy wniosek będzie złożony lub zezwolenie będzie wydane.
 
 § 3. Niemożność przypisania winy sprawcy czynu nie wyłącza postępowania dotyczącego zastosowania środków zabezpieczających.
 
@@ -124,9 +122,9 @@ Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika s
 
 § 2a. Odpis zawiadomienia, o którym mowa w § 2, sąd przesyła Prokuratorowi Generalnemu, jeżeli uchybienia dopuścił się prokurator, a w wypadku gdy uchybienia dopuścił się oskarżyciel publiczny niebędący prokuratorem - właściwemu organowi przełożonemu w stosunku do bezpośredniego przełożonego tego oskarżyciela.
 
-Art. 21. § 1. O ukończeniu postępowania toczącego się z urzędu przeciw osobom zatrudnionym w instytucjach państwowych, samorządowych i społecznych, uczniom i słuchaczom szkół oraz żołnierzom należy bezzwłocznie zawiadomić przełożonych tych osób.
+Art. 21. § 1. 0 ukończeniu postępowania toczącego się z urzędu przeciw osobom zatrudnionym w instytucjach państwowych, samorządowych i społecznych, uczniom i słuchaczom szkół oraz żołnierzom należy bezzwłocznie zawiadomić przełożonych tych osób.
 
-§ 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym, a o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 - jeżeli wymaga tego ważny interes publiczny.
+§ 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym, a o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 -jeżeli wymaga tego ważny interes publiczny.
 
 Art. 22. § 1. Jeżeli zachodzi długotrwała przeszkoda uniemożliwiająca prowadzenie postępowania, a w szczególności jeżeli nie można ująć oskarżonego albo nie może on brać udziału w postępowaniu z powodu choroby psychicznej lub innej ciężkiej choroby, postępowanie zawiesza się na czas trwania przeszkody.
 
@@ -162,15 +160,15 @@ Art. 23b. (uchylony)
 
 ## Właściwość i skład sądu
 
-Art. 24. § 1. Sąd Rejonowy orzeka w pierwszej instancji we wszystkich sprawach, z wyjątkiem spraw przekazanych ustawą do właściwości innego sądu.
+Art. 24. § 1. Sąd rejonowy orzeka w pierwszej instancji we wszystkich sprawach, z wyjątkiem spraw przekazanych ustawą do właściwości innego sądu.
 
-§ 2. Sąd Rejonowy rozpoznaje ponadto środki odwoławcze w wypadkach wskazanych w ustawie.
+§ 2. Sąd rejonowy rozpoznaje ponadto środki odwoławcze w wypadkach wskazanych w ustawie.
 
 Art. 25. § 1. Sąd okręgowy orzeka w pierwszej instancji w sprawach o następujące przestępstwa:
 
-1) o zbrodnie określone w Kodeksie karnym oraz w ustawach szczególnych,
+1) o zbrodnie określone w Kodeksie karnym oraz w ustawach szczególnych;
 
-2) o występki określone w rozdziałach XVI i XVII oraz w art. 140-142, art. 148 § 4, art. 149, art. 150 § 1, art. 151-154, art. 156 § 3, art. 158 § 3, art. 163 § 3 i 4, art. 165 § 1, 3 i 4, art. 166 § 1, art. 173 § 3 i 4, art. 185 § 2, art. 189a § 2, art. 210 § 2, art. 211a, art. 252 § 3, art. 258 § 1-3, art. 265 § 1 i 2, art. 269, art. 278 § 1 i 2 w zw. z art. 294, art. 284 § 1 i 2 w zw. z art. 294, art. 286 § 1 w zw. z art. 294, art. 287 § 1 w zw. z art. 294, art. 296 § 3 oraz art. 299 Kodeksu karnego,
+2) o występki określone w rozdziałach XVI i XVII oraz w art. 140-142, art. 148 § 4, art. 149, art. 150 § 1, art. 151-154, art. 156 § 3, art. 158 § 3, art. 163 § 3 i 4, art. 165 § 1, 3 i 4, art. 166 § 1, art. 173 § 3 i 4, art. 185 § 2, art. 189a § 2, art. 210 § 2, art. 211a, art. 252 § 3, art. 258 § 1-3, art. 265 § 1 i 2, art. 269, art. 278 § 1 i 2 w zw. z art. 294, art. 284 § 1 i 2 w zw. z art. 294, art. 286 § 1 w zw. z art. 294, art. 287 § 1 w zw. z art. 294, art. 296 § 3 oraz art. 299 Kodeksu karnego;
 
 3) o występki, które z mocy przepisu szczególnego należą do właściwości sądu okręgowego.
 
@@ -202,7 +200,7 @@ Art. 31. § 1. Miejscowo właściwy do rozpoznania sprawy jest sąd, w którego 
 
 § 2. Jeżeli przestępstwo popełniono na polskim statku wodnym lub powietrznym, a § 1 nie może mieć zastosowania, właściwy jest sąd macierzystego portu statku.
 
-§ 3. Jeżeli przestępstwo popełniono w okręgu kilku sądów, właściwy jest sąd, w którego okręgu najpierw wszczęto postępowanie przygotowawcze.
+§ 3. Jeżeli przestępstwo popełniono w okręgu kilku sądów, właściwy jest ten sąd, w którego okręgu najpierw wszczęto postępowanie przygotowawcze.
 
 Art. 32. § 1. Jeżeli nie można ustalić miejsca popełnienia przestępstwa, właściwy jest sąd, w którego okręgu:
 
@@ -210,9 +208,7 @@ Art. 32. § 1. Jeżeli nie można ustalić miejsca popełnienia przestępstwa, w
 
 2) ujęto oskarżonego,
 
-3) oskarżony przed popełnieniem przestępstwa stale mieszkał lub czasowo przebywał
-
-zależnie od tego, gdzie najpierw wszczęto postępowanie przygotowawcze.
+3) oskarżony przed popełnieniem przestępstwa stale mieszkał lub czasowo przebywał - zależnie od tego, gdzie najpierw wszczęto postępowanie przygotowawcze.
 
 § 2. Przepis § 1 stosuje się odpowiednio, jeżeli przestępstwo popełniono za granicą.
 
@@ -238,9 +234,9 @@ Art. 36. Sąd wyższego rzędu nad sądem właściwym może przekazać sprawę i
 
 Art. 37. Sąd Najwyższy może z inicjatywy właściwego sądu przekazać sprawę do rozpoznania innemu sądowi równorzędnemu, jeżeli wymaga tego dobro wymiaru sprawiedliwości.
 
-Art. 38. § 1. Spór o właściwość między sądami równorzędnymi rozstrzyga ostateczne sąd wyższego rzędu nad sądem, który pierwszy wszczął spór.
+Art. 38. § 1. Spór o właściwość między sądami równorzędnymi rozstrzyga ostatecznie sąd wyższego rzędu nad sądem, który pierwszy wszczął spór.
 
-§ 2. W czasie trwania sporu każdy z tych sądów przedsiębierze czynności nie cierpiące zwłoki.
+§ 2. W czasie trwania sporu każdy z tych sądów przedsiębierze czynności niecierpiące zwłoki.
 
 Art. 39. Jeżeli sąd wojskowy przekaże sprawę sądowi powszechnemu lub nie przyjmie sprawy przekazanej mu przez sąd powszechny, sprawę rozpoznaje sąd powszechny.
 
@@ -250,23 +246,23 @@ Art. 39. Jeżeli sąd wojskowy przekaże sprawę sądowi powszechnemu lub nie pr
 
 Art. 40. § 1. Sędzia jest z mocy prawa wyłączony od udziału w sprawie, jeżeli:
 
-1) sprawa dotyczy sędziego bezpośrednio,
+1) sprawa dotyczy tego sędziego bezpośrednio;
 
-2) jest małżonkiem strony lub pokrzywdzonego albo ich obrońcy, pełnomocnika lub przedstawiciela ustawowego albo pozostaje we wspólnym pożyciu z jedną z tych osób,
+2) jest małżonkiem strony lub pokrzywdzonego albo ich obrońcy, pełnomocnika lub przedstawiciela ustawowego albo pozostaje we wspólnym pożyciu z jedną z tych osób;
 
-3) jest krewnym lub powinowatym w linii prostej, a w linii bocznej aż do stopnia pomiędzy dziećmi rodzeństwa osób wymienionych w pkt 2 albo jest związany z jedną z tych osób węzłem przysposobienia, opieki lub kurateli,
+3) jest krewnym lub powinowatym w linii prostej, a w linii bocznej aż do stopnia pomiędzy dziećmi rodzeństwa osób wymienionych w pkt 2 albo jest związany z jedną z tych osób węzłem przysposobienia, opieki lub kurateli;
 
-4) był świadkiem czynu, o który sprawa się toczy, albo w tej samej sprawie był przesłuchany w charakterze świadka lub występował jako biegły,
+4) był świadkiem czynu, o który sprawa się toczy, albo w tej samej sprawie był przesłuchany w charakterze świadka lub występował jako biegły;
 
-5) brał udział w sprawie jako prokurator, obrońca, pełnomocnik, przedstawiciel ustawowy strony, albo prowadził postępowanie przygotowawcze,
+5) brał udział w sprawie jako prokurator, obrońca, pełnomocnik, przedstawiciel ustawowy strony, albo prowadził postępowanie przygotowawcze;
 
-6) brał udział w wydaniu zaskarżonego orzeczenia lub wydał zaskarżone zarządzenie,
+6) brał udział w wydaniu zaskarżonego orzeczenia lub wydał zaskarżone zarządzenie;
 
-7) brał udział w wydaniu orzeczenia, które zostało uchylone,
+7) brał udział w wydaniu orzeczenia, które zostało uchylone;
 
 8) (uchylony)
 
-9) brał udział w wydaniu orzeczenia, co do którego wniesiono sprzeciw,
+9) brał udział w wydaniu orzeczenia, co do którego wniesiono sprzeciw;
 
 10) prowadził mediację.
 
@@ -322,7 +318,7 @@ Art. 47. § 1. Przepisy art. 40 § 1 pkt 1-4, 6 i 10, § 2 oraz art. 41, art. 41
 
 § 2. Osoby wymienione w § 1 ulegają również wyłączeniu, jeżeli brały udział w sprawie jako obrońca, pełnomocnik, przedstawiciel społeczny albo przedstawiciel ustawowy strony.
 
-Art. 48. § 1. O wyłączeniu prowadzącego lub nadzorującego postępowanie przygotowawcze oraz oskarżyciela publicznego orzeka prokurator nadzorujący postępowanie lub bezpośrednio przełożony.
+Art. 48. § 1. 0 wyłączeniu prowadzącego lub nadzorującego postępowanie przygotowawcze oraz oskarżyciela publicznego orzeka prokurator nadzorujący postępowanie lub bezpośrednio przełożony.
 
 § 2. Czynności dokonane przez osobę podlegającą wyłączeniu, zanim ono nastąpiło, nie są z tej przyczyny bezskuteczne; jednakże czynność dowodową należy na żądanie strony, w miarę możności, powtórzyć.
 
@@ -334,7 +330,7 @@ Art. 49. § 1. Pokrzywdzonym jest osoba fizyczna lub prawna, której dobro prawn
 
 § 2. Pokrzywdzonym może być także niemająca osobowości prawnej:
 
-1) instytucja państwowa lub samorządowa,
+1) instytucja państwowa lub samorządowa;
 
 2) inna jednostka organizacyjna, której odrębne przepisy przyznają zdolność prawną.
 
@@ -448,9 +444,9 @@ Art. 74. § 1. Oskarżony nie ma obowiązku dowodzenia swej niewinności ani obo
 
 § 2. Oskarżony jest jednak obowiązany poddać się:
 
-1) oględzinom zewnętrznym ciała oraz innym badaniom niepołączonym z naruszeniem integralności ciała; wolno także w szczególności od oskarżonego pobrać odciski, fotografować go oraz okazać w celach rozpoznawczych innym osobom,
+1) oględzinom zewnętrznym ciała oraz innym badaniom niepołączonym z naruszeniem integralności ciała; wolno także w szczególności od oskarżonego pobrać odciski, fotografować go oraz okazać w celach rozpoznawczych innym osobom;
 
-2) badaniom psychologicznym i psychiatrycznym oraz badaniom połączonym z dokonaniem zabiegów na jego ciele, z wyjątkiem chirurgicznych, pod warunkiem że dokonywane są przez uprawnionego do tego pracownika służby zdrowia z zachowaniem wskazań wiedzy lekarskiej i nie zagrażają zdrowiu oskarżonego, jeżeli przeprowadzenie tych badań jest nieodzowne; w szczególności oskarżony jest obowiązany przy zachowaniu tych warunków poddać się pobraniu krwi, włosów lub wydzielin organizmu, z zastrzeżeniem pkt 3,
+2) badaniom psychologicznym i psychiatrycznym oraz badaniom połączonym z dokonaniem zabiegów na jego ciele, z wyjątkiem chirurgicznych, pod warunkiem że dokonywane są przez uprawnionego do tego pracownika służby zdrowia z zachowaniem wskazań wiedzy lekarskiej i nie zagrażają zdrowiu oskarżonego, jeżeli przeprowadzenie tych badań jest nieodzowne; w szczególności oskarżony jest obowiązany przy zachowaniu tych warunków poddać się pobraniu krwi, włosów lub wydzielin organizmu, z zastrzeżeniem pkt 3;
 
 3) pobraniu przez funkcjonariusza Policji wymazu ze śluzówki policzków, jeżeli jest to nieodzowne i nie zachodzi obawa, że zagrażałoby to zdrowiu oskarżonego lub innych osób.
 
@@ -546,15 +542,15 @@ Art. 86. § 1. Obrońca może przedsiębrać czynności procesowe jedynie na kor
 
 Art. 87. § 1. Strona inna niż oskarżony może ustanowić pełnomocnika.
 
-§ 2. Osoba nie będąca stroną może ustanowić pełnomocnika, jeżeli wymagają tego jej interesy w toczącym się postępowaniu.
+§ 2. Osoba niebędąca stroną może ustanowić pełnomocnika, jeżeli wymagają tego jej interesy w toczącym się postępowaniu.
 
-§ 3. Sąd, a w postępowaniu przygotowawczym prokurator, może odmówić dopuszczenia do udziału w postępowaniu pełnomocnika, o którym mowa w § 2, jeżeli uzna, że nie wymaga tego obrona interesów osoby nie będącej stroną.
+§ 3. Sąd, a w postępowaniu przygotowawczym prokurator, może odmówić dopuszczenia do udziału w postępowaniu pełnomocnika, o którym mowa w § 2, jeżeli uzna, że nie wymaga tego obrona interesów osoby niebędącej stroną.
 
 Art. 87a. (uchylony)
 
 Art. 88. Pełnomocnikiem może być adwokat lub radca prawny. Do pełnomocnika stosuje się odpowiednio art. 77, art. 78, art. 81a § 1-3, art. 83, art. 84, art. 86 § 2 oraz przepisy wydane na podstawie art. 81a § 4.
 
-Art. 89. W kwestiach dotyczących pełnomocnika, a nie unormowanych przez przepisy niniejszego kodeksu, stosuje się odpowiednio przepisy obowiązujące w postępowaniu cywilnym.
+Art. 89. W kwestiach dotyczących pełnomocnika, a nieunormowanych przez przepisy niniejszego kodeksu, stosuje się odpowiednio przepisy obowiązujące w postępowaniu cywilnym.
 
 ## Rozdział 10
 
@@ -582,11 +578,11 @@ Art. 91. Dopuszczony do udziału w postępowaniu sądowym przedstawiciel organiz
 
 ## Orzeczenia, zarządzenia i polecenia
 
-Art. 92. Podstawę orzeczenia może stanowić tylko całokształt okoliczności ujawnionych w postępowaniu mających znaczenie dla rozstrzygnięcia.
+Art. 92. Podstawę orzeczenia może stanowić tylko całokształt okoliczności ujawnionych w postępowaniu, mających znaczenie dla rozstrzygnięcia.
 
 Art. 93. § 1. Jeżeli ustawa nie wymaga wydania wyroku, sąd wydaje postanowienie.
 
-§ 2. W kwestiach nie wymagających postanowienia prezes sądu, przewodniczący wydziału, przewodniczący składu orzekającego albo upoważniony sędzia wydają zarządzenia.
+§ 2. W kwestiach niewymagających postanowienia prezes sądu, przewodniczący wydziału, przewodniczący składu orzekającego albo upoważniony sędzia wydają zarządzenia.
 
 § 3. W postępowaniu przygotowawczym postanowienia i zarządzenia wydaje prokurator oraz inny uprawniony organ, a sąd - w wypadkach przewidzianych w ustawie.
 
@@ -602,17 +598,15 @@ Art. 93a. § 1. W wypadkach określonych w ustawie referendarz sądowy może wyd
 
 Art. 94. § 1. Postanowienie powinno zawierać:
 
-1) oznaczenie organu oraz osoby lub osób, wydających postanowienie,
+1) oznaczenie organu oraz osoby lub osób, wydających postanowienie;
 
-2) datę wydania postanowienia,
+2) datę wydania postanowienia;
 
-3) wskazanie sprawy oraz kwestii, której postanowienie dotyczy,
+3) wskazanie sprawy oraz kwestii, której postanowienie dotyczy;
 
-4) rozstrzygnięcie z podaniem podstawy prawnej,
+4) rozstrzygnięcie z podaniem podstawy prawnej;
 
-5) uzasadnienie, chyba że ustawa zwalnia od tego wymagania.
-
-§ 2. Przepis § 1 stosuje się odpowiednio do zarządzeń.
+5) uzasadnienie, chyba że ustawa zwalnia od tego wymagania. § 2. Przepis § 1 stosuje się odpowiednio do zarządzeń.
 
 Art. 95. § 1. Sąd orzeka na rozprawie w wypadkach wskazanych w ustawie, a w innych - na posiedzeniu. Orzeczenia wydawane na posiedzeniu mogą zapadać również na rozprawie.
 
@@ -640,9 +634,7 @@ Art. 98. § 1. Uzasadnienie postanowienia sporządza się na piśmie wraz z samy
 
 § 3. Nie wymaga uzasadnienia dopuszczenie dowodu, jak również uwzględnienie wniosku, któremu inna strona nie sprzeciwiła się, chyba że orzeczenie podlega zaskarżeniu.
 
-Art. 99. § 1. Tryb i formę uzasadnienia wyroku określają przepisy szczególne.
-
-§ 2. Zarządzenie wymaga pisemnego uzasadnienia, jeżeli podlega zaskarżeniu.
+Art. 99. § 1. Tryb i formę uzasadnienia wyroku określają przepisy szczególne. § 2. Zarządzenie wymaga pisemnego uzasadnienia, jeżeli podlega zaskarżeniu.
 
 Art. 100. § 1. Orzeczenie lub zarządzenie wydane na rozprawie lub posiedzeniu, o którym mowa w art. 95b § 2, ogłasza się ustnie.
 
@@ -746,11 +738,11 @@ Art. 118. § 1. Znaczenie czynności procesowej ocenia się według treści zło
 
 Art. 119. § 1. Pismo procesowe powinno zawierać:
 
-1) oznaczenie organu, do którego jest skierowane, oraz sprawy, której dotyczy,
+1) oznaczenie organu, do którego jest skierowane, oraz sprawy, której dotyczy;
 
-2) oznaczenie oraz adres wnoszącego pismo,
+2) oznaczenie oraz adres wnoszącego pismo;
 
-3) treść wniosku lub oświadczenia, w miarę potrzeby z uzasadnieniem,
+3) treść wniosku lub oświadczenia, w miarę potrzeby z uzasadnieniem;
 
 4) datę i podpis składającego pismo.
 
@@ -782,7 +774,7 @@ Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nada
 
 Art. 125. Pismo omyłkowo wniesione przed upływem terminu do niewłaściwego sądu, prokuratora, organu Policji albo innego organu postępowania przygotowawczego uważa się za wniesione z zachowaniem terminu.
 
-Art. 126. § 1. Jeżeli niedotrzymanie terminu zawitego nastąpiło z przyczyn od strony niezależnych, strona w zawitym terminie 7 dni od daty ustania przeszkody może zgłosić wniosek o przywrócenie terminu, dopełniając jednocześnie czynności, która miała być w terminie wykonana; to samo stosuje się do osób nie będących stronami.
+Art. 126. § 1. Jeżeli niedotrzymanie terminu zawitego nastąpiło z przyczyn od strony niezależnych, strona w zawitym terminie 7 dni od daty ustania przeszkody może zgłosić wniosek o przywrócenie terminu, dopełniając jednocześnie czynności, która miała być w terminie wykonana; to samo stosuje się do osób niebędących stronami.
 
 § 2. W kwestii przywrócenia terminu orzeka postanowieniem organ, przed którym należało dokonać czynności.
 
@@ -814,7 +806,7 @@ Art. 129. § 1. W wezwaniu należy oznaczyć organ wysyłający oraz podać, w j
 
 Art. 130. Pisma doręcza się za pokwitowaniem odbioru. Odbierający potwierdza odbiór swym czytelnym podpisem zawierającym imię i nazwisko na zwrotnym pokwitowaniu, na którym doręczający potwierdza swym podpisem sposób doręczenia.
 
-Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe albo pracownika organu wysyłającego, a w razie niezbędnej konieczności przez Policję.
+Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2016 r. poz. 1113 i 1250) albo pracownika organu wysyłającego, a w razie niezbędnej konieczności przez Policję.
 
 § 2. Jeżeli w sprawie ustalono tylu pokrzywdzonych, że ich indywidualne zawiadomienie o przysługujących im uprawnieniach spowodowałoby poważne utrudnienie w prowadzeniu postępowania, zawiadamia się ich poprzez ogłoszenie w prasie, radiu lub telewizji.
 
@@ -840,7 +832,7 @@ Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Ag
 
 § 2. Osobom pozbawionym wolności doręcza się pismo za pośrednictwem administracji odpowiedniego zakładu.
 
-§ 3. Pismo przeznaczone dla adresata nie będącego osobą fizyczną albo dla obrońcy lub pełnomocnika doręcza się w biurze adresata osobie tam zatrudnionej.
+§ 3. Pismo przeznaczone dla adresata niebędącego osobą fizyczną albo dla obrońcy lub pełnomocnika doręcza się w biurze adresata osobie tam zatrudnionej.
 
 Art. 135. Prokuratora zawiadamia się o rozprawach i posiedzeniach przez doręczenie wykazu spraw, które mają być w danym dniu rozpoznane.
 
@@ -848,7 +840,7 @@ Art. 136. § 1. W razie odmowy przyjęcia pisma lub odmowy albo niemożności po
 
 § 2. Pismo nie przyjęte przez adresata zwraca się organowi wysyłającemu.
 
-Art. 137. W wypadkach nie cierpiących zwłoki można wzywać lub zawiadamiać osoby telefonicznie albo w inny sposób stosownie do okoliczności, pozostawiając w aktach odpis nadanego komunikatu z podpisem osoby nadającej.
+Art. 137. W wypadkach niecierpiących zwłoki można wzywać lub zawiadamiać osoby telefonicznie albo w inny sposób stosownie do okoliczności, pozostawiając w aktach odpis nadanego komunikatu z podpisem osoby nadającej.
 
 Art. 138. Strona, a także osoba niebędąca stroną, której prawa zostały naruszone, przebywająca za granicą, ma obowiązek wskazać adresata dla doręczeń w kraju; w razie nieuczynienia tego pismo wysłane na ostatnio znany adres w kraju albo, jeżeli adresu tego nie ma, załączone do akt sprawy uważa się za doręczone.
 
@@ -872,25 +864,25 @@ Art. 142. Doręczenie bez zachowania przepisów niniejszego rozdziału uważa si
 
 Art. 143. § 1. Spisania protokołu wymagają:
 
-1) przyjęcie ustnego zawiadomienia o przestępstwie, wniosku o ściganie i jego cofnięcie,
+1) przyjęcie ustnego zawiadomienia o przestępstwie, wniosku o ściganie i jego cofnięcie;
 
-2) przesłuchanie oskarżonego, świadka, biegłego i kuratora,
+2) przesłuchanie oskarżonego, świadka, biegłego i kuratora;
 
-3) dokonanie oględzin,
+3) dokonanie oględzin;
 
-4) dokonanie otwarcia zwłok oraz wyjęcie zwłok z grobu,
+4) dokonanie otwarcia zwłok oraz wyjęcie zwłok z grobu;
 
-5) przeprowadzenie eksperymentu, konfrontacji oraz okazania,
+5) przeprowadzenie eksperymentu, konfrontacji oraz okazania;
 
-6) przeszukanie osoby, miejsca, rzeczy i systemu informatycznego oraz zatrzymanie rzeczy i danych informatycznych,
+6) przeszukanie osoby, miejsca, rzeczy i systemu informatycznego oraz zatrzymanie rzeczy i danych informatycznych;
 
-7) otwarcie korespondencji i przesyłki oraz odtworzenie utrwalonych zapisów,
+7) otwarcie korespondencji i przesyłki oraz odtworzenie utrwalonych zapisów;
 
-8) zaznajomienie podejrzanego z materiałami zebranymi w postępowaniu przygotowawczym,
+8) zaznajomienie podejrzanego z materiałami zebranymi w postępowaniu przygotowawczym;
 
-9) przyjęcie poręczenia,
+9) przyjęcie poręczenia;
 
-10) przebieg posiedzenia sądu, jeżeli stawią się na nim uprawnione osoby albo ich obecność jest obowiązkowa,
+10) przebieg posiedzenia sądu, jeżeli stawią się na nim uprawnione osoby albo ich obecność jest obowiązkowa;
 
 11) przebieg rozprawy.
 
@@ -914,7 +906,7 @@ Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadt
 
 § 2. Przesłuchanie świadka lub biegłego utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk, gdy:
 
-1) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu,
+1) zachodzi niebezpieczeństwo, że przesłuchanie tej osoby nie będzie możliwe w dalszym postępowaniu;
 
 2) przesłuchanie następuje w trybie określonym w art. 396.
 
@@ -962,7 +954,7 @@ Art. 148a. § 1. W protokole nie zamieszcza się danych dotyczących miejsca zam
 
 § 4. Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu - w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów - organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:
 
-1) jeżeli dane dotyczące miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka są oskarżonemu znane,
+1) jeżeli dane dotyczące miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka są oskarżonemu znane;
 
 2) w odniesieniu do danych dotyczących miejsca zamieszkania lub miejsca pracy pokrzywdzonego lub świadka, jeżeli miejsca te stanowią równocześnie miejsce prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i dane te zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji,
 
@@ -998,7 +990,7 @@ Art. 153. § 1. Przewodniczący po wysłuchaniu protokolanta lub osoby, która s
 
 Art. 154. Sprostowanie oczywistych omyłek pisarskich lub rachunkowych w protokole lub przekładzie zapisu dźwięku może nastąpić na wniosek lub z urzędu w każdym czasie; przepisy art. 153 stosuje się odpowiednio.
 
-Art. 155. § 1. O treści sprostowania zawiadamia się strony, a o odmowie sprostowania osobę, która zgłosiła wniosek o sprostowanie.
+Art. 155. § 1. 0 treści sprostowania zawiadamia się strony, a o odmowie sprostowania osobę, która zgłosiła wniosek o sprostowanie.
 
 § 2. Wniosek o sprostowanie, niezależnie od sposobu jego załatwienia, dołącza się do protokołu.
 
@@ -1086,13 +1078,13 @@ Art. 169. § 1. We wniosku dowodowym należy podać oznaczenie dowodu oraz okoli
 
 Art. 170. § 1. Oddala się wniosek dowodowy, jeżeli:
 
-1) przeprowadzenie dowodu jest niedopuszczalne,
+1) przeprowadzenie dowodu jest niedopuszczalne;
 
-2) okoliczność, która ma być udowodniona, nie ma znaczenia dla rozstrzygnięcia sprawy albo jest już udowodniona zgodnie z twierdzeniem wnioskodawcy,
+2) okoliczność, która ma być udowodniona, nie ma znaczenia dla rozstrzygnięcia sprawy albo jest już udowodniona zgodnie z twierdzeniem wnioskodawcy;
 
-3) dowód jest nieprzydatny do stwierdzenia danej okoliczności,
+3) dowód jest nieprzydatny do stwierdzenia danej okoliczności;
 
-4) dowodu nie da się przeprowadzić,
+4) dowodu nie da się przeprowadzić;
 
 5) wniosek dowodowy w sposób oczywisty zmierza do przedłużenia postępowania.
 
@@ -1112,7 +1104,7 @@ Art. 171. § 1. Osobie przesłuchiwanej należy umożliwić swobodne wypowiedzen
 
 § 5. Niedopuszczalne jest:
 
-1) wpływanie na wypowiedzi osoby przesłuchiwanej za pomocą przymusu lub groźby bezprawnej,
+1) wpływanie na wypowiedzi osoby przesłuchiwanej za pomocą przymusu lub groźby bezprawnej;
 
 2) stosowanie hipnozy albo środków chemicznych lub technicznych wpływających na procesy psychiczne osoby przesłuchiwanej albo mających na celu kontrolę nieświadomych reakcji jej organizmu w związku z przesłuchaniem.
 
@@ -1156,11 +1148,11 @@ Art. 177. § 1. Każda osoba wezwana w charakterze świadka ma obowiązek stawi�
 
 § 1a. Przesłuchanie świadka może nastąpić przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W postępowaniu przed sądem w czynności w miejscu przebywania świadka bierze udział referendarz sądowy, asystent sędziego lub urzędnik zatrudniony w sądzie, w którego okręgu świadek przebywa.
 
-§ 2. Świadka, który nie może się stawić na wezwanie z powodu choroby, kalectwa lub innej nie dającej się pokonać przeszkody, można przesłuchać w miejscu jego pobytu.
+§ 2. Świadka, który nie może się stawić na wezwanie z powodu choroby, kalectwa lub innej niedającej się pokonać przeszkody, można przesłuchać w miejscu jego pobytu.
 
 Art. 178. Nie wolno przesłuchiwać jako świadków:
 
-1) obrońcy albo adwokata lub radcy prawnego działającego na podstawie art. 245 § 1, co do faktów, o których dowiedział się udzielając porady prawnej lub prowadząc sprawę,
+1) obrońcy albo adwokata lub radcy prawnego działającego na podstawie art. 245 § 1, co do faktów, o których dowiedział się udzielając porady prawnej lub prowadząc sprawę;
 
 2) duchownego co do faktów, o których dowiedział się przy spowiedzi.
 
@@ -1192,7 +1184,7 @@ Art. 182. § 1. Osoba najbliższa dla oskarżonego może odmówić zeznań.
 
 § 2. Prawo odmowy zeznań trwa mimo ustania małżeństwa lub przysposobienia.
 
-§ 3. Prawo odmowy zeznań przysługuje także świadkowi, który w innej toczącej się sprawie jest oskarżony o współudział w przestępstwie objętym postępowaniem.
+§ 3. Prawo odmowy zeznań przysługuje także świadkowi, który winnej toczącej się sprawie jest oskarżony o współudział w przestępstwie objętym postępowaniem.
 
 Art. 183. § 1. Świadek może uchylić się od odpowiedzi na pytanie, jeżeli udzielenie odpowiedzi mogłoby narazić jego lub osobę dla niego najbliższą na odpowiedzialność za przestępstwo lub przestępstwo skarbowe.
 
@@ -1202,7 +1194,7 @@ Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia
 
 § 2. W razie wydania postanowienia określonego w § 1 okoliczności, o których mowa w tym przepisie, pozostają wyłącznie do wiadomości sądu i prokuratora, a gdy zachodzi konieczność - również funkcjonariusza Policji prowadzącego postępowanie. Protokół przesłuchania świadka wolno udostępniać oskarżonemu lub obrońcy tylko w sposób uniemożliwiający ujawnienie okoliczności, o których mowa w § 1.
 
-§ 3. Świadka przesłuchuje prokurator, a także sąd, który może zlecić wykonanie tej czynności sędziemu wyznaczonemu ze swojego składu - w miejscu i w sposób uniemożliwiający ujawnienie okoliczności, o których mowa w § 1. W przesłuchaniu świadka przez sąd lub sędziego wyznaczonego mają prawo wziąć udział prokurator, oskarżony i jego obrońca. Przepis art. 396 § 3 zdanie drugie stosuje się odpowiednio.
+§ 3. Świadka przesłuchuje prokurator, a także sąd, który może zlecić wykonanie tej czynności sędziemu wyznaczonemu ze swojego składu - w miejscu i w sposób uniemożliwiający ujawnienie okoliczności, o których mowa w§ 1. W przesłuchaniu świadka przez sąd lub sędziego wyznaczonego mają prawo wziąć udział prokurator, oskarżony i jego obrońca. Przepis art. 396 § 3 zdanie drugie stosuje się odpowiednio.
 
 § 4. W razie przesłuchania świadka przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość, w protokole czynności z udziałem specjalistów należy wskazać ich imiona, nazwiska, specjalności i rodzaj wykonywanej czynności. Przepisu art. 205 § 3 nie stosuje się.
 
@@ -1228,23 +1220,15 @@ Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub 
 
 Art. 185b. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXV i XXVI Kodeksu karnego świadka, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w warunkach określonych w art. 185a § 1-3, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
 
-§ 2. W sprawach o przestępstwa wymienione w § 1 małoletniego świadka, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w trybie określonym w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania świadka lub wywierać negatywny wpływ na jego stan psychiczny.
+§ 2. W sprawach o przestępstwa wymienione w § 1 małoletniego świadka, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w trybie określonym w art. 177 § la, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania świadka lub wywierać negatywny wpływ na jego stan psychiczny.
 
 § 3. Przepisów § 1 i 2 nie stosuje się do świadka współdziałającego w popełnieniu czynu zabronionego, o który toczy się postępowanie karne, lub świadka, którego czyn pozostaje w związku z czynem, o który toczy się postępowanie karne.
-
-"
-
-;
-
-4) po art. 185b dodaje się art. 185c i art. 185d w brzmieniu:
-
-"
 
 Art. 185c. § 1. W sprawach o przestępstwa określone w art. 197-199 Kodeksu karnego zawiadomienie o przestępstwie, jeżeli składa je pokrzywdzony, powinno ograniczyć się do wskazania najważniejszych faktów i dowodów.
 
 § 2. Przesłuchanie pokrzywdzonego w charakterze świadka przeprowadza sąd na posiedzeniu, w którym mają prawo wziąć udział prokurator, obrońca oraz pełnomocnik pokrzywdzonego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
-§ 3. Jeżeli zajdzie konieczność ponownego przesłuchania pokrzywdzonego w charakterze świadka, na jego wniosek przesłuchanie przeprowadza się w sposób wskazany w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania pokrzywdzonego lub wywierać negatywny wpływ na jego stan psychiczny.
+§ 3. Jeżeli zajdzie konieczność ponownego przesłuchania pokrzywdzonego w charakterze świadka, na jego wniosek przesłuchanie przeprowadza się w sposób wskazany w art. 177 § la, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania pokrzywdzonego lub wywierać negatywny wpływ na jego stan psychiczny.
 
 § 4. Jeżeli przesłuchanie odbywa się z udziałem biegłego psychologa, należy zapewnić, na wniosek pokrzywdzonego, aby był on osobą tej samej płci co pokrzywdzony, chyba że będzie to utrudniać postępowanie.
 
@@ -1272,11 +1256,11 @@ Art. 188. § 1. Świadek składa przyrzeczenie powtarzając za sędzią słowa: 
 
 Art. 189. Nie odbiera się przyrzeczenia:
 
-1) od osób, które nie ukończyły 17 lat,
+1) od osób, które nie ukończyły 17 lat;
 
-2) gdy zachodzi uzasadnione podejrzenie, że świadek z powodu zaburzeń psychicznych nie zdaje sobie należycie sprawy ze znaczenia przyrzeczenia,
+2) gdy zachodzi uzasadnione podejrzenie, że świadek z powodu zaburzeń psychicznych nie zdaje sobie należycie sprawy ze znaczenia przyrzeczenia;
 
-3) gdy świadek jest osobą podejrzaną o popełnienie przestępstwa będącego przedmiotem postępowania lub pozostającego w ścisłym związku z czynem stanowiącym przedmiot postępowania albo gdy za to przestępstwo został skazany,
+3) gdy świadek jest osobą podejrzaną o popełnienie przestępstwa będącego przedmiotem postępowania lub pozostającego w ścisłym związku z czynem stanowiącym przedmiot postępowania albo gdy za to przestępstwo został skazany;
 
 4) gdy świadek był prawomocnie skazany za fałszywe zeznanie lub oskarżenie.
 
@@ -1294,11 +1278,11 @@ Art. 191. § 1. Przesłuchanie rozpoczyna się od zapytania świadka o imię, na
 
 § 3. (uchylony)
 
-Art. 192. § 1. Jeżeli karalność czynu zależy od stanu zdrowia pokrzywdzonego, nie może on sprzeciwić się oględzinom i badaniom nie połączonym z zabiegiem chirurgicznym lub obserwacją w zakładzie leczniczym.
+Art. 192. § 1. Jeżeli karalność czynu zależy od stanu zdrowia pokrzywdzonego, nie może on sprzeciwić się oględzinom i badaniom niepołączonym z zabiegiem chirurgicznym lub obserwacją w zakładzie leczniczym.
 
 § 2. Jeżeli istnieje wątpliwość co do stanu psychicznego świadka, jego stanu rozwoju umysłowego, zdolności postrzegania lub odtwarzania przez niego postrzeżeń, sąd lub prokurator może zarządzić przesłuchanie świadka z udziałem biegłego lekarza lub biegłego psychologa, a świadek nie może się temu sprzeciwić.
 
-§ 3. Przepisów § 1 i 2 nie stosuje się do osób, które odmówiły zeznań lub zostały z nich zwolnione na podstawie art. 182 § 1 i 2 lub art. 185.
+§ 3. Przepisów § 1 i 2 nie stosuje się do osób, które odmówiły zeznań lub zostały od nich zwolnione na podstawie art. 182 § 1 i 2 lub art. 185.
 
 § 4. Dla celów dowodowych można również świadka, za jego zgodą, poddać oględzinom ciała i badaniu lekarskiemu lub psychologicznemu.
 
@@ -1320,9 +1304,9 @@ Art. 193. § 1. Jeżeli stwierdzenie okoliczności mających istotne znaczenie d
 
 Art. 194. O dopuszczeniu dowodu z opinii biegłego wydaje się postanowienie, w którym należy wskazać:
 
-1) imię, nazwisko i specjalność biegłego lub biegłych, a w wypadku opinii instytucji, w razie potrzeby, specjalność i kwalifikacje osób, które powinny wziąć udział w przeprowadzeniu ekspertyzy,
+1) imię, nazwisko i specjalność biegłego lub biegłych, a w wypadku opinii instytucji, w razie potrzeby, specjalność i kwalifikacje osób, które powinny wziąć udział w przeprowadzeniu ekspertyzy;
 
-2) przedmiot i zakres ekspertyzy ze sformułowaniem, w miarę potrzeby, pytań szczegółowych,
+2) przedmiot i zakres ekspertyzy ze sformułowaniem, w miarę potrzeby, pytań szczegółowych;
 
 3) termin dostarczenia opinii.
 
@@ -1334,7 +1318,7 @@ Art. 196. § 1. Nie mogą być biegłymi osoby wymienione w art. 178, 182 i 185 
 
 § 3. Jeżeli ujawnią się powody osłabiające zaufanie do wiedzy lub bezstronności biegłego albo inne ważne powody, powołuje się innego biegłego.
 
-Art. 197. § 1. Biegły składa przyrzeczenia następującej treści: "Świadomy znaczenia moich słów i odpowiedzialności przed prawem, przyrzekam uroczyście, że powierzone mi obowiązki wykonam z całą sumiennością i bezstronnością".
+Art. 197. § 1. Biegły składa przyrzeczenie następującej treści: "Świadomy znaczenia moich słów i odpowiedzialności przed prawem, przyrzekam uroczyście, że powierzone mi obowiązki wykonam z całą sumiennością i bezstronnością".
 
 § 2. Biegły sądowy powołuje się na przyrzeczenie złożone przy ustanowieniu go w tym charakterze.
 
@@ -1352,19 +1336,17 @@ Art. 199. Złożone wobec biegłego albo wobec lekarza udzielającego pomocy med
 
 Art. 199a. Stosowanie w czasie badania przez biegłego środków technicznych mających na celu kontrolę nieświadomych reakcji organizmu badanej osoby możliwe jest wyłącznie za jej zgodą. Przepisu art. 199 nie stosuje się.
 
-Art. 200. § 1. W zależności od polecenia organu procesowego biegły składa opinię ustnie lub na piśmie.
+Art. 200. § 1. W zależności od polecenia organu procesowego biegły składa opinię ustnie lub na piśmie. § 2. Opinia powinna zawierać:
 
-§ 2. Opinia powinna zawierać:
+1) imię, nazwisko, stopień i tytuł naukowy, specjalność i stanowisko zawodowe biegłego;
 
-1) imię, nazwisko, stopień i tytuł naukowy, specjalność i stanowisko zawodowe biegłego,
+2) imiona i nazwiska oraz pozostałe dane innych osób, które uczestniczyły w przeprowadzeniu ekspertyzy, ze wskazaniem czynności dokonanych przez każdą z nich;
 
-2) imiona i nazwiska oraz pozostałe dane innych osób, które uczestniczyły w przeprowadzeniu ekspertyzy, ze wskazaniem czynności dokonanych przez każdą z nich,
+3) w wypadku opinii instytucji - także pełną nazwę i siedzibę instytucji;
 
-3) w wypadku opinii instytucji - także pełną nazwę i siedzibę instytucji,
+4) czas przeprowadzonych badań oraz datę wydania opinii;
 
-4) czas przeprowadzonych badań oraz datę wydania opinii,
-
-5) sprawozdanie z przeprowadzonych czynności i spostrzeżeń oraz oparte na nich wnioski,
+5) sprawozdanie z przeprowadzonych czynności i spostrzeżeń oraz oparte na nich wnioski;
 
 6) podpisy wszystkich biegłych, którzy uczestniczyli w wydaniu opinii.
 
@@ -1404,13 +1386,11 @@ Art. 204. § 1. Należy wezwać tłumacza, jeżeli zachodzi potrzeba przesłucha
 
 Art. 205. § 1. Jeżeli dokonanie oględzin, przesłuchania przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość, eksperymentu, ekspertyzy, zatrzymania rzeczy lub przeszukania wymaga czynności technicznych, w szczególności takich jak wykonanie pomiarów, obliczeń, zdjęć, utrwalenie śladów, można do udziału w nich wezwać specjalistów.
 
-§ 2. Specjalistę nie będącego funkcjonariuszem organów procesowych można wezwać, przed przystąpieniem do czynności, do złożenia następującego przyrzeczenia: "Świadomy znaczenia powierzonej mi czynności i odpowiedzialności przed prawem przyrzekam uroczyście, że powierzone mi obowiązki wykonam z całą sumiennością i bezstronnością".
+§ 2. Specjalistę niebędącego funkcjonariuszem organów procesowych można wezwać, przed przystąpieniem do czynności, do złożenia następującego przyrzeczenia: "Świadomy znaczenia powierzonej mi czynności i odpowiedzialności przed prawem przyrzekam uroczyście, że powierzone mi obowiązki wykonam z całą sumiennością i bezstronnością".
 
 § 3. W protokole czynności przeprowadzonej z udziałem specjalistów należy wskazać ich imiona i nazwiska, specjalność, miejsce zamieszkania, miejsce pracy i stanowisko oraz podać rodzaj i zakres czynności wykonanych przez każdego z nich.
 
-Art. 206. § 1. Do specjalistów stosuje się odpowiednio przepisy dotyczące biegłych, z wyjątkiem art. 194, 197, 200 i 202.
-
-§ 2. W razie potrzeby można przesłuchiwać specjalistów w charakterze świadków.
+Art. 206. § 1. Do specjalistów stosuje się odpowiednio przepisy dotyczące biegłych, z wyjątkiem art. 194, 197, 200 i 202. § 2. W razie potrzeby można przesłuchiwać specjalistów w charakterze świadków.
 
 ## Rozdział 23
 
@@ -1418,7 +1398,7 @@ Art. 206. § 1. Do specjalistów stosuje się odpowiednio przepisy dotyczące bi
 
 Art. 207. § 1. W razie potrzeby dokonuje się oględzin miejsca, osoby lub rzeczy.
 
-§ 2. Jeżeli przedmiot może ulec przy badaniu zniszczeniu lub zniekształceniu, część tego przedmiotu należy w miarę możności zachować w stanie nie zmienionym, a gdy to nie jest możliwe - stan ten utrwalić w inny sposób.
+§ 2. Jeżeli przedmiot może ulec przy badaniu zniszczeniu lub zniekształceniu, część tego przedmiotu należy w miarę możności zachować w stanie niezmienionym, a gdy to nie jest możliwe - stan ten utrwalić w inny sposób.
 
 Art. 208. Oględzin lub badań ciała, które mogą wywołać uczucie wstydu, powinna dokonać osoba tej samej płci, chyba że łączą się z tym szczególne trudności; inne osoby odmiennej płci mogą być obecne tylko w razie konieczności.
 
@@ -1434,7 +1414,7 @@ Art. 209. § 1. Jeżeli zachodzi podejrzenie przestępnego spowodowania śmierci
 
 Art. 210. W celu dokonania oględzin lub otwarcia zwłok prokurator albo sąd może zarządzić wyjęcie zwłok z grobu.
 
-Art. 211. W celu sprawdzenia okoliczności mających istotne znaczenie dla sprawy można przeprowadzić w drodze eksperymentu procesowego, doświadczenie lub odtworzenie przebiegu stanowiących przedmiot rozpoznania zdarzeń lub ich fragmentów.
+Art. 211. W celu sprawdzenia okoliczności mających istotne znaczenie dla sprawy można przeprowadzić, w drodze eksperymentu procesowego, doświadczenie lub odtworzenie przebiegu stanowiących przedmiot rozpoznania zdarzeń lub ich fragmentów.
 
 Art. 212. W toku oględzin lub eksperymentu procesowego można dokonywać również przesłuchań lub innych czynności dowodowych.
 
@@ -1458,7 +1438,7 @@ Art. 214. § 1. W razie potrzeby, a w szczególności gdy niezbędne jest ustale
 
 § 2. Przeprowadzenie wywiadu środowiskowego jest obowiązkowe:
 
-1) w sprawach o zbrodnie,
+1) w sprawach o zbrodnie;
 
 2) w stosunku do oskarżonego, który w chwili czynu nie ukończył 21 roku życia, jeżeli zarzucono mu popełnienie umyślnego występku przeciwko życiu.
 
@@ -1466,13 +1446,13 @@ Art. 214. § 1. W razie potrzeby, a w szczególności gdy niezbędne jest ustale
 
 § 4. Wynik wywiadu środowiskowego powinien w szczególności zawierać:
 
-1) imię i nazwisko osoby przeprowadzającej wywiad,
+1) imię i nazwisko osoby przeprowadzającej wywiad;
 
-2) imię i nazwisko oskarżonego,
+2) imię i nazwisko oskarżonego;
 
-3) zwięzły opis dotychczasowego życia oskarżonego oraz dokładne informacje o środowisku oskarżonego, w tym rodzinnym, szkolnym lub zawodowym, a nadto informacje o jego stanie majątkowym i źródłach dochodów,
+3) zwięzły opis dotychczasowego życia oskarżonego oraz dokładne informacje o środowisku oskarżonego, w tym rodzinnym, szkolnym lub zawodowym, a nadto informacje o jego stanie majątkowym i źródłach dochodów;
 
-4) informacje dotyczące stanu zdrowia oskarżonego, a także o nadużywaniu przez niego alkoholu, środków odurzających, środków zastępczych lub substancji psychotropowych,
+4) informacje dotyczące stanu zdrowia oskarżonego, a także o nadużywaniu przez niego alkoholu, środków odurzających, środków zastępczych lub substancji psychotropowych;
 
 5) własne spostrzeżenia i konkluzje osoby przeprowadzającej wywiad, zwłaszcza dotyczące właściwości i warunków osobistych oraz dotychczasowego sposobu życia oskarżonego.
 
@@ -1504,9 +1484,9 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celne oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. Nr 171, poz. 1800, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celne oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2014 r. poz. 243, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
-§ 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
+§ 2. Postanowienie, o którym mowa w§ 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
 
 § 3. Pozbawioną znaczenia dla postępowania karnego korespondencję i przesyłki należy niezwłocznie zwrócić właściwym urzędom, instytucjom lub przedsiębiorstwom wymienionym w § 1.
 
@@ -1522,11 +1502,11 @@ Art. 219. § 1. W celu wykrycia lub zatrzymania albo przymusowego doprowadzenia 
 
 Art. 220. § 1. Przeszukania może dokonać prokurator albo na polecenie sądu lub prokuratora Policja, a w wypadkach wskazanych w ustawie - także inny organ.
 
-§ 2. Postanowienie sądu lub prokuratora należy okazać osobie, u której przeszukanie ma być przeprowadzone
+§ 2. Postanowienie sądu lub prokuratora należy okazać osobie, u której przeszukanie ma być przeprowadzone.
 
-§ 3. W wypadkach nie cierpiących zwłoki, jeżeli postanowienie sądu lub prokuratora nie mogło zostać wydane, organ dokonujący przeszukania okazuje nakaz kierownika swojej jednostki lub legitymację służbową, a następnie zwraca się niezwłocznie do sądu lub prokuratora o zatwierdzenie przeszukania. Postanowienie sądu lub prokuratora w przedmiocie zatwierdzenia należy doręczyć osobie, u której dokonano przeszukania, w terminie 7 dni od daty czynności na zgłoszone do protokołu żądanie tej osoby. O prawie zgłoszenia żądania należy ją pouczyć.
+§ 3. W wypadkach niecierpiących zwłoki, jeżeli postanowienie sądu lub prokuratora nie mogło zostać wydane, organ dokonujący przeszukania okazuje nakaz kierownika swojej jednostki lub legitymację służbową, a następnie zwraca się niezwłocznie do sądu lub prokuratora o zatwierdzenie przeszukania. Postanowienie sądu lub prokuratora w przedmiocie zatwierdzenia należy doręczyć osobie, u której dokonano przeszukania, w terminie 7 dni od daty czynności na zgłoszone do protokołu żądanie tej osoby. O prawie zgłoszenia żądania należy ją pouczyć.
 
-Art. 221. § 1. Przeszukania zamieszkałych pomieszczeń można dokonać w porze nocnej tylko w wypadkach nie cierpiących zwłoki; za porę nocną uważa się czas od godziny 22 do godziny 6.
+Art. 221. § 1. Przeszukania zamieszkałych pomieszczeń można dokonać w porze nocnej tylko w wypadkach niecierpiących zwłoki; za porę nocną uważa się czas od godziny 22 do godziny 6.
 
 § 2. Przeszukanie rozpoczęte za dnia można prowadzić nadal mimo nastania pory nocnej.
 
@@ -1548,7 +1528,7 @@ Art. 225. § 1. Jeżeli kierownik instytucji państwowej lub samorządowej albo 
 
 § 2. Tryb wskazany w § 1 nie obowiązuje w stosunku do pism lub innych dokumentów, które zawierają informacje niejawne o klauzuli "zastrzeżone" lub "poufne" albo dotyczą tajemnicy zawodowej lub innej tajemnicy prawnie chronionej, jeżeli ich posiadaczem jest osoba podejrzana o popełnienie przestępstwa, ani w stosunku do pism lub innych dokumentów o charakterze osobistym, których jest ona posiadaczem, autorem lub adresatem.
 
-§ 3. Jeżeli obrońca lub inna osoba, od której żąda się wydania rzeczy lub u której dokonuje się przeszukania, oświadczy, że wydane lub znalezione w toku przeszukania pisma lub inne dokumenty obejmują okoliczności związane z wykonywaniem funkcji obrońcy, organ dokonujący czynności pozostawia te dokumenty wymienionej osobie bez zapoznawania się z ich treścią lub wyglądem. Jeżeli jednak oświadczenie osoby nie będącej obrońcą budzi wątpliwości, organ dokonujący czynności przekazuje te dokumenty z zachowaniem rygorów określonych w § 1 sądowi, który po zapoznaniu się z dokumentami zwraca je w całości lub w części, z zachowaniem rygorów określonych w § 1, osobie, od której je zabrano, albo wydaje postanowienie o ich zatrzymaniu dla celów postępowania.
+§ 3. Jeżeli obrońca lub inna osoba, od której żąda się wydania rzeczy lub u której dokonuje się przeszukania, oświadczy, że wydane lub znalezione w toku przeszukania pisma lub inne dokumenty obejmują okoliczności związane z wykonywaniem funkcji obrońcy, organ dokonujący czynności pozostawia te dokumenty wymienionej osobie bez zapoznawania się z ich treścią lub wyglądem. Jeżeli jednak oświadczenie osoby niebędącej obrońcą budzi wątpliwości, organ dokonujący czynności przekazuje te dokumenty z zachowaniem rygorów określonych w § 1 sądowi, który po zapoznaniu się z dokumentami zwraca je w całości lub w części, z zachowaniem rygorów określonych w § 1, osobie, od której je zabrano, albo wydaje postanowienie o ich zatrzymaniu dla celów postępowania.
 
 § 4. Wydaną, odebraną lub znalezioną w toku przeszukania dokumentację psychiatryczną organ przeprowadzający czynność przekazuje, z zachowaniem rygorów określonych w § 1, sądowi lub prokuratorowi.
 
@@ -1728,7 +1708,7 @@ Art. 246. § 1. Zatrzymanemu przysługuje zażalenie do sądu. W zażaleniu zatr
 
 Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadzenie osoby podejrzanej albo podejrzanego, jeżeli zachodzi uzasadniona obawa, że:
 
-1) nie stawią się na wezwanie w celu przeprowadzenia z ich udziałem czynności, o których mowa w art. 313 § 1 lub art. 314, albo badań lub czynności, o których mowa w art. 74 § 2 lub 3,
+1) nie stawią się na wezwanie w celu przeprowadzenia z ich udziałem czynności, o których mowa w art. 313 § 1 lub art. 314, albo badań lub czynności, o których mowa w art. 74 § 2 lub 3;
 
 2) mogą w inny bezprawny sposób utrudniać postępowanie.
 
@@ -1766,7 +1746,7 @@ Art. 249. § 1. Środki zapobiegawcze można stosować w celu zabezpieczenia pra
 
 Art. 249a. § 1. Podstawę orzeczenia o zastosowaniu lub przedłużeniu tymczasowego aresztowania mogą stanowić ustalenia poczynione na podstawie:
 
-1) dowodów jawnych dla oskarżonego i jego obrońcy,
+1) dowodów jawnych dla oskarżonego i jego obrońcy;
 
 2) dowodów z zeznań świadków, o których mowa w art. 250 § 2b.
 
@@ -1858,9 +1838,9 @@ Art. 261. § 1. 0 zastosowaniu tymczasowego aresztowania sąd jest obowiązany b
 
 Art. 262. § 1. Sąd stosujący tymczasowe aresztowanie ma obowiązek:
 
-1) zawiadomienia o tym sądu opiekuńczego, jeżeli zachodzi potrzeba zapewnienia opieki nad dziećmi aresztowanego,
+1) zawiadomienia o tym sądu opiekuńczego, jeżeli zachodzi potrzeba zapewnienia opieki nad dziećmi aresztowanego;
 
-2) zawiadomienia organu opieki społecznej, jeżeli zachodzi potrzeba roztoczenia opieki nad osobą niedołężną lub chorą, którą aresztowany się opiekował,
+2) zawiadomienia organu opieki społecznej, jeżeli zachodzi potrzeba roztoczenia opieki nad osobą niedołężną lub chorą, którą aresztowany się opiekował;
 
 3) przedsięwzięcia czynności niezbędnych do ochrony mienia i mieszkania aresztowanego.
 
@@ -1920,7 +1900,7 @@ Art. 269. § 1. Ulegające przepadkowi przedmioty poręczenia lub ściągnięte 
 
 § 4. Przepisy § 2 i 3 nie dotyczą cofnięcia poręczenia majątkowego i zwrotu przedmiotów, jeżeli już zapadło postanowienie o jego przepadku lub o ściągnięciu sumy poręczenia.
 
-Art. 270. § 1. O przepadku przedmiotu poręczenia lub ściągnięciu sumy poręczenia orzeka z urzędu sąd, przed którym postępowanie się toczy, a w postępowaniu przygotowawczym na wniosek prokuratora - sąd właściwy do rozpoznania sprawy.
+Art. 270. § 1. 0 przepadku przedmiotu poręczenia lub ściągnięciu sumy poręczenia orzeka z urzędu sąd, przed którym postępowanie się toczy, a w postępowaniu przygotowawczym na wniosek prokuratora - sąd właściwy do rozpoznania sprawy.
 
 § 2. Oskarżony, poręczający i prokurator mają prawo wziąć udział w posiedzeniu sądowym lub złożyć wyjaśnienia na piśmie. Oskarżonego pozbawionego wolności sprowadza się na posiedzenie, jeżeli prezes sądu lub sąd uzna to za potrzebne.
 
@@ -1982,13 +1962,13 @@ Art. 279. § 1. Jeżeli oskarżony, w stosunku do którego wydano postanowienie 
 
 Art. 280. § 1. W liście gończym podaje się:
 
-1) sąd lub prokuratora, który wydał postanowienie o poszukiwaniu listem gończym,
+1) sąd lub prokuratora, który wydał postanowienie o poszukiwaniu listem gończym;
 
-2) dane o osobie, które mogą ułatwić jej poszukiwanie, a przede wszystkim personalia, rysopis, znaki szczególne, miejsce zamieszkania i pracy, z dołączeniem w miarę możliwości fotografii poszukiwanego,
+2) dane o osobie, które mogą ułatwić jej poszukiwanie, a przede wszystkim personalia, rysopis, znaki szczególne, miejsce zamieszkania i pracy, z dołączeniem w miarę możliwości fotografii poszukiwanego;
 
-3) informację o treści zarzutu postawionego oskarżonemu oraz o postanowieniu o jego tymczasowym aresztowaniu albo o zapadłym wyroku,
+3) informację o treści zarzutu postawionego oskarżonemu oraz o postanowieniu o jego tymczasowym aresztowaniu albo o zapadłym wyroku;
 
-4) wezwanie każdego, kto zna miejsce pobytu poszukiwanego, do zawiadomienia o tym najbliższej jednostki Policji, prokuratora lub sądu,
+4) wezwanie każdego, kto zna miejsce pobytu poszukiwanego, do zawiadomienia o tym najbliższej jednostki Policji, prokuratora lub sądu;
 
 5) ostrzeżenie o odpowiedzialności karnej za ukrywanie poszukiwanego lub dopomaganie mu w ucieczce.
 
@@ -2004,13 +1984,13 @@ Art. 281. Jeżeli oskarżony przebywający za granicą złoży oświadczenie, ż
 
 Art. 282. § 1. List żelazny zapewnia oskarżonemu pozostawanie na wolności aż do prawomocnego ukończenia postępowania, jeżeli oskarżony:
 
-1) będzie się stawiał w oznaczonym terminie na wezwanie sądu, a w postępowaniu przygotowawczym - także na wezwanie prokuratora,
+1) będzie się stawiał w oznaczonym terminie na wezwanie sądu, a w postępowaniu przygotowawczym - także na wezwanie prokuratora;
 
-2) nie będzie się wydalał bez pozwolenia sądu z obranego miejsca pobytu w kraju,
+2) nie będzie się wydalał bez pozwolenia sądu z obranego miejsca pobytu w kraju;
 
 3) nie będzie nakłaniał do fałszywych zeznań lub wyjaśnień albo w inny bezprawny sposób starał się utrudniać postępowanie karne.
 
-§ 2. W razie nie usprawiedliwionego niestawienia się oskarżonego na wezwanie lub naruszenia innych warunków wymienionych w § 1, właściwy miejscowo sąd okręgowy orzeka o odwołaniu listu żelaznego.
+§ 2. W razie nieusprawiedliwionego niestawienia się oskarżonego na wezwanie lub naruszenia innych warunków wymienionych w § 1, właściwy miejscowo sąd okręgowy orzeka o odwołaniu listu żelaznego.
 
 Art. 283. § 1. Wydanie listu żelaznego można uzależnić od złożenia poręczenia majątkowego.
 
@@ -2042,9 +2022,9 @@ Art. 287. § 1. Przepis art. 285 § 1 stosuje się odpowiednio do osoby, która 
 
 Art. 288. § 1. W razie uchybienia przez żołnierza w czynnej służbie obowiązkom określonym w art. 285 § 1 i art. 287 sąd lub prokurator występuje do dowódcy jednostki wojskowej, w której żołnierz ten pełni służbę, o pociągnięcie go do odpowiedzialności dyscyplinarnej.
 
-§ 2. Przepis § 1 stosuje się, choćby za uchybienie, którego dopuścił się żołnierz przed wstąpieniem do wojska, była mu poprzednio wymierzona kara porządkowa, lecz nie została do tego czasu wykonana.
+§ 2. Przepis § 1 stosuje się choćby za uchybienie, którego dopuścił się żołnierz przed wstąpieniem do wojska, była mu poprzednio wymierzona kara porządkowa, lecz nie została do tego czasu wykonana.
 
-Art. 289. § 1. Osobę, w tym obrońcę, pełnomocnika lub oskarżyciela publicznego, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i 1a lub art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego nie obciąża się tymi kosztami.
+Art. 289. § 1. Osobę, w tym obrońcę, pełnomocnika lub oskarżyciela publicznego, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i la lub art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego nie obciąża się tymi kosztami.
 
 § 2. W razie uchylenia kary porządkowej ustaje również obowiązek pokrycia kosztów postępowania.
 
@@ -2110,13 +2090,13 @@ Art. 296. (uchylony)
 
 Art. 297. § 1. Celem postępowania przygotowawczego jest:
 
-1) ustalenie, czy został popełniony czyn zabroniony i czy stanowi on przestępstwo,
+1) ustalenie, czy został popełniony czyn zabroniony i czy stanowi on przestępstwo;
 
-2) wykrycie i w razie potrzeby ujęcie sprawcy,
+2) wykrycie i w razie potrzeby ujęcie sprawcy;
 
-3) zebranie danych stosownie do art. 213 i 214,
+3) zebranie danych stosownie do art. 213 i 214;
 
-4) wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody,
+4) wyjaśnienie okoliczności sprawy, w tym ustalenie osób pokrzywdzonych i rozmiarów szkody;
 
 5) zebranie, zabezpieczenie i w niezbędnym zakresie utrwalenie dowodów dla sądu.
 
@@ -2128,7 +2108,7 @@ Art. 298. § 1. Postępowanie przygotowawcze prowadzi lub nadzoruje prokurator, 
 
 Art. 299. § 1. W postępowaniu przygotowawczym pokrzywdzony i podejrzany są stronami.
 
-§ 2. W wypadkach wskazanych w ustawie określone uprawnienia przysługują również osobom nie będącym stronami.
+§ 2. W wypadkach wskazanych w ustawie określone uprawnienia przysługują również osobom niebędącym stronami.
 
 § 3. W czynnościach sądowych w postępowaniu przygotowawczym prokuratorowi przysługują prawa strony.
 
@@ -2146,9 +2126,9 @@ Art. 300. § 1. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o 
 
 Art. 301. Na żądanie podejrzanego należy przesłuchać go z udziałem ustanowionego obrońcy. Niestawiennictwo obrońcy nie tamuje przesłuchania.
 
-Art. 302. § 1. Osobom nie będącym stronami przysługuje zażalenie na postanowienia i zarządzenia naruszające ich prawa.
+Art. 302. § 1. Osobom niebędącym stronami przysługuje zażalenie na postanowienia i zarządzenia naruszające ich prawa.
 
-§ 2. Stronom oraz osobom nie będącym stronami służy zażalenie na czynności inne niż postanowienia i zarządzenia naruszające ich prawa.
+§ 2. Stronom oraz osobom niebędącym stronami służy zażalenie na czynności inne niż postanowienia i zarządzenia naruszające ich prawa.
 
 § 3. Zażalenie na postanowienia i zarządzenia oraz na inne czynności prokuratora w postępowaniu przygotowawczym, o których mowa odpowiednio w § 1 i 2, rozpoznaje prokurator bezpośrednio przełożony.
 
@@ -2224,13 +2204,13 @@ Art. 308. § 1. W granicach koniecznych dla zabezpieczenia śladów i dowodów p
 
 Art. 309. Śledztwo prowadzi się w sprawach:
 
-1) w których rozpoznanie w pierwszej instancji należy do właściwości sądu okręgowego,
+1) w których rozpoznanie w pierwszej instancji należy do właściwości sądu okręgowego;
 
-2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Celnej lub Centralnego Biura Antykorupcyjnego,
+2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Celnej lub Centralnego Biura Antykorupcyjnego;
 
-3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowego organu postępowania przygotowawczego lub organu nadrzędnego nad finansowym organem postępowania przygotowawczego, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych,
+3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowego organu postępowania przygotowawczego lub organu nadrzędnego nad finansowym organem postępowania przygotowawczego, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych;
 
-4) o występki, w których nie prowadzi się dochodzenia,
+4) o występki, w których nie prowadzi się dochodzenia;
 
 5) o występki, w których prowadzi się dochodzenie, jeżeli prokurator tak postanowi ze względu na wagę lub zawiłość sprawy.
 
@@ -2254,7 +2234,7 @@ Art. 311. § 1. Śledztwo prowadzi prokurator.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
-1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Służby Celnej, Centralnego Biura Antykorupcyjnego oraz Żandarmerii Wojskowej, w zakresie ich właściwości,
+1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Służby Celnej, Centralnego Biura Antykorupcyjnego oraz Żandarmerii Wojskowej, w zakresie ich właściwości;
 
 2) innym organom przewidzianym w przepisach szczególnych.
 
@@ -2270,7 +2250,7 @@ Art. 314. Jeżeli w toku śledztwa okaże się, że podejrzanemu należy zarzuci
 
 Art. 315. § 1. Podejrzany i jego obrońca oraz pokrzywdzony i jego pełnomocnik mogą składać wnioski o dokonanie czynności śledztwa.
 
-§ 2. Stronie, które złożyła wniosek, oraz jej obrońcy lub pełnomocnikowi nie można odmówić wzięcia udziału w czynności, jeżeli tego zażądają. Przepis art. 318 zdanie drugie stosuje się.
+§ 2. Stronie, która złożyła wniosek, oraz jej obrońcy lub pełnomocnikowi nie można odmówić wzięcia udziału w czynności, jeżeli tego żądają. Przepis art. 318 zdanie drugie stosuje się.
 
 Art. 316. § 1. Jeżeli czynności śledztwa nie będzie można powtórzyć na rozprawie, należy podejrzanego, pokrzywdzonego i ich przedstawicieli ustawowych, a obrońcę i pełnomocnika, jeżeli są już w sprawie ustanowieni, dopuścić do udziału w czynności, chyba że zachodzi niebezpieczeństwo utraty lub zniekształcenia dowodu w razie zwłoki.
 
@@ -2372,7 +2352,7 @@ Art. 325g. § 1. Nie jest wymagane sporządzenie postanowienia o przedstawieniu 
 
 § 3. Podejrzanemu należy umożliwić przygotowanie się do obrony, a zwłaszcza ustanowienie lub wyznaczenie obrońcy.
 
-Art. 325h. Dochodzenie można ograniczyć do ustalenia, czy zachodzą wystarczające podstawy do wniesienia aktu oskarżenia lub innego zakończenia postępowania. Należy jednak dokonać czynności przewidzianych w art. 313, 314 oraz w art. 321, przesłuchać podejrzanego i pokrzywdzonego oraz przeprowadzić i utrwalić w protokołach czynności, których nie będzie można powtórzyć. Utrwalenie innych czynności dowodowych następuje w formie protokołu ograniczonego do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności; przepisu art. 148 § 2 zdanie pierwsze nie stosuje się.
+Art. 325h. Dochodzenie można ograniczyć do ustalenia, czy zachodzą wystarczające podstawy do wniesienia aktu oskarżenia lub innego zakończenia postępowania. Należy jednak dokonać czynności przewidzianych w art. 321 § 1-5 oraz w art. 325g § 2, przesłuchać podejrzanego i pokrzywdzonego oraz przeprowadzić i utrwalić w protokołach czynności, których nie będzie można powtórzyć. Utrwalenie innych czynności dowodowych następuje w formie protokołu ograniczonego do zapisu najbardziej istotnych oświadczeń osób biorących udział w czynności; przepisu art. 148 § 2 zdanie pierwsze nie stosuje się.
 
 Art. 325i. § 1. Dochodzenie powinno być ukończone w ciągu 2 miesięcy. Prokurator może przedłużyć ten okres do 3 miesięcy, a w wypadkach szczególnie uzasadnionych - na dalszy czas oznaczony.
 
@@ -2390,15 +2370,15 @@ Art. 326. § 1. Prokurator sprawuje nadzór nad postępowaniem przygotowawczym w
 
 § 3. Z tytułu sprawowanego nadzoru prokurator może w szczególności:
 
-1) zaznajamiać się z zamierzeniami prowadzącego postępowanie, wskazywać kierunki postępowania oraz wydawać co do tego zarządzenia,
+1) zaznajamiać się z zamierzeniami prowadzącego postępowanie, wskazywać kierunki postępowania oraz wydawać co do tego zarządzenia;
 
-2) żądać przedstawienia sobie materiałów zbieranych w toku postępowania,
+2) żądać przedstawienia sobie materiałów zbieranych w toku postępowania;
 
-3) uczestniczyć w czynnościach dokonywanych przez prowadzących postępowanie, osobiście je przeprowadzać albo przejąć sprawę do swego prowadzenia,
+3) uczestniczyć w czynnościach dokonywanych przez prowadzących postępowanie, osobiście je przeprowadzać albo przejąć sprawę do swego prowadzenia;
 
 4) wydawać postanowienia, zarządzenia lub polecenia oraz zmieniać i uchylać postanowienia i zarządzenia wydane przez prowadzącego postępowanie.
 
-§ 4. W razie niewykonania przez organ nie będący prokuratorem postanowienia, zarządzenia lub polecenia wydanego przez prokuratora sprawującego nadzór, na jego żądanie przełożony funkcjonariusza wszczyna postępowanie służbowe; o wyniku postępowania informuje się prokuratora.
+§ 4. W razie niewykonania przez organ niebędący prokuratorem postanowienia, zarządzenia lub polecenia wydanego przez prokuratora sprawującego nadzór, na jego żądanie przełożony funkcjonariusza wszczyna postępowanie służbowe; o wyniku postępowania informuje się prokuratora.
 
 Art. 327. § 1. Umorzone postępowanie przygotowawcze może być w każdym czasie podjęte na nowo na mocy postanowienia prokuratora, jeżeli nie będzie się toczyć przeciw osobie, która w poprzednim postępowaniu występowała w charakterze podejrzanego. Przepis ten stosuje się odpowiednio w sprawie, w której odmówiono wszczęcia śledztwa lub dochodzenia.
 
@@ -2430,7 +2410,7 @@ Art. 330. § 1. Uchylając postanowienie o umorzeniu postępowania przygotowawcz
 
 ## Akt oskarżenia
 
-Art. 331. § 1. W ciągu 14 dni od daty zamknięcia śledztwa albo od otrzymania aktu oskarżenia sporządzonego przez Policję w dochodzeniu, prokurator sporządza akt oskarżenia lub zatwierdza akt oskarżenia sporządzony przez Policję w dochodzeniu i wnosi go do sądu albo wydaje postanowienie o umorzeniu, o zawieszeniu albo o uzupełnieniu śledztwa lub dochodzenia.
+Art. 331. § 1. W ciągu 14 dni od daty zamknięcia śledztwa albo od otrzymania aktu oskarżenia sporządzonego przez Policję w dochodzeniu, prokurator sporządza akt oskarżenia lub zatwierdza akt oskarżenia sporządzony przez Policję w dochodzeniu i wnosi go do sądu albo sam wydaje postanowienie o umorzeniu, o zawieszeniu albo o uzupełnieniu śledztwa lub dochodzenia.
 
 § 2. Organ, o którym mowa w art. 325d, może wnieść akt oskarżenia bezpośrednio do sądu, chyba że prokurator postanowi inaczej.
 
@@ -2440,13 +2420,13 @@ Art. 331. § 1. W ciągu 14 dni od daty zamknięcia śledztwa albo od otrzymania
 
 Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
-1) imię i nazwisko oskarżonego, inne dane o jego osobie, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego,
+1) imię i nazwisko oskarżonego, inne dane o jego osobie, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;
 
-2) dokładne określenie zarzucanego oskarżonemu czynu ze wskazaniem czasu, miejsca, sposobu i okoliczności jego popełnienia oraz skutków, a zwłaszcza wysokości powstałej szkody,
+2) dokładne określenie zarzucanego oskarżonemu czynu ze wskazaniem czasu, miejsca, sposobu i okoliczności jego popełnienia oraz skutków, a zwłaszcza wysokości powstałej szkody;
 
-3) wskazanie, że czyn został popełniony w warunkach wymienionych w art. 64 lub art. 65 Kodeksu karnego albo art. 37 § 1 Kodeksu karnego skarbowego,
+3) wskazanie, że czyn został popełniony w warunkach wymienionych w art. 64 lub art. 65 Kodeksu karnego albo art. 37 § 1 Kodeksu karnego skarbowego;
 
-4) wskazanie przepisów ustawy karnej, pod które zarzucany czyn podpada,
+4) wskazanie przepisów ustawy karnej, pod które zarzucany czyn podpada;
 
 5) wskazanie sądu właściwego do rozpoznania sprawy.
 
@@ -2472,7 +2452,7 @@ Art. 334. § 1. Z aktem oskarżenia przesyła się sądowi akta postępowania pr
 
 § 2. Do aktu oskarżenia dołącza się także:
 
-1) załącznik adresowy do akt sprawy,
+1) załącznik adresowy do akt sprawy;
 
 2) po jednym odpisie tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego.
 
@@ -2676,6 +2656,12 @@ Art. 350. § 1. W sprawach, w których nie wyznaczono posiedzenia, o którym mow
 
 § 4. O terminie i miejscu rozprawy głównej zawiadamia się pokrzywdzonego.
 
+Art. 351. § 1. Sędziego albo sędziów powołanych do orzekania w sprawie wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów danego sądu lub wydziału. Odstępstwo od tej kolejności jest dopuszczalne tylko z powodu choroby sędziego lub z innej ważnej przyczyny, co należy zaznaczyć w zarządzeniu o wyznaczeniu rozprawy.
+
+§ 2. Gdy w akcie oskarżenia zarzuca się popełnienie zbrodni zagrożonej karą 25 lat pozbawienia wolności albo dożywotniego pozbawienia wolności, wyznaczenia składu orzekającego dokonuje się na wniosek prokuratora lub obrońcy w drodze losowania, przy którym mają oni prawo być obecni. Prokurator może złożyć wniosek nie później niż w ciągu 7 dni po wniesieniu do sądu aktu oskarżenia, a obrońca w ciągu 7 dni od dnia doręczenia mu odpisu aktu oskarżenia.
+
+§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, szczegółowe zasady wyznaczania i losowania składu orzekającego, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału.
+
 Art. 351. § 1. Sędziego powołanego do orzekania w sprawie w składzie jednoosobowym albo sędziego sprawozdawcę wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów orzekających w danym sądzie lub wydziale. Odstępstwo od tej kolejności jest dopuszczalne tylko w formie pominięcia sędziego z powodu jego dłuższej choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych, bądź też ważnej przyczyny wynikającej z organizacji pracy w sądzie, co należy zaznaczyć w zarządzeniu o wyznaczeniu sędziego albo członków składu orzekającego.
 
 § 2. Jeżeli do orzekania w sprawie należy powołać więcej niż jednego sędziego, kolejnego albo kolejnych sędziów wyznacza się w drodze losowania. Sędzia wyznaczony w drodze losowania podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie niniejszego paragrafu, aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1.
@@ -2714,17 +2700,17 @@ Art. 353. § 1. Pomiędzy doręczeniem zawiadomienia a terminem rozprawy główn
 
 Art. 354. W wypadku wniosku prokuratora o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środków zabezpieczających stosuje się odpowiednio przepisy niniejszego rozdziału z następującymi zmianami:
 
-1) nie stosuje się przepisów o oskarżycielu posiłkowym,
+1) nie stosuje się przepisów o oskarżycielu posiłkowym;
 
-2) wniosek kieruje się na rozprawę, chyba że w świetle materiałów postępowania przygotowawczego popełnienie czynu zabronionego przez podejrzanego i jego niepoczytalność w chwili czynu nie budzą wątpliwości, a prezes sądu uzna za celowe rozpoznanie sprawy na posiedzeniu z udziałem prokuratora, obrońcy i podejrzanego; podejrzany nie bierze udziału w posiedzeniu, jeżeli z opinii biegłych wynika, że byłoby to niewskazane, chyba że sąd uzna jego udział za konieczny; pokrzywdzony ma prawo wziąć udział w posiedzeniu,
+2) wniosek kieruje się na rozprawę, chyba że w świetle materiałów postępowania przygotowawczego popełnienie czynu zabronionego przez podejrzanego i jego niepoczytalność w chwili czynu nie budzą wątpliwości, a prezes sądu uzna za celowe rozpoznanie sprawy na posiedzeniu z udziałem prokuratora, obrońcy i podejrzanego; podejrzany nie bierze udziału w posiedzeniu, jeżeli z opinii biegłych wynika, że byłoby to niewskazane, chyba że sąd uzna jego udział za konieczny; pokrzywdzony ma prawo wziąć udział w posiedzeniu;
 
 3) w razie umorzenia postępowania stosuje się art. 322 § 2 i 3.
 
 Art. 354a. § 1. Przed orzeczeniem środka zabezpieczającego, o którym mowa w art. 93a § 1 Kodeksu karnego, albo nakazu lub zakazów, o których mowa w art. 39 pkt 2-3 Kodeksu karnego, orzeczonych tytułem środka zabezpieczającego, sąd wysłuchuje:
 
-1) biegłego psychologa,
+1) biegłego psychologa;
 
-2) w sprawach osób niepoczytalnych, o ograniczonej poczytalności lub z zaburzeniami osobowości albo gdy sąd uzna to za wskazane - ponadto biegłych lekarzy psychiatrów,
+2) w sprawach osób niepoczytalnych, o ograniczonej poczytalności lub z zaburzeniami osobowości albo gdy sąd uzna to za wskazane - ponadto biegłych lekarzy psychiatrów;
 
 3) w sprawach osób z zaburzeniami preferencji seksualnych - biegłych wskazanych w pkt 1 i 2 oraz biegłego lekarza seksuologa lub biegłego psychologa seksuologa.
 
@@ -2738,11 +2724,11 @@ W sprawach osób uzależnionych można również wysłuchać biegłego w przedmi
 
 Art. 355. Rozprawa odbywa się jawnie. Ograniczenia jawności określa ustawa.
 
-Art. 356. § 1. Na rozprawie oprócz osób biorących udział w postępowaniu mogą być obecne tylko osoby pełnoletnie, nie uzbrojone.
+Art. 356. § 1. Na rozprawie oprócz osób biorących udział w postępowaniu mogą być obecne tylko osoby pełnoletnie, nieuzbrojone.
 
 § 2. Przewodniczący może zezwolić na obecność na rozprawie małoletnim oraz osobom obowiązanym do noszenia broni.
 
-§ 3. Nie mogą być obecne na rozprawie osoby znajdujące się w stanie nie licującym z powagą sądu.
+§ 3. Nie mogą być obecne na rozprawie osoby znajdujące się w stanie nielicującym z powagą sądu.
 
 Art. 357. § 1. Sąd zezwala przedstawicielom środków masowego przekazu na dokonywanie za pomocą aparatury utrwaleń obrazu i dźwięku z przebiegu rozprawy.
 
@@ -2758,7 +2744,7 @@ Art. 358. Jeżeli nie przemawia przeciw temu wzgląd na prawidłowość postępo
 
 Art. 359. Niejawna jest rozprawa, która dotyczy:
 
-1) wniosku prokuratora o umorzenie postępowania z powodu niepoczytalności sprawcy i zastosowania środka zabezpieczającego,
+1) wniosku prokuratora o umorzenie postępowania z powodu niepoczytalności sprawcy i zastosowanie środka zabezpieczającego;
 
 2) sprawy o pomówienie lub znieważenie; na wniosek pokrzywdzonego rozprawa odbywa się jednak jawnie.
 
@@ -2772,9 +2758,9 @@ b) obrażać dobre obyczaje,
 
 c) ujawnić okoliczności, które ze względu na ważny interes państwa powinny być zachowane w tajemnicy,
 
-d) naruszyć ważny interes prywatny,
+d) naruszyć ważny interes prywatny;
 
-2) jeżeli choćby jeden z oskarżonych jest nieletni lub na czas przesłuchania świadka, który nie ukończył 15 lat,
+2) jeżeli choćby jeden z oskarżonych jest nieletni lub na czas przesłuchania świadka, który nie ukończył 15 lat;
 
 3) na żądanie osoby, która złożyła wniosek o ściganie.
 
@@ -2824,7 +2810,7 @@ Art. 370. § 1. Po swobodnym wypowiedzeniu się osoby przesłuchiwanej na wezwan
 
 § 4. Przewodniczący uchyla pytania, o których mowa w art. 171 § 6, lub gdy z innych powodów uznaje je za niestosowne.
 
-Art. 371. § 1. Przy przesłuchaniu świadka nie powinni być świadkowie, którzy jeszcze nie zostali przesłuchani.
+Art. 371. § 1. Przy przesłuchaniu świadka nie powinni być obecni świadkowie, którzy jeszcze nie zostali przesłuchani.
 
 § 2. Przewodniczący powinien przedsiębrać środki zapobiegające porozumiewaniu się osób przesłuchanych z osobami, które jeszcze nie zostały przesłuchane.
 
@@ -2990,7 +2976,7 @@ Art. 399. § 1. Jeżeli w toku rozprawy okaże się, że nie wychodząc poza gra
 
 § 2. Na wniosek oskarżonego można przerwać rozprawę w celu umożliwienia mu przygotowania się do obrony.
 
-Art. 400. § 1. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku przepisy Kodeksu postępowania w sprawach o wykroczenia.
+Art. 400. § 1. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku, przepisy Kodeksu postępowania w sprawach o wykroczenia.
 
 § 2. Przepis § 1 stosuje się również w sprawach o wykroczenia popełnione przez żołnierzy w czynnej służbie wojskowej.
 
@@ -3104,7 +3090,7 @@ Art. 420. § 1. Jeżeli wyrok nie zawiera rozstrzygnięcia co do przepadku, zali
 
 § 4. Na postanowienia, o których mowa w § 1 i § 2, przysługuje zażalenie.
 
-Art. 421. Osobie nie będącej oskarżonym, która zgłasza roszczenie do mienia objętego przepadkiem przedmiotów, przysługuje prawo dochodzenia swych roszczeń tylko w drodze postępowania cywilnego.
+Art. 421. Osobie niebędącej oskarżonym, która zgłasza roszczenie do mienia objętego przepadkiem przedmiotów, przysługuje prawo dochodzenia swych roszczeń tylko w drodze postępowania cywilnego.
 
 Art. 422. § 1. W terminie zawitym 7 dni od daty ogłoszenia wyroku, strona, a w wypadku wyroku warunkowo umarzającego postępowanie, wydanego na posiedzeniu, także pokrzywdzony, mogą złożyć wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku. Sporządzenie uzasadnienia z urzędu nie zwalnia strony oraz pokrzywdzonego od złożenia wniosku o doręczenie uzasadnienia. Wniosek składa się na piśmie.
 
@@ -3262,7 +3248,7 @@ Art. 441. § 1. Jeżeli przy rozpoznawaniu środka odwoławczego wyłoni się za
 
 § 5. Sąd Najwyższy może przejąć sprawę do swego rozpoznania.
 
-Art. 442. § 1. Sąd któremu przekazano sprawę do ponownego rozpoznania, orzeka w granicach, w jakich nastąpiło przekazanie. Uchylenie wyroku tylko w zakresie rozstrzygnięcia o karze albo innym środku nie stoi na przeszkodzie uniewinnieniu oskarżonego lub umorzeniu postępowania.
+Art. 442. § 1. Sąd, któremu przekazano sprawę do ponownego rozpoznania, orzeka w granicach, w jakich nastąpiło przekazanie. Uchylenie wyroku tylko w zakresie rozstrzygnięcia o karze albo innym środku nie stoi na przeszkodzie uniewinnieniu oskarżonego lub umorzeniu postępowania.
 
 § 2. W wypadku przekazania sprawy do ponownego rozpoznania sąd orzekający w pierwszej instancji, przeprowadzając postępowanie w zakresie dowodów, które nie miały wpływu na uchylenie wyroku, może poprzestać na ich ujawnieniu.
 
@@ -3422,7 +3408,7 @@ Art. 490. § 1. Posiedzenie pojednawcze rozpoczyna się wezwaniem stron do pojed
 
 Art. 491. § 1. Niestawiennictwo oskarżyciela prywatnego i jego pełnomocnika na posiedzenie pojednawcze bez usprawiedliwionej przyczyny uważa się za odstąpienie od oskarżenia; w takim wypadku prowadzący posiedzenie postępowanie umarza.
 
-§ 2. W razie nie usprawiedliwionego niestawiennictwa oskarżonego prowadzący posiedzenie pojednawcze kieruje sprawę na rozprawę główną, a w miarę możności wyznacza od razu jej termin.
+§ 2. W razie nieusprawiedliwionego niestawiennictwa oskarżonego prowadzący posiedzenie pojednawcze kieruje sprawę na rozprawę główną, a w miarę możności wyznacza od razu jej termin.
 
 Art. 492. § 1. W razie pojednania stron postępowanie umarza się. Postanowienie o umorzeniu postępowania może wydać także referendarz sądowy.
 
@@ -3490,13 +3476,13 @@ Art. 503. (uchylony)
 
 Art. 504. § 1. Wyrok nakazowy powinien zawierać:
 
-1) oznaczenie sądu i sędziego, który go wydał,
+1) oznaczenie sądu i sędziego, który go wydał;
 
-2) datę wydania wyroku,
+2) datę wydania wyroku;
 
-3) imię i nazwisko oraz inne dane określające tożsamość oskarżonego,
+3) imię i nazwisko oraz inne dane określające tożsamość oskarżonego;
 
-4) dokładne określenie czynu przypisanego przez sąd oskarżonemu, ze wskazaniem zastosowanych przepisów ustawy karnej,
+4) dokładne określenie czynu przypisanego przez sąd oskarżonemu, ze wskazaniem zastosowanych przepisów ustawy karnej;
 
 5) wymiar kary i inne niezbędne rozstrzygnięcia.
 
@@ -3517,6 +3503,10 @@ Art. 506. § 1. Oskarżonemu i oskarżycielowi przysługuje prawo wniesienia spr
 § 6. Sąd rozpoznający sprawę po wniesieniu sprzeciwu nie jest związany treścią wyroku nakazowego, który utracił moc.
 
 Art. 507. Wyrok nakazowy, od którego nie wniesiono sprzeciwu lub sprzeciw cofnięto, staje się prawomocny.
+
+## Rozdział 54
+
+(zawierający art. 508-517 - uchylony)
 
 ## Rozdział 54a
 
@@ -3588,7 +3578,7 @@ Art. 517g. § 1. Jeżeli sąd przed rozprawą główną lub w jej toku stwierdzi
 
 § 4. W razie skazania oskarżonego na karę pozbawienia wolności bez warunkowego zawieszenia jej wykonania sąd, po wysłuchaniu stron, rozstrzyga w przedmiocie środka zapobiegawczego.
 
-Art. 517 ga. W razie zarządzenia przerwy w rozprawie lub zmiany trybu postępowania w dalszym postępowaniu nie stosuje się w stosunku do oskarżonego sposobu uczestniczenia w czynnościach sądowych przewidzianego w art. 517b § 2a.
+Art. 517 ga. W razie zarządzenia przerwy w rozprawie lub zmiany trybu postępowania w dalszym postępowaniu nie stosuje się w stosunku do oskarżonego sposobu uczestniczenia w czynnościach sądowych przewidzianego w art. 517b §2a.
 
 Art. 517h. § 1. Wniosek o sporządzenie na piśmie i doręczenie uzasadnienia wyroku może być zgłoszony ustnie do protokołu rozprawy lub posiedzenia albo złożony na piśmie w terminie zawitym 3 dni od daty doręczenia wyroku.
 
@@ -3674,9 +3664,9 @@ Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; 
 
 Art. 528. § 1. Środek odwoławczy nie przysługuje na odmowę:
 
-1) zwolnienia od uiszczenia opłaty, o której mowa w art. 527 § 1,
+1) zwolnienia od uiszczenia opłaty, o której mowa w art. 527 § 1;
 
-2) wyznaczenia adwokata lub radcy prawnego w celu sporządzenia kasacji,
+2) wyznaczenia adwokata lub radcy prawnego w celu sporządzenia kasacji;
 
 3) przywrócenia terminu, o którym mowa w art. 524 § 1 zdanie pierwsze.
 
@@ -3786,7 +3776,7 @@ c) sąd umorzył lub warunkowo umorzył postępowanie karne, błędnie przyjmuj�
 
 Art. 540a. Postępowanie sądowe zakończone prawomocnym orzeczeniem można wznowić, jeżeli:
 
-1) skazany, do którego zastosowano przepis art. 60 § 3 lub 4 Kodeksu karnego lub art. 36 § 3 Kodeksu karnego skarbowego, nie potwierdził w postępowaniu karnym ujawnionych przez siebie informacji.
+1) skazany, do którego zastosowano przepis art. 60 § 3 lub 4 Kodeksu karnego lub art. 36 § 3 Kodeksu karnego skarbowego, nie potwierdził w postępowaniu karnym ujawnionych przez siebie informacji;
 
 2) zachodzi okoliczność określona w art. 11 § 3.
 
@@ -3824,7 +3814,7 @@ Art. 545. § 1. W postępowaniu o wznowienie stosuje się odpowiednio art. 425 �
 
 Art. 546. Jeżeli sąd zarządził sprawdzenie okoliczności w trybie art. 97, strony mają prawo wziąć udział w czynnościach sprawdzających.
 
-Art. 547. § 1. Na postanowienie oddające wniosek lub pozostawiające go bez rozpoznania przysługuje zażalenie, chyba że orzekł o tym sąd apelacyjny lub Sąd Najwyższy.
+Art. 547. § 1. Na postanowienie oddalające wniosek lub pozostawiające go bez rozpoznania przysługuje zażalenie, chyba że orzekł o tym sąd apelacyjny lub Sąd Najwyższy.
 
 § 2. Orzekając o wznowieniu postępowania, sąd uchyla zaskarżone orzeczenie i przekazuje sprawę właściwemu sądowi do ponownego rozpoznania. Od tego orzeczenia środek odwoławczy nie przysługuje.
 
@@ -3890,7 +3880,7 @@ Art. 555. Roszczenia przewidziane w niniejszym rozdziale przedawniają się po u
 
 Art. 556. § 1. W razie śmierci oskarżonego prawo do odszkodowania przysługuje temu, kto wskutek wykonania kary lub niewątpliwie niesłusznego tymczasowego aresztowania utracił:
 
-1) należne mu od uprawnionego z mocy ustawy utrzymanie,
+1) należne mu od uprawnionego z mocy ustawy utrzymanie;
 
 2) stale dostarczane mu przez zmarłego utrzymanie, jeżeli względy słuszności przemawiają za przyznaniem odszkodowania.
 
@@ -3922,7 +3912,7 @@ Art. 561. § 1. Prośbę o ułaskawienie przedstawia się sądowi, który wydał
 
 § 1a. W wypadku wyroku przejętego do wykonania w Rzeczypospolitej Polskiej prośbę o ułaskawienie przedstawia się sądowi, który orzekł w pierwszej instancji o przejęciu wyroku do wykonania.
 
-§ 2. Sąd, o którym mowa w § 1 i 1a, powinien rozpoznać prośbę o ułaskawienie w ciągu 2 miesięcy od daty jej otrzymania.
+§ 2. Sąd, o którym mowa w § 1 i la, powinien rozpoznać prośbę o ułaskawienie w ciągu 2 miesięcy od daty jej otrzymania.
 
 Art. 562. § 1. Sąd rozpoznaje prośbę o ułaskawienie w takim samym składzie, w jakim orzekał. W skład sądu powinni w miarę możności wchodzić sędziowie i ławnicy, którzy brali udział w wydaniu wyroku.
 
@@ -3956,7 +3946,7 @@ Art. 568. Uznając, że szczególnie ważne powody przemawiają za ułaskawienie
 
 Art. 568a. § 1. Sąd orzeka karę łączną:
 
-1) w wyroku skazującym - w odniesieniu do kar wymierzonych za przypisane oskarżonemu tym wyrokiem przestępstwa,
+1) w wyroku skazującym - w odniesieniu do kar wymierzonych za przypisane oskarżonemu tym wyrokiem przestępstwa;
 
 2) w wyroku łącznym - w pozostałych wypadkach.
 
@@ -4006,19 +3996,19 @@ Art. 577. W wyroku łącznym należy, w miarę potrzeby, wymienić okresy zalicz
 
 Art. 578. Nie podlegają orzecznictwu polskich sądów karnych:
 
-1) uwierzytelnieni w Rzeczypospolitej Polskiej szefowie przedstawicielstw dyplomatycznych państw obcych,
+1) uwierzytelnieni w Rzeczypospolitej Polskiej szefowie przedstawicielstw dyplomatycznych państw obcych;
 
-2) osoby należące do personelu dyplomatycznego tych przedstawicielstw,
+2) osoby należące do personelu dyplomatycznego tych przedstawicielstw;
 
-3) osoby należące do personelu administracyjnego i technicznego tych przedstawicielstw,
+3) osoby należące do personelu administracyjnego i technicznego tych przedstawicielstw;
 
-4) członkowie rodzin osób wymienionych w pkt 1-3, jeżeli pozostają z nimi we wspólnocie domowej,
+4) członkowie rodzin osób wymienionych w pkt 1-3, jeżeli pozostają z nimi we wspólnocie domowej;
 
-5) inne osoby korzystające z immunitetów dyplomatycznych na postawie ustaw, umów lub powszechnie uznanych zwyczajów międzynarodowych.
+5) inne osoby korzystające z immunitetów dyplomatycznych na podstawie ustaw, umów lub powszechnie uznanych zwyczajów międzynarodowych.
 
 Art. 579. § 1. Nie podlegają orzecznictwu polskich sądów karnych w zakresie czynności pełnionych podczas i w związku z wykonywaniem ich funkcji urzędowych, a na zasadzie wzajemności w pozostałym zakresie:
 
-1) kierownicy urzędów konsularnych i inni urzędnicy konsularni państw obcych,
+1) kierownicy urzędów konsularnych i inni urzędnicy konsularni państw obcych;
 
 2) osoby zrównane z nimi na podstawie umów lub powszechnie uznanych zwyczajów międzynarodowych.
 
@@ -4042,7 +4032,7 @@ Art. 583. § 1. Przeszukania pomieszczeń przedstawicielstwa dyplomatycznego mo�
 
 § 2. Do przeszukania pomieszczeń konsularnych konieczna jest zgoda kierownika urzędu konsularnego lub osoby czasowo pełniącej jego funkcje albo szefa przedstawicielstwa dyplomatycznego.
 
-Art. 584. Przepisów art. 578-583 nie stosuje się do osób w nich wymienionych, w zakresie czynności nie pełnionych podczas i w związku z wykonywaniem ich funkcji urzędowych, jeżeli są obywatelami polskimi lub mają w Rzeczypospolitej Polskiej stałe miejsce zamieszkania.
+Art. 584. Przepisów art. 578-583 nie stosuje się do osób w nich wymienionych, w zakresie czynności niepełnionych podczas i w związku z wykonywaniem ich funkcji urzędowych, jeżeli są obywatelami polskimi lub mają w Rzeczypospolitej Polskiej stałe miejsce zamieszkania.
 
 ## Rozdział 62
 
@@ -4050,15 +4040,15 @@ Art. 584. Przepisów art. 578-583 nie stosuje się do osób w nich wymienionych,
 
 Art. 585. W drodze pomocy prawnej mogą być dokonywane niezbędne czynności postępowania karnego, a w szczególności:
 
-1) doręczanie pism osobom przebywającym za granicą lub instytucjom mającym siedzibę za granicą,
+1) doręczanie pism osobom przebywającym za granicą lub instytucjom mającym siedzibę za granicą;
 
-2) przesłuchiwanie osób w charakterze oskarżonych, świadków lub biegłych,
+2) przesłuchiwanie osób w charakterze oskarżonych, świadków lub biegłych;
 
-3) dokonywanie oględzin oraz przeszukiwanie pomieszczeń, innych miejsc i osób, zajęcie przedmiotów i wydawanie przedmiotów tych za granicę,
+3) dokonywanie oględzin oraz przeszukiwanie pomieszczeń, innych miejsc i osób, zajęcie przedmiotów i wydawanie przedmiotów tych za granicę;
 
-4) wzywanie osób przebywających za granicą do osobistego dobrowolnego stawiennictwa przed sądem lub prokuratorem w celu przesłuchania świadka lub konfrontacji, jak również doprowadzanie w tym celu osób pozbawionych w tym czasie wolności,
+4) wzywanie osób przebywających za granicą do osobistego dobrowolnego stawiennictwa przed sądem lub prokuratorem w celu przesłuchania świadka lub konfrontacji, jak również doprowadzanie w tym celu osób pozbawionych w tym czasie wolności;
 
-5) udostępnianie akt i dokumentów oraz informacji o karalności oskarżonych,
+5) udostępnianie akt i dokumentów oraz informacji o karalności oskarżonych;
 
 6) udzielanie informacji o prawie.
 
@@ -4074,19 +4064,19 @@ Art. 588. § 1. Sądy i prokuratorzy udzielają pomocy prawnej na wniosek sądó
 
 § 3. Sąd i prokurator mogą odmówić udzielenia pomocy prawnej, jeżeli:
 
-1) wykonanie żądanej czynności nie należy do zakresu działania sądu lub prokuratora według prawa polskiego,
+1) wykonanie żądanej czynności nie należy do zakresu działania sądu lub prokuratora według prawa polskiego;
 
-2) państwo, od którego wniosek o udzielenie pomocy prawnej pochodzi, nie zapewnia w tym zakresie wzajemności,
+2) państwo, od którego wniosek o udzielenie pomocy prawnej pochodzi, nie zapewnia w tym zakresie wzajemności;
 
 3) wniosek dotyczy czynu, który nie jest przestępstwem według prawa polskiego.
 
 § 4. Do czynności procesowych, dokonywanych na wniosek sądu lub prokuratora państwa obcego, stosuje się ustawy polskie. Należy jednak uczynić zadość życzeniu tych organów, aby przy dokonaniu czynności zastosowano szczególny tryb postępowania lub szczególną formę, jeżeli nie jest to sprzeczne z zasadami porządku prawnego Rzeczypospolitej Polskiej.
 
-§ 5. Koszty udzielenia pomocy prawnej ustala się zgodnie z art. 616-619.
+§ 5. Koszty udzielania pomocy prawnej ustala się zgodnie z art. 616-619.
 
-Art. 589. § 1. Wezwany z zagranicy świadek lub biegły nie będący obywatelem polskim, który stawi się dobrowolnie przed sądem, nie może być ani ścigany, ani zatrzymany, ani też tymczasowo aresztowany z powodu przestępstwa będącego przedmiotem danego postępowania karnego i jakiegokolwiek innego przestępstwa popełnionego przed przekroczeniem polskiej granicy państwowej. Nie może być także w stosunku do niego wykonana kara orzeczona za takie przestępstwo.
+Art. 589. § 1. Wezwany z zagranicy świadek lub biegły niebędący obywatelem polskim, który stawi się dobrowolnie przed sądem, nie może być ani ścigany, ani zatrzymany, ani też tymczasowo aresztowany z powodu przestępstwa będącego przedmiotem danego postępowania karnego i jakiegokolwiek innego przestępstwa popełnionego przed przekroczeniem polskiej granicy państwowej. Nie może być także w stosunku do niego wykonana kara orzeczona za takie przestępstwo.
 
-§ 2. Świadek lub biegły traci ochronę przewidzianą w § 1, jeżeli nie opuści terytorium Rzeczypospolitej Polskiej, chociaż mógł to uczynić, w ciągu 7 dni od czasu, gdy sąd oznajmił mu, że obecność jego stała się zbędna.
+§ 2. Świadek lub biegły traci ochronę przewidzianą w§ 1, jeżeli nie opuści terytorium Rzeczypospolitej Polskiej, chociaż mógł to uczynić, w ciągu 7 dni od czasu, gdy sąd oznajmił mu, że obecność jego stała się zbędna.
 
 § 3. Wezwanemu świadkowi lub biegłemu przysługuje zwrot kosztów podróży i pobytu oraz zwrot utraconego zarobku, a biegłemu - wynagrodzenie za sporządzenie opinii.
 
@@ -4102,9 +4092,9 @@ Art. 589b. § 1. Pomoc prawna w postępowaniu przygotowawczym między polskimi o
 
 § 3. Porozumienie o powołaniu zespołu powinno określać:
 
-1) przedmiot, cel, miejsce i okres współpracy,
+1) przedmiot, cel, miejsce i okres współpracy;
 
-2) skład zespołu, ze wskazaniem osoby kierującej,
+2) skład zespołu, ze wskazaniem osoby kierującej;
 
 3) zadania poszczególnych członków zespołu.
 
@@ -4114,7 +4104,7 @@ Art. 589b. § 1. Pomoc prawna w postępowaniu przygotowawczym między polskimi o
 
 Art. 589c. § 1. Zespół, w ramach którego współpraca odbywa się na terytorium Rzeczypospolitej Polskiej, zwany dalej "zespołem polskim", można powołać w szczególności, gdy:
 
-1) w toku prowadzonego na terytorium Rzeczypospolitej Polskiej postępowania przygotowawczego w sprawie o przestępstwo o charakterze terrorystycznym, handlu ludźmi, obrotu środkami odurzającymi, substancjami psychotropowymi lub ich prekursorami albo o inne ciężkie przestępstwo ujawniono, że sprawca działał lub następstwa jego czynu wystąpiły na terytorium innego państwa i zachodzi potrzeba wykonania czynności śledztwa na terytorium tego państwa lub z udziałem jego organu,
+1) w toku prowadzonego na terytorium Rzeczypospolitej Polskiej postępowania przygotowawczego w sprawie o przestępstwo o charakterze terrorystycznym, handlu ludźmi, obrotu środkami odurzającymi, substancjami psychotropowymi lub ich prekursorami albo o inne ciężkie przestępstwo ujawniono, że sprawca działał lub następstwa jego czynu wystąpiły na terytorium innego państwa i zachodzi potrzeba wykonania czynności śledztwa na terytorium tego państwa lub z udziałem jego organu;
 
 2) prowadzone na terytorium Rzeczypospolitej Polskiej postępowanie przygotowawcze pozostaje w związku przedmiotowym lub podmiotowym z postępowaniem przygotowawczym o przestępstwo wymienione w pkt 1, prowadzonym na terytorium innego państwa i zachodzi potrzeba wykonania większości czynności śledztwa w obu postępowaniach na terytorium Rzeczypospolitej Polskiej.
 
@@ -4140,9 +4130,9 @@ Art. 589d. § 1. Prokurator lub przedstawiciel innego organu uprawnionego do pro
 
 Art. 589e. § 1. Informacje uzyskane przez członka zespołu w związku z udziałem w pracach zespołu, niedostępne w innym trybie dla państwa, które go delegowało, mogą być wykorzystane przez właściwy organ tego państwa także w celu:
 
-1) przeprowadzenia postępowania karnego we własnym zakresie - za zgodą państwa współpracującego, którego instytucja lub organ udzieliły informacji,
+1) przeprowadzenia postępowania karnego we własnym zakresie - za zgodą państwa współpracującego, którego instytucja lub organ udzieliły informacji;
 
-2) zapobiegnięcia bezpośredniemu, poważnemu zagrożeniu dla bezpieczeństwa publicznego,
+2) zapobiegnięcia bezpośredniemu, poważnemu zagrożeniu dla bezpieczeństwa publicznego;
 
 3) innym niż wymienione w pkt 1 i 2, jeżeli tak stanowi porozumienie o powołaniu zespołu.
 
@@ -4192,27 +4182,27 @@ Art. 589k. § 1. Jeżeli według prawa państwa wykonania postanowienia państwo
 
 ## Wystąpienie państwa członkowskiego Unii Europejskiej o wykonanie orzeczenia o zatrzymaniu dowodów lub mającego na celu zabezpieczenie mienia
 
-Art. 589l. § 1. Właściwy miejscowo sąd rejonowy albo prokurator wykonuje niezwłocznie wydane przez właściwy organ sądowy innego państwa członkowskiego Unii Europejskiej orzeczenie o zatrzymaniu mogących stanowić dowód w sprawie rzeczy, korespondencji, przesyłek, wykazów połączeń telefonicznych lub innych przekazów informacji lub danych przechowywanych w systemie informatycznym lub na nośniku, w tym korespondencji przesyłanej pocztą elektroniczną, albo orzeczenie o zajęciu mienia w celu zabezpieczenia wykonania orzeczenia o przepadku, jeżeli rzeczy te, korespondencja, przesyłki, wykazy, dane lub mienie znajdują się lub są przechowywane na terytorium Rzeczypospolitej Polskiej.
+Art. 5891. § 1. Właściwy miejscowo sąd rejonowy albo prokurator wykonuje niezwłocznie wydane przez właściwy organ sądowy innego państwa członkowskiego Unii Europejskiej orzeczenie o zatrzymaniu mogących stanowić dowód w sprawie rzeczy, korespondencji, przesyłek, wykazów połączeń telefonicznych lub innych przekazów informacji lub danych przechowywanych w systemie informatycznym lub na nośniku, w tym korespondencji przesyłanej pocztą elektroniczną, albo orzeczenie o zajęciu mienia w celu zabezpieczenia wykonania orzeczenia o przepadku, jeżeli rzeczy te, korespondencja, przesyłki, wykazy, dane lub mienie znajdują się lub są przechowywane na terytorium Rzeczypospolitej Polskiej.
 
 § 2. Jeżeli sąd albo prokurator, do którego zostało skierowane orzeczenie, nie jest właściwy do nadania mu biegu, przekazuje je właściwemu organowi i powiadamia o tym właściwy organ sądowy państwa członkowskiego Unii Europejskiej, który wystąpił z orzeczeniem.
 
 § 3. Jeżeli przepisy niniejszego rozdziału nie stanowią inaczej, przy wykonywaniu orzeczeń, o których mowa w § 1, stosuje się przepisy prawa polskiego.
 
-Art. 589m. § 1. Można odmówić wykonania orzeczenia o zatrzymaniu dowodów, o którym mowa w art. 589I § 1, jeżeli:
+Art. 589m. § 1. Można odmówić wykonania orzeczenia o zatrzymaniu dowodów, o którym mowa w art. 5891 § 1, jeżeli:
 
-1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w pkt 1-33, zagrożone karą pozbawienia wolności, której górna granica wynosi co najmniej 3 lata, lub innym środkiem polegającym na pozbawieniu wolności co najmniej w tym samym wymiarze,
+1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w pkt 1-33, zagrożone karą pozbawienia wolności, której górna granica wynosi co najmniej 3 lata, lub innym środkiem polegającym na pozbawieniu wolności co najmniej w tym samym wymiarze;
 
-2) dowody, których dotyczy orzeczenie, nie mogą być zajęte z przyczyn faktycznych, w szczególności z uwagi na ich utratę, zniszczenie lub niemożność odnalezienia,
+2) dowody, których dotyczy orzeczenie, nie mogą być zajęte z przyczyn faktycznych, w szczególności z uwagi na ich utratę, zniszczenie lub niemożność odnalezienia;
 
-3) do orzeczenia o zatrzymaniu dowodów nie dołączono zaświadczenia zawierającego wszystkie istotne informacje umożliwiające jego prawidłowe wykonanie albo zaświadczenie to jest niekompletne lub oczywiście nie odpowiada treści orzeczenia,
+3) do orzeczenia o zatrzymaniu dowodów nie dołączono zaświadczenia zawierającego wszystkie istotne informacje umożliwiające jego prawidłowe wykonanie albo zaświadczenie to jest niekompletne lub oczywiście nie odpowiada treści orzeczenia;
 
-4) z treści zaświadczenia, określonego w pkt 3, w oczywistym stopniu wynika, że przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do którego postępowanie karne zostało prawomocnie zakończone,
+4) z treści zaświadczenia, określonego w pkt 3, w oczywistym stopniu wynika, że przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do którego postępowanie karne zostało prawomocnie zakończone;
 
 5) wykonanie orzeczenia nie jest możliwe z powodu odmowy przedstawienia korespondencji i dokumentów na podstawie art. 582 § 2.
 
-§ 2. Można odmówić wykonania orzeczenia mającego na celu zabezpieczenie mienia, o którym mowa w art. 589l § 1:
+§ 2. Można odmówić wykonania orzeczenia mającego na celu zabezpieczenie mienia, o którym mowa w art. 5891 § 1:
 
-1) jeżeli według prawa polskiego w sprawie o przestępstwo, w związku z którym wydano to orzeczenie, zabezpieczenie wykonania przepadku byłoby niedopuszczalne, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w pkt 1-33, zagrożone karą pozbawienia wolności, której górna granica wynosi co najmniej 3 lata, lub innym środkiem polegającym na pozbawieniu wolności co najmniej w tym samym wymiarze,
+1) jeżeli według prawa polskiego w sprawie o przestępstwo, w związku z którym wydano to orzeczenie, zabezpieczenie wykonania przepadku byłoby niedopuszczalne, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w pkt 1-33, zagrożone karą pozbawienia wolności, której górna granica wynosi co najmniej 3 lata, lub innym środkiem polegającym na pozbawieniu wolności co najmniej w tym samym wymiarze;
 
 2) w wypadkach określonych w § 1 pkt 2-4.
 
@@ -4224,9 +4214,9 @@ Art. 589m. § 1. Można odmówić wykonania orzeczenia o zatrzymaniu dowodów, o
 
 § 6. W razie niedotrzymania terminu, o którym mowa w § 5, postanowienie w przedmiocie wykonania orzeczenia wydaje się w oparciu o informacje przekazane wcześniej.
 
-Art. 589n. § 1. Postanowienie w przedmiocie wykonania orzeczenia o zatrzymaniu dowodów lub mające na celu zabezpieczenie mienia, o których mowa w art. 589I § 1, właściwy sąd albo prokurator wydaje niezwłocznie, w miarę możliwości w ciągu 24 godzin od otrzymania orzeczenia.
+Art. 589n. § 1. Postanowienie w przedmiocie wykonania orzeczenia o zatrzymaniu dowodów lub mające na celu zabezpieczenie mienia, o których mowa w art. 5891 § 1, właściwy sąd albo prokurator wydaje niezwłocznie, w miarę możliwości w ciągu 24 godzin od otrzymania orzeczenia.
 
-§ 2. Postanowienie, o którym mowa w § 1, doręcza się wraz z pouczeniem o uprawnieniach wynikających z przepisów państwa wydania orzeczenia, o którym mowa w art. 589I § 1.
+§ 2. Postanowienie, o którym mowa w § 1, doręcza się wraz z pouczeniem o uprawnieniach wynikających z przepisów państwa wydania orzeczenia, o którym mowa w art. 5891 § 1.
 
 § 3. Na postanowienie, o którym mowa w § 1, przysługuje zażalenie osobom, których prawa zostały naruszone. Osobom tym przysługuje także zażalenie na czynności związane z zatrzymaniem dowodów lub zabezpieczeniem mienia, co nie narusza uprawnień skarżącego wynikających z przepisów państwa wydania orzeczenia. W zażaleniu na czynność skarżący może domagać się wyłącznie zbadania prawidłowości jej przeprowadzenia.
 
@@ -4236,11 +4226,11 @@ Art. 589n. § 1. Postanowienie w przedmiocie wykonania orzeczenia o zatrzymaniu 
 
 Art. 589o. Wydając postanowienie o wykonaniu orzeczenia o zatrzymaniu dowodów lub mające na celu zabezpieczenie mienia, właściwy sąd albo prokurator może jednocześnie wstrzymać jego wykonanie, jeżeli:
 
-1) wykonanie orzeczenia mogłoby utrudnić inne, toczące się postępowanie karne - na czas niezbędny dla zabezpieczenia prawidłowego toku tego postępowania,
+1) wykonanie orzeczenia mogłoby utrudnić inne, toczące się postępowanie karne - na czas niezbędny dla zabezpieczenia prawidłowego toku tego postępowania;
 
 2) dowód albo mienie, których dotyczy orzeczenie, zostały wcześniej zatrzymane albo zajęte dla potrzeb innego toczącego się postępowania karnego - do czasu zwolnienia spod zatrzymania albo zajęcia.
 
-Art. 589p. § 1. O treści postanowienia w przedmiocie wykonania orzeczenia o zatrzymaniu dowodów lub mającego na celu zabezpieczenie mienia powiadamia się niezwłocznie, w miarę możliwości w ciągu 24 godzin od otrzymania orzeczenia, właściwy organ sądowy państwa wydania tego orzeczenia. Powiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
+Art. 589p. § 1. 0 treści postanowienia w przedmiocie wykonania orzeczenia o zatrzymaniu dowodów lub mającego na celu zabezpieczenie mienia powiadamia się niezwłocznie, w miarę możliwości w ciągu 24 godzin od otrzymania orzeczenia, właściwy organ sądowy państwa wydania tego orzeczenia. Powiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
 
 § 2. W wypadkach, o których mowa w art. 589o, należy także wskazać przyczyny wstrzymania wykonania postanowienia oraz, jeżeli jest to możliwe, jego przewidywany okres.
 
@@ -4280,7 +4270,7 @@ Art. 590. § 1. W sprawie o przestępstwo popełnione za granicą przez:
 
 4) osobę, przeciwko której zostało wszczęte w Rzeczypospolitej Polskiej postępowanie karne
 
-Minister Sprawiedliwości zwraca się, jeżeli wymaga tego interes wymiaru sprawiedliwości, do właściwego organu państwa obcego z wnioskiem o przekazanie ścigania albo może przyjąć taki wniosek od właściwego organu państwa obcego.
+- Minister Sprawiedliwości zwraca się, jeżeli wymaga tego interes wymiaru sprawiedliwości, do właściwego organu państwa obcego z wnioskiem o przekazanie ścigania albo może przyjąć taki wniosek od właściwego organu państwa obcego.
 
 § 2. Przejęcie ścigania karnego uważa się za wszczęcie postępowania karnego według prawa polskiego.
 
@@ -4300,7 +4290,7 @@ Art. 591. § 1. W sprawie o przestępstwo popełnione na terytorium Rzeczypospol
 
 4) w którym zostało wszczęte przeciwko osobie ściganej postępowanie karne
 
-z wnioskiem o przejęcie ścigania karnego albo może przyjąć taki wniosek od właściwego organu państwa obcego.
+- z wnioskiem o przejęcie ścigania karnego albo może przyjąć taki wniosek od właściwego organu państwa obcego.
 
 § 2. Jeżeli pokrzywdzonym jest obywatel polski, złożenie wniosku o przejęcie ścigania może nastąpić tylko za jego zgodą, chyba że uzyskanie tej zgody nie jest możliwe.
 
@@ -4330,7 +4320,7 @@ Art. 592b. § 1. W razie wystąpienia sądu lub innego organu państwa członkow
 
 § 3. Jeżeli sąd lub prokurator, do którego zostało skierowane wystąpienie, nie jest właściwy do nadania mu biegu, przekazuje je właściwemu sądowi lub prokuratorowi i zawiadamia o tym sąd lub inny organ państwa członkowskiego Unii Europejskiej.
 
-Art. 592c. § 1. Jeżeli co do tego samego czynu tej samej osoby wszczęto postępowanie karne w Rzeczypospolitej Polskiej i w innym państwie członkowskim Unii Europejskiej, sąd lub prokurator przeprowadza konsultacje z właściwym sądem lub innym organem państwa członkowskiego Unii Europejskiej i - jeżeli wymaga tego interes wymiaru sprawiedliwości - występuje z wnioskiem o przejęcie albo przekazanie ścigania karnego. Przepisy art. 590-592 stosuje się odpowiednio.
+Art. 592c. § 1. Jeżeli co do tego samego czynu tej samej osoby wszczęto postępowanie karne w Rzeczypospolitej Polskiej i w innym państwie członkowskim Unii Europejskiej, sąd lub prokurator przeprowadza konsultacje z właściwym sądem lub innym organem państwa członkowskiego Unii Europejskiej i -jeżeli wymaga tego interes wymiaru sprawiedliwości - występuje z wnioskiem o przejęcie albo przekazanie ścigania karnego. Przepisy art. 590-592 stosuje się odpowiednio.
 
 § 2. W trakcie konsultacji sąd lub prokurator przekazuje sądowi lub innemu organowi państwa członkowskiego Unii Europejskiej informacje o zastosowanych w postępowaniu środkach zapobiegawczych, a także inne informacje na wniosek właściwego organu.
 
@@ -4356,7 +4346,7 @@ Art. 594. § 1. Do wniosku dołącza się odpis postanowienia o tymczasowym ares
 
 § 3. Przepis art. 280 § 1 pkt 2 stosuje się odpowiednio.
 
-Art. 595. W wypadkach nie cierpiących zwłoki sąd lub prokurator może zwrócić się bezpośrednio do właściwego organu państwa obcego o tymczasowe aresztowanie lub zatrzymanie osoby, co do której ma być złożony wniosek o wydanie, po czym niezwłocznie składa wniosek zgodnie z art. 593 i 594.
+Art. 595. W wypadkach niecierpiących zwłoki sąd lub prokurator może zwrócić się bezpośrednio do właściwego organu państwa obcego o tymczasowe aresztowanie lub zatrzymanie osoby, co do której ma być złożony wniosek o wydanie, po czym niezwłocznie składa wniosek zgodnie z art. 593 i 594.
 
 Art. 596. Osoba wydana nie może być bez zgody państwa wydającego ścigana, skazana ani pozbawiona wolności w celu wykonania kary za inne przestępstwo popełnione przed dniem wydania niż to, w związku z którym nastąpiło wydanie.
 
@@ -4404,35 +4394,35 @@ Art. 603a. § 1. Jeżeli umowa międzynarodowa, której Rzeczpospolita Polska je
 
 Art. 604. § 1. Wydanie jest niedopuszczalne, jeżeli:
 
-1) osoba, której wniosek dotyczy, jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu,
+1) osoba, której wniosek dotyczy, jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu;
 
-2) czyn nie zawiera znamion czynu zabronionego albo gdy ustawa uznaje, że czyn nie stanowi przestępstwa albo że sprawca nie popełnia przestępstwa lub nie podlega karze,
+2) czyn nie zawiera znamion czynu zabronionego albo gdy ustawa uznaje, że czyn nie stanowi przestępstwa albo że sprawca nie popełnia przestępstwa lub nie podlega karze;
 
-3) nastąpiło przedawnienie,
+3) nastąpiło przedawnienie;
 
-4) postępowanie karne co do tego samego czynu tej samej osoby zostało prawomocnie zakończone,
+4) postępowanie karne co do tego samego czynu tej samej osoby zostało prawomocnie zakończone;
 
-5) byłoby ono sprzeczne z polskim prawem,
+5) byłoby ono sprzeczne z polskim prawem;
 
-6) zachodzi uzasadniona obawa, że w państwie żądającym wydania wobec osoby wydanej może zostać orzeczona lub wykonana kara śmierci,
+6) zachodzi uzasadniona obawa, że w państwie żądającym wydania wobec osoby wydanej może zostać orzeczona lub wykonana kara śmierci;
 
-7) zachodzi uzasadniona obawa, że w państwie żądającym wydania może dojść do naruszenia wolności i praw osoby wydanej,
+7) zachodzi uzasadniona obawa, że w państwie żądającym wydania może dojść do naruszenia wolności i praw osoby wydanej;
 
 8) dotyczy osoby ściganej za popełnienie bez użycia przemocy przestępstwa z przyczyn politycznych.
 
 § 2. Wydania można odmówić w szczególności, jeżeli:
 
-1) osoba, której wniosek dotyczy, ma w Rzeczypospolitej Polskiej stałe miejsce zamieszkania,
+1) osoba, której wniosek dotyczy, ma w Rzeczypospolitej Polskiej stałe miejsce zamieszkania;
 
-2) przestępstwo zostało popełnione na terytorium Rzeczypospolitej Polskiej albo na polskim statku wodnym lub powietrznym,
+2) przestępstwo zostało popełnione na terytorium Rzeczypospolitej Polskiej albo na polskim statku wodnym lub powietrznym;
 
-3) co do tego samego czynu tej samej osoby toczy się postępowanie karne,
+3) co do tego samego czynu tej samej osoby toczy się postępowanie karne;
 
-4) przestępstwo podlega ściganiu z oskarżenia prywatnego,
+4) przestępstwo podlega ściganiu z oskarżenia prywatnego;
 
-5) według prawa państwa, które złożyło wniosek o wydanie, przestępstwo jest zagrożone karą pozbawienia wolności do roku lub karą łagodniejszą albo orzeczono taką karę,
+5) według prawa państwa, które złożyło wniosek o wydanie, przestępstwo jest zagrożone karą pozbawienia wolności do roku lub karą łagodniejszą albo orzeczono taką karę;
 
-6) przestępstwo, w związku z którym żąda się wydania, jest przestępstwem o charakterze wojskowym lub skarbowym, albo o charakterze politycznym innym niż określone w § 1 pkt 8,
+6) przestępstwo, w związku z którym żąda się wydania, jest przestępstwem o charakterze wojskowym lub skarbowym, albo o charakterze politycznym innym niż określone w § 1 pkt 8;
 
 7) państwo, które złożyło wniosek o wydanie, nie zapewnia wzajemności.
 
@@ -4468,25 +4458,25 @@ Art. 607a. W razie podejrzenia, że osoba ścigana za przestępstwo podlegające
 
 Art. 607b. Wydanie nakazu jest niedopuszczalne, jeśli nie wymaga tego interes wymiaru sprawiedliwości. Ponadto wydanie nakazu jest niedopuszczalne:
 
-1) w związku z prowadzonym przeciwko osobie ściganej postępowaniem karnym o przestępstwo zagrożone karą pozbawienia wolności do roku,
+1) w związku z prowadzonym przeciwko osobie ściganej postępowaniem karnym o przestępstwo zagrożone karą pozbawienia wolności do roku;
 
 2) w celu wykonania kary pozbawienia wolności orzeczonej w wymiarze do 4 miesięcy albo innego środka polegającego na pozbawieniu wolności na czas nieprzekraczający 4 miesięcy.
 
 Art. 607c. § 1. Nakaz powinien zawierać:
 
-1) oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu, telefaksu i adresu poczty elektronicznej,
+1) oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu, telefaksu i adresu poczty elektronicznej;
 
-2) datę oraz miejsce wydania nakazu,
+2) datę oraz miejsce wydania nakazu;
 
-3) dane określające tożsamość i obywatelstwo osoby ściganej,
+3) dane określające tożsamość i obywatelstwo osoby ściganej;
 
-4) sygnaturę, rodzaj i treść prawomocnego albo podlegającego wykonaniu orzeczenia sądu, w związku z którym nakaz został wydany,
+4) sygnaturę, rodzaj i treść prawomocnego albo podlegającego wykonaniu orzeczenia sądu, w związku z którym nakaz został wydany;
 
-5) przytoczenie opisu i kwalifikacji prawnej czynu,
+5) przytoczenie opisu i kwalifikacji prawnej czynu;
 
-6) górną granicę ustawowego zagrożenia karą pozbawienia wolności przestępstwa, o które toczy się postępowanie, lub wysokość orzeczonej kary pozbawienia wolności albo innego środka polegającego na pozbawieniu wolności,
+6) górną granicę ustawowego zagrożenia karą pozbawienia wolności przestępstwa, o które toczy się postępowanie, lub wysokość orzeczonej kary pozbawienia wolności albo innego środka polegającego na pozbawieniu wolności;
 
-7) zwięzły opis stanu faktycznego sprawy,
+7) zwięzły opis stanu faktycznego sprawy;
 
 8) wskazanie następstw czynu nieobjętych ustawowymi znamionami przestępstwa.
 
@@ -4508,23 +4498,23 @@ Art. 607e. § 1. Osoby przekazanej w wyniku wykonania nakazu nie można ścigać
 
 § 3. Przepisu § 1 nie stosuje się, jeżeli:
 
-1) państwo wykonania nakazu złożyło oświadczenie o dopuszczalności ścigania lub wykonania kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności za wszystkie czyny popełnione przed przekazaniem, chyba że organ sądowy tego państwa w orzeczeniu o przekazaniu postanowił inaczej,
+1) państwo wykonania nakazu złożyło oświadczenie o dopuszczalności ścigania lub wykonania kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności za wszystkie czyny popełnione przed przekazaniem, chyba że organ sądowy tego państwa w orzeczeniu o przekazaniu postanowił inaczej;
 
-2) osoba przekazana, pomimo takiej możliwości, nie opuściła terytorium Rzeczypospolitej Polskiej w ciągu 45 dni od dnia prawomocnego zakończenia postępowania albo po opuszczeniu terytorium Rzeczypospolitej Polskiej na nie powróciła,
+2) osoba przekazana, pomimo takiej możliwości, nie opuściła terytorium Rzeczypospolitej Polskiej w ciągu 45 dni od dnia prawomocnego zakończenia postępowania albo po opuszczeniu terytorium Rzeczypospolitej Polskiej na nie powróciła;
 
-3) nie została orzeczona kara pozbawienia wolności albo inny środek polegający na pozbawieniu wolności,
+3) nie została orzeczona kara pozbawienia wolności albo inny środek polegający na pozbawieniu wolności;
 
-4) postępowanie karne nie wiąże się ze stosowaniem wobec osoby ściganej środka polegającego na pozbawieniu wolności,
+4) postępowanie karne nie wiąże się ze stosowaniem wobec osoby ściganej środka polegającego na pozbawieniu wolności;
 
-5) czyn osoby ściganej jest zagrożony karą lub środkiem niepolegającymi na pozbawieniu wolności,
+5) czyn osoby ściganej jest zagrożony karą lub środkiem niepolegającymi na pozbawieniu wolności;
 
-6) osoba ścigana wyraziła zgodę na przekazanie i zrzekła się korzystania z prawa określonego w § 1,
+6) osoba ścigana wyraziła zgodę na przekazanie i zrzekła się korzystania z prawa określonego w § 1;
 
-7) osoba ścigana, po jej przekazaniu, złożyła przed sądem właściwym do rozpoznania sprawy oświadczenie o zrzeczeniu się korzystania z prawa określonego w § 1 w odniesieniu do czynów popełnionych przed przekazaniem,
+7) osoba ścigana, po jej przekazaniu, złożyła przed sądem właściwym do rozpoznania sprawy oświadczenie o zrzeczeniu się korzystania z prawa określonego w § 1 w odniesieniu do czynów popełnionych przed przekazaniem;
 
 8) organ sądowy państwa wykonania nakazu, który przekazał osobę ściganą, na wniosek sądu właściwego do wydania nakazu, wyraził zgodę na ściganie lub wykonanie kar pozbawienia wolności albo innych środków polegających na pozbawieniu wolności za przestępstwa określone w pkt 1.
 
-§ 4. Wniosek, o którym mowa w § 3 pkt 8, powinien zawierać informacje wymienione w art. 607c § 1. Przepis art. 607c § 2 stosuje się odpowiednio.
+§ 4. Wniosek, o którym mowa w§3 pkt 8, powinien zawierać informacje wymienione w art. 607c § 1. Przepis art. 607c § 2 stosuje się odpowiednio.
 
 Art. 607f. Na poczet orzeczonej lub wykonywanej kary pozbawienia wolności zalicza się okres faktycznego pozbawienia wolności w państwie wykonania nakazu w związku z przekazaniem.
 
@@ -4540,9 +4530,9 @@ Art. 607h. § 1. Właściwy sąd lub prokurator może wystąpić do organu sądo
 
 Art. 607i. § 1. Osoba ścigana, która w wyniku przekazania znalazła się na terytorium Rzeczypospolitej Polskiej, podlega dalszemu przekazaniu bez zgody państwa wykonania nakazu w związku z przestępstwami popełnionymi przed przekazaniem, tylko wtedy, gdy:
 
-1) pomimo takiej możliwości nie opuściła terytorium Rzeczypospolitej Polskiej w ciągu 45 dni od dnia prawomocnego zakończenia postępowania albo po opuszczeniu terytorium Rzeczypospolitej Polskiej na nie powróciła,
+1) pomimo takiej możliwości nie opuściła terytorium Rzeczypospolitej Polskiej w ciągu 45 dni od dnia prawomocnego zakończenia postępowania albo po opuszczeniu terytorium Rzeczypospolitej Polskiej na nie powróciła;
 
-2) wyraziła zgodę na przekazanie do państwa innego niż państwo wykonania nakazu,
+2) wyraziła zgodę na przekazanie do państwa innego niż państwo wykonania nakazu;
 
 3) stosuje się do niej przepis art. 607e § 3 pkt 2, 6, 7 albo 8.
 
@@ -4572,9 +4562,9 @@ Art. 607k. § 1. Przekazanie z terytorium Rzeczypospolitej Polskiej osoby ściga
 
 § 5. Jeżeli jednocześnie z wydaniem nakazu europejskiego państwo członkowskie Unii Europejskiej zwróciło się o dokonanie przesłuchania osoby ściganej, osobę taką należy przesłuchać przed rozpoznaniem nakazu. Przesłuchanie odbywa się w obecności osoby wskazanej w nakazie europejskim. Przepis art. 588 § 4 stosuje się odpowiednio.
 
-Art. 607l. § 1. W przedmiocie przekazania i tymczasowego aresztowania sąd orzeka na posiedzeniu, w którym mają prawo wziąć udział prokurator i obrońca.
+Art. 6071. § 1. W przedmiocie przekazania i tymczasowego aresztowania sąd orzeka na posiedzeniu, w którym mają prawo wziąć udział prokurator i obrońca.
 
-§ 1a. Zawiadamiając osobę ściganą o posiedzeniu, o którym mowa w § 1, sąd doręcza nakaz europejski wraz z tłumaczeniem przekazanym przez prokuratora. Jeżeli ze względu na szczególne okoliczności nie jest możliwe sporządzenie tłumaczenia przed posiedzeniem, tłumaczenie zarządza sąd. Można poprzestać na poinformowaniu osoby o treści nakazu europejskiego, jeśli nie utrudni to realizacji przysługujących jej praw, w tym praw wymienionych w § 2.
+§ 1a. Zawiadamiając osobę ściganą o posiedzeniu, o którym mowa w§ 1, sąd doręcza nakaz europejski wraz z tłumaczeniem przekazanym przez prokuratora. Jeżeli ze względu na szczególne okoliczności nie jest możliwe sporządzenie tłumaczenia przed posiedzeniem, tłumaczenie zarządza sąd. Można poprzestać na poinformowaniu osoby o treści nakazu europejskiego, jeśli nie utrudni to realizacji przysługujących jej praw, w tym praw wymienionych w § 2.
 
 § 2. Jeżeli osoba ścigana wyrazi taką wolę, sąd przyjmuje od niej do protokołu oświadczenie o zgodzie na przekazanie lub o zgodzie na niestosowanie przepisu art. 607e § 1. Oświadczenie nie może być cofnięte, o czym należy pouczyć osobę ściganą.
 
@@ -4582,11 +4572,11 @@ Art. 607l. § 1. W przedmiocie przekazania i tymczasowego aresztowania sąd orze
 
 § 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór pouczenia o przysługujących osobie, której nakaz dotyczy, w wypadku jej zatrzymania, uprawnieniach: do uzyskania informacji o treści nakazu europejskiego, o możliwości wyrażenia zgody na przekazanie, o możliwości złożenia oświadczenia w przedmiocie przekazania, do korzystania z pomocy obrońcy, do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do przeglądania akt w zakresie dotyczącym przyczyn zatrzymania, do dostępu do pierwszej pomocy medycznej, jak również o uprawnieniach określonych w § 3, w art. 72 § 1, art. 78 § 1, art. 261 § 1, 2 i 2a, art. 612 oraz o treści art. 607k § 3 i 3a, mając na względzie konieczność zrozumienia pouczenia także przez osoby niekorzystające z pomocy obrońcy.
 
-Art. 607m. § 1. Postanowienie w przedmiocie przekazania sąd okręgowy wydaje w terminie 40 dni od dnia zatrzymania osoby ściganej. Jeżeli osoba ścigana złożyła oświadczenie, o którym mowa w art. 607l § 2, termin ten wynosi 3 dni i biegnie od dnia złożenia oświadczenia.
+Art. 607m. § 1. Postanowienie w przedmiocie przekazania sąd okręgowy wydaje w terminie 40 dni od dnia zatrzymania osoby ściganej. Jeżeli osoba ścigana złożyła oświadczenie, o którym mowa w art. 6071 § 2, termin ten wynosi 3 dni i biegnie od dnia złożenia oświadczenia.
 
-§ 1a. Postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie 60 dni od dnia zatrzymania osoby ściganej lub 10 dni od złożenia przez nią oświadczenia, o którym mowa w art. 607l § 2.
+§ 1a. Postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie 60 dni od dnia zatrzymania osoby ściganej lub 10 dni od złożenia przez nią oświadczenia, o którym mowa w art. 6071 § 2.
 
-§ 2. W szczególnie uzasadnionych wypadkach, gdy terminy określone w § 1a nie mogą być dotrzymane, postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie kolejnych 30 dni od dnia upływu tych terminów. O opóźnieniu należy powiadomić organ sądowy, który wydał nakaz europejski, podając przyczynę opóźnienia.
+§ 2. W szczególnie uzasadnionych wypadkach, gdy terminy określone w § la nie mogą być dotrzymane, postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie kolejnych 30 dni od dnia upływu tych terminów. O opóźnieniu należy powiadomić organ sądowy, który wydał nakaz europejski, podając przyczynę opóźnienia.
 
 § 3. W wypadku, określonym w art. 607k § 4, terminy, o których mowa w § 1 i 2, biegną od uzyskania zezwolenia na ściganie. Jeżeli bieg tych terminów już się rozpoczął, ulega on zawieszeniu do czasu uzyskania zezwolenia.
 
@@ -4602,15 +4592,15 @@ Art. 607o. § 1. Jeżeli przeciwko osobie ściganej jest prowadzone w kraju post
 
 Art. 607p. § 1. Odmawia się wykonania nakazu europejskiego, jeżeli:
 
-1) przestępstwo, którego dotyczy nakaz europejski, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
+1) przestępstwo, którego dotyczy nakaz europejski, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii;
 
-2) w stosunku do osoby ściganej zapadło w innym państwie prawomocne orzeczenie co do tych samych czynów oraz, w wypadku skazania za te same czyny, osoba ścigana odbywa karę lub ją odbyła albo kara nie może być wykonana według prawa państwa, w którym zapadł wyrok skazujący,
+2) w stosunku do osoby ściganej zapadło w innym państwie prawomocne orzeczenie co do tych samych czynów oraz, w wypadku skazania za te same czyny, osoba ścigana odbywa karę lub ją odbyła albo kara nie może być wykonana według prawa państwa, w którym zapadł wyrok skazujący;
 
-3) w stosunku do osoby ściganej zapadło prawomocne orzeczenie o przekazaniu do innego państwa członkowskiego Unii Europejskiej,
+3) w stosunku do osoby ściganej zapadło prawomocne orzeczenie o przekazaniu do innego państwa członkowskiego Unii Europejskiej;
 
-4) osoba, której dotyczy nakaz europejski, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania nakazu europejskiego,
+4) osoba, której dotyczy nakaz europejski, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania nakazu europejskiego;
 
-5) naruszałoby to wolności i prawa człowieka i obywatela,
+5) naruszałoby to wolności i prawa człowieka i obywatela;
 
 6) nakaz wydany został w związku z przestępstwem popełnionym bez użycia przemocy z przyczyn politycznych.
 
@@ -4618,15 +4608,15 @@ Art. 607p. § 1. Odmawia się wykonania nakazu europejskiego, jeżeli:
 
 Art. 607r. § 1. Można odmówić wykonania nakazu europejskiego, jeżeli:
 
-1) przestępstwo będące podstawą wydania nakazu europejskiego, inne niż wymienione w art. 607w, nie stanowi przestępstwa według prawa polskiego,
+1) przestępstwo będące podstawą wydania nakazu europejskiego, inne niż wymienione w art. 607w, nie stanowi przestępstwa według prawa polskiego;
 
-2) przeciwko osobie ściganej, której dotyczy nakaz europejski, toczy się w Rzeczypospolitej Polskiej postępowanie karne o przestępstwo, które stanowi podstawę nakazu europejskiego,
+2) przeciwko osobie ściganej, której dotyczy nakaz europejski, toczy się w Rzeczypospolitej Polskiej postępowanie karne o przestępstwo, które stanowi podstawę nakazu europejskiego;
 
-3) wobec osoby ściganej, w związku z czynem będącym podstawą wydania nakazu europejskiego zapadło prawomocne orzeczenie o odmowie wszczęcia postępowania, o umorzeniu postępowania lub inne orzeczenie kończące postępowanie w sprawie,
+3) wobec osoby ściganej, w związku z czynem będącym podstawą wydania nakazu europejskiego zapadło prawomocne orzeczenie o odmowie wszczęcia postępowania, o umorzeniu postępowania lub inne orzeczenie kończące postępowanie w sprawie;
 
-4) według prawa polskiego nastąpiło przedawnienie ścigania lub wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich,
+4) według prawa polskiego nastąpiło przedawnienie ścigania lub wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich;
 
-5) nakaz europejski dotyczy przestępstw, które według prawa polskiego zostały popełnione, w całości lub w części, na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+5) nakaz europejski dotyczy przestępstw, które według prawa polskiego zostały popełnione, w całości lub w części, na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
 6) za czyn zabroniony, którego dotyczy nakaz europejski, w państwie wydania nakazu europejskiego można orzec karę dożywotniego pozbawienia wolności albo inny środek polegający na pozbawieniu wolności bez możliwości ubiegania się o jego skrócenie.
 
@@ -4658,69 +4648,69 @@ Art. 607u. Jeżeli nakaz europejski został wydany w celu wykonania kary albo ś
 
 Art. 607w. Jeżeli nakaz europejski dotyczy osoby niebędącej obywatelem polskim, okoliczność, że czyn nie jest przestępstwem według prawa polskiego, nie stanowi przeszkody do wykonania nakazu europejskiego, o ile dotyczy on czynu zagrożonego w państwie jego wydania karą co najmniej 3 lat pozbawienia wolności albo czynu, za który może być orzeczony co najmniej w tym samym wymiarze inny środek polegający na pozbawieniu wolności, będącego przestępstwem:
 
-1) udziału w zorganizowanej grupie albo związku mających na celu popełnianie przestępstw,
+1) udziału w zorganizowanej grupie albo związku mających na celu popełnianie przestępstw;
 
-2) o charakterze terrorystycznym,
+2) o charakterze terrorystycznym;
 
-3) handlu ludźmi,
+3) handlu ludźmi;
 
-4) przeciwko wolności seksualnej lub obyczajności na szkodę małoletniego,
+4) przeciwko wolności seksualnej lub obyczajności na szkodę małoletniego;
 
-5) nielegalnego wytwarzania, przetwarzania, przemytu środków odurzających, prekursorów, środków zastępczych lub substancji psychotropowych lub obrotu nimi,
+5) nielegalnego wytwarzania, przetwarzania, przemytu środków odurzających, prekursorów, środków zastępczych lub substancji psychotropowych lub obrotu nimi;
 
-6) nielegalnego obrotu bronią, amunicją, materiałami wybuchowymi lub radioaktywnymi,
+6) nielegalnego obrotu bronią, amunicją, materiałami wybuchowymi lub radioaktywnymi;
 
-7) łapownictwa i płatnej protekcji,
+7) łapownictwa i płatnej protekcji;
 
-8) oszustwa,
+8) oszustwa;
 
-9) wprowadzania do obrotu finansowego wartości majątkowych pochodzących z nielegalnych lub nieujawnionych źródeł,
+9) wprowadzania do obrotu finansowego wartości majątkowych pochodzących z nielegalnych lub nieujawnionych źródeł;
 
-10) fałszowania oraz obrotu fałszywymi pieniędzmi lub innymi środkami płatniczymi,
+10) fałszowania oraz obrotu fałszywymi pieniędzmi lub innymi środkami płatniczymi;
 
-11) przeciwko ochronie danych gromadzonych, przechowywanych, przetwarzanych lub przekazywanych w systemie informatycznym,
+11) przeciwko ochronie danych gromadzonych, przechowywanych, przetwarzanych lub przekazywanych w systemie informatycznym;
 
-12) przeciwko środowisku naturalnemu, w tym nielegalnego obrotu zagrożonymi gatunkami zwierząt i roślin,
+12) przeciwko środowisku naturalnemu, w tym nielegalnego obrotu zagrożonymi gatunkami zwierząt i roślin;
 
-13) udzielenia pomocy w nielegalnym przekroczeniu granicy lub pobycie,
+13) udzielenia pomocy w nielegalnym przekroczeniu granicy lub pobycie;
 
-14) zabójstwa,
+14) zabójstwa;
 
-15) spowodowania ciężkiego uszczerbku na zdrowiu,
+15) spowodowania ciężkiego uszczerbku na zdrowiu;
 
-16) nielegalnego obrotu organami i tkankami ludzkimi,
+16) nielegalnego obrotu organami i tkankami ludzkimi;
 
-17) bezprawnego pozbawienia człowieka wolności,
+17) bezprawnego pozbawienia człowieka wolności;
 
-18) uprowadzenia człowieka dla okupu,
+18) uprowadzenia człowieka dla okupu;
 
-19) wzięcia lub przetrzymywania zakładnika,
+19) wzięcia lub przetrzymywania zakładnika;
 
-20) popełnionym z powodów narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość,
+20) popełnionym z powodów narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość;
 
-21) rozboju z użyciem broni palnej lub groźby jej użycia,
+21) rozboju z użyciem broni palnej lub groźby jej użycia;
 
-22) wymuszenia rozbójniczego z użyciem broni palnej lub groźby jej użycia,
+22) wymuszenia rozbójniczego z użyciem broni palnej lub groźby jej użycia;
 
-23) nielegalnego obrotu dobrami kultury,
+23) nielegalnego obrotu dobrami kultury;
 
-24) sprzeniewierzenia cudzego mienia,
+24) sprzeniewierzenia cudzego mienia;
 
-25) podrabiania oraz obrotu podrobionymi wyrobami,
+25) podrabiania oraz obrotu podrobionymi wyrobami;
 
-26) fałszowania oraz obrotu sfałszowanymi dokumentami,
+26) fałszowania oraz obrotu sfałszowanymi dokumentami;
 
-27) nielegalnego obrotu hormonami lub podobnymi substancjami,
+27) nielegalnego obrotu hormonami lub podobnymi substancjami;
 
-28) obrotu kradzionymi pojazdami mechanicznymi,
+28) obrotu kradzionymi pojazdami mechanicznymi;
 
-29) zgwałcenia,
+29) zgwałcenia;
 
-30) podpalenia,
+30) podpalenia;
 
-31) należącym do właściwości Międzynarodowego Trybunału Karnego,
+31) należącym do właściwości Międzynarodowego Trybunału Karnego;
 
-32) porwania statku wodnego lub powietrznego,
+32) porwania statku wodnego lub powietrznego;
 
 33) sabotażu.
 
@@ -4754,13 +4744,13 @@ Art. 607 zb. § 1. Na wniosek państwa wykonania nakazu europejskiego Minister S
 
 § 2. Wniosek o zezwolenie na przewóz, o którym mowa w § 1, powinien zawierać:
 
-1) oznaczenie organu wnioskującego,
+1) oznaczenie organu wnioskującego;
 
-2) datę oraz miejsce wydania nakazu europejskiego,
+2) datę oraz miejsce wydania nakazu europejskiego;
 
-3) dane określające tożsamość i obywatelstwo osoby ściganej,
+3) dane określające tożsamość i obywatelstwo osoby ściganej;
 
-4) przytoczenie opisu i kwalifikacji prawnej czynu,
+4) przytoczenie opisu i kwalifikacji prawnej czynu;
 
 5) zwięzły opis stanu faktycznego sprawy.
 
@@ -4848,7 +4838,7 @@ Art. 607 zj. § 1. Postanowienie w przedmiocie wykonania orzeczenia, o którym m
 
 Art. 607 zk. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 607 zh § 1, jeżeli:
 
-1) czyn, w związku z którym zastosowano środek zapobiegawczy, nie stanowi przestępstwa według prawa polskiego,
+1) czyn, w związku z którym zastosowano środek zapobiegawczy, nie stanowi przestępstwa według prawa polskiego;
 
 2) osoba, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, nie przebywa na terytorium Rzeczypospolitej Polskiej, chyba że istnieją podstawy do uznania, że na nie powróci.
 
@@ -4856,23 +4846,23 @@ Art. 607 zk. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 607 
 
 § 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 607 zh § 1, jeżeli:
 
-1) pomimo wezwania przez prokuratora do uzupełnienia informacji we wskazanym terminie do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 607 zh § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia,
+1) pomimo wezwania przez prokuratora do uzupełnienia informacji we wskazanym terminie do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 607 zh § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia;
 
-2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a osoba ta odbywa karę lub ją odbyła albo kara nie może być wykonana według prawa państwa, w którym zapadł wyrok skazujący,
+2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a osoba ta odbywa karę lub ją odbyła albo kara nie może być wykonana według prawa państwa, w którym zapadł wyrok skazujący;
 
-3) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich,
+3) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich;
 
-4) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+4) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-5) osoba, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyn będący podstawą wydania orzeczenia,
+5) osoba, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyn będący podstawą wydania orzeczenia;
 
-6) osoba, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, korzysta z immunitetu, zgodnie z którym niemożliwy jest nadzór nad przestrzeganiem nałożonych obowiązków,
+6) osoba, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, korzysta z immunitetu, zgodnie z którym niemożliwy jest nadzór nad przestrzeganiem nałożonych obowiązków;
 
-7) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 607 zh § 1,
+7) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 607 zh § 1;
 
-8) orzeczenie zostało przekazane pomimo niespełnienia warunków przewidzianych w art. 607 zh § 4,
+8) orzeczenie zostało przekazane pomimo niespełnienia warunków przewidzianych w art. 607 zh § 4;
 
-9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii,
+9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii;
 
 10) pomimo niestosowania się osoby, przeciwko której w państwie wydania orzeczenia prowadzone jest postępowanie karne, do wymagań określonych w orzeczeniu nie jest możliwe przekazanie jej z terytorium Rzeczypospolitej Polskiej na podstawie europejskiego nakazu aresztowania.
 
@@ -4948,25 +4938,25 @@ Art. 611a. § 1. Sąd rozpoznaje sprawę dopuszczalności przejęcia lub przekaz
 
 Art. 611b. § 1. Przejęcie orzeczenia do wykonania w Rzeczypospolitej Polskiej jest niedopuszczalne, jeżeli:
 
-1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu,
+1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu;
 
-2) wykonanie orzeczenia mogłoby naruszać suwerenność, bezpieczeństwo lub porządek prawny Rzeczypospolitej Polskiej,
+2) wykonanie orzeczenia mogłoby naruszać suwerenność, bezpieczeństwo lub porządek prawny Rzeczypospolitej Polskiej;
 
-3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przejęcie,
+3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przejęcie;
 
-4) skazany na grzywnę albo wobec którego orzeczono przepadek, niezamieszkujący na stałe na terytorium Rzeczypospolitej Polskiej, nie posiada mienia na jej terytorium,
+4) skazany na grzywnę albo wobec którego orzeczono przepadek, niezamieszkujący na stałe na terytorium Rzeczypospolitej Polskiej, nie posiada mienia na jej terytorium;
 
-5) czyn wskazany we wniosku nie stanowi czynu zabronionego według prawa polskiego,
+5) czyn wskazany we wniosku nie stanowi czynu zabronionego według prawa polskiego;
 
 6) zachodzą okoliczności, o których mowa w art. 604 § 1 pkt 2, 3 i 5.
 
 § 2. Przekazanie orzeczenia do wykonania w państwie obcym jest niedopuszczalne, jeżeli:
 
-1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu,
+1) orzeczenie nie jest prawomocne albo nie podlega wykonaniu;
 
-2) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przekazanie,
+2) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, nie wyraża zgody na przekazanie;
 
-3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, jest osobą określoną w art. 604 § 1 pkt 1,
+3) skazany na karę pozbawienia wolności lub osoba, wobec której orzeczono środek polegający na pozbawieniu wolności, jest osobą określoną w art. 604 § 1 pkt 1;
 
 4) zachodzą okoliczności, o których mowa w art. 604 § 1 pkt 3 i 5.
 
@@ -4976,7 +4966,7 @@ Art. 611c. § 1. Po przejęciu orzeczenia do wykonania sąd określa kwalifikacj
 
 § 3. Określając wysokość grzywny, sąd dokonuje przeliczenia wysokości grzywny orzeczonej kwotowo lub wysokości stawki dziennej, określonych w obcej walucie, według kursu średniego walut określonego przez Narodowy Bank Polski na dzień wydania orzeczenia w państwie obcym. Jeżeli grzywnę wymierzono kwotowo, kwota grzywny nie może przekroczyć iloczynu wysokości stawki dziennej i ilości stawek dziennych.
 
-§ 4. Sąd rozpoznaje sprawę na posiedzeniu. Przepisy art. 352 oraz 611a § 1 i 5 stosuje się odpowiednio.
+§ 4. Sąd rozpoznaje sprawę na posiedzeniu. Przepisy art. 352 oraz 61 la § 1 i 5 stosuje się odpowiednio.
 
 Art. 611d. § 1. Jeżeli w toku postępowania zajdą okoliczności uzasadniające wydanie orzeczenia o zabezpieczeniu majątkowym z uwagi na grożący przepadek przedmiotów albo mienia stanowiącego korzyść majątkową osiągniętą z popełnienia przestępstwa, a przedmioty te lub składniki tego mienia znajdują się na terytorium państwa obcego, sąd, a w postępowaniu przygotowawczym prokurator, może wystąpić za pośrednictwem Ministra Sprawiedliwości do właściwego organu tego państwa o zabezpieczenie przedmiotów lub mienia zagrożonych przepadkiem.
 
@@ -5028,11 +5018,11 @@ Art. 611 fe. Sąd rozpoznaje sprawę wystąpienia do właściwego sądu lub inne
 
 Art. 611 ff. § 1. W razie wystąpienia państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wydania orzeczenia", o wykonanie prawomocnego orzeczenia o karach o charakterze pieniężnym, orzeczenie to podlega wykonaniu przez sąd rejonowy, w okręgu którego sprawca posiada mienie lub osiąga dochody, albo ma stałe lub czasowe miejsce pobytu. W rozumieniu przepisów niniejszego rozdziału "karą o charakterze pieniężnym" jest obowiązek uiszczenia przez sprawcę określonych w orzeczeniu:
 
-1) kwoty pieniężnej jako kary za popełnione przestępstwo,
+1) kwoty pieniężnej jako kary za popełnione przestępstwo;
 
-2) zadośćuczynienia na rzecz pokrzywdzonego, jeżeli nie mógł on w ramach postępowania karnego dochodzić roszczeń o charakterze cywilnym,
+2) zadośćuczynienia na rzecz pokrzywdzonego, jeżeli nie mógł on w ramach postępowania karnego dochodzić roszczeń o charakterze cywilnym;
 
-3) kwoty pieniężnej na rzecz funduszu publicznego lub organizacji pomocy ofiarom przestępstw,
+3) kwoty pieniężnej na rzecz funduszu publicznego lub organizacji pomocy ofiarom przestępstw;
 
 4) kosztów procesu.
 
@@ -5064,31 +5054,31 @@ f) przemytu towarów,
 
 g) przeciwko prawom własności intelektualnej,
 
-h) określone w celu wykonania wynikających z aktów prawnych przyjętych przez właściwe instytucje Unii Europejskiej zobowiązań do ustanowienia sankcji w prawie wewnętrznym państw członkowskich, jednakże wyłącznie w granicach, w jakich zobowiązanie to zostało w tych aktach określone,
+h) określone w celu wykonania wynikających z aktów prawnych przyjętych przez właściwe instytucje Unii Europejskiej zobowiązań do ustanowienia sankcji w prawie wewnętrznym państw członkowskich, jednakże wyłącznie w granicach, w jakich zobowiązanie to zostało w tych aktach określone;
 
-2) do orzeczenia nie dołączono zaświadczenia o którym mowa w art. 611 ff § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty jest niezgodne z treścią orzeczenia,
+2) do orzeczenia nie dołączono zaświadczenia o którym mowa w art. 611 ff § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty jest niezgodne z treścią orzeczenia;
 
-3) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim, a orzeczenie w zakresie kary o charakterze pieniężnym zostało wykonane,
+3) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim, a orzeczenie w zakresie kary o charakterze pieniężnym zostało wykonane;
 
-4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich,
+4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich;
 
-5) orzeczenie dotyczy przestępstw, które według prawa polskiego zostały popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+5) orzeczenie dotyczy przestępstw, które według prawa polskiego zostały popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-6) orzeczenie dotyczy przestępstw popełnionych poza terytorium państwa wydania orzeczenia, a prawo polskie nie dopuszcza ścigania takiego rodzaju przestępstw, jeżeli zostały one popełnione poza terytorium Rzeczypospolitej Polskiej,
+6) orzeczenie dotyczy przestępstw popełnionych poza terytorium państwa wydania orzeczenia, a prawo polskie nie dopuszcza ścigania takiego rodzaju przestępstw, jeżeli zostały one popełnione poza terytorium Rzeczypospolitej Polskiej;
 
-7) sprawca nie podlega jurysdykcji polskich sądów karnych, lub też brak jest wymaganego zezwolenia na jego ściganie,
+7) sprawca nie podlega jurysdykcji polskich sądów karnych, lub też brak jest wymaganego zezwolenia na jego ściganie;
 
-8) osoba, której dotyczy orzeczenie, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia,
+8) osoba, której dotyczy orzeczenie, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia;
 
-9) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, iż osoba, której dotyczy orzeczenie, nie została należycie pouczona o możliwości i prawie do zaskarżenia tego orzeczenia,
+9) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, iż osoba, której dotyczy orzeczenie, nie została należycie pouczona o możliwości i prawie do zaskarżenia tego orzeczenia;
 
 10) z treści zaświadczenia, o którym mowa w art. 611 ff § 2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
 
 a) sprawcę wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono o terminie i miejscu rozprawy albo posiedzenia, pouczając, że niestawiennictwo nie stanowi przeszkody dla wydania orzeczenia albo sprawca miał obrońcę, który był obecny na rozprawie lub posiedzeniu,
 
-b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
+b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia;
 
-11) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
+11) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii;
 
 12) orzeczenie dotyczy kary o charakterze pieniężnym niższej niż 70 euro lub niższej niż równowartość tej kwoty w innej walucie.
 
@@ -5180,37 +5170,37 @@ Art. 611 fu. § 1. W razie wystąpienia państwa członkowskiego Unii Europejski
 
 Art. 611 fw. § 1. Odmawia się wykonania orzeczenia przepadku korzyści majątkowej albo jej równowartości w części, w której zostało ono wydane w oparciu o domniemanie pochodzenia tej korzyści z przestępstwa, inne niż domniemanie:
 
-1) pochodzenia korzyści majątkowej z przestępstwa innego niż to, za które sprawca został skazany, popełnionego do chwili wydania chociażby nieprawomocnego wyroku,
+1) pochodzenia korzyści majątkowej z przestępstwa innego niż to, za które sprawca został skazany, popełnionego do chwili wydania chociażby nieprawomocnego wyroku;
 
-2) pochodzenia korzyści majątkowej z innego przestępstwa podobnego do przestępstwa, za które sprawca został skazany, popełnionego do chwili wydania chociażby nieprawomocnego wyroku,
+2) pochodzenia korzyści majątkowej z innego przestępstwa podobnego do przestępstwa, za które sprawca został skazany, popełnionego do chwili wydania chociażby nieprawomocnego wyroku;
 
 3) pochodzenia z przestępstwa mienia nieznajdującego pokrycia w ujawnionych źródłach przychodu sprawcy.
 
-§ 2. Można odmówić wykonania orzeczenia przepadku korzyści majątkowej albo jej równowartości, wydanego w oparciu o domniemania, o których mowa w § 1, w części, w której orzeczenie przepadku byłoby niedopuszczalne według prawa polskiego.
+§ 2. Można odmówić wykonania orzeczenia przepadku korzyści majątkowej albo jej równowartości, wydanego w oparciu o domniemania, o których mowa w§ 1, w części, w której orzeczenie przepadku byłoby niedopuszczalne według prawa polskiego.
 
 § 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 611 fu § 1, jeżeli:
 
-1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego lub za przestępstwo będące podstawą wydania orzeczenia nie można orzec przepadku według prawa polskiego, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w; przepis art. 607r § 2 stosuje się odpowiednio,
+1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego lub za przestępstwo będące podstawą wydania orzeczenia nie można orzec przepadku według prawa polskiego, chyba że zgodnie z prawem państwa wydania orzeczenia jest to przestępstwo wymienione w art. 607w; przepis art. 607r § 2 stosuje się odpowiednio;
 
-2) do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 611 fu § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty jest niezgodne z treścią orzeczenia,
+2) do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 611 fu § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty jest niezgodne z treścią orzeczenia;
 
-3) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim, a orzeczenie w zakresie przepadku zostało wykonane,
+3) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim, a orzeczenie w zakresie przepadku zostało wykonane;
 
-4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich,
+4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwa, których to dotyczy, podlegały jurysdykcji sądów polskich;
 
-5) orzeczenie dotyczy przestępstw, które według prawa polskiego zostały popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+5) orzeczenie dotyczy przestępstw, które według prawa polskiego zostały popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-6) orzeczenie dotyczy przestępstw popełnionych poza terytorium państwa wydania orzeczenia, a prawo polskie nie dopuszcza ścigania takiego rodzaju przestępstw, jeżeli zostały one popełnione poza terytorium Rzeczypospolitej Polskiej,
+6) orzeczenie dotyczy przestępstw popełnionych poza terytorium państwa wydania orzeczenia, a prawo polskie nie dopuszcza ścigania takiego rodzaju przestępstw, jeżeli zostały one popełnione poza terytorium Rzeczypospolitej Polskiej;
 
-7) sprawca nie podlega jurysdykcji polskich sądów karnych lub też brak jest wymaganego zezwolenia na jego ściganie,
+7) sprawca nie podlega jurysdykcji polskich sądów karnych lub też brak jest wymaganego zezwolenia na jego ściganie;
 
-8) z treści zaświadczenia, o którym mowa w art. 611 fu § 2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
+8) z treści zaświadczenia, o którym mowa w art. 611 fu §2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
 
 a) sprawcę wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono o terminie i miejscu rozprawy albo posiedzenia, pouczając, że niestawiennictwo nie stanowi przeszkody dla wydania orzeczenia albo sprawca miał obrońcę, który był obecny na rozprawie lub posiedzeniu,
 
-b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
+b) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia;
 
-9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii,
+9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych, podlega darowaniu na mocy amnestii;
 
 10) zachodzi uzasadniona obawa, że wykonanie orzeczenia może naruszyć prawa osób trzecich.
 
@@ -5228,11 +5218,11 @@ Art. 611 fx. § 1. Sąd rozpoznaje sprawę wykonania orzeczenia przepadku na pos
 
 Art. 611 fy. § 1. Sąd może zawiesić postępowanie w przedmiocie wykonania orzeczenia, o którym mowa w art. 611 fu § 1, jeżeli:
 
-1) wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wykonania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu,
+1) wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wykonania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;
 
-2) wykonanie orzeczenia mogłoby utrudnić toczące się postępowanie karne,
+2) wykonanie orzeczenia mogłoby utrudnić toczące się postępowanie karne;
 
-3) mienie może podlegać przepadkowi w toczącym się w Polsce postępowaniu,
+3) mienie może podlegać przepadkowi w toczącym się w Polsce postępowaniu;
 
 4) uzna za niezbędne przetłumaczenie orzeczenia na język polski.
 
@@ -5246,7 +5236,7 @@ Art. 611 fza. § 1. Jeżeli sprawca lub inna osoba przedstawi dowód wykonania w
 
 § 2. Kwoty uprzednio uzyskane z tytułu przepadku w państwie wydania orzeczenia lub państwie wykonania orzeczenia są zaliczane na poczet kwoty podlegającej egzekucji.
 
-Art. 611 fzb. § 1. Kwota uzyskana z tytułu wykonania orzeczenia, o którym mowa w art. 611 fu § 1, nieprzewyższająca równowartości 10000 euro, stanowi dochód budżetu państwa. W pozostałych wypadkach państwu wydania orzeczenia przekazuje się połowę uzyskanej kwoty na rachunek bankowy wskazany przez właściwy sąd lub inny organ tego państwa.
+Art. 611 fzb. § 1. Kwota uzyskana z tytułu wykonania orzeczenia, o którym mowa w art. 61 lfu § 1, nieprzewyższająca równowartości 10000 euro, stanowi dochód budżetu państwa. W pozostałych wypadkach państwu wydania orzeczenia przekazuje się połowę uzyskanej kwoty na rachunek bankowy wskazany przez właściwy sąd lub inny organ tego państwa.
 
 § 2. Mienie inne niż pieniądze, uzyskane z tytułu wykonania orzeczenia, o którym mowa w § 1, spienięża się według przepisów o egzekucji świadczeń pieniężnych w postępowaniu egzekucyjnym w administracji. Przepis § 1 stosuje się odpowiednio do kwoty uzyskanej z egzekucji.
 
@@ -5272,13 +5262,13 @@ Art. 611 fze. § 1. Koszty związane z wykonaniem orzeczenia, o którym mowa w a
 
 ## Współpraca z Międzynarodowym Trybunałem Karnym
 
-Art. 611g. § 1. Wniosek o współpracę Międzynarodowego Trybunału Karnego, zwanego dalej "Trybunałem", w zależności od stadium postępowania, wykonuje właściwy sąd lub prokurator za pośrednictwem Ministra Sprawiedliwości.
+Art. 611g. § 1. Wniosek o współpracę Międzynarodowego Trybunału Karnego, zwanego dalej "Trybunałem", w zależności od stadium postępowania wykonuje właściwy sąd lub prokurator za pośrednictwem Ministra Sprawiedliwości.
 
 § 2. Przepis § 1 stosuje się odpowiednio do wniosku o pomoc prawną kierowanego do Trybunału przez sąd lub prokuratora.
 
 Art. 611h. § 1. W wypadku wniosku Trybunału o dostarczenie osoby Trybunałowi, w rozumieniu przepisów Statutu, zwanego dalej "wnioskiem o dostarczenie osoby", przed pierwszym przesłuchaniem należy pouczyć osobę, której dotyczy wniosek, o jej uprawnieniach określonych w Statucie oraz o możliwości podniesienia zarzutu prawomocnego zakończenia prowadzonego przeciwko niej postępowania karnego o czyn, którego dotyczy wniosek o dostarczenie osoby.
 
-§ 2. W wypadku wystąpienia przesłanek uzasadniających zarzut, o którym mowa w § 1, sąd powiadamia o tym Ministra Sprawiedliwości, który może odroczyć wykonanie wniosku o dostarczenie osoby.
+§ 2. W wypadku wystąpienia przesłanek uzasadniających zarzut, o którym mowa w§ 1, sąd powiadamia o tym Ministra Sprawiedliwości, który może odroczyć wykonanie wniosku o dostarczenie osoby.
 
 § 3. Przy orzekaniu w przedmiocie dopuszczalności dostarczenia osoby przepisów art. 604 nie stosuje się.
 
@@ -5298,7 +5288,7 @@ Art. 611j. § 1. Na wniosek Trybunału o tymczasowe aresztowanie lub o aresztowa
 
 Art. 611k. Minister Sprawiedliwości przed rozpatrzeniem wniosku Trybunału o zgodę na ściganie, ukaranie lub pozbawienie wolności osoby dostarczonej za przestępstwo popełnione przed dostarczeniem, inne niż to, z powodu którego nastąpiło dostarczenie, może zwrócić się do Trybunału o nadesłanie dodatkowych informacji, a także protokołu zawierającego oświadczenie osoby dostarczonej dotyczące przestępstwa określonego w tym wniosku.
 
-Art. 611l. Minister Sprawiedliwości może wyrazić zgodę na dostarczenie Trybunałowi osoby wydanej lub przekazanej innemu państwu.
+Art. 6111. Minister Sprawiedliwości może wyrazić zgodę na dostarczenie Trybunałowi osoby wydanej lub przekazanej innemu państwu.
 
 Art. 611m. Jeżeli udzielenie pomocy prawnej przewidzianej w Statucie, w zakresie lub w sposób określony we wniosku Trybunału, byłoby sprzeczne z zasadami porządku prawnego Rzeczypospolitej Polskiej, sąd lub prokurator nie rozstrzyga w przedmiocie wniosku i przekazuje akta sprawy Ministrowi Sprawiedliwości w celu dokonania ustaleń z Trybunałem.
 
@@ -5308,7 +5298,7 @@ Art. 611o. § 1. Jeżeli wniosek Trybunału dotyczy udostępnienia dokumentu lub
 
 § 2. Jeżeli mimo dokonania ustaleń z Trybunałem w dalszym ciągu udzielenie pomocy prawnej mogłoby zagrażać bezpieczeństwu Rzeczypospolitej Polskiej, sąd lub prokurator odmawia jej udzielenia.
 
-Art. 611p. Jeżeli wniosek Trybunału dotyczy wydania dokumentu lub innego dowodu, udostępnionego organowi lub instytucji Rzeczypospolitej Polskiej przez inne państwo lub organizację międzynarodową z zastrzeżeniem zachowania w tajemnicy informacji zawartej w tym dokumencie lub dowodzie, wydanie może nastąpić wyłącznie po wyrażeniu zgody przez udostępniającego dany dokument lub dowód.
+Art. 61 lp. Jeżeli wniosek Trybunału dotyczy wydania dokumentu lub innego dowodu, udostępnionego organowi lub instytucji Rzeczypospolitej Polskiej przez inne państwo lub organizację międzynarodową z zastrzeżeniem zachowania w tajemnicy informacji zawartej w tym dokumencie lub dowodzie, wydanie może nastąpić wyłącznie po wyrażeniu zgody przez udostępniającego dany dokument lub dowód.
 
 Art. 611r. § 1. Przy wykonywaniu wniosku o współpracę, na żądanie Trybunału, Prokuratorowi Trybunału oraz innym osobom upoważnionym przez Trybunał zapewnia się obecność przy wykonywaniu czynności, których dotyczy wniosek.
 
@@ -5316,7 +5306,7 @@ Art. 611r. § 1. Przy wykonywaniu wniosku o współpracę, na żądanie Trybuna�
 
 § 3. Prokuratorowi Trybunału umożliwia się samodzielne dokonywanie czynności procesowych na terytorium Rzeczypospolitej Polskiej na zasadach i w warunkach określonych w Statucie.
 
-Art. 611s. Ustaleń z Trybunałem, o których mowa w przepisach Statutu, innych niż określone w niniejszym rozdziale, dokonuje Minister Sprawiedliwości.
+Art. 61 ls. Ustaleń z Trybunałem, o których mowa w przepisach Statutu, innych niż określone w niniejszym rozdziale, dokonuje Minister Sprawiedliwości.
 
 ## Rozdział 66f
 
@@ -5340,9 +5330,9 @@ Art. 611t. § 1. W razie prawomocnego orzeczenia przez sąd polski wobec obywate
 
 § 5. Zgoda skazanego na przekazanie nie jest wymagana, w wypadku gdy orzeczenie jest przekazywane do:
 
-1) państwa wykonania orzeczenia, którego skazany jest obywatelem i w którym posiada stałe lub czasowe miejsce pobytu,
+1) państwa wykonania orzeczenia, którego skazany jest obywatelem i w którym posiada stałe lub czasowe miejsce pobytu;
 
-2) państwa wykonania orzeczenia, do którego skazany będzie wydalony po odbyciu kary lub zwolnieniu z zakładu karnego na podstawie prawomocnej decyzji o zobowiązaniu cudzoziemca do powrotu,
+2) państwa wykonania orzeczenia, do którego skazany będzie wydalony po odbyciu kary lub zwolnieniu z zakładu karnego na podstawie prawomocnej decyzji o zobowiązaniu cudzoziemca do powrotu;
 
 3) państwa wykonania orzeczenia, do którego skazany zbiegł z obawy przed toczącym się na terytorium Rzeczypospolitej Polskiej postępowaniem karnym lub obowiązkiem odbycia orzeczonej kary.
 
@@ -5364,7 +5354,7 @@ Art. 611 tb. § 1. Sąd rozpoznaje sprawę wystąpienia do właściwego sądu lu
 
 § 2. Sąd umożliwia skazanemu, przebywającemu na terytorium Rzeczypospolitej Polskiej, zajęcie stanowiska ustnie lub na piśmie w przedmiocie wystąpienia, o którym mowa w art. 611t § 1. Jeżeli wymagana jest zgoda skazanego na przekazanie, sąd odbiera od skazanego przebywającego na terytorium Rzeczypospolitej Polskiej oświadczenie w tym przedmiocie.
 
-§ 3. W wypadku gdy skazany przebywający na terytorium Rzeczypospolitej Polskiej nie wyraził zgody na wystąpienie, o którym mowa w art. 611t § 1, sąd umarza postępowanie w przedmiocie wystąpienia, chyba że ma zastosowanie art. 611t § 5. W pozostałych wypadkach złożone oświadczenie przesyła się do państwa wykonania orzeczenia wraz z zaświadczeniem, o którym mowa w art. 611t § 6.
+§ 3. W wypadku gdy skazany przebywający na terytorium Rzeczypospolitej Polskiej nie wyraził zgody na wystąpienie, o którym mowa w art. 61 lt § 1, sąd umarza postępowanie w przedmiocie wystąpienia, chyba że ma zastosowanie art. 61 lt § 5. W pozostałych wypadkach złożone oświadczenie przesyła się do państwa wykonania orzeczenia wraz z zaświadczeniem, o którym mowa w art. 611t § 6.
 
 § 4. Jeżeli skazany przebywa na terytorium Rzeczypospolitej Polskiej, sąd zawiadamia go o przekazaniu orzeczenia; w innym wypadku przekazuje zawiadomienie wraz z zaświadczeniem, o którym mowa w art. 611t § 6, do państwa wykonania orzeczenia.
 
@@ -5394,7 +5384,7 @@ Art. 611 tf. § 1. Skazanego przebywającego na terytorium Rzeczypospolitej Pols
 
 § 3. W wypadku gdy właściwy organ innego państwa członkowskiego Unii Europejskiej wskaże, iż skazany może być ścigany lub pozbawiony wolności w związku z przestępstwem popełnionym przed opuszczeniem przez niego terytorium Rzeczypospolitej Polskiej, Minister Sprawiedliwości może cofnąć wniosek o udzielenie zezwolenia na przewóz.
 
-§ 4. Jeżeli nastąpi nieprzewidziane lądowanie, o którym mowa w art. 607 zb § 4, informacje określone w art. 611t § 6 przekazuje się w terminie 72 godzin.
+§ 4. Jeżeli nastąpi nieprzewidziane lądowanie, o którym mowa w art. 607 zb §4, informacje określone w art. 611t § 6 przekazuje się w terminie 72 godzin.
 
 ## Rozdział 66g
 
@@ -5414,7 +5404,7 @@ Art. 611 tg. § 1. W razie wystąpienia państwa członkowskiego Unii Europejski
 
 Art. 611 th. § 1. Właściwy do rozpoznania spraw określonych w art. 611 tg § 1, 2 i 5 jest sąd okręgowy, w którego okręgu skazany posiada stałe lub czasowe miejsce pobytu.
 
-§ 2. Jeżeli nie można ustalić właściwości według zasad określonych w § 1, właściwy jest Sąd Okręgowy w Warszawie.
+§ 2. Jeżeli nie można ustalić właściwości według zasad określonych w§ 1, właściwy jest Sąd Okręgowy w Warszawie.
 
 § 3. Jeżeli sąd, do którego zostało skierowane orzeczenie, nie jest właściwy do nadania mu biegu, przekazuje je właściwemu sądowi i zawiadamia o tym właściwy sąd lub inny organ państwa wydania orzeczenia.
 
@@ -5436,11 +5426,11 @@ Art. 611 tj. § 1. Postanowienie w przedmiocie wykonania orzeczenia, o którym m
 
 § 6. Do wykonania orzeczenia właściwego sądu lub innego organu państwa wydania orzeczenia sąd przystępuje niezwłocznie.
 
-Art. 611 tk. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 611 tg § 1, jeżeli:
+Art. 611 tk. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 61 ltg § 1, jeżeli:
 
-1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego,
+1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego;
 
-2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a orzeczenie w zakresie kary pozbawienia wolności zostało wykonane,
+2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a orzeczenie w zakresie kary pozbawienia wolności zostało wykonane;
 
 3) skazany nie wyraża zgody na przekazanie, chyba że:
 
@@ -5448,25 +5438,25 @@ a) jest obywatelem polskim i posiada stałe lub czasowe miejsce pobytu na teryto
 
 b) została wobec niego wydana decyzja o wydaleniu lub deportacji na terytorium Rzeczypospolitej Polskiej,
 
-c) zbiegł na terytorium Rzeczypospolitej Polskiej w obawie przed toczącym się w państwie wydania orzeczenia postępowaniem karnym lub obowiązkiem odbycia orzeczonej kary,
+c) zbiegł na terytorium Rzeczypospolitej Polskiej w obawie przed toczącym się w państwie wydania orzeczenia postępowaniem karnym lub obowiązkiem odbycia orzeczonej kary;
 
-4) skazany z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia,
+4) skazany z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia;
 
-5) naruszałoby to wolności i prawa człowieka i obywatela,
+5) naruszałoby to wolności i prawa człowieka i obywatela;
 
-6) wykonanie kary łączy się z zastosowaniem terapii lub innych środków nieznanych ustawie,
+6) wykonanie kary łączy się z zastosowaniem terapii lub innych środków nieznanych ustawie;
 
 7) skazany nie jest obywatelem polskim, chyba że zachodzą przesłanki określone w § 4.
 
 § 2. Przepisu § 1 pkt 1 nie stosuje się, jeżeli czyn nie stanowi przestępstwa z powodu braku lub odmiennego uregulowania w prawie polskim odpowiednich opłat, podatków, ceł lub zasad obrotu dewizowego.
 
-§ 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 611 tg § 1, jeżeli:
+§ 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 61 ltg § 1, jeżeli:
 
-1) mimo wezwania przez sąd do uzupełnienia informacji we wskazanym terminie, do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 611 tg § 3, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia,
+1) mimo wezwania przez sąd do uzupełnienia informacji we wskazanym terminie, do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 61 ltg § 3, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia;
 
-2) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich,
+2) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich;
 
-3) skazany nie ma na terytorium Rzeczypospolitej Polskiej stałego ani czasowego miejsca pobytu, chyba że na podstawie prawomocnej decyzji ma zostać wydalony do Polski lub zachodzą przesłanki określone w § 4,
+3) skazany nie ma na terytorium Rzeczypospolitej Polskiej stałego ani czasowego miejsca pobytu, chyba że na podstawie prawomocnej decyzji ma zostać wydalony do Polski lub zachodzą przesłanki określone w § 4;
 
 4) z treści zaświadczenia, o którym mowa w art. 611 tg § 3, wynika, iż orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
 
@@ -5474,15 +5464,15 @@ a) skazanego wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono
 
 b) obrońca sprawcy był obecny na rozprawie lub posiedzeniu,
 
-c) po doręczeniu skazanemu odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, skazany w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
+c) po doręczeniu skazanemu odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, skazany w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia;
 
-5) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+5) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-6) w chwili otrzymania orzeczenia pozostała do wykonania kara jest krótsza niż 6 miesięcy pozbawienia wolności,
+6) w chwili otrzymania orzeczenia pozostała do wykonania kara jest krótsza niż 6 miesięcy pozbawienia wolności;
 
-7) skazany nie podlega jurysdykcji polskich sądów karnych, lub też brak jest wymaganego zezwolenia na jego ściganie,
+7) skazany nie podlega jurysdykcji polskich sądów karnych, lub też brak jest wymaganego zezwolenia na jego ściganie;
 
-8) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii,
+8) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii;
 
 9) organ państwa wydania orzeczenia nie wyraził zgody na podstawie art. 607e § 3 pkt 8 w związku z art. 611 tm na to, by sprawcę ścigać za przestępstwo inne niż to, które stanowiło podstawę przekazania, lub by wykonać orzeczoną wobec niego karę pozbawienia wolności za inne przestępstwo.
 
@@ -5510,13 +5500,13 @@ Art. 611 to. § 1. Jeżeli skazany znajduje się na terytorium Rzeczypospolitej 
 
 Art. 611 tp. § 1. Na wniosek państwa wydania orzeczenia Minister Sprawiedliwości udziela zezwolenia na przewóz sprawcy przez terytorium Rzeczypospolitej Polskiej, w terminie 7 dni od daty otrzymania wniosku.
 
-§ 2. Do wniosku o zezwolenie na przewóz, o którym mowa w § 1, powinno być załączone zaświadczenie, o którym mowa w art. 611 tg § 3. Wydanie zezwolenia, o którym mowa w § 1, można odroczyć do czasu uzyskania tłumaczenia zaświadczenia na język polski.
+§ 2. Do wniosku o zezwolenie na przewóz, o którym mowa w § 1, powinno być załączone zaświadczenie, o którym mowa w art. 611 tg § 3. Wydanie zezwolenia, o którym mowa w§ 1, można odroczyć do czasu uzyskania tłumaczenia zaświadczenia na język polski.
 
 § 3. Minister Sprawiedliwości informuje właściwy organ państwa wydania orzeczenia, iż art. 607e § 1 nie znajduje zastosowania w odniesieniu do przestępstwa popełnionego lub kary pozbawienia wolności orzeczonej przed opuszczeniem przez skazanego terytorium państwa wydania.
 
 § 4. Art. 607 zb § 2-4 stosuje się odpowiednio.
 
-Art. 611 tr. § 1. O treści postanowienia w przedmiocie wykonania orzeczenia, o którym mowa w art. 611 tj § 1, oraz o istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego, jak również o ucieczce lub ukryciu się skazanego zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania orzeczenia. Zawiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
+Art. 611 tr. § 1. 0 treści postanowienia w przedmiocie wykonania orzeczenia, o którym mowa w art. 611 tj § 1, oraz o istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego, jak również o ucieczce lub ukryciu się skazanego zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania orzeczenia. Zawiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
 
 § 2. W wypadku ucieczki lub ukrycia się skazanego postępowanie wykonawcze umarza się. Jeżeli miejsce pobytu skazanego na terytorium Rzeczypospolitej Polskiej zostanie następnie ustalone, zawiadamia się o tym niezwłocznie właściwy sąd lub inny organ państwa wydania orzeczenia. Orzeczona w tym państwie kara pozbawienia wolności może być wykonywana, jeżeli jego właściwy sąd lub inny organ ponownie skieruje wystąpienie, o którym mowa w art. 611 tg § 1.
 
@@ -5542,21 +5532,21 @@ Art. 611u. § 1. W razie prawomocnego orzeczenia przez sąd polski wobec obywate
 
 § 8. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór zaświadczenia, o którym mowa w § 4, zawierając w nim szczegółowe informacje dotyczące przekazanego do wykonania orzeczenia, osoby skazanego, rodzaju i wymiaru kary lub środka oraz czasu i sposobu wykonania nałożonych obowiązków, mając na uwadze konieczność udostępnienia państwu wykonania orzeczenia wszelkich niezbędnych informacji umożliwiających podjęcie prawidłowej decyzji w przedmiocie wykonania orzeczenia.
 
-Art. 611 ua. § 1. W razie wystąpienia o wykonanie orzeczenia, o którym mowa w art. 611u § 1, postępowanie wykonawcze zawiesza się.
+Art. 611 ua. § 1. W razie wystąpienia o wykonanie orzeczenia, o którym mowa w art. 61 lu § 1, postępowanie wykonawcze zawiesza się.
 
 § 2. Po otrzymaniu informacji o zakończeniu wykonywania orzeczenia sąd podejmuje zawieszone postępowanie i umarza je. Postępowanie umarza się również, jeżeli w stosunku do sprawcy zapadło w innym państwie członkowskim Unii Europejskiej i zostało wykonane prawomocne orzeczenie co do tego samego czynu.
 
 § 3. W razie otrzymania informacji o niemożności wykonania orzeczenia w całości albo w części z powodów innych niż wskazane w § 2 zdanie drugie, a także o niemożności wydania przez to państwo orzeczenia w przedmiocie zarządzenia wykonania kary warunkowo zawieszonej, odwołania warunkowego zwolnienia albo innego orzeczenia związanego z wykonaniem orzeczenia, o którym mowa w art. 611u § 1, sąd podejmuje zawieszone postępowanie w celu jego dalszego prowadzenia.
 
-§ 4. W razie otrzymania informacji o dostosowaniu orzeczenia, o którym mowa w art. 611u § 1, do prawa państwa wykonania orzeczenia i przed rozpoczęciem wykonywania tego orzeczenia w tym państwie, sąd w ciągu 10 dni może cofnąć wystąpienie, o którym mowa w art. 611u § 1 i 2, mając na uwadze cele kary.
+§ 4. W razie otrzymania informacji o dostosowaniu orzeczenia, o którym mowa w art. 611u § 1, do prawa państwa wykonania orzeczenia i przed rozpoczęciem wykonywania tego orzeczenia w tym państwie, sąd w ciągu 10 dni może cofnąć wystąpienie, o którym mowa w art. 61 lu § 1 i 2, mając na uwadze cele kary.
 
-§ 5. W razie wszczęcia nowego postępowania karnego przeciwko sprawcy, sąd może zwrócić się do właściwego sądu lub innego organu państwa wykonania orzeczenia o wyrażenie zgody na cofnięcie wystąpienia, o którym mowa w art. 611u § 1 i 2. Po uzyskaniu zgody, sąd podejmuje zawieszone postępowanie w celu jego dalszego prowadzenia.
+§ 5. W razie wszczęcia nowego postępowania karnego przeciwko sprawcy, sąd może zwrócić się do właściwego sądu lub innego organu państwa wykonania orzeczenia o wyrażenie zgody na cofnięcie wystąpienia, o którym mowa w art. 61 lu § 1 i 2. Po uzyskaniu zgody, sąd podejmuje zawieszone postępowanie w celu jego dalszego prowadzenia.
 
-§ 6. Na poczet wykonywanej kary lub środka, o których mowa w art. 611u § 1, zalicza się okres faktycznego ich wykonywania w państwie wykonania orzeczenia.
+§ 6. Na poczet wykonywanej kary lub środka, o których mowa w art. 61 lu § 1, zalicza się okres faktycznego ich wykonywania w państwie wykonania orzeczenia.
 
-Art. 611 ub. § 1. W razie uchylenia orzeczenia, o którym mowa w art. 611u § 1, na skutek kasacji albo wznowienia postępowania, ułaskawienia sprawcy, darowania przestępstwa na mocy amnestii albo przedawnienia wykonania kary lub w razie wystąpienia innych okoliczności skutkujących niemożnością wykonania tego orzeczenia, sąd niezwłocznie zawiadamia o tym właściwy sąd lub inny organ państwa wykonania orzeczenia.
+Art. 611 ub. § 1. W razie uchylenia orzeczenia, o którym mowa w art. 61 lu § 1, na skutek kasacji albo wznowienia postępowania, ułaskawienia sprawcy, darowania przestępstwa na mocy amnestii albo przedawnienia wykonania kary lub w razie wystąpienia innych okoliczności skutkujących niemożnością wykonania tego orzeczenia, sąd niezwłocznie zawiadamia o tym właściwy sąd lub inny organ państwa wykonania orzeczenia.
 
-§ 2. Sąd zawiadamia niezwłocznie właściwy sąd lub inny organ państwa wykonania orzeczenia, przy użyciu zaświadczenia, o wszelkich okolicznościach mających wpływ na wykonanie orzeczenia, o którym mowa w art. 611u § 1. Sąd zawiadamia również niezwłocznie właściwy sąd lub inny organ państwa wykonania orzeczenia o wszelkich istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego.
+§ 2. Sąd zawiadamia niezwłocznie właściwy sąd lub inny organ państwa wykonania orzeczenia, przy użyciu zaświadczenia, o wszelkich okolicznościach mających wpływ na wykonanie orzeczenia, o którym mowa w art. 61 lu § 1. Sąd zawiadamia również niezwłocznie właściwy sąd lub inny organ państwa wykonania orzeczenia o wszelkich istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego.
 
 § 3. Zawiadomienia, o których mowa w § 1 i 2, mogą być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
 
@@ -5570,27 +5560,27 @@ Art. 611 uc. Sąd rozpoznaje sprawę wystąpienia do właściwego sądu lub inne
 
 Art. 611 ud. § 1. W razie wystąpienia państwa członkowskiego Unii Europejskiej, zwanego w niniejszym rozdziale "państwem wydania orzeczenia", o wykonanie prawomocnego orzeczenia skazującego na karę pozbawienia wolności z warunkowym zawieszeniem jej wykonania albo na samoistną karę lub środek niepolegający na pozbawieniu wolności lub na grzywnie, bądź orzekającego o warunkowym zwolnieniu, warunkowym umorzeniu postępowania karnego lub innym warunkowym odroczeniu wykonania kary, orzeczenie to podlega wykonaniu przez sąd rejonowy, w którego okręgu sprawca posiada legalne stałe miejsce pobytu, jeżeli w wyznaczonym okresie próby nakłada ono na sprawcę obowiązek:
 
-1) stawiennictwa przed określonym organem,
+1) stawiennictwa przed określonym organem;
 
-2) informowania określonego organu o zmianie miejsca pobytu lub miejsca pracy albo uzyskiwania zgody na taką zmianę,
+2) informowania określonego organu o zmianie miejsca pobytu lub miejsca pracy albo uzyskiwania zgody na taką zmianę;
 
-3) przebywania albo powstrzymania się od przebywania w określonych środowiskach lub miejscach, w tym również jeśli orzeczenie zakazuje wstępu do określonych miejsc lub na imprezy o charakterze masowym,
+3) przebywania albo powstrzymania się od przebywania w określonych środowiskach lub miejscach, w tym również jeśli orzeczenie zakazuje wstępu do określonych miejsc lub na imprezy o charakterze masowym;
 
-4) powstrzymania się od kontaktowania z określonymi osobami lub zbliżania się do określonych osób,
+4) powstrzymania się od kontaktowania z określonymi osobami lub zbliżania się do określonych osób;
 
-5) powstrzymania się od posiadania określonych przedmiotów,
+5) powstrzymania się od posiadania określonych przedmiotów;
 
-6) łożenia na utrzymanie innej osoby,
+6) łożenia na utrzymanie innej osoby;
 
-7) naprawienia szkody,
+7) naprawienia szkody;
 
-8) nauki,
+8) nauki;
 
-9) wykonywania nieodpłatnej, kontrolowanej pracy na cele społeczne, pracy społecznie użytecznej lub pracy zarobkowej,
+9) wykonywania nieodpłatnej, kontrolowanej pracy na cele społeczne, pracy społecznie użytecznej lub pracy zarobkowej;
 
-10) poddania się określonym zakazom albo ograniczeniom w wykonywaniu zawodu, prowadzeniu działalności zawodowej lub gospodarczej,
+10) poddania się określonym zakazom albo ograniczeniom w wykonywaniu zawodu, prowadzeniu działalności zawodowej lub gospodarczej;
 
-11) poddania się leczeniu albo oddziaływaniom terapeutycznym,
+11) poddania się leczeniu albo oddziaływaniom terapeutycznym;
 
 12) poddania się dozorowi kuratora, pracownika społecznego lub instytucji publicznej, do której działalności należy troska o wychowanie, zapobieganie demoralizacji lub pomoc skazanym.
 
@@ -5620,27 +5610,27 @@ Art. 611 uf. § 1. Postanowienie w przedmiocie wykonania orzeczenia, o którym m
 
 § 5. Do wykonania orzeczenia właściwego sądu lub innego organu państwa wydania orzeczenia sąd przystępuje niezwłocznie.
 
-Art. 611 ug. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 611 ud § 1, jeżeli:
+Art. 611 ug. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 61 lud § 1, jeżeli:
 
-1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego,
+1) czyn, w związku z którym wydano to orzeczenie, nie stanowi przestępstwa według prawa polskiego;
 
 2) sprawca nie przebywa na terytorium Rzeczypospolitej Polskiej, chyba że istnieją podstawy do uznania, że sprawca na nie powróci.
 
 § 2. Przepisu § 1 pkt 1 nie stosuje się, jeżeli czyn nie stanowi przestępstwa z powodu braku lub odmiennego uregulowania w prawie polskim odpowiednich opłat, podatków, ceł lub zasad obrotu dewizowego.
 
-§ 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 611 ud § 1, jeżeli:
+§ 3. Można odmówić wykonania orzeczenia, o którym mowa w art. 61 lud § 1, jeżeli:
 
-1) mimo wezwania przez sąd do uzupełnienia informacji we wskazanym terminie, do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 611 ud § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia,
+1) mimo wezwania przez sąd do uzupełnienia informacji we wskazanym terminie, do orzeczenia nie dołączono zaświadczenia, o którym mowa w art. 611 ud § 2, albo zaświadczenie to jest niekompletne lub w sposób oczywisty niezgodne z treścią orzeczenia;
 
-2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a orzeczenie w zakresie kary pozbawienia wolności z warunkowym zawieszeniem wykonania albo samoistnej kary lub środka niepolegającego na pozbawieniu wolności lub na grzywnie zostało wykonane,
+2) przekazane do wykonania orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a orzeczenie w zakresie kary pozbawienia wolności z warunkowym zawieszeniem wykonania albo samoistnej kary lub środka niepolegającego na pozbawieniu wolności lub na grzywnie zostało wykonane;
 
-3) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich,
+3) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich;
 
-4) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+4) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-5) sprawca z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia,
+5) sprawca z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyny będące podstawą wydania orzeczenia;
 
-6) sprawca korzysta z immunitetu, zgodnie z którym niemożliwy jest nadzór nad przestrzeganiem nałożonych obowiązków,
+6) sprawca korzysta z immunitetu, zgodnie z którym niemożliwy jest nadzór nad przestrzeganiem nałożonych obowiązków;
 
 7) z treści zaświadczenia, o którym mowa w art. 611 ud § 2, wynika, że orzeczenie zostało wydane pod nieobecność sprawcy, chyba że:
 
@@ -5648,13 +5638,13 @@ a) sprawcę wezwano do udziału w postępowaniu lub w inny sposób zawiadomiono 
 
 b) obrońca sprawcy był obecny na rozprawie lub posiedzeniu,
 
-c) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia,
+c) po doręczeniu sprawcy odpisu orzeczenia wraz z pouczeniem o przysługującym mu prawie, terminie i sposobie złożenia w państwie wydania nakazu wniosku o przeprowadzenie z jego udziałem nowego postępowania sądowego w tej samej sprawie, sprawca w ustawowym terminie nie złożył takiego wniosku albo oświadczył, że nie kwestionuje orzeczenia;
 
-8) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 611 ud § 1 lub zostało przekazane pomimo niespełnienia warunków przewidzianych w art. 611u,
+8) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 61 lud § 1 lub zostało przekazane pomimo niespełnienia warunków przewidzianych w art. 611u;
 
-9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii,
+9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii;
 
-10) orzeczenie przewiduje środek związany z leczeniem, nieznany ustawie,
+10) orzeczenie przewiduje środek związany z leczeniem, nieznany ustawie;
 
 11) pozostały czas wykonania nałożonych obowiązków jest krótszy niż 6 miesięcy.
 
@@ -5668,9 +5658,9 @@ Art. 611 uh. § 1. W razie otrzymania od właściwego sądu lub innego organu pa
 
 § 3. W razie otrzymania od właściwego sądu lub innego organu państwa wydania orzeczenia informacji o tym, iż przeciwko sprawcy wszczęto nowe postępowanie karne i na uzasadniony wniosek tego sądu lub organu, sąd może wyrazić zgodę na cofnięcie wystąpienia, o którym mowa w art. 611 ud § 1, mając na uwadze cele kary lub środka, okres ich wykonywania oraz postawę sprawcy. Sąd umożliwia sprawcy, przebywającemu na terytorium Rzeczypospolitej Polskiej, zajęcie stanowiska ustnie lub na piśmie w przedmiocie cofnięcia wystąpienia. Wyrażając zgodę na cofnięcie wystąpienia, sąd umarza postępowanie wykonawcze.
 
-Art. 611 ui. O treści postanowienia w przedmiocie wykonania orzeczenia, o którym mowa w art. 611 ud § 1, oraz o istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania orzeczenia. Zawiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
+Art. 611 ui. O treści postanowienia w przedmiocie wykonania orzeczenia, o którym mowa w art. 61 lud § 1, oraz o istotnych orzeczeniach zapadłych w trakcie postępowania wykonawczego zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania orzeczenia. Zawiadomienie to może być przekazane również przy użyciu urządzeń służących do automatycznego przesyłania danych, w sposób umożliwiający stwierdzenie autentyczności przekazanych dokumentów.
 
-Art. 611 uj. Koszty związane z wykonaniem orzeczenia, o którym mowa w art. 611 ud § 1, ponosi Skarb Państwa.
+Art. 611 uj. Koszty związane z wykonaniem orzeczenia, o którym mowa w art. 61 lud § 1, ponosi Skarb Państwa.
 
 ## Rozdział 66j
 
@@ -5724,21 +5714,21 @@ Art. 611 wg. § 1. Odmawia się wykonania europejskiego nakazu ochrony, jeżeli 
 
 § 2. Można odmówić wykonania nakazu, jeżeli:
 
-1) czyn, w związku z którym nałożono obowiązek, nie stanowi przestępstwa według prawa polskiego,
+1) czyn, w związku z którym nałożono obowiązek, nie stanowi przestępstwa według prawa polskiego;
 
-2) pomimo wezwania przez prokuratora do uzupełnienia informacji we wskazanym terminie do nakazu nie dołączono orzeczenia, o którym mowa w art. 611 wd § 1, albo jest on niekompletny lub w sposób oczywisty niezgodny z treścią orzeczenia,
+2) pomimo wezwania przez prokuratora do uzupełnienia informacji we wskazanym terminie do nakazu nie dołączono orzeczenia, o którym mowa w art. 611 wd § 1, albo jest on niekompletny lub w sposób oczywisty niezgodny z treścią orzeczenia;
 
-3) orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a osoba ta odbywa lub odbyła karę albo kara nie może zostać wykonana według prawa państwa, w którym zapadł wyrok skazujący,
+3) orzeczenie dotyczy tego samego czynu tej samej osoby, co do której postępowanie karne zostało prawomocnie zakończone w państwie członkowskim Unii Europejskiej, a osoba ta odbywa lub odbyła karę albo kara nie może zostać wykonana według prawa państwa, w którym zapadł wyrok skazujący;
 
-4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich,
+4) według prawa polskiego nastąpiło przedawnienie wykonania kary, a przestępstwo, którego to dotyczy, podlegało jurysdykcji sądów polskich;
 
-5) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym,
+5) orzeczenie dotyczy przestępstwa, które według prawa polskiego zostało popełnione w całości albo w części na terytorium Rzeczypospolitej Polskiej, jak również na polskim statku wodnym lub powietrznym;
 
-6) osoba, przeciwko której jest lub było prowadzone postępowanie karne, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyn będący podstawą wydania orzeczenia,
+6) osoba, przeciwko której jest lub było prowadzone postępowanie karne, z powodu wieku nie ponosi według prawa polskiego odpowiedzialności karnej za czyn będący podstawą wydania orzeczenia;
 
-7) osoba, przeciwko której jest lub było prowadzone postępowanie karne, korzysta z immunitetu, zgodnie z którym jest niemożliwy nadzór nad przestrzeganiem nałożonych obowiązków,
+7) osoba, przeciwko której jest lub było prowadzone postępowanie karne, korzysta z immunitetu, zgodnie z którym jest niemożliwy nadzór nad przestrzeganiem nałożonych obowiązków;
 
-8) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 611 wd § 1,
+8) orzeczenie dotyczy wyłącznie obowiązków innych niż określone w art. 611 wd § 1;
 
 9) przestępstwo, którego dotyczy orzeczenie, w wypadku jurysdykcji polskich sądów karnych podlegałoby darowaniu na mocy amnestii.
 
@@ -5748,11 +5738,11 @@ Art. 611 wh. § 1. W razie otrzymania od właściwego sądu lub innego organu pa
 
 § 3. W razie otrzymania od właściwego sądu lub innego organu państwa wydania nakazu informacji o zmianie obowiązku nałożonego na osobę, przeciwko której jest lub było prowadzone postępowanie karne, prokurator rozpoznaje sprawę wykonania zmienionego nakazu na zasadach określonych w niniejszym rozdziale. Przepisu art. 611 wg nie stosuje się, z wyjątkiem § 1 i § 2 pkt 2 i 8.
 
-Art. 611 wi. § 1. O treści postanowienia w przedmiocie wykonania europejskiego nakazu ochrony, o wniesieniu środka odwoławczego od tego postanowienia, o istotnych orzeczeniach zapadłych w trakcie postępowania, jak również o zmianie miejsca pobytu osoby, przeciwko której jest lub było prowadzone postępowanie karne, albo osoby podlegającej ochronie zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania nakazu.
+Art. 611 wi. § 1. 0 treści postanowienia w przedmiocie wykonania europejskiego nakazu ochrony, o wniesieniu środka odwoławczego od tego postanowienia, o istotnych orzeczeniach zapadłych w trakcie postępowania, jak również o zmianie miejsca pobytu osoby, przeciwko której jest lub było prowadzone postępowanie karne, albo osoby podlegającej ochronie zawiadamia się niezwłocznie właściwy sąd lub inny organ państwa wydania nakazu.
 
 § 2. Prokurator zawiadamia niezwłocznie właściwy sąd lub inny organ państwa wydania nakazu o wszelkich okolicznościach mających wpływ na jego wykonanie, w szczególności o naruszeniu nałożonego obowiązku. Zawiadomienie o naruszeniu tego obowiązku następuje w formie zaświadczenia zawierającego informacje dotyczące osoby, przeciwko której jest lub było prowadzone postępowanie karne, oraz naruszonego obowiązku.
 
-§ 3. W razie uzyskania informacji o naruszeniu nałożonego obowiązku prokurator może przedsięwziąć osobiście lub zlecić Policji sprawdzenie faktów w tym zakresie. Za zgodą osoby podlegającej ochronie prokurator może również wystąpić do właściwego komendanta Policji z wnioskiem o zastosowanie środków ochrony i pomocy przewidzianych w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21).
+§ 3. W razie uzyskania informacji o naruszeniu nałożonego obowiązku prokurator może przedsięwziąć osobiście lub zlecić Policji sprawdzenie faktów w tym zakresie. Za zgodą osoby podlegającej ochronie prokurator może również wystąpić do właściwego komendanta Policji z wnioskiem o zastosowanie środków ochrony i pomocy przewidzianych w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka.
 
 § 4. W razie ustania przyczyn nałożenia obowiązku lub powstania przyczyn uzasadniających jego uchylenie lub zmianę prokurator może wystąpić do właściwego sądu lub innego organu państwa wydania nakazu o uchylenie lub zmianę nakazu.
 
@@ -5766,7 +5756,7 @@ Art. 611 wj. Koszty związane z wykonaniem nakazu ponosi Skarb Państwa.
 
 ## Przepisy końcowe
 
-Art. 612. § 1. O każdorazowym wypadku zastosowania tymczasowego aresztowania wobec obywatela państwa obcego, na jego prośbę, zawiadamia się niezwłocznie właściwy miejscowo urząd konsularny tego państwa lub - w braku takiego urzędu - przedstawicielstwo dyplomatyczne tego państwa.
+Art. 612. § 1. 0 każdorazowym wypadku zastosowania tymczasowego aresztowania wobec obywatela państwa obcego, na jego prośbę, zawiadamia się niezwłocznie właściwy miejscowo urząd konsularny tego państwa lub - w braku takiego urzędu - przedstawicielstwo dyplomatyczne tego państwa.
 
 § 2. W razie zatrzymania obywatela państwa obcego należy zatrzymanemu umożliwić, na jego prośbę, nawiązanie w dostępnej formie kontaktu z właściwym urzędem konsularnym lub przedstawicielstwem dyplomatycznym, a w razie zatrzymania osoby nieposiadającej żadnego obywatelstwa - z przedstawicielem państwa, w którym ma ona stałe miejsce zamieszkania.
 
@@ -5776,13 +5766,13 @@ Art. 613. § 1. Z wyjątkiem wypadków określonych w art. 592a-592f i w art. 59
 
 Art. 614. Wydatki poniesione w związku z czynnościami przewidzianymi w niniejszym dziale pokrywa państwo obce, które złożyło wniosek o dokonanie czynności. Organy państwa polskiego mogą odstąpić od żądania zwrotu poniesionych wydatków, jeżeli państwo obce zapewnia wzajemność.
 
-Art. 615. § 1. W stosunkach z międzynarodowymi trybunałami karnymi i ich organami działającymi na podstawie umów międzynarodowych, których Rzeczpospolita Polska jest stroną, albo powołanymi przez organizacje międzynarodowe ukonstytuowane umową ratyfikowaną przez Rzeczpospolitą Polską stosuje się odpowiednio przepisy niniejszego działu.
+Art. 615. § 1. W stosunkach z międzynarodowymi trybunałami karnymi i ich organami działającymi na podstawie umów międzynarodowych, których Rzeczpospolita Polska jest stroną, albo powołanymi przez organizacje międzynarodowe ukonstytuowane umową ratyfikowaną przez Rzeczpospolitą Polską, stosuje się odpowiednio przepisy niniejszego działu.
 
 § 2. Przepisów niniejszego działu nie stosuje się, jeżeli umowa międzynarodowa, której Rzeczpospolita Polska jest stroną, albo akt prawny regulujący działanie międzynarodowego trybunału karnego stanowi inaczej.
 
 § 3. Przepisów niniejszego działu można nie stosować wobec państwa obcego, z którym Rzeczpospolita Polska nie ma w tym przedmiocie umowy, a państwo to nie zapewnia wzajemności.
 
-§ 4. Jeżeli umowa międzynarodowa albo akt prawny regulujący działanie międzynarodowego trybunału karnego tego wymaga. Minister Sprawiedliwości zawiadamia międzynarodowy trybunał karny o wszczęciu postępowania przeciwko osobie o popełnienie przestępstwa podlegającego ściganiu przez ten trybunał.
+§ 4. Jeżeli umowa międzynarodowa albo akt prawny regulujący działanie międzynarodowego trybunału karnego tego wymaga, Minister Sprawiedliwości zawiadamia międzynarodowy trybunał karny o wszczęciu postępowania przeciwko osobie o popełnienie przestępstwa podlegającego ściganiu przez ten trybunał.
 
 § 5. Jeżeli co do tego samego czynu tej samej osoby wszczęto postępowanie karne w Rzeczypospolitej Polskiej i przed międzynarodowym trybunałem karnym, Minister Sprawiedliwości przekazuje ściganie temu trybunałowi, jeżeli wymagają tego akty prawne regulujące działanie trybunału.
 
@@ -5796,13 +5786,11 @@ Art. 615. § 1. W stosunkach z międzynarodowymi trybunałami karnymi i ich orga
 
 Art. 616. § 1. Do kosztów procesu należą:
 
-1) koszty sądowe,
+1) koszty sądowe;
 
-2) uzasadnione wydatki stron, w tym z tytułu ustanowienia w sprawie jednego obrońcy lub pełnomocnika.
+2) uzasadnione wydatki stron, w tym z tytułu ustanowienia w sprawie jednego obrońcy lub pełnomocnika. § 2. Koszty sądowe obejmują:
 
-§ 2. Koszty sądowe obejmują:
-
-1) opłaty,
+1) opłaty;
 
 2) wydatki poniesione przez Skarb Państwa od chwili wszczęcia postępowania.
 
@@ -5810,31 +5798,31 @@ Art. 617. Rodzaje i wysokość opłat oraz zasady i tryb ich wymierzania określ
 
 Art. 618. § 1. Wydatki Skarbu Państwa obejmują w szczególności wypłaty dokonane z tytułu:
 
-1) doręczenia wezwań i innych pism,
+1) doręczenia wezwań i innych pism;
 
-2) przejazdów sędziów, prokuratorów i innych osób z powodu czynności postępowania,
+2) przejazdów sędziów, prokuratorów i innych osób z powodu czynności postępowania;
 
-3) sprowadzenia i przewozu oskarżonego, świadków i biegłych,
+3) sprowadzenia i przewozu oskarżonego, świadków i biegłych;
 
-4) oględzin, badań przedsięwziętych w toku postępowania oraz przesyłek i przechowania zajętych przedmiotów, jak również ich sprzedaży,
+4) oględzin, badań przedsięwziętych w toku postępowania oraz przesyłek i przechowania zajętych przedmiotów, jak również ich sprzedaży;
 
-5) ogłoszeń w prasie, radiu i telewizji,
+5) ogłoszeń w prasie, radiu i telewizji;
 
-6) wykonania orzeczenia, w tym również o zabezpieczeniu grożących kar majątkowych, jeżeli kary te zostały orzeczone, z wyłączeniem kosztów utrzymania w zakładzie karnym i kosztów pobytu w zakładach leczniczych na obserwacji psychiatrycznej,
+6) wykonania orzeczenia, w tym również o zabezpieczeniu grożących kar majątkowych, jeżeli kary te zostały orzeczone, z wyłączeniem kosztów utrzymania w zakładzie karnym i kosztów pobytu w zakładach leczniczych na obserwacji psychiatrycznej;
 
-7) należności świadków i tłumaczy,
+7) należności świadków i tłumaczy;
 
-8) kosztów postępowania mediacyjnego,
+8) kosztów postępowania mediacyjnego;
 
-9) należności biegłych lub instytucji wyznaczonych do wydania opinii lub wystawienia zaświadczenia, w tym koszty wystawienia zaświadczenia przez lekarza sądowego,
+9) należności biegłych lub instytucji wyznaczonych do wydania opinii lub wystawienia zaświadczenia, w tym koszty wystawienia zaświadczenia przez lekarza sądowego;
 
-9a) kosztów obserwacji psychiatrycznej oskarżonego, z wyłączeniem należności biegłych psychiatrów,
+9a) kosztów obserwacji psychiatrycznej oskarżonego, z wyłączeniem należności biegłych psychiatrów;
 
-10) opłat przewidzianych za udzielenie informacji z rejestru skazanych,
+10) opłat przewidzianych za udzielenie informacji z rejestru skazanych;
 
-11) nieopłaconej przez strony pomocy prawnej udzielonej z urzędu przez adwokatów lub radców prawnych,
+11) nieopłaconej przez strony pomocy prawnej udzielonej z urzędu przez adwokatów lub radców prawnych;
 
-12) ryczałtu kuratora sądowego za przeprowadzenie wywiadu środowiskowego, o którym mowa w art. 214 § 1,
+12) ryczałtu kuratora sądowego za przeprowadzenie wywiadu środowiskowego, o którym mowa w art. 214 § 1;
 
 13) realizacji umów międzynarodowych, których Rzeczpospolita Polska jest stroną, i postępowań prowadzonych na podstawie działu XIII, także jeżeli nie zostało wydane postanowienie, o którym mowa w art. 303.
 
@@ -5882,25 +5870,25 @@ Art. 618f. § 1. Biegłemu i specjaliście niebędącemu funkcjonariuszem organ�
 
 § 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, stawki wynagrodzenia biegłych za wykonaną pracę oraz taryfy zryczałtowane, o których mowa w § 3, mając na uwadze nakład pracy i kwalifikacje biegłego oraz poziom wynagrodzeń uzyskiwanych przez pracowników wykonujących podobne zawody, stopień złożoności problemu będącego przedmiotem opinii oraz warunki, w jakich opracowano opinię, a także sposób dokumentowania wydatków niezbędnych dla wydania opinii.
 
-Art. 618g. Do biegłego, tłumacza i specjalisty nie będącego funkcjonariuszem organów procesowych powołanych przez sąd lub organ postępowania przygotowawczego stosuje się odpowiednio art. 618a. Dotyczy to również sytuacji, gdy sąd lub organ postępowania przygotowawczego nie skorzystał z usług takiego biegłego, tłumacza lub specjalisty.
+Art. 618g. Do biegłego, tłumacza i specjalisty niebędącego funkcjonariuszem organów procesowych powołanych przez sąd lub organ postępowania przygotowawczego stosuje się odpowiednio art. 618a. Dotyczy to również sytuacji, gdy sąd lub organ postępowania przygotowawczego nie skorzystał z usług takiego biegłego, tłumacza lub specjalisty.
 
-Art. 618h. § 1. Biegłemu, tłumaczowi i specjaliście nie będącemu funkcjonariuszem organów procesowych wezwanym przez sąd lub organ prowadzący postępowanie przygotowawcze, w razie nieskorzystania z ich usług, przysługuje zwrot utraconego zarobku lub dochodu.
+Art. 618h. § 1. Biegłemu, tłumaczowi i specjaliście niebędącemu funkcjonariuszem organów procesowych wezwanym przez sąd lub organ prowadzący postępowanie przygotowawcze, w razie nieskorzystania z ich usług, przysługuje zwrot utraconego zarobku lub dochodu.
 
-§ 2. Wynagrodzenie za utracony zarobek lub dochód przyznaje się biegłemu, tłumaczowi i specjaliście nie będącemu funkcjonariuszem organów procesowych, uwzględniając ich kwalifikacje i czas zużyty w związku z wezwaniem. Przepisy art. 618b § 3 i 4 stosuje się odpowiednio.
+§ 2. Wynagrodzenie za utracony zarobek lub dochód przyznaje się biegłemu, tłumaczowi i specjaliście niebędącemu funkcjonariuszem organów procesowych, uwzględniając ich kwalifikacje i czas zużyty w związku z wezwaniem. Przepisy art. 618b § 3 i 4 stosuje się odpowiednio.
 
-Art. 618i. W przypadku gdy biegły, tłumacz lub specjalista nie będący funkcjonariuszem organów procesowych zostaną wezwani przez uprawniony organ w kilku sprawach na ten sam dzień, zwrot kosztów podróży, noclegu, utrzymania w miejscu wykonywania czynności postępowania, utraconego zarobku lub dochodu z powodu stawiennictwa na wezwanie organu, przysługuje im tylko raz.
+Art. 618i. W przypadku gdy biegły, tłumacz lub specjalista niebędący funkcjonariuszem organów procesowych zostaną wezwani przez uprawniony organ w kilku sprawach na ten sam dzień, zwrot kosztów podróży, noclegu, utrzymania w miejscu wykonywania czynności postępowania, utraconego zarobku lub dochodu z powodu stawiennictwa na wezwanie organu, przysługuje im tylko raz.
 
 Art. 618j. Należności przysługujące stronie w związku z jej udziałem w postępowaniu przyznaje się w wysokości przewidzianej dla świadków.
 
 Art. 618k. § 1. Należności, o których mowa w art. 618a, art. 618b, art. 618d oraz art. 618f-618h, przyznaje się na wniosek.
 
-§ 2. Wniosek o przyznanie należności, o których mowa w § 1, składa się ustnie do protokołu lub na piśmie, w terminie zawitym 3 dni od dnia zakończenia czynności z udziałem osoby uprawnionej do tych należności, a w przypadku osoby, o której mowa w art. 618d - z udziałem świadka, któremu ona towarzyszyła.
+§ 2. Wniosek o przyznanie należności, o których mowa w§ 1, składa się ustnie do protokołu lub na piśmie, w terminie zawitym 3 dni od dnia zakończenia czynności z udziałem osoby uprawnionej do tych należności, a w przypadku osoby, o której mowa w art. 618d - z udziałem świadka, któremu ona towarzyszyła.
 
 § 3. Roszczenie o zwrot należności, o których mowa w § 1, przedawnia się z upływem 3 lat od dnia powstania tego roszczenia.
 
-§ 4. Świadek, osoba mu towarzysząca, biegły, tłumacz oraz specjalista nie będący funkcjonariuszem organów procesowych powinni być pouczeni o prawie i sposobie zgłoszenia wniosku o zwrot należności oraz o skutkach niezachowania terminu wskazanego w § 2.
+§ 4. Świadek, osoba mu towarzysząca, biegły, tłumacz oraz specjalista niebędący funkcjonariuszem organów procesowych powinni być pouczeni o prawie i sposobie zgłoszenia wniosku o zwrot należności oraz o skutkach niezachowania terminu wskazanego w § 2.
 
-Art. 618l. § 1. Należności świadka, osoby mu towarzyszącej, biegłego, tłumacza oraz specjalisty nie będącego funkcjonariuszem organów procesowych ustala i przyznaje sąd lub organ prowadzący postępowanie przygotowawcze.
+Art. 6181. § 1. Należności świadka, osoby mu towarzyszącej, biegłego, tłumacza oraz specjalisty niebędącego funkcjonariuszem organów procesowych ustala i przyznaje sąd lub organ prowadzący postępowanie przygotowawcze.
 
 § 2. Przyznaną należność należy wypłacić niezwłocznie. W przypadku braku takiej możliwości należność przekazuje się przekazem pocztowym lub przelewem bankowym bez obciążania osoby uprawnionej opłatą pocztową lub kosztami przelewu.
 
@@ -5946,7 +5934,7 @@ Art. 627. Od skazanego w sprawach z oskarżenia publicznego sąd zasądza koszty
 
 Art. 628. Od skazanego w sprawach z oskarżenia prywatnego sąd zasądza na rzecz:
 
-1) oskarżyciela prywatnego poniesione przez niego koszty procesu,
+1) oskarżyciela prywatnego poniesione przez niego koszty procesu;
 
 2) Skarbu Państwa wydatki ustalone na podstawie art. 618, od których uiszczenia oskarżyciel został zwolniony lub w razie rozpoznania sprawy bez ich uiszczenia.
 
@@ -5958,7 +5946,7 @@ Art. 631. W sprawach z oskarżenia prywatnego, w razie odstąpienia od wymierzen
 
 Art. 632. Jeżeli ustawa nie stanowi inaczej, w razie uniewinnienia oskarżonego lub umorzenia postępowania koszty procesu ponosi:
 
-1) w sprawach z oskarżenia prywatnego - oskarżyciel prywatny, a w razie pojednania się stron - oskarżyciel i oskarżony w zakresie przez siebie poniesionym, jeżeli strony w zawartej ugodzie nie uregulowały tego inaczej,
+1) w sprawach z oskarżenia prywatnego - oskarżyciel prywatny, a w razie pojednania się stron - oskarżyciel i oskarżony w zakresie przez siebie poniesionym, jeżeli strony w zawartej ugodzie nie uregulowały tego inaczej;
 
 2) w sprawach z oskarżenia publicznego - Skarb Państwa, z wyjątkiem należności z tytułu udziału adwokata lub radcy prawnego w charakterze pełnomocnika pokrzywdzonego, oskarżyciela posiłkowego albo innej osoby.
 
@@ -5966,9 +5954,9 @@ Art. 632a. § 1. W wyjątkowych wypadkach, w razie umorzenia postępowania, sąd
 
 § 2. W razie uniewinnienia oskarżonego lub umorzenia postępowania sąd orzeka, że koszty procesu ponosi w całości lub w części oskarżony, jeżeli:
 
-1) oskarżony skierował przeciwko sobie podejrzenie popełnienia czynu zabronionego,
+1) oskarżony skierował przeciwko sobie podejrzenie popełnienia czynu zabronionego;
 
-2) ukrywanie się oskarżonego przyczyniło się do przedawnienia karalności zarzucanego mu czynu,
+2) ukrywanie się oskarżonego przyczyniło się do przedawnienia karalności zarzucanego mu czynu;
 
 3) umorzono przeciwko oskarżonemu postępowanie na podstawie art. 11 § 1.
 
@@ -5980,7 +5968,7 @@ Art. 634. Jeżeli przepisy ustawy nie stanowią inaczej, do kosztów procesu za 
 
 Art. 635. Niezależnie od tego, kto wniósł środek odwoławczy, jeżeli dojdzie do zmiany wyroku skazującego lub orzeczenia o warunkowym umorzeniu postępowania na niekorzyść oskarżonego, koszty procesu za postępowanie odwoławcze ustala się na ogólnych zasadach.
 
-Art. 636. § 1. W sprawach z oskarżenia publicznego, w razie nieuwzględnienia środka odwoławczego, wniesionego wyłącznie przez oskarżonego lub oskarżyciela posiłkowego, koszty procesu za postępowanie odwoławcze ponosi na ogólnych zasadach ten, kto wniósł środek odwoławczy, a jeżeli środek ten pochodzi wyłącznie od oskarżyciela publicznego - koszty procesu za postępowanie odwoławcze ponosi Skarb Państwa.
+Art. 636. § 1. W sprawach z oskarżenia publicznego, w razie nieuwzględnienia środka odwoławczego, wniesionego wyłącznie przez oskarżonego lub oskarżyciela posiłkowego, koszty procesu za postępowanie odwoławcze ponosi na ogólnych zasadach ten, kto wniósł środek odwoławczy, a jeżeli środek ten pochodzi wyłącznie od oskarżyciela publicznego -koszty procesu za postępowanie odwoławcze ponosi Skarb Państwa.
 
 § 2. W razie nieuwzględnienia środków odwoławczych wniesionych przez co najmniej dwa uprawnione podmioty, stosuje się odpowiednio art. 633.
 
@@ -6046,9 +6034,9 @@ b) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczyposp
 
 Art. 648. Orzecznictwu sądów wojskowych podlegają także sprawy o:
 
-1) współdziałanie w popełnieniu przestępstw określonych w rozdziałach XXXIX-XLIV Kodeksu karnego,
+1) współdziałanie w popełnieniu przestępstw określonych w rozdziałach XXXIX-XLIV Kodeksu karnego;
 
-2) przestępstwa określone w art. 239, 291-293, a także w art. 294 w odniesieniu do art. 291 § 1, Kodeksu karnego - jeżeli czyn pozostaje w związku z przestępstwem przewidzianym w rozdziałach XXXIX-XLIV tego kodeksu,
+2) przestępstwa określone w art. 239, 291-293, a także w art. 294 w odniesieniu do art. 291 § 1, Kodeksu karnego -jeżeli czyn pozostaje w związku z przestępstwem przewidzianym w rozdziałach XXXIX-XLIV tego kodeksu;
 
 3) inne przestępstwa, o ile przepisy szczególne tak stanowią.
 
@@ -6072,29 +6060,29 @@ Art. 651. § 1. W sprawach o przestępstwa wymienione w art. 647 § 1 pkt 1 i 2 
 
 Art. 652. W sprawach podlegających orzecznictwu sądów wojskowych orzekają stosownie do zakresu właściwości:
 
-1) wojskowy sąd garnizonowy,
+1) wojskowy sąd garnizonowy;
 
-2) wojskowy sąd okręgowy,
+2) wojskowy sąd okręgowy;
 
-3) Sąd Najwyższy - Izba Wojskowa.
+3) Sąd Najwyższy-Izba Wojskowa.
 
 Art. 653. § 1. Wojskowy sąd garnizonowy orzeka w pierwszej instancji we wszystkich sprawach, z wyjątkiem spraw przekazanych ustawą do właściwości innego sądu.
 
-§ 2. W wypadkach wskazanych w ustawie wojskowej sąd garnizonowy rozpoznaje również w zakresie swej właściwości środki odwoławcze od orzeczeń i zarządzeń wydanych w postępowaniu przygotowawczym.
+§ 2. W wypadkach wskazanych w ustawie wojskowy sąd garnizonowy rozpoznaje również w zakresie swej właściwości środki odwoławcze od orzeczeń i zarządzeń wydanych w postępowaniu przygotowawczym.
 
 § 3. Wojskowy sąd garnizonowy ma poza tym uprawnienia i obowiązki procesowe, które w postępowaniu przed sądami powszechnymi przysługują sądowi rejonowemu.
 
 Art. 654. § 1. Wojskowy sąd okręgowy orzeka w pierwszej instancji w sprawach o przestępstwa:
 
-1) popełnione przez żołnierzy posiadających stopień majora i wyższy,
+1) popełnione przez żołnierzy posiadających stopień majora i wyższy;
 
-2) podlegające w postępowaniu przed sądami powszechnymi właściwości sądu okręgowego oraz określone w art. 339 § 3 i art. 345 § 3 i 4 Kodeksu karnego,
+2) podlegające w postępowaniu przed sądami powszechnymi właściwości sądu okręgowego oraz określone w art. 339 § 3 i art. 345 § 3 i 4 Kodeksu karnego;
 
-3) popełnione przez żołnierzy i członków personelu cywilnego, o których mowa w art. 647 § 1 pkt 3,
+3) popełnione przez żołnierzy i członków personelu cywilnego, o których mowa w art. 647 § 1 pkt 3;
 
 4) inne na podstawie przepisów szczególnych.
 
-§ 2. W postępowaniu przygotowawczym, w przedmiocie tymczasowego aresztowania w stosunku do żołnierzy, o których mowa w § 1 pkt 1, a także do żołnierzy sił zbrojnych państw obcych i członków ich personelu cywilnego, o których mowa w § 1 pkt 3, orzeka jednoosobowo wojskowy sąd okręgowy.
+§ 2. W postępowaniu przygotowawczym, w przedmiocie tymczasowego aresztowania w stosunku do żołnierzy, o których mowa w§ 1 pkt 1, a także do żołnierzy sił zbrojnych państw obcych i członków ich personelu cywilnego, o których mowa w § 1 pkt 3, orzeka jednoosobowo wojskowy sąd okręgowy.
 
 § 3. Wojskowy sąd okręgowy rozpoznaje także środki odwoławcze od orzeczeń i zarządzeń wydanych w pierwszej instancji w wojskowym sądzie garnizonowym oraz w wypadkach wskazanych w ustawie i z zachowaniem granic wskazanych w § 1 - od orzeczeń i zarządzeń wydanych w postępowaniu przygotowawczym.
 
@@ -6104,11 +6092,11 @@ Art. 654. § 1. Wojskowy sąd okręgowy orzeka w pierwszej instancji w sprawach 
 
 Art. 655. § 1. Sąd Najwyższy - Izba Wojskowa rozpoznaje:
 
-1) środki odwoławcze od orzeczeń i zarządzeń wydanych w pierwszej instancji w wojskowym sądzie okręgowym,
+1) środki odwoławcze od orzeczeń i zarządzeń wydanych w pierwszej instancji w wojskowym sądzie okręgowym;
 
-2) kasacje,
+2) kasacje;
 
-3) sprawy przewidziane w niniejszym kodeksie dla sądu wyższego rzędu nad wojskowym sądem okręgowym,
+3) sprawy przewidziane w niniejszym kodeksie dla sądu wyższego rzędu nad wojskowym sądem okręgowym;
 
 4) inne sprawy przekazane przez ustawę Sądowi Najwyższemu.
 
@@ -6148,7 +6136,7 @@ Art. 661. § 1. Przestępstwo ścigane z oskarżenia prywatnego staje się z chw
 
 § 3. Na postanowienie prokuratora pokrzywdzonemu przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.
 
-§ 4. Na wniosek pokrzywdzonego, złożony przed prawomocnym ukończeniem postępowania wszczętego na podstawie § 1, postępowanie w sprawie umarza się, chyba że interes społeczny temu się sprzeciwia; w razie złożenia wniosku po rozpoczęciu przewodu sądowego pierwszej instancji konieczna jest ponadto zgoda oskarżonego.
+§ 4. Na wniosek pokrzywdzonego, złożony przed prawomocnym ukończeniem postępowania wszczętego na podstawie § 1, postępowanie w sprawie umarza się, chyba że interes społeczny temu się sprzeciwia; w razie złożenia wniosku po rozpoczęciu przewodu sądowego w pierwszej instancji konieczna jest ponadto zgoda oskarżonego.
 
 Art. 662. § 1. O oskarżonym żołnierzu, oprócz danych określonych w art. 213, zbiera się też dane dotyczące przebiegu służby wojskowej, wyróżnień oraz ukarań dyscyplinarnych.
 
@@ -6164,7 +6152,7 @@ Art. 663. (uchylony)
 
 Art. 664. Prawo zatrzymania osoby podejrzanej podlegającej właściwości sądów wojskowych przysługuje, w warunkach określonych w art. 244, także przełożonemu wojskowemu i wojskowym organom porządkowym.
 
-Art. 665. § 1. O zatrzymaniu żołnierza lub pracownika wojska należy niezwłocznie zawiadomić dowódcę jednostki wojskowej, w której żołnierz pełni służbę a pracownik jest zatrudniony, również gdy zatrzymany tego nie żąda.
+Art. 665. § 1. 0 zatrzymaniu żołnierza lub pracownika wojska należy niezwłocznie zawiadomić dowódcę jednostki wojskowej, w której żołnierz pełni służbę a pracownik jest zatrudniony, również gdy zatrzymany tego nie żąda.
 
 § 2. Jeżeli zatrzymanie żołnierza w warunkach określonych w art. 244 § 1 nastąpiło w związku z uzasadnionym przypuszczeniem popełnienia przestępstwa ściganego na wniosek dowódcy jednostki wojskowej, zatrzymanego należy niezwłocznie zwolnić również na polecenie uprawnionego dowódcy, chyba że wyższy dowódca lub prokurator wojskowy temu się sprzeciwią.
 
@@ -6209,3 +6197,7 @@ Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urz
 Art. 672a. Kasację, o której mowa w art. 521, do Izby Wojskowej Sądu Najwyższego może wnieść również Zastępca Prokuratora Generalnego do Spraw Wojskowych.
 
 Art. 673. W kwestii wznowienia postępowania orzeka w składzie trzech sędziów wojskowy sąd okręgowy, a w sprawach zakończonych orzeczeniem tego sądu lub Sądu Najwyższego - Izba Wojskowa Sądu Najwyższego.
+
+## Rozdział 75
+
+(zawierający art. 674-682 - uchylony)
