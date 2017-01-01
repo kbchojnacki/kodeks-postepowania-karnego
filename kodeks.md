@@ -548,7 +548,9 @@ Art. 87. § 1. Strona inna niż oskarżony może ustanowić pełnomocnika.
 
 Art. 87a. (uchylony)
 
-Art. 88. Pełnomocnikiem może być adwokat lub radca prawny. Do pełnomocnika stosuje się odpowiednio art. 77, art. 78, art. 81a § 1-3, art. 83, art. 84, art. 86 § 2 oraz przepisy wydane na podstawie art. 81a § 4.
+Art. 88. 1. Pełnomocnikiem może być adwokat, radca prawny lub radca Prokuratorii Generalnej Rzeczypospolitej Polskiej. Do pełnomocnika stosuje się odpowiednio art. 77, art. 78, art. 81a § 1-3, art. 83, art. 84, art. 86 § 2 oraz przepisy wydane na podstawie art. 81a § 4.
+
+2. Na zasadach określonych w odrębnej ustawie czynności zastępstwa wykonuje Prokuratoria Generalna Rzeczypospolitej Polskiej.
 
 Art. 89. W kwestiach dotyczących pełnomocnika, a nieunormowanych przez przepisy niniejszego kodeksu, stosuje się odpowiednio przepisy obowiązujące w postępowaniu cywilnym.
 
@@ -1166,7 +1168,7 @@ Art. 179. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnych o klauzuli tajności "zastrzeżone" lub "poufne" lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator dla dobra wymiaru sprawiedliwości zwolni te osoby od obowiązku zachowania tajemnicy, jeżeli ustawy szczególne nie stanowią inaczej. Na postanowienie w tym przedmiocie przysługuje zażalenie.
 
-§ 2. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, lekarskiej, dziennikarskiej lub statystycznej mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. W postępowaniu przygotowawczym w przedmiocie przesłuchania lub zezwolenia na przesłuchanie decyduje sąd, na posiedzeniu bez udziału stron, w terminie nie dłuższym niż 7 dni od daty doręczenia wniosku prokuratora. Na postanowienie sądu przysługuje zażalenie.
+§ 2. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, lekarskiej, dziennikarskiej lub statystycznej oraz tajemnicy Prokuratorii Generalnej, mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. W postępowaniu przygotowawczym w przedmiocie przesłuchania lub zezwolenia na przesłuchanie decyduje sąd, na posiedzeniu bez udziału stron, w terminie nie dłuższym niż 7 dni od daty doręczenia wniosku prokuratora. Na postanowienie sądu przysługuje zażalenie.
 
 § 3. Zwolnienie dziennikarza od obowiązku zachowania tajemnicy nie może dotyczyć danych umożliwiających identyfikację autora materiału prasowego, listu do redakcji lub innego materiału o tym charakterze, jak również identyfikację osób udzielających informacji opublikowanych lub przekazanych do opublikowania, jeżeli osoby te zastrzegły nieujawnianie powyższych danych.
 
