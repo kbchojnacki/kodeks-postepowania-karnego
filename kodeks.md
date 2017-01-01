@@ -770,7 +770,7 @@ Art. 123. § 1. Do biegu terminu nie wlicza się dnia, od którego liczy się da
 
 § 3. Jeżeli koniec terminu przypada na dzień uznany przez ustawę za dzień wolny od pracy, czynność można wykonać następnego dnia.
 
-Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nadane w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej, w polskim urzędzie konsularnym lub złożone przez żołnierza w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego - kapitanowi statku.
+Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nadane w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej, w polskim urzędzie konsularnym lub złożone przez żołnierza, z wyjątkiem żołnierza pełniącego terytorialną służbę wojskową dyspozycyjnie, w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego - kapitanowi statku.
 
 Art. 125. Pismo omyłkowo wniesione przed upływem terminu do niewłaściwego sądu, prokuratora, organu Policji albo innego organu postępowania przygotowawczego uważa się za wniesione z zachowaniem terminu.
 
@@ -828,7 +828,7 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Celnej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
+Art. 134. § 1. Pisma adresowane do żołnierzy, z wyjątkiem żołnierzy pełniących terytorialną służbę wojskową dyspozycyjnie, oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Celnej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
 
 § 2. Osobom pozbawionym wolności doręcza się pismo za pośrednictwem administracji odpowiedniego zakładu.
 
@@ -1722,7 +1722,7 @@ Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadze
 
 § 6. Do zatrzymania, o którym mowa w § 1, stosuje się odpowiednio art. 246.
 
-§ 7. Zarządzenia, o których mowa w § 1, wykonuje Policja lub inne organy, o których mowa w art. 312, w zakresie swych właściwości, jeżeli ustawa uprawnia je do zatrzymywania osoby. Zarządzenia dotyczące zatrzymania i przymusowego doprowadzenia żołnierza w czynnej służbie wojskowej wykonują właściwe organy wojskowe.
+§ 7. Zarządzenia, o których mowa w § 1, wykonuje Policja lub inne organy, o których mowa w art. 312, w zakresie swych właściwości, jeżeli ustawa uprawnia je do zatrzymywania osoby. Zarządzenia dotyczące zatrzymania i przymusowego doprowadzenia żołnierza w czynnej służbie wojskowej, z wyjątkiem terytorialnej służby wojskowej pełnionej dyspozycyjnie, w sprawach niezwiązanych z wykonywaniem obowiązków służbowych, wykonują właściwe organy wojskowe.
 
 Art. 248. § 1. Zatrzymanego należy natychmiast zwolnić, gdy ustanie przyczyna zatrzymania, a także jeżeli w ciągu 48 godzin od chwili zatrzymania przez uprawniony organ nie zostanie on przekazany do dyspozycji sądu wraz z wnioskiem o zastosowanie tymczasowego aresztowania; należy go także zwolnić na polecenie sądu lub prokuratora.
 
@@ -1920,7 +1920,7 @@ Art. 273. § 1. Przy odbieraniu poręczenia zawiadamia się udzielającego porę
 
 Art. 274. Jeżeli mimo poręczenia oskarżony nie stawi się na wezwanie lub w inny bezprawny sposób będzie utrudniał postępowanie, organ stosujący środek zapobiegawczy zawiadomi o tym udzielającego poręczenia, a ponadto może zawiadomić bezpośredniego przełożonego osoby, która złożyła poręczenie, i organizację społeczną, do której należy, a także statutowy organ nadrzędny nad poręczającą organizacją społeczną, jeżeli zostanie stwierdzone zaniedbanie obowiązków wynikających z poręczenia. Przed zawiadomieniem należy osobę, która złożyła poręczenie, wezwać w celu złożenia wyjaśnień.
 
-Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod dozór Policji, a oskarżonego żołnierza - pod dozór przełożonego wojskowego.
+Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod dozór Policji, a oskarżonego żołnierza, z wyjątkiem żołnierza pełniącego terytorialną służbę wojskową dyspozycyjnie - pod dozór przełożonego wojskowego.
 
 § 2. Oddany pod dozór ma obowiązek stosowania się do wymagań zawartych w postanowieniu sądu lub prokuratora. Obowiązek ten może polegać na zakazie opuszczania określonego miejsca pobytu, zgłaszaniu się do organu dozorującego w określonych odstępach czasu, zawiadamianiu go o zamierzonym wyjeździe oraz o terminie powrotu, zakazie kontaktowania się z pokrzywdzonym lub z innymi osobami, zakazie zbliżania się do określonych osób na wskazaną odległość, zakazie przebywania w określonych miejscach, a także na innych ograniczeniach swobody oskarżonego, niezbędnych do wykonywania dozoru.
 
@@ -2020,7 +2020,7 @@ Art. 287. § 1. Przepis art. 285 § 1 stosuje się odpowiednio do osoby, która 
 
 § 4. Przepisów § 1 i 2 nie stosuje się do stron, ich obrońców i pełnomocników, a w zakresie kary za niedopełnienie obowiązku wydania rzeczy - także do osób, które mogą się uchylić od złożenia zeznań.
 
-Art. 288. § 1. W razie uchybienia przez żołnierza w czynnej służbie obowiązkom określonym w art. 285 § 1 i art. 287 sąd lub prokurator występuje do dowódcy jednostki wojskowej, w której żołnierz ten pełni służbę, o pociągnięcie go do odpowiedzialności dyscyplinarnej.
+Art. 288. § 1. W razie uchybienia przez żołnierza w czynnej służbie, z wyjątkiem terytorialnej służby wojskowej pełnionej dyspozycyjnie, obowiązkom określonym w art. 285 § 1 i art. 287 sąd lub prokurator występuje do dowódcy jednostki wojskowej, w której ten żołnierz pełni służbę, o pociągnięcie go do odpowiedzialności dyscyplinarnej.
 
 § 2. Przepis § 1 stosuje się choćby za uchybienie, którego dopuścił się żołnierz przed wstąpieniem do wojska, była mu poprzednio wymierzona kara porządkowa, lecz nie została do tego czasu wykonana.
 
@@ -2978,7 +2978,7 @@ Art. 399. § 1. Jeżeli w toku rozprawy okaże się, że nie wychodząc poza gra
 
 Art. 400. § 1. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn oskarżonego stanowi wykroczenie, sąd, nie przekazując sprawy właściwemu sądowi, rozpoznaje ją w tym samym składzie, stosując w dalszym jej toku, przepisy Kodeksu postępowania w sprawach o wykroczenia.
 
-§ 2. Przepis § 1 stosuje się również w sprawach o wykroczenia popełnione przez żołnierzy w czynnej służbie wojskowej.
+§ 2. Przepis § 1 stosuje się również w sprawach o wykroczenia popełnione przez żołnierzy w czynnej służbie wojskowej, z wyjątkiem terytorialnej służby wojskowej pełnionej dyspozycyjnie.
 
 Art. 401. § 1. Przewodniczący może przerwać rozprawę główną w celu przygotowania przez strony wniosków dowodowych lub sprowadzenia dowodu albo dla wypoczynku lub z innej ważnej przyczyny.
 
@@ -6006,7 +6006,7 @@ Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje 
 
 Art. 647. § 1. Orzecznictwu sądów wojskowych podlegają sprawy:
 
-1) żołnierzy w czynnej służbie wojskowej o przestępstwa:
+1) żołnierzy w czynnej służbie wojskowej, z wyjątkiem terytorialnej służby wojskowej pełnionej dyspozycyjnie, o przestępstwa:
 
 a) określone w rozdziałach XXXIX-XLIV Kodeksu karnego,
 
