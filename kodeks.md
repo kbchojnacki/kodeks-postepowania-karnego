@@ -830,7 +830,7 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 134. § 1. Pisma adresowane do żołnierzy, z wyjątkiem żołnierzy pełniących terytorialną służbę wojskową dyspozycyjnie, oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Celnej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
+Art. 134. § 1. Pisma adresowane do żołnierzy oraz funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Celno-Skarbowej i Służby Więziennej można doręczyć adresatom za pośrednictwem ich przełożonych, przy czym wezwania przeznaczone dla żołnierzy pełniących zasadniczą służbę wojskową przesyła się do dowódcy jednostki wojskowej, w której żołnierz pełni służbę, w celu doręczenia i zarządzenia stawienia się stosownie do wezwania.
 
 § 2. Osobom pozbawionym wolności doręcza się pismo za pośrednictwem administracji odpowiedniego zakładu.
 
@@ -1486,7 +1486,7 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celne oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2014 r. poz. 243, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2016 r. poz. 1489, 1579, 1823 i 1948), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
 § 2. Postanowienie, o którym mowa w§ 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
 
@@ -2208,7 +2208,7 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 1) w których rozpoznanie w pierwszej instancji należy do właściwości sądu okręgowego;
 
-2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Celnej lub Centralnego Biura Antykorupcyjnego;
+2) o występki - gdy osobą podejrzaną jest sędzia, prokurator, funkcjonariusz Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Celno-Skarbowej lub Centralnego Biura Antykorupcyjnego;
 
 3) o występki - gdy osobą podejrzaną jest funkcjonariusz Straży Granicznej, Żandarmerii Wojskowej, finansowego organu postępowania przygotowawczego lub organu nadrzędnego nad finansowym organem postępowania przygotowawczego, w zakresie spraw należących do właściwości tych organów lub o występki popełnione przez tych funkcjonariuszy w związku z wykonywaniem czynności służbowych;
 
@@ -2236,7 +2236,7 @@ Art. 311. § 1. Śledztwo prowadzi prokurator.
 
 Art. 312. Uprawnienia Policji przysługują także:
 
-1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Służby Celnej, Centralnego Biura Antykorupcyjnego oraz Żandarmerii Wojskowej, w zakresie ich właściwości;
+1) organom Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Krajowej Administracji Skarbowej, Centralnego Biura Antykorupcyjnego oraz Żandarmerii Wojskowej, w zakresie ich właściwości;
 
 2) innym organom przewidzianym w przepisach szczególnych.
 
