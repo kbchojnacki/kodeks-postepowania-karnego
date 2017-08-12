@@ -276,10 +276,6 @@ Art. 40. § 1. Sędzia jest z mocy prawa wyłączony od udziału w sprawie, jeż
 
 § 3. Sędzia, który brał udział w wydaniu orzeczenia objętego wnioskiem o wznowienie lub zaskarżonego w trybie kasacji, nie może orzekać co do tego wniosku lub tej kasacji.
 
-Art. 40a. § 1. Sędzia wyznaczony z naruszeniem sposobu wskazanego w art. 351 ulega wyłączeniu na zgłoszony przed rozpoczęciem przewodu sądowego wniosek strony. Wniosek zgłoszony po rozpoczęciu przewodu sądowego pozostawia się bez rozpoznania.
-
-§ 2. Przed rozpoczęciem przewodu sądowego należy pouczyć obecne na rozprawie strony o możliwości złożenia wniosku, o którym mowa w § 1.
-
 Art. 41. § 1. Sędzia ulega wyłączeniu, jeżeli istnieje okoliczność tego rodzaju, że mogłaby wywołać uzasadnioną wątpliwość co do jego bezstronności w danej sprawie.
 
 § 2. Wniosek o wyłączenie sędziego, zgłoszony na podstawie § 1 po rozpoczęciu przewodu sądowego, pozostawia się bez rozpoznania, chyba że przyczyna wyłączenia powstała lub stała się stronie wiadoma dopiero po rozpoczęciu przewodu.
@@ -2744,33 +2740,7 @@ Art. 350. § 1. W sprawach, w których nie wyznaczono posiedzenia, o którym mow
 
 § 4. O terminie i miejscu rozprawy głównej zawiadamia się pokrzywdzonego.
 
-Art. 351. § 1. Sędziego albo sędziów powołanych do orzekania w sprawie wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów danego sądu lub wydziału. Odstępstwo od tej kolejności jest dopuszczalne tylko z powodu choroby sędziego lub z innej ważnej przyczyny, co należy zaznaczyć w zarządzeniu o wyznaczeniu rozprawy.
-
-§ 2. Gdy w akcie oskarżenia zarzuca się popełnienie zbrodni zagrożonej karą 25 lat pozbawienia wolności albo dożywotniego pozbawienia wolności, wyznaczenia składu orzekającego dokonuje się na wniosek prokuratora lub obrońcy w drodze losowania, przy którym mają oni prawo być obecni. Prokurator może złożyć wniosek nie później niż w ciągu 7 dni po wniesieniu do sądu aktu oskarżenia, a obrońca w ciągu 7 dni od dnia doręczenia mu odpisu aktu oskarżenia.
-
-§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, szczegółowe zasady wyznaczania i losowania składu orzekającego, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału.
-
-Art. 351. § 1. Sędziego powołanego do orzekania w sprawie w składzie jednoosobowym albo sędziego sprawozdawcę wyznacza się w kolejności według wpływu sprawy oraz jawnej dla stron listy sędziów orzekających w danym sądzie lub wydziale. Odstępstwo od tej kolejności jest dopuszczalne tylko w formie pominięcia sędziego z powodu jego dłuższej choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych, bądź też ważnej przyczyny wynikającej z organizacji pracy w sądzie, co należy zaznaczyć w zarządzeniu o wyznaczeniu sędziego albo członków składu orzekającego.
-
-§ 2. Jeżeli do orzekania w sprawie należy powołać więcej niż jednego sędziego, kolejnego albo kolejnych sędziów wyznacza się w drodze losowania. Sędzia wyznaczony w drodze losowania podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie niniejszego paragrafu, aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1.
-
-§ 3. Gdy w akcie oskarżenia zarzuca się popełnienie zbrodni zagrożonej karą 25 lat pozbawienia wolności albo dożywotniego pozbawienia wolności, wyznaczenia składu orzekającego dokonuje się na wniosek prokuratora lub obrońcy w drodze losowania. Sędzia wyznaczony w drodze losowania podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie niniejszego paragrafu aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1. Prokurator może złożyć wniosek w akcie oskarżenia, a obrońca w ciągu 3 dni od dnia doręczenia mu odpisu aktu oskarżenia.
-
-§ 4. Jeżeli sędzia wyznaczony w myśl przepisów § 1-3 nie może orzekać w sprawie z powodu przeszkody procesowej, przeszkody wynikającej z przepisów prawa o ustroju sądów, jego długotrwałej choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych, do orzekania w sprawie w jego miejsce wyznacza się innego sędziego w drodze losowania.
-
-§ 5. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 1 podlega z tego powodu jednokrotnemu pominięciu w kolejności wyznaczania do orzekania w trybie § 1. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 2 podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie § 4 w celu zastąpienia sędziego wyznaczonego w myśl § 2 aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1. W wypadku wskazanym w § 4 sędzia wyznaczony do orzekania w sprawie w miejsce sędziego wyznaczonego w myśl § 3 podlega wyłączeniu od udziału w kolejnych losowaniach przeprowadzanych w trybie § 4 w celu zastąpienia sędziego wyznaczonego w myśl § 3 aż do wyboru w tej drodze wszystkich pozostałych sędziów z listy, o której mowa w § 1.
-
-§ 6. Jeżeli po wyznaczeniu składu orzekającego w myśl art. 349 § 1 albo art. 350 § 1 sprawa, zgodnie z przepisami postępowania, ma być rozpoznana w składzie złożonym z większej liczby sędziów, do orzekania w tej sprawie wyznacza się sędziego lub sędziów w drodze losowania. W takim wypadku sędzia wyznaczony do orzekania w sprawie podlega z tego powodu jednokrotnemu pominięciu w kolejności wyznaczania do orzekania w trybie § 1.
-
-§ 7. Od udziału w losowaniach wskazanych w § 2-6 wyłączeni są sędziowie, o których mowa w § 1 zdanie drugie.
-
-§ 8. Minister Sprawiedliwości określi, w drodze rozporządzenia:
-
-1) tryb wyznaczania i losowania składu orzekającego, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału oraz zapewnienia obiektywizmu przy przeprowadzaniu losowania, w szczególności poprzez udział w tej czynności osób niemających interesu prawnego ani faktycznego w wyniku losowania, możliwość wyznaczania i losowania składu orzekającego przy użyciu systemu informatycznego oraz możliwość rejestrowania obrazu albo obrazu i dźwięku z przebiegu losowania, warunki tego rejestrowania oraz przechowywania i udostępniania zapisów nagrań;
-
-2) warunki uznania choroby lub innej usprawiedliwionej niemożności wykonywania obowiązków służbowych za dłuższą lub długotrwałą oraz ważne przyczyny wynikające z organizacji pracy w sądzie dopuszczające pominięcie sędziego do orzekania w sprawie, mając na uwadze konieczność zapewnienia prawidłowego toku postępowania oraz prawidłowego wyznaczania sędziego do orzekania w sprawie.
-
-§ 9. Przepisy § 1-8 stosuje się do sędziów sądów powszechnych i wojskowych.
+Art. 351. (uchylony)
 
 Art. 352. Przewodniczący składu orzekającego po rozważeniu wniosków stron albo sąd z urzędu dopuszcza dowody, a przewodniczący zarządza ich sprowadzenie na rozprawę. Przepis art. 368 stosuje się odpowiednio.
 
@@ -3304,8 +3274,6 @@ Art. 439. § 1. Niezależnie od granic zaskarżenia i podniesionych zarzutów or
 
 1) w wydaniu orzeczenia brała udział osoba nieuprawniona lub niezdolna do orzekania bądź podlegająca wyłączeniu na podstawie art. 40;
 
-1a) w wydaniu orzeczenia brał udział sędzia lub sędziowie wyznaczeni z pominięciem sposobu wskazanego w art. 351, co do których nie uwzględniono wniosku o wyłączenie złożonego zgodnie z art. 40a;
-
 2) sąd był nienależycie obsadzony lub którykolwiek z jego członków nie był obecny na całej rozprawie;
 
 3) sąd powszechny orzekł w sprawie należącej do właściwości sądu szczególnego albo sąd szczególny orzekł w sprawie należącej do właściwości sądu powszechnego;
@@ -3652,7 +3620,7 @@ Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręc
 
 § 2. (uchylony)
 
-§ 3. Sąd przystępuje niezwłocznie do rozpoznania sprawy. Przepisów art. 339 § 1 pkt 1 i 2, art. 351 § 1 oraz art. 353 nie stosuje się.
+§ 3. Sąd przystępuje niezwłocznie do rozpoznania sprawy. Przepisów art. 339 § 1 pkt 1 i 2 oraz art. 353 nie stosuje się.
 
 § 4. (uchylony)
 
