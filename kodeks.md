@@ -1190,7 +1190,7 @@ Art. 179. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 § 2. Zwolnienia wolno odmówić tylko wtedy, gdyby złożenie zeznania wyrządzić mogło poważną szkodę państwu.
 
-§ 3. Sąd lub prokurator może zwrócić się do właściwego naczelnego organu administracji rządowej o zwolnienie świadka od obowiązku zachowania tajemnicy.
+§ 3. Sąd lub prokurator może zwrócić się do właściwego naczelnego organu administracji rządowej o zwolnienie świadka od obowiązku zachowania tajemnicy, jeżeli ustawy szczególne nie stanowią inaczej.
 
 Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnych o klauzuli tajności "zastrzeżone" lub "poufne" lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator dla dobra wymiaru sprawiedliwości zwolni te osoby od obowiązku zachowania tajemnicy, jeżeli ustawy szczególne nie stanowią inaczej. Na postanowienie w tym przedmiocie przysługuje zażalenie.
 
