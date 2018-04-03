@@ -276,7 +276,7 @@ Art. 40. § 1. Sędzia jest z mocy prawa wyłączony od udziału w sprawie, jeż
 
 § 2. Powody wyłączenia trwają mimo ustania uzasadniającego je małżeństwa, wspólnego pożycia, przysposobienia, opieki lub kurateli.
 
-§ 3. Sędzia, który brał udział w wydaniu orzeczenia objętego wnioskiem o wznowienie lub zaskarżonego w trybie kasacji, nie może orzekać co do tego wniosku lub tej kasacji.
+§ 3. Sędzia, który brał udział w wydaniu orzeczenia objętego wnioskiem o wznowienie, zaskarżonego w trybie kasacji lub objętego skargą nadzwyczajną, nie może orzekać co do tego wniosku, kasacji lub skargi.
 
 Art. 41. § 1. Sędzia ulega wyłączeniu, jeżeli istnieje okoliczność tego rodzaju, że mogłaby wywołać uzasadnioną wątpliwość co do jego bezstronności w danej sprawie.
 
@@ -6426,7 +6426,7 @@ Art. 652. W sprawach podlegających orzecznictwu sądów wojskowych orzekają st
 
 2) wojskowy sąd okręgowy;
 
-3) Sąd Najwyższy - Izba Wojskowa.
+3) Sąd Najwyższy.
 
 Art. 653. § 1. Wojskowy sąd garnizonowy orzeka w pierwszej instancji we wszystkich sprawach, z wyjątkiem spraw przekazanych ustawą do właściwości innego sądu.
 
@@ -6452,7 +6452,7 @@ Art. 654. § 1. Wojskowy sąd okręgowy orzeka w pierwszej instancji w sprawach 
 
 § 5. Wojskowy sąd okręgowy ma poza tym uprawnienia i obowiązki procesowe, które w postępowaniu przed sądami powszechnymi przysługują sądowi okręgowemu.
 
-Art. 655. § 1. Sąd Najwyższy - Izba Wojskowa rozpoznaje:
+Art. 655. § 1. Sąd Najwyższy rozpoznaje:
 
 1) środki odwoławcze od orzeczeń i zarządzeń wydanych w pierwszej instancji w wojskowym sądzie okręgowym;
 
@@ -6462,7 +6462,7 @@ Art. 655. § 1. Sąd Najwyższy - Izba Wojskowa rozpoznaje:
 
 4) inne sprawy przekazane przez ustawę Sądowi Najwyższemu.
 
-§ 2. Przepisy art. 39 i art. 439 § 1 pkt 3 stosuje się odpowiednio do orzeczeń Izby Wojskowej i Izby Karnej Sądu Najwyższego. W wypadku określonym w art. 439 § 1 pkt 3 rozstrzyga Sąd Najwyższy w tej spośród Izb, której orzeczenia środek zaskarżenia dotyczy.
+§ 2. Przepisy art. 39 i art. 439 § 1 pkt 3 stosuje się odpowiednio do orzeczeń Sądu Najwyższego w zakresie spraw podlegających orzecznictwu sądów wojskowych.
 
 Art. 656. § 1. W sprawie dwu lub więcej oskarżonych, należącej do właściwości sądów wojskowych tego samego rzędu, orzeka sąd wojskowy właściwy dla oskarżonego o przestępstwo zagrożone karą najsurowszą. W razie niemożności ustalenia w ten sposób właściwości, sprawę rozpoznaje sąd wojskowy, na którego obszarze działania najpierw wszczęto postępowanie.
 
@@ -6556,9 +6556,9 @@ Art. 671a. (uchylony)
 
 Art. 672. Sąd wojskowy pierwszej instancji sporządza uzasadnienie wyroku z urzędu; nie dotyczy to wyroku uwzględniającego wnioski, o których mowa w art. 335 § 1 lub 2 oraz art. 387.
 
-Art. 672a. Kasację, o której mowa w art. 521, do Izby Wojskowej Sądu Najwyższego może wnieść również Zastępca Prokuratora Generalnego do Spraw Wojskowych.
+Art. 672a. (uchylony)
 
-Art. 673. W kwestii wznowienia postępowania orzeka w składzie trzech sędziów wojskowy sąd okręgowy, a w sprawach zakończonych orzeczeniem tego sądu lub Sądu Najwyższego - Izba Wojskowa Sądu Najwyższego.
+Art. 673. W kwestii wznowienia postępowania orzeka w składzie trzech sędziów wojskowy sąd okręgowy, a w sprawach zakończonych orzeczeniem tego sądu lub Sądu Najwyższego - Sąd Najwyższy.
 
 ## Rozdział 75
 
