@@ -1,4 +1,4 @@
-# DU/2017/1904
+# DU/2018/1987
 
 ## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
@@ -127,6 +127,8 @@ Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika s
 Art. 21. § 1. O ukończeniu postępowania toczącego się z urzędu przeciw osobom zatrudnionym w instytucjach państwowych, samorządowych i społecznych, uczniom i słuchaczom szkół oraz żołnierzom należy bezzwłocznie zawiadomić przełożonych tych osób.
 
 § 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym, a o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 - jeżeli wymaga tego ważny interes publiczny.
+
+§ 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym. W odniesieniu do wszczęcia postępowania przeciw komornikom sądowym, asesorom komorniczym i aplikantom komorniczym prokurator zawiadamia Ministra Sprawiedliwości, prezesa sądu apelacyjnego oraz prezesa sądu rejonowego właściwych ze względu na siedzibę kancelarii komorniczej. Prokurator zawiadamia o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 - jeżeli wymaga tego ważny interes publiczny.
 
 Art. 22. § 1. Jeżeli zachodzi długotrwała przeszkoda uniemożliwiająca prowadzenie postępowania, a w szczególności jeżeli nie można ująć oskarżonego albo nie może on brać udziału w postępowaniu z powodu choroby psychicznej lub innej ciężkiej choroby, postępowanie zawiesza się na czas trwania przeszkody.
 
@@ -418,7 +420,7 @@ Art. 61. § 1. W razie śmierci oskarżyciela prywatnego postępowanie zawiesza 
 
 ## Rozdział 7
 
-(zawierający art. 62-70 - uchylony)
+## (zawierający art. 62-70 - uchylony)
 
 ## Rozdział 8
 
@@ -470,7 +472,7 @@ Art. 76. Jeżeli oskarżony jest nieletni lub ubezwłasnowolniony, jego przedsta
 
 Art. 77. Oskarżony może mieć jednocześnie nie więcej niż trzech obrońców.
 
-Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
+Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez oskarżonego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2017 r. poz. 2030 oraz z 2018 r. poz. 1467).
 
 § 1a. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony żąda wyznaczenia obrońcy z urzędu w celu dokonania określonej czynności procesowej.
 
@@ -834,7 +836,7 @@ Art. 129. § 1. W wezwaniu należy oznaczyć organ wysyłający oraz podać, w j
 
 Art. 130. Pisma doręcza się za pokwitowaniem odbioru. Odbierający potwierdza odbiór swym czytelnym podpisem zawierającym imię i nazwisko na zwrotnym pokwitowaniu, na którym doręczający potwierdza swym podpisem sposób doręczenia.
 
-Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2017 r. poz. 1481) albo pracownika organu wysyłającego, a w razie niezbędnej konieczności przez Policję.
+Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2017 r. poz. 1481 oraz z 2018 r. poz. 106, 138, 650, 1118 i 1629) albo pracownika organu wysyłającego, a w razie niezbędnej konieczności przez Policję.
 
 § 2. Jeżeli w sprawie ustalono tylu pokrzywdzonych, że ich indywidualne zawiadomienie o przysługujących im uprawnieniach spowodowałoby poważne utrudnienie w prowadzeniu postępowania, zawiadamia się ich poprzez ogłoszenie w prasie, radiu lub telewizji.
 
@@ -1202,7 +1204,7 @@ Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 § 5. Odmowa przez dziennikarza ujawnienia danych, o których mowa w § 3, nie uchyla jego odpowiedzialności za przestępstwo, którego dopuścił się publikując informację.
 
-Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2017 r. poz. 125 i 767), art. 14 ust. 2 pkt 3 lub art. 14 ust. 3 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2017 r. poz. 1318 i 1524), w przewidzianym przez te ustawy zakresie i przy braku wskazanego w nich sprzeciwu.
+Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2018 r. poz. 617, z późn. zm.), art. 14 ust. 2 pkt 3 lub art. 14 ust. 3 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2017 r. poz. 1318 i 1524 oraz z 2018 r. poz. 1115 i 1515), w przewidzianym przez te ustawy zakresie i przy braku wskazanego w nich sprzeciwu.
 
 § 1a. Jeżeli zwolnienie z tajemnicy nastąpiło na podstawie i na zasadach, o których mowa w § 1 zdanie drugie, okoliczności objęte tajemnicą, które zostały ujawnione na rozprawie z wyłączeniem jawności, mogą być rozpowszechniane publicznie przez osobę, której zgoda była wymagana do zwolnienia z tej tajemnicy.
 
@@ -1398,7 +1400,7 @@ Art. 203. § 1. W razie zgłoszenia przez biegłych takiej konieczności, badani
 
 § 2. O potrzebie obserwacji w zakładzie leczniczym orzeka sąd, określając miejsce i czas trwania obserwacji. W postępowaniu przygotowawczym sąd orzeka na wniosek prokuratora. Przepisy art. 156 § 5a oraz art. 249 § 3 i 5 stosuje się odpowiednio.
 
-§ 3. Obserwacja w zakładzie leczniczym nie powinna trwać dłużej niż 4 tygodnie; na wniosek zakładu sąd może przedłużyć ten termin na czas określony, niezbędny do zakończenia obserwacji; łączny czas trwania obserwacji w danej sprawie nie może przekroczyć 8 tygodni. O zakończeniu obserwacji biegli niezwłocznie zawiadamiają sąd.
+§ 3. Obserwacja w zakładzie leczniczym nie powinna trwać dłużej niż 4 tygodnie; na wniosek zakładu sąd może prze-dłużyć ten termin na czas określony, niezbędny do zakończenia obserwacji; łączny czas trwania obserwacji w danej sprawie nie może przekroczyć 8 tygodni. O zakończeniu obserwacji biegli niezwłocznie zawiadamiają sąd.
 
 § 4. Na postanowienia, o których mowa w § 2 i 3, przysługuje zażalenie. Sąd rozpoznaje zażalenie niezwłocznie.
 
@@ -1518,7 +1520,7 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2016 r. poz. 1489, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2017 r. poz. 1907, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
 § 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
 
@@ -1678,7 +1680,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 18) stręczycielstwa, kuplerstwa i sutenerstwa;
 
-19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2016 r. poz. 1137, z późn. zm.) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708), zwanego dalej "Statutem".
+19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2018 r. poz. 1600) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708), zwanego dalej "Statutem".
 
 § 3a. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne również w celu ujawnienia mienia zagrożonego przepadkiem, o którym mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego.
 
@@ -2118,7 +2120,7 @@ Art. 292. § 1. Zabezpieczenie następuje w sposób wskazany w przepisach Kodeks
 
 § 3. Przepis art. 232 stosuje się odpowiednio.
 
-Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 § 1, może nastąpić również przez ustanowienie przymusowego zarządu przedsiębiorstwa i wyznaczenie zarządcy. W postanowieniu określa się przedsiębiorstwo lub jego zorganizowaną część oraz wskazuje się zarządcę spośród osób posiadających licencję doradcy restrukturyzacyjnego, o której mowa w ustawie z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego (Dz. U. z 2016 r. poz. 883).
+Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 § 1, może nastąpić również przez ustanowienie przymusowego zarządu przedsiębiorstwa i wyznaczenie zarządcy. W postanowieniu określa się przedsiębiorstwo lub jego zorganizowaną część oraz wskazuje się zarządcę spośród osób posiadających licencję doradcy restrukturyzacyjnego, o której mowa w ustawie z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego (Dz. U. z 2016 r. poz. 883 oraz z 2018 r. poz. 398).
 
 § 2. W postępowaniu przygotowawczym postanowienie o zabezpieczeniu przez ustanowienie przymusowego zarządu wydaje prokurator. Postanowienie podlega zatwierdzeniu przez sąd.
 
@@ -2138,7 +2140,7 @@ Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 
 
 § 10. Na postanowienie w przedmiocie wyłączenia określonych składników majątku lub praw majątkowych z zabezpieczenia stronom, pokrzywdzonemu oraz właścicielowi lub innej osobie kierującej przedsiębiorstwem w jego imieniu przysługuje zażalenie.
 
-Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2016 r. poz. 1541 oraz z 2017 r. poz. 724 i 933), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
+Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2018 r. poz. 703 i 1277), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
 
 Art. 293. § 1. Postanowienie o zabezpieczeniu majątkowym wydaje sąd, a w postępowaniu przygotowawczym prokurator.
 
@@ -2630,9 +2632,7 @@ Art. 339. § 1. Prezes sądu kieruje sprawę na posiedzenie, jeżeli:
 
 2) umorzenia postępowania z powodu oczywistego braku faktycznych podstaw oskarżenia;
 
-3) wydania postanowienia o niewłaściwości sądu lub o zmianie wskazanego w akcie oskarżenia trybu postępowania;
-
-3a) zwrotu sprawy prokuratorowi w celu usunięcia istotnych braków postępowania przygotowawczego;
+3) wydania postanowienia o niewłaściwości sądu lub o zmianie wskazanego w akcie oskarżenia trybu postępowania; 3a) zwrotu sprawy prokuratorowi w celu usunięcia istotnych braków postępowania przygotowawczego;
 
 4) (uchylony)
 
@@ -3010,7 +3010,7 @@ Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukani
 
 § 4. Wolno odczytywać na rozprawie protokoły zeznań świadka przesłuchanego w warunkach określonych w art. 184. Rozprawa jest wówczas niejawna; przepisu art. 361 § 1 nie stosuje się.
 
-Art. 393a. Wwarunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
+Art. 393a. W warunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
 
 Art. 394. § 1. Dane dotyczące osoby oskarżonego oraz wyniki wywiadu środowiskowego uznaje się za ujawnione bez odczytywania. Należy je jednak odczytać na żądanie oskarżonego lub obrońcy.
 
@@ -3152,7 +3152,7 @@ Art. 418. § 1. Po podpisaniu wyroku przewodniczący ogłasza go publicznie; w c
 
 § 3. Po ogłoszeniu przewodniczący lub jeden z członków składu orzekającego podaje ustnie najważniejsze powody wyroku.
 
-Art. 418a. Wwypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole lub notatce urzędowej z posiedzenia.
+Art. 418a. W wypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole lub notatce urzędowej z posiedzenia.
 
 Art. 419. § 1. Niestawiennictwo stron, ich obrońców i pełnomocników nie stoi na przeszkodzie ogłoszeniu wyroku.
 
@@ -3462,13 +3462,13 @@ Art. 467. § 1. Przepisy rozdziału niniejszego stosuje się odpowiednio do prze
 
 ## Rozdział 51
 
-(zawierający art. 468-484 - uchylony)
+## (zawierający art. 468-484 - uchylony)
 
 ## Rozdział 52
 
 ## Postępowanie w sprawach z oskarżenia prywatnego
 
-Art. 485. Wsprawach z oskarżenia prywatnego stosuje się przepisy o postępowaniu zwyczajnym, z zachowaniem przepisów niniejszego rozdziału.
+Art. 485. W sprawach z oskarżenia prywatnego stosuje się przepisy o postępowaniu zwyczajnym, z zachowaniem przepisów niniejszego rozdziału.
 
 Art. 486. (uchylony)
 
@@ -3586,7 +3586,7 @@ Art. 507. Wyrok nakazowy, od którego nie wniesiono sprzeciwu lub sprzeciw cofni
 
 ## Rozdział 54
 
-(zawierający art. 508-517 - uchylony)
+## (zawierający art. 508-517 - uchylony)
 
 ## Rozdział 54a
 
@@ -3596,9 +3596,7 @@ Art. 517a. § 1. W postępowaniu przyspieszonym stosuje się przepisy o postępo
 
 § 2. Niestawiennictwo oskarżyciela publicznego nie tamuje toku rozprawy ani posiedzenia. Jeżeli w rozprawie nie bierze udziału oskarżyciel publiczny, zarzuty oskarżenia odczytuje protokolant.
 
-Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy, w których prowadzi się dochodzenie, jeżeli sprawca został ujęty na gorącym uczynku popełnienia przestępstwa lub bezpośrednio potem, zatrzymany oraz
-
-w ciągu 48 godzin doprowadzony przez Policję i przekazany do dyspozycji sądu wraz z wnioskiem o rozpoznanie sprawy w postępowaniu przyspieszonym, zwanym dalej "wnioskiem o rozpoznanie sprawy".
+Art. 517b. § 1. W postępowaniu przyspieszonym mogą być rozpoznawane sprawy, w których prowadzi się dochodzenie, jeżeli sprawca został ujęty na gorącym uczynku popełnienia przestępstwa lub bezpośrednio potem, zatrzymany oraz w ciągu 48 godzin doprowadzony przez Policję i przekazany do dyspozycji sądu wraz z wnioskiem o rozpoznanie sprawy w postępowaniu przyspieszonym, zwanym dalej "wnioskiem o rozpoznanie sprawy".
 
 § 2. Postępowanie przyspieszone toczy się w trybie publicznoskargowym także o przestępstwa ścigane z oskarżenia prywatnego, jeżeli miały one charakter chuligański.
 
@@ -4092,7 +4090,7 @@ Art. 579. § 1. Nie podlegają orzecznictwu polskich sądów karnych w zakresie 
 
 2) osoby zrównane z nimi na podstawie umów lub powszechnie uznanych zwyczajów międzynarodowych.
 
-§ 2. Kierownik urzędu konsularnego oraz inni urzędnicy konsularni państw obcych podlegają zatrzymaniu lub tymczasowemu aresztowaniu jedynie w razie zarzutu popełnienia zbrodni. O ich zatrzymaniu lub tymczasowym aresztowaniu zawiadamia się niezwłocznie Ministra Spraw Zagranicznych .
+§ 2. Kierownik urzędu konsularnego oraz inni urzędnicy konsularni państw obcych podlegają zatrzymaniu lub tymczasowemu aresztowaniu jedynie w razie zarzutu popełnienia zbrodni. O ich zatrzymaniu lub tymczasowym aresztowaniu zawiadamia się niezwłocznie Ministra Spraw Zagranicznych.
 
 § 3. Poza wypadkiem określonym w § 2 osoby te mogą być pozbawione wolności tylko w wykonaniu prawomocnego wyroku sądu polskiego.
 
@@ -5584,7 +5582,7 @@ Art. 611 fy. § 1. Sąd może zawiesić postępowanie w przedmiocie wykonania or
 
 4) uzna za niezbędne przetłumaczenie orzeczenia na język polski.
 
-§ 2. Na postanowienie w przedmiocie zawieszenia postępowania zażalenie przysługuje stronom oraz osobie trzeciej, o której mowa w art. 611 fx § 1. Sąd, który wydał postanowienie, powiadamia właściwy sąd lub inny organ państwa wydania orzeczenia o zawieszeniu postępowania i jego przyczynach.
+§ 2. Na postanowienie w przedmiocie zawieszenia postępowania zażalenie przysługuje stronom oraz osobie trzeciej, o której mowa w art. 61 1 fx § 1. Sąd, który wydał postanowienie, powiadamia właściwy sąd lub inny organ państwa wydania orzeczenia o zawieszeniu postępowania i jego przyczynach.
 
 § 3. W razie zawieszenia postępowania sąd z urzędu może zabezpieczyć wykonanie orzeczenia. Przepisy o zabezpieczeniu majątkowym na mieniu oskarżonego stosuje się odpowiednio.
 
@@ -6266,7 +6264,7 @@ Art. 621. § 1. Oskarżyciel prywatny składa przy akcie oskarżenia lub wraz z 
 
 § 2. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość zryczałtowanej równowartości wydatków, mając na uwadze przeciętne koszty postępowania oraz zasadę dostępu do sądu.
 
-Art. 622. Wpostępowaniu z oskarżenia prywatnego w razie pojednania się stron przed wszczęciem przewodu sądowego, warunkowego umorzenia postępowania, umorzenia postępowania z powodu niepoczytalności sprawcy lub znikomej społecznej szkodliwości czynu albo z powodu stwierdzenia w zarzucanym czynie znamion przestępstwa ściganego z urzędu, zmiany trybu ścigania z powodu przyłączenia się prokuratora do postępowania wszczętego przez oskarżyciela prywatnego i zakończenia tego postępowania w trybie publicznoskargowym - prezes sądu lub referendarz sądowy zarządza zwrot uiszczonych przez oskarżyciela prywatnego zryczałtowanych wydatków w całości, a w połowie - w razie pojednania się stron po rozpoczęciu przewodu sądowego.
+Art. 622. W postępowaniu z oskarżenia prywatnego w razie pojednania się stron przed wszczęciem przewodu sądowego, warunkowego umorzenia postępowania, umorzenia postępowania z powodu niepoczytalności sprawcy lub znikomej społecznej szkodliwości czynu albo z powodu stwierdzenia w zarzucanym czynie znamion przestępstwa ściganego z urzędu, zmiany trybu ścigania z powodu przyłączenia się prokuratora do postępowania wszczętego przez oskarżyciela prywatnego i zakończenia tego postępowania w trybie publicznoskargowym - prezes sądu lub referendarz sądowy zarządza zwrot uiszczonych przez oskarżyciela prywatnego zryczałtowanych wydatków w całości, a w połowie - w razie pojednania się stron po rozpoczęciu przewodu sądowego.
 
 ## Rozdział 69
 
@@ -6354,7 +6352,7 @@ Art. 641. Prawo do ściągnięcia zasądzonych kosztów procesu przedawnia się 
 
 ## Rozdział 71
 
-(zawierający art. 642-645 - uchylony)
+## (zawierający art. 642-645 - uchylony)
 
 ## Dział XV
 
@@ -6364,7 +6362,7 @@ Art. 641. Prawo do ściągnięcia zasądzonych kosztów procesu przedawnia się 
 
 ## Przepisy ogólne
 
-Art. 646. Wsprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu prywatnoskargowym, nakazowym i przyspieszonym. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
+Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu prywatnoskargowym, nakazowym i przyspieszonym. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
 
 Art. 647. § 1. Orzecznictwu sądów wojskowych podlegają sprawy:
 
@@ -6562,4 +6560,4 @@ Art. 673. W kwestii wznowienia postępowania orzeka w składzie trzech sędziów
 
 ## Rozdział 75
 
-(zawierający art. 674-682 - uchylony)
+## (zawierający art. 674-682 - uchylony)
