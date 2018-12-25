@@ -1570,7 +1570,7 @@ Art. 225. § 1. Jeżeli kierownik instytucji państwowej lub samorządowej albo 
 
 Art. 226. W kwestii wykorzystania dokumentów zawierających informacje niejawne lub tajemnicę zawodową, jako dowodów w postępowaniu karnym, stosuje się odpowiednio zakazy i ograniczenia określone w art. 178-181. Jednakże w postępowaniu przygotowawczym o wykorzystaniu, jako dowodów, dokumentów zawierających tajemnicę lekarską decyduje prokurator.
 
-Art. 227. Przeszukanie lub zatrzymanie rzeczy powinno być dokonane zgodnie z celem tej czynności, z zachowaniem umiaru i poszanowania godności osób, których ta czynność dotyczy, oraz bez wyrządzania niepotrzebnych szkód i dolegliwości.
+Art. 227. Przeszukanie lub zatrzymanie rzeczy powinno być dokonane zgodnie z celem tej czynności, z zachowaniem umiaru, oraz w granicach niezbędnych dla osiągnięcia celu tych czynności przy zachowaniu należytej staranności, w poszanowaniu prywatności i godności osób, których ta czynność dotyczy, oraz bez wyrządzania niepotrzebnych szkód i dolegliwości.
 
 Art. 228. § 1. Przedmioty wydane lub znalezione w czasie przeszukania należy po dokonaniu oględzin, sporządzeniu spisu i opisu zabrać albo oddać na przechowanie osobie godnej zaufania z zaznaczeniem obowiązku przedstawienia na każde żądanie organu prowadzącego postępowanie.
 
