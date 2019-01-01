@@ -126,8 +126,6 @@ Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika s
 
 Art. 21. § 1. O ukończeniu postępowania toczącego się z urzędu przeciw osobom zatrudnionym w instytucjach państwowych, samorządowych i społecznych, uczniom i słuchaczom szkół oraz żołnierzom należy bezzwłocznie zawiadomić przełożonych tych osób.
 
-§ 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym, a o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 - jeżeli wymaga tego ważny interes publiczny.
-
 § 2. Prokurator zawiadamia również o wszczęciu postępowania przeciw funkcjonariuszom publicznym. W odniesieniu do wszczęcia postępowania przeciw komornikom sądowym, asesorom komorniczym i aplikantom komorniczym prokurator zawiadamia Ministra Sprawiedliwości, prezesa sądu apelacyjnego oraz prezesa sądu rejonowego właściwych ze względu na siedzibę kancelarii komorniczej. Prokurator zawiadamia o wszczęciu postępowania przeciw innym osobom, o których mowa w § 1 - jeżeli wymaga tego ważny interes publiczny.
 
 Art. 22. § 1. Jeżeli zachodzi długotrwała przeszkoda uniemożliwiająca prowadzenie postępowania, a w szczególności jeżeli nie można ująć oskarżonego albo nie może on brać udziału w postępowaniu z powodu choroby psychicznej lub innej ciężkiej choroby, postępowanie zawiesza się na czas trwania przeszkody.
