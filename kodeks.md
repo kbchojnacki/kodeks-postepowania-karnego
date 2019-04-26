@@ -6228,6 +6228,12 @@ Art. 618f. § 1. Biegłemu i specjaliście niebędącemu funkcjonariuszem organ�
 
 § 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, stawki wynagrodzenia biegłych za wykonaną pracę oraz taryfy zryczałtowane, o których mowa w § 3, mając na uwadze nakład pracy i kwalifikacje biegłego oraz poziom wynagrodzeń uzyskiwanych przez pracowników wykonujących podobne zawody, stopień złożoności problemu będącego przedmiotem opinii oraz warunki, w jakich opracowano opinię, a także sposób dokumentowania wydatków niezbędnych dla wydania opinii.
 
+Art. 618 fa. § 1. W wyjątkowych wypadkach organ procesowy może postanowić o wypłacie biegłemu przed sporządzeniem opinii, jednorazowo lub w ratach, określonej kwoty pieniężnej na poczet wynagrodzenia, jeżeli jest to uzasadnione szczególną czasochłonnością czynności niezbędnych do wydania opinii lub innymi szczególnymi okolicznościami.
+
+§ 2. Na postanowienie w przedmiocie wypłaty na poczet wynagrodzenia zażalenie nie przysługuje.
+
+§ 3. Biegły ma obowiązek zwrotu wypłaconej mu kwoty, w zakresie w jakim przewyższa ona kwotę ostatecznie przyznanego mu wynagrodzenia, a w wypadkach określonych w art. 618f § 4a i 4b biegły ma obowiązek zwrotu całej wypłaconej mu kwoty, jeżeli wynagrodzenie mu nie przysługuje albo od przyznania wynagrodzenia odstąpiono.
+
 Art. 618g. Do biegłego, tłumacza i specjalisty niebędącego funkcjonariuszem organów procesowych powołanych przez sąd lub organ postępowania przygotowawczego stosuje się odpowiednio art. 618a. Dotyczy to również sytuacji, gdy sąd lub organ postępowania przygotowawczego nie skorzystał z usług takiego biegłego, tłumacza lub specjalisty.
 
 Art. 618h. § 1. Biegłemu, tłumaczowi i specjaliście niebędącemu funkcjonariuszem organów procesowych wezwanym przez sąd lub organ prowadzący postępowanie przygotowawcze, w razie nieskorzystania z ich usług, przysługuje zwrot utraconego zarobku lub dochodu.
