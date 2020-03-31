@@ -1670,6 +1670,12 @@ Art. 232a. § 1. Przedmioty i substancje stwarzające niebezpieczeństwo dla ży
 
 § 5. Rada Ministrów określi, w drodze rozporządzenia, podmioty uprawnione do przechowywania oraz zniszczenia przedmiotów i substancji, o których mowa w § 1, oraz ich próbek, szczegółowe warunki, sposób oraz miejsca ich przechowywania, a także warunki i sposób ich zniszczenia, mając na uwadze potrzebę zapewnienia prawidłowego toku postępowania i jego koszty.
 
+Art. 232b. § 1. W stanie zagrożenia epidemicznego lub stanie epidemii zajęte przedmioty mające znaczenie dla zdrowia lub bezpieczeństwa publicznego, można nieodpłatnie przekazać podmiotom leczniczym, Państwowej Straży Pożarnej, Siłom Zbrojnym Rzeczypospolitej Polskiej, Policji, Straży Granicznej oraz instytucjom państwowym i samorządowym. Art. 192 Kodeksu karnego wykonawczego stosuje się odpowiednio.
+
+§ 2. Postanowienie o nieodpłatnym przekazaniu przedmiotów wydaje w postępowaniu przygotowawczym prokurator, a po wniesieniu aktu oskarżenia sąd właściwy do rozpoznania sprawy.
+
+§ 3. Na postanowienie, o którym mowa w ust. 2, przysługuje zażalenie. Wniesienie zażalenia nie wstrzymuje wykonania zaskarżonego postanowienia.
+
 Art. 233. Oddając na przechowanie krajowe środki płatnicze lub wartości dewizowe, organ, przekazując je, określa charakter depozytu i sposób rozporządzenia oddanymi na przechowanie wartościami.
 
 Art. 234. Rozporządzenia przedmiotem dokonane po jego odebraniu lub zabezpieczeniu są bezskuteczne w stosunku do Skarbu Państwa.
@@ -1932,6 +1938,8 @@ Art. 258. § 1. Tymczasowe aresztowanie i pozostałe środki zapobiegawcze możn
 
 § 4. Decydując o zastosowaniu określonego środka zapobiegawczego, uwzględnia się rodzaj i charakter obaw wskazanych w § 1-3, przyjętych za podstawę stosowania danego środka oraz nasilenie ich zagrożenia dla prawidłowego przebiegu postępowania w określonym jego stadium.
 
+Art. 258a. Jeżeli oskarżony uniemożliwia lub utrudnia wykonywanie zastosowanego wobec niego środka zapobiegawczego lub umyślnie naruszył obowiązek lub zakaz związany ze stosowaniem takiego środka, sąd lub prokurator jest zobowiązany zastosować środek zapobiegawczy gwarantujący skuteczną realizację celów jego stosowania.
+
 Art. 259. § 1. Jeżeli szczególne względy nie stoją temu na przeszkodzie, należy odstąpić od tymczasowego aresztowania, zwłaszcza gdy pozbawienie oskarżonego wolności:
 
 1) spowodowałoby dla jego życia lub zdrowia poważne niebezpieczeństwo;
@@ -2061,6 +2069,16 @@ Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o
 § 5. Wydając postanowienie o nakazie okresowego opuszczenia przez oskarżonego lokalu zajmowanego wspólnie z pokrzywdzonym, można, na wniosek oskarżonego, wskazać mu miejsce pobytu w placówkach zapewniających miejsca noclegowe. Placówkami wskazanymi do umieszczenia oskarżonego nie mogą być placówki pobytu ofiar przemocy w rodzinie.
 
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów, lub zakazać ubiegania się o zamówienia publiczne na czas trwania postępowania.
+
+Art. 276a. § 1. Tytułem środka zapobiegawczego można orzec wobec oskarżonego o przestępstwo popełnione w stosunku do członka personelu medycznego, w związku z wykonywaniem przez niego czynności opieki medycznej lub osoby przybranej personelowi medycznemu do pomocy w związku z wykonywaniem tych czynności, zakaz zbliżania się do pokrzywdzonego na wskazaną odległość, zakaz kontaktów lub zakaz publikacji, w tym za pośrednictwem systemów informatycznych lub sieci telekomunikacyjnych treści godzących w prawnie chronione dobra pokrzywdzonego.
+
+§ 2. Zakazy, o których mowa w § 1, mogą być połączone z określeniem poręczenia majątkowego. Do poręczenia majątkowego zastosowanie mają przepisy art. 266-270, z tym że stanowiące przedmiot poręczenia wartości majątkowe lub zobowiązania ulegają przepadkowi albo ściągnięciu również w razie niezastosowania się do zakazów o których mowa w § 1.
+
+§ 3. Zakaz publikacji treści godzących w prawnie chronione dobra pokrzywdzonego, o którym mowa w § 1, obejmuje zakaz publikowania i innego udostępniania tych treści niezależnie od tego, czy zostały wytworzone przez oskarżonego czy inną osobę, za pośrednictwem internetowych portali, stanowiących usługę świadczoną drogą elektroniczną w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.
+
+§ 4. Czas stosowania zakazów o których mowa w § 1, określa się przy uwzględnieniu potrzeb w zakresie zabezpieczenia prawidłowego biegu postępowania karnego oraz zapewnienia odpowiedniej ochrony pokrzywdzonemu lub osobom dla niego najbliższym.
+
+§ 5. Przedłużenie stosowania zakazu na dalszy okres, przekraczający łącznie 6 miesięcy, w postępowaniu przygotowawczym może dokonać, na wniosek prokuratora, sąd rejonowy, w okręgu którego prowadzone jest postępowanie.
 
 Art. 277. § 1. W razie uzasadnionej obawy ucieczki można zastosować w charakterze środka zapobiegawczego zakaz opuszczania przez oskarżonego kraju, który może być połączony z zatrzymaniem mu paszportu lub innego dokumentu uprawniającego do przekroczenia granicy albo z zakazem wydania takiego dokumentu.
 
