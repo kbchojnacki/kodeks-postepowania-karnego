@@ -678,6 +678,8 @@ Art. 96. § 1. Strony oraz osoby niebędące stronami, jeżeli wykażą interes 
 
 § 2. W pozostałych wypadkach nie zawiadamia się ich o posiedzeniu, a mogą wziąć w nim udział, jeżeli się stawią, chyba że ustawa stanowi inaczej.
 
+Art. 96a. Przepisy art. 374 § 3-8 i art. 517 ea stosuje się odpowiednio do posiedzeń.
+
 Art. 97. Jeżeli zachodzi potrzeba sprawdzenia okoliczności faktycznych przed wydaniem orzeczenia na posiedzeniu, sąd dokonuje tego sam albo w tym celu wyznacza sędziego ze składu orzekającego bądź zwraca się o wykonanie określonych czynności do sądu miejscowo właściwego. Jeżeli czynność nie wymaga przeprowadzenia dowodu, może ją wykonać także referendarz sądowy.
 
 Art. 98. § 1. Uzasadnienie postanowienia sporządza się na piśmie wraz z samym postanowieniem.
@@ -713,6 +715,8 @@ Art. 100. § 1. Orzeczenie lub zarządzenie wydane na rozprawie ogłasza się us
 § 8. Po ogłoszeniu lub przy doręczeniu orzeczenia i zarządzenia należy pouczyć uczestników postępowania o przysługującym im prawie, terminie i sposobie wniesienia środka zaskarżenia lub o tym, że orzeczenie lub zarządzenie nie podlega zaskarżeniu.
 
 § 9. W razie skazania z zastosowaniem art. 60 § 3 lub 4 Kodeksu karnego lub art. 36 § 3 Kodeksu karnego skarbowego po ogłoszeniu lub przy doręczeniu wyroku należy pouczyć oskarżonego o treści art. 434 § 4 oraz art. 443.
+
+§ 10. Podmiot lub stronę, która bierze udział w posiedzeniu przy użyciu urządzeń technicznych umożliwiających udział w posiedzeniu na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku, na którym wydano postanowienie albo zarządzenie, uznaje się za "obecną przy ogłoszeniu" postanowienia albo zarządzenia w rozumieniu § 4 lub 6.
 
 Art. 101-104. (uchylone)
 
@@ -1233,6 +1237,12 @@ Art. 176. § 1. W postępowaniu przygotowawczym oskarżonemu należy, na jego ż
 Art. 177. § 1. Każda osoba wezwana w charakterze świadka ma obowiązek stawić się i złożyć zeznania.
 
 § 1a. Przesłuchanie świadka może nastąpić przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku. W postępowaniu przed sądem w czynności w miejscu przebywania świadka bierze udział referendarz sądowy, asystent sędziego lub urzędnik zatrudniony w sądzie, w którego okręgu świadek przebywa.
+
+§ 1b. W miejscu przebywania świadka przesłuchiwanego w sposób określony w § 1a, zamiast osób wskazanych w tym przepisie, może być obecny:
+
+1) funkcjonariusz Służby Więziennej - jeżeli świadek przebywa w zakładzie karnym lub areszcie śledczym;
+
+2) urzędnik konsularny - jeżeli świadek będący obywatelem polskim przebywa za granicą.
 
 § 2. Świadka, który nie może się stawić na wezwanie z powodu choroby, kalectwa lub innej niedającej się pokonać przeszkody, można przesłuchać w miejscu jego pobytu.
 
@@ -1850,7 +1860,7 @@ Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadze
 
 Art. 248. § 1. Zatrzymanego należy natychmiast zwolnić, gdy ustanie przyczyna zatrzymania, a także jeżeli w ciągu 48 godzin od chwili zatrzymania przez uprawniony organ nie zostanie on przekazany do dyspozycji sądu wraz z wnioskiem o zastosowanie tymczasowego aresztowania; należy go także zwolnić na polecenie sądu lub prokuratora.
 
-§ 2. Zatrzymanego należy zwolnić, jeżeli w ciągu 24 godzin od przekazania go do dyspozycji sądu nie doręczono mu postanowienia o zastosowaniu wobec niego tymczasowego aresztowania.
+§ 2. Zatrzymanego należy zwolnić, jeżeli w ciągu 24 godzin od przekazania go do dyspozycji sądu nie doręczono mu postanowienia o zastosowaniu wobec niego tymczasowego aresztowania albo nie ogłoszono mu tego postanowienia na posiedzeniu przeprowadzonym w sposób określony w art. 250 § 3b.
 
 § 3. Ponowne zatrzymanie osoby podejrzanej na podstawie tych samych faktów i dowodów jest niedopuszczalne.
 
@@ -1888,6 +1898,20 @@ Art. 250. § 1. Tymczasowe aresztowanie może nastąpić tylko na mocy postanowi
 
 § 3a. Jeżeli tymczasowe aresztowanie stosowane jest w postępowaniu sądowym, pouczenia oskarżonego o przysługujących mu w wypadku zastosowania tymczasowego aresztowania uprawnieniach dokonuje sąd niezwłocznie po ogłoszeniu lub doręczeniu oskarżonemu postanowienia o zastosowaniu tego środka zapobiegawczego.
 
+§ 3b. Można odstąpić od przymusowego doprowadzenia do sądu podejrzanego, jeżeli zostanie zapewniony udział podejrzanego w posiedzeniu, w szczególności złożenie przez niego wyjaśnień, przy użyciu urządzeń technicznych, umożliwiających przeprowadzenie tego posiedzenia na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku.
+
+§ 3c. W wypadku określonym w § 3b w posiedzeniu bierze udział w miejscu przebywania podejrzanego referendarz sądowy lub asystent sędziego zatrudniony w sądzie, w którego okręgu przebywa podejrzany lub funkcjonariusz Służby Więziennej, jeżeli podejrzany przebywa w zakładzie karnym lub areszcie śledczym.
+
+§ 3d. Obrońca bierze udział w posiedzeniu przeprowadzonym w sposób określony w § 3b w miejscu przebywania oskarżonego, chyba że obrońca stawi się w tym celu w sądzie lub sąd zobowiąże go do udziału w posiedzeniu w budynku sądu z uwagi na konieczność uchylenia ryzyka nierozstrzygnięcia wniosku w przedmiocie zastosowania tymczasowego aresztowania przed upływem dopuszczalnego czasu zatrzymania oskarżonego.
+
+§ 3e. W wypadku, gdy obrońca bierze udział w posiedzeniu przebywając w innym miejscu niż oskarżony, sąd na wniosek oskarżonego lub obrońcy może zarządzić przerwę na czas oznaczony i zezwolić na telefoniczny kontakt obrońcy z oskarżonym, chyba że uwzględnienie wniosku może zakłócić prawidłowy przebieg posiedzenia lub stwarza ryzyko nierozstrzygnięcia wniosku w przedmiocie zastosowania tymczasowego aresztowania przed upływem dopuszczalnego czasu zatrzymania oskarżonego.
+
+§ 3f. Przepisu § 3b nie stosuje się w wypadku oskarżonego, którego dotyczą okoliczności wskazane w art. 79 § 1 pkt 2.
+
+§ 3g. Tłumacz może wziąć udział w posiedzeniu również w miejscu przebywania oskarżonego.
+
+§ 3h. Przepisy art. 517 ea stosuje się odpowiednio.
+
 § 4. Inne środki zapobiegawcze stosuje sąd, a w postępowaniu przygotowawczym także prokurator.
 
 Art. 251. § 1. W postanowieniu o zastosowaniu środka zapobiegawczego należy wymienić osobę, zarzucany jej czyn, jego kwalifikację prawną oraz podstawę prawną zastosowania tego środka.
@@ -1895,6 +1919,8 @@ Art. 251. § 1. W postanowieniu o zastosowaniu środka zapobiegawczego należy w
 § 2. W postanowieniu o zastosowaniu tymczasowego aresztowania należy określić czas jego trwania, a ponadto oznaczyć termin, do którego aresztowanie ma trwać. Obowiązek każdorazowego oznaczenia terminu stosowania tymczasowego aresztowania trwa do uprawomocnienia się orzeczenia kończącego postępowanie. W przedmiocie tymczasowego aresztowania po wydaniu orzeczenia kończącego postępowanie orzeka sąd, który wydał to orzeczenie, a w razie przekazania sprawy do drugiej instancji - sąd odwoławczy.
 
 § 3. Uzasadnienie postanowienia o zastosowaniu środka zapobiegawczego powinno zawierać przedstawienie dowodów świadczących o popełnieniu przez oskarżonego przestępstwa, wykazanie okoliczności wskazujących na istnienie zagrożeń dla prawidłowego toku postępowania lub możliwości popełnienia przez oskarżonego nowego, ciężkiego przestępstwa w razie niezastosowania środka zapobiegawczego oraz określonej podstawy jego zastosowania i potrzeby zastosowania danego środka. W wypadku tymczasowego aresztowania należy ponadto wyjaśnić, dlaczego nie uznano za wystarczające zastosowanie innego środka zapobiegawczego.
+
+§ 4. Postanowienie o zastosowaniu tymczasowego aresztowania doręcza się oskarżonemu. Postanowienie o zastosowaniu innego środka zapobiegawczego doręcza się oskarżonemu, jeżeli nie był obecny przy ogłoszeniu tego postanowienia.
 
 Art. 252. § 1. Na postanowienie w przedmiocie środka zapobiegawczego przysługuje zażalenie na zasadach ogólnych, chyba że ustawa stanowi inaczej.
 
@@ -2071,6 +2097,8 @@ Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów, lub zakazać ubiegania się o zamówienia publiczne na czas trwania postępowania.
 
 Art. 276a. § 1. Tytułem środka zapobiegawczego można orzec wobec oskarżonego o przestępstwo popełnione w stosunku do członka personelu medycznego, w związku z wykonywaniem przez niego czynności opieki medycznej lub osoby przybranej personelowi medycznemu do pomocy w związku z wykonywaniem tych czynności, zakaz zbliżania się do pokrzywdzonego na wskazaną odległość, zakaz kontaktów lub zakaz publikacji, w tym za pośrednictwem systemów informatycznych lub sieci telekomunikacyjnych treści godzących w prawnie chronione dobra pokrzywdzonego.
+
+§ 1a. Środek zapobiegawczy, o którym mowa w § 1, można orzec również wobec oskarżonego o przestępstwo, o którym mowa w art. 190a ustawy z dnia 6 czerwca 1997 r. - Kodeks karny, popełnione z powodu wykonywanego przez pokrzywdzonego zawodu.
 
 § 2. Zakazy, o których mowa w § 1, mogą być połączone z określeniem poręczenia majątkowego. Do poręczenia majątkowego zastosowanie mają przepisy art. 266-270, z tym że stanowiące przedmiot poręczenia wartości majątkowe lub zobowiązania ulegają przepadkowi albo ściągnięciu również w razie niezastosowania się do zakazów o których mowa w § 1.
 
@@ -2997,6 +3025,20 @@ Art. 374. § 1. Oskarżony ma prawo brać udział w rozprawie. Przewodniczący l
 § 1a. W sprawach o zbrodnie obecność oskarżonego podczas czynności, o których mowa w art. 385 i art. 386, jest obowiązkowa.
 
 § 2. Przewodniczący może wydać zarządzenie w celu uniemożliwienia oskarżonemu wydalenia się z sądu przed zakończeniem rozprawy.
+
+§ 3. Przewodniczący, na wniosek prokuratora, wyraża zgodę na jego udział w rozprawie przy użyciu urządzeń technicznych, umożliwiających udział w rozprawie na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku, jeżeli nie stoją temu na przeszkodzie względy techniczne.
+
+§ 4. Przewodniczący może zwolnić z obowiązku stawiennictwa na rozprawie oskarżonego, oskarżyciela posiłkowego albo oskarżyciela prywatnego, którzy są pozbawieni wolności, jeżeli zostanie zapewniony udział tych stron w rozprawie przy użyciu urządzeń technicznych, umożliwiających udział w rozprawie na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku.
+
+§ 5. W wypadku określonym w § 4 w rozprawie bierze udział w miejscu przebywania strony referendarz sądowy lub asystent sędziego, zatrudniony w sądzie, w którego okręgu strona przebywa.
+
+§ 6. Obrońca bierze udział w rozprawie przeprowadzanej w sposób określony w § 4 w miejscu przebywania oskarżonego, chyba że stawi się w tym celu w sądzie.
+
+§ 7. W wypadku gdy obrońca bierze udział w rozprawie przebywając w innym miejscu niż oskarżony, sąd na wniosek oskarżonego lub obrońcy może zarządzić przerwę na czas oznaczony, w celu kontynuacji rozprawy w tym samym dniu, aby umożliwić telefoniczny kontakt obrońcy z oskarżonym, chyba że złożenie wniosku w sposób oczywisty nie służy realizacji prawa do obrony, a w szczególności zmierza do zakłócenia lub nieuzasadnionego przedłużenia rozprawy.
+
+§ 8. Jeżeli zachodzi potrzeba udziału tłumacza w rozprawie przeprowadzanej w sposób określony w § 4, tłumacz bierze udział w rozprawie w miejscu przebywania oskarżonego niewładającego w wystarczającym stopniu językiem polskim lub w miejscu przebywania osoby, co do której zachodzą okoliczności określone w art. 204 § 1 pkt 1, chyba że przewodniczący zarządzi inaczej.
+
+§ 9. Przepisy art. 517 ea stosuje się odpowiednio.
 
 Art. 375. § 1. Jeżeli oskarżony pomimo upomnienia go przez przewodniczącego zachowuje się nadal w sposób zakłócający porządek rozprawy lub godzący w powagę sądu, przewodniczący może wydalić go na pewien czas z sali rozprawy.
 
@@ -4210,9 +4252,9 @@ Art. 568a. § 1. Sąd orzeka karę łączną:
 
 2) w wyroku łącznym - w pozostałych wypadkach.
 
-§ 2. Do kary łącznej orzeczonej w wyroku skazującym stosuje się odpowiednio art. 575-577. Jeżeli zachodzą warunki do orzeczenia nowej kary łącznej wyłącznie w odniesieniu do kar wymierzonych w tym samym wyroku skazującym, właściwy do wydania wyroku łącznego jest sąd, który wydał ten wyrok skazujący.
+§ 2. Do kary łącznej orzeczonej w wyroku skazującym stosuje się odpowiednio art. 575 § 1 i 2, art. 576 i art. 577. Jeżeli zachodzą warunki do orzeczenia nowej kary łącznej wyłącznie w odniesieniu do kar wymierzonych w tym samym wyroku skazującym, właściwy do wydania wyroku łącznego jest sąd, który wydał ten wyrok skazujący.
 
-Art. 569. § 1. Jeżeli zachodzą warunki do orzeczenia kary łącznej w stosunku do osoby, którą prawomocnie skazano lub wobec której orzeczono karę łączną wyrokami różnych sądów, właściwy do wydania wyroku łącznego jest sąd, który wydał ostatni wyrok skazujący lub łączny w pierwszej instancji, orzekający kary podlegające łączeniu.
+Art. 569. § 1. Jeżeli zachodzą warunki do orzeczenia kary łącznej w stosunku do osoby prawomocnie skazanej wyrokami różnych sądów, właściwy do wydania wyroku łącznego jest sąd, który wydał ostatni wyrok skazujący w pierwszej instancji, orzekający kary podlegające łączeniu.
 
 § 2. Jeżeli w pierwszej instancji orzekały sądy różnego rzędu, wyrok łączny wydaje sąd wyższego rzędu.
 
@@ -4238,7 +4280,7 @@ Art. 575. § 1. Jeżeli po wydaniu wyroku łącznego zachodzi potrzeba wydania n
 
 § 2. Jeżeli choćby jeden z wyroków stanowiących podstawę wyroku łącznego ulega uchyleniu lub zmianie, wyrok łączny traci moc, a sąd w miarę potrzeby wydaje nowy wyrok łączny.
 
-§ 3. Przepis § 2 stosuje się odpowiednio, jeżeli choćby jeden wyrok łączny stanowiący podstawę wyroku, o którym mowa w tym przepisie, utracił moc.
+§ 3. (uchylony)
 
 Art. 576. § 1. Z chwilą uprawomocnienia się wyroku łącznego, wyroki podlegające połączeniu nie ulegają wykonaniu w zakresie objętym wyrokiem łącznym.
 
