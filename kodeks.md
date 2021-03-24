@@ -1,4 +1,4 @@
-# DU/2020/30
+# DU/2021/534
 
 ## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
@@ -30,7 +30,7 @@ Art. 5. § 1. Oskarżonego uważa się za niewinnego, dopóki wina jego nie zost
 
 Art. 6. Oskarżonemu przysługuje prawo do obrony, w tym prawo do korzystania z pomocy obrońcy, o czym należy go pouczyć.
 
-Art. 7. Organy postępowania kształtują swe przekonanie na podstawie wszystkich przeprowadzonych dowodów, ocenianych swobodnie z uwzględnieniem zasad prawidłowego rozumowania oraz wskazań wiedzy i doświadczenia życiowego.
+Art. 7. Organy postępowania kształtują swe przekonanie na podstawie wszystkich przeprowadzonych dowodów, oce-nianych swobodnie z uwzględnieniem zasad prawidłowego rozumowania oraz wskazań wiedzy i doświadczenia życiowego.
 
 Art. 8. § 1. Sąd karny rozstrzyga samodzielnie zagadnienia faktyczne i prawne oraz nie jest związany rozstrzygnięciem innego sądu lub organu.
 
@@ -380,7 +380,7 @@ Art. 54. § 1. Jeżeli akt oskarżenia wniósł oskarżyciel publiczny, pokrzywd
 
 § 2. Cofnięcie aktu oskarżenia przez oskarżyciela publicznego nie pozbawia uprawnień oskarżyciela posiłkowego. Pokrzywdzony, który uprzednio nie korzystał z uprawnień oskarżyciela posiłkowego, może w terminie 14 dni od powiadomienia go o cofnięciu przez oskarżyciela publicznego aktu oskarżenia oświadczyć, że przystępuje do postępowania jako oskarżyciel posiłkowy.
 
-Art. 55. § 1. W razie powtórnego wydania postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia wnieść akt oskarżenia do sądu, dołączając po jednym odpisie dla każdego oskarżonego oraz dla prokuratora. Przepis art. 488 § 2 stosuje się odpowiednio. Przepisów art. 339 § 3 pkt 3a i art. 396a nie stosuje się.
+Art. 55. § 1. W razie powtórnego wydania postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia wnieść akt oskarżenia do sądu, dołączając po jednym odpisie dla każdego oskarżonego oraz dla prokuratora.W razie powtórnego wydania postanowienia o odmowie wszczęcia lub o umorzeniu postępowania w wypadku, o którym mowa w art. 330 § 2, pokrzywdzony może w terminie miesiąca od doręczenia mu zawiadomienia o postanowieniu prokuratora nadrzędnego o utrzymaniu w mocy zaskarżonego postanowienia wnieść akt oskarżenia do sądu, dołączając po jednej kopii dla każdego oskarżonego oraz dla prokuratora. Przepis art. 488 § 2 stosuje się odpowiednio. Przepisów art. 339 § 3 pkt 3a i art. 396a nie stosuje się.
 
 § 2. Akt oskarżenia wniesiony przez pokrzywdzonego powinien być sporządzony i podpisany przez adwokata, radcę prawnego albo radcę Prokuratorii Generalnej Rzeczypospolitej Polskiej, z zachowaniem warunków określonych w art. 332 i art. 333 § 1.
 
@@ -488,7 +488,7 @@ Art. 76. Jeżeli oskarżony jest nieletni lub ubezwłasnowolniony, jego przedsta
 
 Art. 77. Oskarżony może mieć jednocześnie nie więcej niż trzech obrońców.
 
-Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez oskarżonego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2019 r. poz. 294).
+Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez oskarżonego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2020 r. poz. 2232 oraz z 2021 r. poz. 159).
 
 § 1a. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony żąda wyznaczenia obrońcy z urzędu w celu dokonania określonej czynności procesowej.
 
@@ -722,6 +722,24 @@ Art. 100. § 1. Orzeczenie lub zarządzenie wydane na rozprawie ogłasza się us
 
 § 10. Podmiot lub stronę, która bierze udział w posiedzeniu przy użyciu urządzeń technicznych umożliwiających udział w posiedzeniu na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku, na którym wydano postanowienie albo zarządzenie, uznaje się za "obecną przy ogłoszeniu" postanowienia albo zarządzenia w rozumieniu § 4 lub 6.
 
+Art. 100a. Niezwłocznie po wydaniu orzeczenia albo podlegającego zaskarżeniu zarządzenia kopię tego orzeczenia albo zarządzenia zamieszcza się w systemie teleinformatycznym i opatruje się unikalnym oznaczeniem identyfikującym.
+
+Art. 100b. § 1. System teleinformatyczny, o którym mowa w art. 100a, prowadzi Minister Sprawiedliwości.
+
+Realizację zadań związanych z prowadzeniem systemu teleinformatycznego Minister Sprawiedliwości może powierzyć, w całości lub w części, jednostce organizacyjnej jemu podległej lub przez niego nadzorowanej lub Prokuratorowi Krajowemu.
+
+§ 2. W systemie teleinformatycznym, o którym mowa w art. 100a, gromadzi się kopie:
+
+1) orzeczeń i podlegających zaskarżeniu zarządzeń;
+
+2) aktów oskarżenia, wniosków o wydanie wyroku skazującego, wniosków o rozpoznanie sprawy w postępowaniu przyspieszonym, wniosków o warunkowe umorzenie postępowania, wniosków o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środka zabezpieczającego.
+
+§ 3. System teleinformatyczny, o którym mowa w art. 100a, służy weryfikacji treści i autentyczności kopii dokumentów, o których mowa w § 2.
+
+§ 4. Administratorem systemu teleinformatycznego, o którym mowa w art. 100a, jest Minister Sprawiedliwości.
+
+§ 5. Minister Sprawiedliwości określi, w drodze rozporządzenia, strukturę systemu teleinformatycznego, o którym mowa w art. 100a, jego minimalną funkcjonalność, warunki organizacyjno-techniczne gromadzenia i pobierania zgromadzonych w nim danych oraz sposób opatrywania kopii, o których mowa w § 2, unikalnym oznaczeniem identyfikującym, a ponadto może określić podmiot, któremu powierza realizację zadań związanych z prowadzeniem tego systemu, oraz zakres zadań powierzonych do realizacji, uwzględniając konieczność zapewnienia powszechnej dostępności zgromadzonych danych, zapewnienia sprawności wprowadzania danych do systemu, zapewnienia kompletności i prawidłowości danych przetwarzanych w systemie oraz potrzebę zabezpieczenia danych przed nieuprawnionym dostępem do nich.
+
 Art. 101-104. (uchylone)
 
 Art. 105. § 1. Oczywiste omyłki pisarskie i rachunkowe oraz w obliczeniu terminów w orzeczeniu lub zarządzeniu albo w ich uzasadnieniu można sprostować w każdym czasie.
@@ -782,6 +800,12 @@ Art. 115. § 1. Uzasadnienie orzeczenia podpisują osoby, które orzeczenie wyda
 
 Art. 116. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do wzięcia udziału w czynności procesowej mogą składać wnioski i inne oświadczenia na piśmie albo ustnie do protokołu.
 
+Art. 116. § 1. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do wzięcia udziału w czynności procesowej mogą składać oświadczenia, w tym wnioski, na piśmie albo ustnie do protokołu. Za oświadczenie złożone na piśmie uważa się również oświadczenie złożone elektroniczne.
+
+§ 2. Oświadczenie składane elektronicznie opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym i wysyła na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. poz. 2320 oraz z 2021 r. poz. 72), zwany dalej "adresem do doręczeń elektronicznych", wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
+
+§ 3. Oświadczenie złożone elektronicznie włącza się do akt sprawy.
+
 Art. 117. § 1. Uprawnionego do wzięcia udziału w czynności procesowej zawiadamia się o jej czasie i miejscu, chyba że ustawa stanowi inaczej.
 
 § 2. Czynności nie przeprowadza się, jeżeli osoba uprawniona nie stawiła się, a brak dowodu, że została o niej powiadomiona, oraz jeżeli zachodzi uzasadnione przypuszczenie, że niestawiennictwo wynikło z powodu przeszkód żywiołowych lub innych wyjątkowych przyczyn, a także wtedy, gdy osoba ta usprawiedliwiła należycie niestawiennictwo i wnosi o nieprzeprowadzanie czynności bez jej obecności, chyba że ustawa stanowi inaczej.
@@ -812,6 +836,12 @@ Art. 119. § 1. Pismo procesowe powinno zawierać:
 
 2) oznaczenie oraz adres wnoszącego pismo, a także - w pierwszym piśmie złożonym w sprawie - numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;
 
+2) oznaczenie oraz adres wnoszącego pismo, a także - w pierwszym piśmie złożonym w sprawie:
+
+a) oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego adresu albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,
+
+b) numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;
+
 3) treść wniosku lub oświadczenia, w miarę potrzeby z uzasadnieniem;
 
 4) datę i podpis składającego pismo.
@@ -819,6 +849,18 @@ Art. 119. § 1. Pismo procesowe powinno zawierać:
 § 2. Za osobę, która nie może się podpisać, pismo podpisuje osoba przez nią upoważniona, ze wskazaniem przyczyny złożenia swego podpisu.
 
 Art. 120. § 1. Jeżeli pismo nie odpowiada wymaganiom formalnym, przewidzianym w art. 119 lub w przepisach szczególnych, a brak jest tego rodzaju, że pismo nie może otrzymać biegu, albo brak polega na niezłożeniu należytych opłat lub upoważnienia do podjęcia czynności procesowej, wzywa się osobę, która wniosła pismo, do usunięcia braku w terminie 7 dni.
+
+§ 1. Jeżeli:
+
+1) pismo nie odpowiada wymaganiom formalnym, przewidzianym w art. 119 § 1 pkt 1, pkt 2 lit. b, pkt 3 i 4 lub § 2 lub w przepisach szczególnych, a brak jest tego rodzaju, że pismo nie może otrzymać biegu,
+
+2) pismo nie odpowiada wymaganiom formalnym, przewidzianym w art. 119 § 1 pkt 2 lit. a,
+
+3) brak polega na niezłożeniu należytych opłat lub upoważnienia do podjęcia czynności procesowej
+
+- wzywa się osobę, która wniosła pismo, do usunięcia braku w terminie 7 dni.
+
+§ 1a. Wzywając do usunięcia braku, o którym mowa w § 1 pkt 2, osobę, która wniosła pismo należy pouczyć o skutkach procesowych wyrażenia zgody albo jej braku.
 
 § 2. W razie uzupełnienia braku w terminie, pismo wywołuje skutki od dnia jego wniesienia. W razie nieuzupełnienia braku w terminie, pismo uznaje się za bezskuteczne, o czym należy pouczyć przy doręczeniu wezwania.
 
@@ -841,6 +883,14 @@ Art. 123. § 1. Do biegu terminu nie wlicza się dnia, od którego liczy się da
 § 3. Jeżeli koniec terminu przypada na dzień uznany przez ustawę za dzień wolny od pracy lub na sobotę, czynność można wykonać następnego dnia, który nie jest dniem wolnym od pracy ani sobotą.
 
 Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało nadane w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej, w polskim urzędzie konsularnym lub złożone przez żołnierza, z wyjątkiem żołnierza pełniącego terytorialną służbę wojskową dyspozycyjnie, w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego - kapitanowi statku.
+
+Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało:
+
+1) nadane w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej albo w polskim urzędzie konsularnym;
+
+2) złożone przez żołnierza, z wyjątkiem żołnierza pełniącego terytorialną służbę wojskową dyspozycyjnie, w dowództwie jednostki wojskowej albo przez osobę pozbawioną wolności w administracji odpowiedniego zakładu, a przez członka załogi polskiego statku morskiego - kapitanowi statku;
+
+3) wysłane na adres do doręczeń elektronicznych.
 
 Art. 125. Pismo omyłkowo wniesione przed upływem terminu do niewłaściwego sądu, prokuratora, organu Policji albo innego organu postępowania przygotowawczego uważa się za wniesione z zachowaniem terminu.
 
@@ -866,6 +916,12 @@ Art. 127c. Za dzień trwania środka przymusu skutkującego pozbawieniem wolnoś
 
 Art. 128. § 1. Orzeczenia i zarządzenia doręcza się w uwierzytelnionych odpisach, jeżeli ustawa nakazuje ich doręczenie.
 
+§ 1. Orzeczenie albo podlegające zaskarżeniu zarządzenie doręcza się w postaci kopii tego orzeczenia albo zarządzenia zamieszczonego w systemie teleinformatycznym, o którym mowa w art. 100a, opatrzonej unikalnym oznaczeniem identyfikującym.
+
+§ 1a. Orzeczenie albo zarządzenie doręcza się, jeżeli ustawa tak stanowi.
+
+§ 1b. Przepis § 1 stosuje się odpowiednio do aktu oskarżenia, wniosku o wydanie wyroku skazującego, wniosku o rozpoznanie sprawy w postępowaniu przyspieszonym, wniosku o warunkowe umorzenie postępowania, wniosku o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środka zabezpieczającego.
+
 § 2. Wszelkie pisma przeznaczone dla uczestników postępowania doręcza się w taki sposób, by treść ich nie była udostępniona osobom niepowołanym.
 
 Art. 129. § 1. W wezwaniu należy oznaczyć organ wysyłający oraz podać, w jakiej sprawie, w jakim charakterze, miejscu i czasie ma się stawić adresat i czy jego stawiennictwo jest obowiązkowe, a także uprzedzić o skutkach niestawiennictwa.
@@ -874,11 +930,11 @@ Art. 129. § 1. W wezwaniu należy oznaczyć organ wysyłający oraz podać, w j
 
 § 3. Jeżeli od dnia doręczenia pisma biegnie termin wykonania czynności procesowej, należy pouczyć o tym adresata.
 
-Art. 130. Pisma doręcza się za pokwitowaniem odbioru. Odbierający potwierdza odbiór swym czytelnym podpisem zawierającym imię i nazwisko na zwrotnym pokwitowaniu, na którym doręczający potwierdza swym podpisem sposób doręczenia.
+Art. 130. Pisma doręcza się za pokwitowaniem odbioru. Odbierający potwierdza odbiór swym czytelnym podpisem zawierającym imię i nazwisko na zwrotnym pokwitowaniu, na którym doręczający potwierdza swym podpisem sposób doręczenia.Jeżeli ustawa nie stanowi inaczej, odbierający potwierdza odbiór swym czytelnym podpisem zawierającym imię i nazwisko na zwrotnym pokwitowaniu, na którym doręczający potwierdza swym podpisem sposób doręczenia.
 
 Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez:
 
-1) operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2018 r. poz. 2188 oraz z 2019 r. poz. 1051, 1495 i 2005);
+1) operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2020 r. poz. 1041 i 2320);
 
 2) pracownika organu wysyłającego;
 
@@ -886,13 +942,33 @@ Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręc
 
 4) Policję - tylko w razie niezbędnej konieczności.
 
+§ 1. Wezwania, zawiadomienia oraz inne pisma doręcza się:
+
+1) na adres do doręczeń elektronicznych; doręczenia podmiotowi niepublicznemu, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, dokonuje się za jego zgodą wyrażoną w tym postępowaniu;
+
+2) przez organ procesowy dokonujący czynności procesowej - w toku tej czynności.
+
+§ 1a. Jeżeli doręczenia nie można dokonać w sposób wskazany w § 1, doręczenia dokonuje się:
+
+1) przez operatora wyznaczonego w ramach publicznej usługi hybrydowej, o której mowa w art. 2 pkt 7 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych;
+
+2) przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2020 r. poz. 1041 i 2320);
+
+3) przez pracownika organu wysyłającego;
+
+4) przez Policję - tylko w razie niezbędnej konieczności.
+
 § 2. Jeżeli w sprawie ustalono tylu pokrzywdzonych, że ich indywidualne zawiadomienie o przysługujących im uprawnieniach spowodowałoby poważne utrudnienie w prowadzeniu postępowania, zawiadamia się ich poprzez ogłoszenie w prasie, radiu, telewizji lub na stronie internetowej sądu albo prokuratury.
 
 § 3. Jeżeli istnieje obowiązek doręczenia postanowienia, przepis § 2 stosuje się odpowiednio. Należy jednak zawsze doręczyć je temu pokrzywdzonemu, który w zawitym terminie 7 dni od dnia ogłoszenia o to się zwróci.
 
+Art. 131a. Jeżeli doręczenie jest dokonywane w sposób wskazany w art. 131 § 1 pkt 1, w wypadku braku dowodu otrzymania, w rozumieniu ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, pismo uznaje się za doręczone po upływie 14 dni od dnia wystawienia dowodu wysłania w rozumieniu tej ustawy.
+
 Art. 132. § 1. Pismo doręcza się adresatowi osobiście.
 
-§ 1a. Na wniosek adresata doręczenie może być dokonane na wskazany przez niego adres skrytki pocztowej. W tym wypadku pismo przesłane za pośrednictwem operatora pocztowego, o którym mowa w art. 131 § 1 pkt 1, składa się w placówce pocztowej tego operatora, umieszczając zawiadomienie o tym w skrytce pocztowej adresata.
+§ 1. Pismo doręczane w sposób wskazany w art. 131 § 1 pkt 2 lub § 1a doręcza się adresatowi osobiście.
+
+§ 1a. Na wniosek adresata doręczenie może być dokonane na wskazany przez niego adres skrytki pocztowej. W tym wypadku pismo przesłane za pośrednictwem operatora pocztowego, o którym mowa w art. 131 § 1 pkt 1, składa się w placówce pocztowej tego operatora, umieszczając zawiadomienie o tym w skrytce pocztowej adresata.W tym wypadku pismo przesłane za pośrednictwem operatora, o którym mowa w art. 131 § 1a pkt 1 lub 2, składa się w placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe, umieszczając zawiadomienie o tym w skrytce pocztowej adresata.
 
 § 2. W razie chwilowej nieobecności adresata w jego mieszkaniu pismo doręcza się dorosłemu domownikowi. W razie nieobecności domownika pismo doręcza się administracji domu, dozorcy domu lub sołtysowi, jeżeli podejmą się oddać pismo adresatowi. Przepis art. 133 § 2 stosuje się odpowiednio.
 
@@ -901,6 +977,8 @@ Art. 132. § 1. Pismo doręcza się adresatowi osobiście.
 § 4. Przepisów § 2 i 3 oraz art. 133 § 3 nie stosuje się do doręczenia oskarżonemu zawiadomienia o pierwszym terminie rozprawy głównej, terminie posiedzenia, o którym mowa w art. 341 § 1, art. 343 § 5, art. 343a i art. 420 § 1, oraz doręczenia wyroku, o którym mowa w art. 500 § 1.
 
 Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art. 132, pismo przesłane za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe pozostawia się w najbliższej placówce pocztowej tego operatora pocztowego, a przesłane w inny sposób w najbliższej jednostce Policji albo we właściwym urzędzie gminy.
+
+§ 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art. 132, pismo przesłane za pośrednictwem operatora, o którym mowa w art. 131 § 1a pkt 1 lub 2, pozostawia się w najbliższej placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe, a przesłane w inny sposób w najbliższej jednostce Policji albo we właściwym urzędzie gminy.
 
 § 2. O pozostawieniu pisma w myśl § 1 doręczający umieszcza zawiadomienie w skrzynce do doręczania korespondencji bądź na drzwiach mieszkania adresata lub w innym widocznym miejscu ze wskazaniem, gdzie i kiedy pismo pozostawiono oraz że należy je odebrać w ciągu 7 dni; w razie bezskutecznego upływu tego terminu, należy czynność zawiadomienia powtórzyć jeden raz. W razie dokonania tych czynności pismo uznaje się za doręczone.
 
@@ -934,7 +1012,11 @@ Art. 137. W wypadkach niecierpiących zwłoki można wzywać lub zawiadamiać os
 
 Art. 138. Strona, a także osoba niebędąca stroną, której prawa zostały naruszone, nieprzebywająca w kraju ani w innym państwie członkowskim Unii Europejskiej, ma obowiązek wskazać adresata dla doręczeń w kraju lub w innym państwie członkowskim Unii Europejskiej; w razie nieuczynienia tego pismo wysłane na ostatnio znany adres w kraju lub w innym państwie członkowskim Unii Europejskiej albo, jeżeli adresu tego nie ma, załączone do akt sprawy uważa się za doręczone.
 
-Art. 139. § 1. Jeżeli strona, nie podając nowego adresu, zmienia miejsce zamieszkania lub nie przebywa pod wskazanym przez siebie adresem, w tym także z powodu pozbawienia wolności w innej sprawie, pismo wysłane pod tym adresem uważa się za doręczone. Dotyczy to także strony, która zgłosiła wniosek o dokonywanie doręczeń na adres oznaczonej skrytki pocztowej i nie zawiadomiła organu o zmianie tego adresu lub zaprzestaniu korzystania z niego.
+§ 1. Strona, a także osoba niebędąca stroną, której prawa zostały naruszone, nieprzebywająca w kraju ani w innym państwie członkowskim Unii Europejskiej, ma obowiązek wskazać adresata dla doręczeń w kraju lub w innym państwie członkowskim Unii Europejskiej; w razie nieuczynienia tego pismo wysłane na ostatnio znany adres w kraju lub w innym państwie członkowskim Unii Europejskiej albo, jeżeli adresu tego nie ma, załączone do akt sprawy uważa się za doręczone.
+
+§ 2. Przepisu § 1 nie stosuje się, jeżeli strona, a także osoba niebędąca stroną, której prawa zostały naruszone, wyraziła zgodę na dokonywanie doręczeń na adres do doręczeń elektronicznych.
+
+Art. 139. § 1. Jeżeli strona, nie podając nowego adresu, zmienia miejsce zamieszkania lub nie przebywa pod wskazanym przez siebie adresem, w tym także z powodu pozbawienia wolności w innej sprawie, pismo wysłane pod tym adresem uważa się za doręczone. Dotyczy to także strony, która zgłosiła wniosek o dokonywanie doręczeń na adres oznaczonej skrytki pocztowej i nie zawiadomiła organu o zmianie tego adresu lub zaprzestaniu korzystania z niego.Dotyczy to także strony, która zgłosiła wniosek o dokonywanie doręczeń na adres oznaczonej skrytki pocztowej albo wyraziła zgodę na dokonywanie doręczeń na adres do doręczeń elektronicznych i nie zawiadomiła organu o zmianie tego adresu lub o zaprzestaniu korzystania z niego.
 
 § 1a. Przepis § 1 stosuje się do pokrzywdzonego także wtedy, gdy nie jest stroną.
 
@@ -944,7 +1026,11 @@ Art. 139. § 1. Jeżeli strona, nie podając nowego adresu, zmienia miejsce zami
 
 Art. 140. Jeżeli ustawa nie stanowi inaczej, orzeczenia, zarządzenia, zawiadomienia i odpisy, które ustawa nakazuje doręczać stronom, doręcza się również obrońcom, pełnomocnikom i ustawowym przedstawicielom.
 
+Art. 140. Jeżeli ustawa nie stanowi inaczej, orzeczenia, zarządzenia, zawiadomienia i kopie, które ustawa nakazuje doręczać stronom, doręcza się również obrońcom, pełnomocnikom i ustawowym przedstawicielom.
+
 Art. 141. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności określi, w drodze rozporządzenia, szczegółowe zasady i tryb doręczania pism organów procesowych, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także właściwej realizacji gwarancji procesowych jego uczestników.
+
+Art. 141. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności określi, w drodze rozporządzenia, szczegółowe zasady i tryb doręczania pism organów procesowych, z wyłączeniem doręczeń, o których mowa w art. 131 § 1 pkt 1, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także właściwej realizacji gwarancji procesowych jego uczestników.
 
 Art. 142. Doręczenie bez zachowania przepisów niniejszego rozdziału uważa się za dokonane, jeżeli osoba, dla której pismo było przeznaczone, oświadczy, że pismo to otrzymała.
 
@@ -1038,9 +1124,13 @@ Art. 148. § 1. Protokół powinien zawierać:
 
 Art. 148a. § 1. W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.
 
+§ 1. W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.
+
 § 2. Przepis § 1 zdanie pierwsze nie dotyczy miejsca pracy świadka będącego funkcjonariuszem publicznym, składającego zeznania w związku z pełnioną funkcją, chyba że przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu orzekającego przeprowadzającego czynność uzna, iż dla dobra postępowania karnego nie powinno ono zostać zamieszczone w protokole.
 
 § 3. Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu i adresu poczty elektronicznej pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.
+
+§ 3. Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu, adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.
 
 § 4. Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu - w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów - organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:
 
@@ -1049,6 +1139,14 @@ Art. 148a. § 1. W protokole nie zamieszcza się danych dotyczących miejsca zam
 2) w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;
 
 3) z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.
+
+§ 4. Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu - w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów - organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:
+
+1) jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;
+
+2) w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;
+
+3) z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.
 
 § 5. Sąd lub organ prowadzący postępowanie przygotowawcze może ujawnić w niezbędnym zakresie dane, o których mowa w § 1, lub oryginały dokumentów, o których mowa w § 3, jeżeli mają one znaczenie dla rozstrzygnięcia sprawy.
 
@@ -1108,7 +1206,11 @@ Art. 156a. Dane lub oryginały dokumentów znajdujące się w załączniku adres
 
 Art. 157. § 1. Stronom oraz osobom, których orzeczenie bezpośrednio dotyczy, należy na ich żądanie nieodpłatnie wydać jeden uwierzytelniony odpis każdego orzeczenia. Odpis wydaje się z uzasadnieniem, jeżeli je sporządzono.
 
+§ 1. Stronom oraz osobom, których orzeczenie albo podlegające zaskarżeniu zarządzenie bezpośrednio dotyczy, należy na ich żądanie nieodpłatnie wydać jedną kopię każdego orzeczenia albo podlegającego zaskarżeniu zarządzenia. Kopię wydaje się z uzasadnieniem, jeżeli je sporządzono.
+
 § 2. W sprawach, w których wyłączono jawność ze względu na ważny interes państwa, osobom, o których mowa w § 1, wydaje się tylko odpis orzeczenia kończącego postępowanie w danej instancji, bez uzasadnienia.
+
+§ 2. W sprawach, w których wyłączono jawność ze względu na ważny interes państwa, osobom, o których mowa w § 1, wydaje się tylko kopię orzeczenia kończącego postępowanie w danej instancji, bez uzasadnienia.
 
 § 3. Nie można odmówić stronie zezwolenia na sporządzenie odpisu protokołu czynności, w której strona uczestniczyła lub miała prawo uczestniczyć, jak również dokumentu pochodzącego od niej lub sporządzonego z jej udziałem.
 
@@ -1274,7 +1376,7 @@ Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 § 5. Odmowa przez dziennikarza ujawnienia danych, o których mowa w § 3, nie uchyla jego odpowiedzialności za przestępstwo, którego dopuścił się publikując informację.
 
-Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3, art. 40 ust. 3b i 3c ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2019 r. poz. 537, 577, 730 i 1590), art. 14 ust. 2 pkt 3, art. 14 ust. 3 lub art. 14 ust. 6 i 7 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2019 r. poz. 1127, 1128, 1590, 1655 i 1696), w przewidzianym przez te ustawy zakresie.
+Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3, art. 40 ust. 3b i 3c ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2020 r. poz. 514, z późn. zm.), art. 14 ust. 2 pkt 3, art. 14 ust. 3 lub art. 14 ust. 6 i 7 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2020 r. poz. 849), w przewidzianym przez te ustawy zakresie.
 
 § 1a. Jeżeli zwolnienie z tajemnicy nastąpiło na podstawie i na zasadach, o których mowa w § 1 zdanie drugie, okoliczności objęte tajemnicą, które zostały ujawnione na rozprawie z wyłączeniem jawności, mogą być rozpowszechniane publicznie przez osobę, której zgoda była wymagana do zwolnienia z tej tajemnicy.
 
@@ -1500,9 +1602,7 @@ Art. 205. § 1. Jeżeli dokonanie oględzin, przesłuchania przy użyciu urządz
 
 § 3. W protokole czynności przeprowadzonej z udziałem specjalistów należy wskazać ich imiona i nazwiska, specjalność, miejsce zamieszkania, miejsce pracy i stanowisko oraz podać rodzaj i zakres czynności wykonanych przez każdego z nich.
 
-Art. 206. § 1. Do specjalistów stosuje się odpowiednio przepisy dotyczące biegłych, z wyjątkiem art. 194, 197, 200 i 202.
-
-§ 2. W razie potrzeby można przesłuchiwać specjalistów w charakterze świadków.
+Art. 206. § 1. Do specjalistów stosuje się odpowiednio przepisy dotyczące biegłych, z wyjątkiem art. 194, 197, 200 i 202. § 2. W razie potrzeby można przesłuchiwać specjalistów w charakterze świadków.
 
 ## Rozdział 23
 
@@ -1541,6 +1641,8 @@ Art. 213. § 1. W postępowaniu należy ustalić tożsamość oskarżonego, jego
 § 1b. W postępowaniu w sprawach o przestępstwa w ruchu lądowym określone w rozdziale XXI Kodeksu karnego należy także uzyskać informacje z centralnej ewidencji kierowców oraz z ewidencji kierowców naruszających przepisy ruchu drogowego prowadzonej przez Policję, dotyczące oskarżonego. Jeżeli od sporządzenia tych informacji upłynął okres 6 miesięcy, należy uzyskać je ponownie.
 
 § 2. Jeżeli podejrzany był już prawomocnie skazany, dla ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego lub przestępstwo skarbowe - w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego, dołącza się do akt postępowania odpis lub wyciąg wyroku oraz dane dotyczące odbycia kary; dokumenty te dołącza się także w sprawach o zbrodnie.
+
+§ 2. Jeżeli podejrzany był już prawomocnie skazany, dla ustalenia, czy przestępstwo zostało popełnione w warunkach art. 64 Kodeksu karnego lub przestępstwo skarbowe - w warunkach art. 37 § 1 pkt 4 Kodeksu karnego skarbowego, dołącza się do akt postępowania kopię lub wyciąg wyroku oraz dane dotyczące odbycia kary; dokumenty te dołącza się także w sprawach o zbrodnie.
 
 § 2a. Jeżeli organ prowadzący postępowanie powziął informację o prawomocnym skazaniu, przepis § 2 stosuje się odpowiednio do orzeczeń skazujących wydanych przez sąd innego państwa członkowskiego Unii Europejskiej.
 
@@ -1598,7 +1700,7 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2018 r. poz. 1954, z późn. zm.), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2019 r. poz. 2460 oraz z 2020 r. poz. 374, 695 i 875), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
 § 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
 
@@ -1620,7 +1722,7 @@ Art. 220. § 1. Przeszukania może dokonać prokurator albo na polecenie sądu l
 
 § 3. W wypadkach niecierpiących zwłoki, jeżeli postanowienie sądu lub prokuratora nie mogło zostać wydane, organ dokonujący przeszukania okazuje nakaz kierownika swojej jednostki lub legitymację służbową, a następnie zwraca się niezwłocznie do sądu lub prokuratora o zatwierdzenie przeszukania. Postanowienie sądu lub prokuratora w przedmiocie zatwierdzenia należy doręczyć osobie, u której dokonano przeszukania, w terminie 7 dni od daty czynności na zgłoszone do protokołu żądanie tej osoby. O prawie zgłoszenia żądania należy ją pouczyć.
 
-Art. 221. § 1. Przeszukania zamieszkałych pomieszczeń można dokonać w porze nocnej tylko w wypadkach niecierpiących zwłoki; za porę nocną uważa się czas od godziny 22 do godziny 6.
+Art. 221. § 1. Przeszukania zamieszkałych pomieszczeń można dokonać w porze nocnej tylko w wypadkach niecier-piących zwłoki; za porę nocną uważa się czas od godziny 22 do godziny 6.
 
 § 2. Przeszukanie rozpoczęte za dnia można prowadzić nadal mimo nastania pory nocnej.
 
@@ -1764,7 +1866,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 18) stręczycielstwa, kuplerstwa i sutenerstwa;
 
-19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2019 r. poz. 1950 i 2128) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708 oraz z 2018 r. poz. 1753), zwanego dalej "Statutem".
+19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2020 r. poz. 1444 i 1517) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708 oraz z 2018 r. poz. 1753), zwanego dalej "Statutem".
 
 § 3a. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne również w celu ujawnienia mienia zagrożonego przepadkiem, o którym mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego.
 
@@ -2236,7 +2338,7 @@ Art. 292. § 1. Zabezpieczenie następuje w sposób wskazany w przepisach Kodeks
 
 § 3. Przepis art. 232 stosuje się odpowiednio.
 
-Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 § 1, może nastąpić również przez ustanowienie przymusowego zarządu przedsiębiorstwa i wyznaczenie zarządcy. W postanowieniu określa się przedsiębiorstwo lub jego zorganizowaną część oraz wskazuje się zarządcę spośród osób posiadających licencję doradcy restrukturyzacyjnego, o której mowa w ustawie z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego (Dz. U. z 2016 r. poz. 883 oraz z 2019 r. poz. 55, 730, 912, 1495 i 1802).
+Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 § 1, może nastąpić również przez ustanowienie przymusowego zarządu przedsiębiorstwa i wyznaczenie zarządcy. W postanowieniu określa się przedsiębiorstwo lub jego zorganizowaną część oraz wskazuje się zarządcę spośród osób posiadających licencję doradcy restrukturyzacyjnego, o której mowa w ustawie z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego (Dz. U. z 2020 r. poz. 242 i 2320).
 
 § 2. W postępowaniu przygotowawczym postanowienie o zabezpieczeniu przez ustanowienie przymusowego zarządu wydaje prokurator. Postanowienie podlega zatwierdzeniu przez sąd.
 
@@ -2256,7 +2358,7 @@ Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 
 
 § 10. Na postanowienie w przedmiocie wyłączenia określonych składników majątku lub praw majątkowych z zabezpieczenia stronom, pokrzywdzonemu oraz właścicielowi lub innej osobie kierującej przedsiębiorstwem w jego imieniu przysługuje zażalenie.
 
-Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2019 r. poz. 628 i 1214), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
+Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2020 r. poz. 358), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
 
 Art. 293. § 1. Postanowienie o zabezpieczeniu majątkowym wydaje sąd, a w postępowaniu przygotowawczym prokurator.
 
@@ -2322,13 +2424,17 @@ Art. 299a. § 1. Podczas czynności z udziałem pokrzywdzonego w postępowaniu p
 
 § 2. Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, za pośrednictwem telefaksu lub poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.
 
+§ 2. Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, za pośrednictwem telefaksu lub poczty elektronicznej wraz z kopią prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.
+
 Art. 300. § 1. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o jego uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do informacji o treści zarzutów i ich zmianach, do składania wniosków o dokonanie czynności śledztwa lub dochodzenia, do korzystania z pomocy obrońcy, w tym do wystąpienia o obrońcę z urzędu w wypadku określonym w art. 78 oraz o treści art. 338b, do końcowego zaznajomienia z materiałami postępowania przygotowawczego, jak również o uprawnieniach określonych w art. 23a § 1, art. 72 § 1, art. 156 § 5 i 5a, art. 301, art. 335, art. 338a i art. 387 oraz o obowiązkach i konsekwencjach wskazanych w art. 74, art. 75, art. 133 § 2, art. 138 i art. 139. Pouczenie należy wręczyć podejrzanemu na piśmie; podejrzany otrzymanie pouczenia potwierdza podpisem.
 
-§ 2. Przed pierwszym przesłuchaniem albo niezwłocznie po ustaleniu pokrzywdzonego, jeżeli odstępuje się od jego przesłuchania, poucza się pokrzywdzonego o posiadaniu statusu strony procesowej w postępowaniu przygotowawczym oraz o wynikających z tego uprawnieniach, w szczególności: do składania wniosków o dokonanie czynności śledztwa lub dochodzenia i warunkach uczestniczenia w tych czynnościach, określonych w art. 51, art. 52 i art. 315-318, do korzystania z pomocy pełnomocnika, w tym do złożenia wniosku o wyznaczenie pełnomocnika z urzędu w okolicznościach wskazanych w art. 78, jak również o uprawnieniach określonych w art. 23a § 1, art. 156, art. 204, art. 306 i art. 315a oraz o obowiązkach i konsekwencjach wskazanych w art. 138 i art. 139. Pouczenie obejmuje również informację o: możliwościach naprawienia szkody przez oskarżonego lub uzyskania kompensaty państwowej, dostępie do pomocy prawnej, dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21), pomocy przewidzianej w art. 43 § 8 Kodeksu karnego wykonawczego, możliwości wydania europejskiego nakazu ochrony, organizacjach wsparcia pokrzywdzonych, treści art. 337a oraz możliwości zwrotu kosztów poniesionych w związku z udziałem w postępowaniu. Pouczenie należy wręczyć pokrzywdzonemu na piśmie; pokrzywdzony otrzymanie pouczenia potwierdza podpisem. W razie odstąpienia od przesłuchania pokrzywdzonego pouczenie podlega doręczeniu.
+§ 2. Przed pierwszym przesłuchaniem albo niezwłocznie po ustaleniu pokrzywdzonego, jeżeli odstępuje się od jego przesłuchania, poucza się pokrzywdzonego o posiadaniu statusu strony procesowej w postępowaniu przygotowawczym oraz o wynikających z tego uprawnieniach, w szczególności: do składania wniosków o dokonanie czynności śledztwa lub dochodzenia i warunkach uczestniczenia w tych czynnościach, określonych w art. 51, art. 52 i art. 315-318, do korzystania z pomocy pełnomocnika, w tym do złożenia wniosku o wyznaczenie pełnomocnika z urzędu w okolicznościach wskazanych w art. 78, jak również o uprawnieniach określonych w art. 23a § 1, art. 156, art. 204, art. 306 i art. 315a oraz o obowiązkach i konsekwencjach wskazanych w art. 138 i art. 139. Pouczenie obejmuje również informację o: możliwościach naprawienia szkody przez oskarżonego lub uzyskania kompensaty państwowej, dostępie do pomocy prawnej, dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka, pomocy przewidzianej w art. 43 § 8 Kodeksu karnego wykonawczego, możliwości wydania europejskiego nakazu ochrony, organizacjach wsparcia pokrzywdzonych, treści art. 337a oraz możliwości zwrotu kosztów poniesionych w związku z udziałem w postępowaniu. Pouczenie należy wręczyć pokrzywdzonemu na piśmie; pokrzywdzony otrzymanie pouczenia potwierdza podpisem. W razie odstąpienia od przesłuchania pokrzywdzonego pouczenie podlega doręczeniu.
 
 § 3. Przed pierwszym przesłuchaniem poucza się świadka o jego uprawnieniach i obowiązkach określonych w art. 177-192a oraz dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka.
 
 § 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory pisemnych pouczeń, o których mowa w § 1-3, mając na względzie konieczność zrozumienia pouczenia także przez osoby niekorzystające z pomocy obrońcy lub pełnomocnika.
+
+Art. 300a. Przed pierwszym przesłuchaniem podejrzanego, pokrzywdzonego lub świadka odbiera się od nich na piśmie albo zamieszcza w protokole przesłuchania oświadczenie o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych wraz z podaniem tego adresu albo o braku takiej zgody. Przed odebraniem oświadczenia osoby te należy pouczyć o skutkach procesowych wyrażenia zgody albo jej braku.
 
 Art. 301. Na żądanie podejrzanego należy przesłuchać go z udziałem ustanowionego obrońcy. Niestawiennictwo obrońcy nie tamuje przesłuchania.
 
@@ -2337,6 +2443,8 @@ Art. 302. § 1. Osobom niebędącym stronami przysługuje zażalenie na postanow
 § 2. Stronom oraz osobom niebędącym stronami służy zażalenie na czynności inne niż postanowienia i zarządzenia naruszające ich prawa.
 
 § 3. Zażalenie na postanowienia i zarządzenia oraz na inne czynności prokuratora w postępowaniu przygotowawczym, o których mowa odpowiednio w § 1 i 2, rozpoznaje prokurator bezpośrednio przełożony.
+
+Art. 302a. Przepis art. 100a stosuje się odpowiednio do aktu oskarżenia, wniosku o wydanie wyroku skazującego, wniosku o rozpoznanie sprawy w postępowaniu przyspieszonym, wniosku o warunkowe umorzenie postępowania, wniosku o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środka zabezpieczającego.
 
 ## Rozdział 34
 
@@ -2634,6 +2742,8 @@ Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
 1) imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer telefonu, telefaksu i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;
 
+1a) informację o złożonym przez oskarżonego oświadczeniu o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych wraz z podaniem tego adresu albo o braku takiej zgody;
+
 2) dokładne określenie zarzucanego oskarżonemu czynu ze wskazaniem czasu, miejsca, sposobu i okoliczności jego popełnienia oraz skutków, a zwłaszcza wysokości powstałej szkody;
 
 3) wskazanie, że czyn został popełniony w warunkach wymienionych w art. 64 lub art. 65 Kodeksu karnego albo art. 37 § 1 Kodeksu karnego skarbowego;
@@ -2656,7 +2766,7 @@ Art. 333. § 1. Akt oskarżenia powinien także zawierać:
 
 § 2. Prokurator może wnieść o zaniechanie wezwania i odczytanie na rozprawie zeznań świadków, o których mowa w art. 350a.
 
-§ 3. Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. Należy również podać numery telefonów, telefaksów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.
+§ 3. Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. Należy również podać numery telefonów, telefaksów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.Należy również podać numery telefonów, telefaksów, adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na ten adres.
 
 § 3a. Do aktu oskarżenia dołącza się listę pokrzywdzonych, którzy złożyli wnioski na podstawie art. 299a § 2.
 
@@ -2671,6 +2781,8 @@ Art. 334. § 1. Z aktem oskarżenia przesyła się sądowi akta postępowania pr
 1) załącznik adresowy do akt sprawy;
 
 2) po jednym odpisie tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego.
+
+2) po jednej kopii tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego.
 
 § 3. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 343, art. 343a i art. 378a oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o treści przepisu art. 49a, a także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
 
@@ -2722,17 +2834,21 @@ Art. 337a. § 1. Na wniosek pokrzywdzonego należy poinformować go o zarzutach 
 
 Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie jego odpisu oskarżonemu, wzywając do składania wniosków dowodowych w terminie 7 dni od daty doręczenia mu aktu oskarżenia.
 
+§ 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie jego kopii oskarżonemu, wzywając do składania wniosków dowodowych w terminie 7 dni od daty doręczenia mu aktu oskarżenia.
+
 § 1a. Oskarżonego poucza się również o treści przepisów art. 291 § 3, art. 338a, art. 338b, art. 341 § 1, art. 349 § 8, art. 374, art. 376, art. 377 i art. 422 oraz o tym, że w zależności od wyniku procesu oskarżony może być obciążony kosztami wyznaczenia obrońcy z urzędu.
 
 § 1b. Jeżeli złożono wniosek, o którym mowa w art. 335 § 1, albo akt oskarżenia zawiera wniosek, o którym mowa w art. 335 § 2, jego odpis doręcza się ujawnionemu pokrzywdzonemu.
 
+§ 1b. Jeżeli złożono wniosek, o którym mowa w art. 335 § 1, albo akt oskarżenia zawiera wniosek, o którym mowa w art. 335 § 2, jego kopię doręcza się ujawnionemu pokrzywdzonemu.
+
 § 2. Oskarżony ma prawo wniesienia, w terminie 7 dni od doręczenia mu aktu oskarżenia, pisemnej odpowiedzi na akt oskarżenia, o czym należy go pouczyć.
 
-§ 3. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się odpis aktu oskarżenia bez uzasadnienia. Uzasadnienie aktu oskarżenia udostępnia się jednak z zachowaniem rygorów określonych przez prezesa sądu lub sąd.
+§ 3. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się odpis aktu oskarżenia bez uzasadnienia.Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się kopię aktu oskarżenia bez uzasadnienia. Uzasadnienie aktu oskarżenia udostępnia się jednak z zachowaniem rygorów określonych przez prezesa sądu lub sąd.
 
 Art. 338a. Oskarżony, któremu zarzucono przestępstwo zagrożone karą nieprzekraczającą 15 lat pozbawienia wolności, może przed doręczeniem mu zawiadomienia o terminie rozprawy złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego, orzeczenie przepadku lub środka kompensacyjnego bez przeprowadzenia postępowania dowodowego. Wniosek może również dotyczyć wydania określonego rozstrzygnięcia w przedmiocie poniesienia kosztów procesu.
 
-Art. 338b. § 1. Żądanie, o którym mowa w art. 78 § 1, powinno zostać złożone do sądu w terminie 7 dni od daty doręczenia odpisu aktu oskarżenia. Do żądania należy dołączyć dowody mające wykazać, że oskarżony nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
+Art. 338b. § 1. Żądanie, o którym mowa w art. 78 § 1, powinno zostać złożone do sądu w terminie 7 dni od daty doręczenia odpisu aktu oskarżenia.Żądanie, o którym mowa w art. 78 § 1, powinno zostać złożone do sądu w terminie 7 dni od daty doręczenia kopii aktu oskarżenia. Do żądania należy dołączyć dowody mające wykazać, że oskarżony nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny.
 
 § 2. Jeżeli złożenie żądania po terminie spowodowałoby konieczność zmiany terminu rozprawy albo posiedzenia, o którym mowa w art. 341, art. 343 lub art. 343a, żądanie rozpoznaje się niezwłocznie po terminie rozprawy lub posiedzenia. Przepis ten stosuje się odpowiednio, jeżeli żądanie zostało złożone w terminie, lecz nie odpowiada wymaganiom formalnym, o których mowa w art. 120 § 1, lub nie dołączono dowodów, o których mowa w § 1 zdanie drugie.
 
@@ -3174,7 +3290,7 @@ Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukani
 
 § 4. Wolno odczytywać na rozprawie protokoły zeznań świadka przesłuchanego w warunkach określonych w art. 184. Rozprawa jest wówczas niejawna; przepisu art. 361 § 1 nie stosuje się.
 
-Art. 393a. Wwarunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
+Art. 393a. W warunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
 
 Art. 394. § 1. Dane dotyczące osoby oskarżonego oraz wyniki wywiadu środowiskowego odczytuje się na żądanie oskarżonego lub obrońcy.
 
@@ -3338,11 +3454,9 @@ Art. 418. § 1. Po podpisaniu wyroku przewodniczący ogłasza go publicznie; w c
 
 § 3. Po ogłoszeniu przewodniczący lub jeden z członków składu orzekającego podaje ustnie najważniejsze powody wyroku, chyba że na ogłoszeniu nikt się nie stawił.
 
-Art. 418a. Wwypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole lub notatce urzędowej z posiedzenia.
+Art. 418a. W wypadku wyrokowania na posiedzeniu odbywającym się z wyłączeniem jawności treść wyroku udostępnia się publicznie przez złożenie jego odpisu na okres 7 dni w sekretariacie sądu, o czym należy uczynić wzmiankę w protokole lub notatce urzędowej z posiedzenia.
 
-Art. 419. § 1. Niestawiennictwo stron, ich obrońców i pełnomocników nie stoi na przeszkodzie ogłoszeniu wyroku.
-
-§ 2. (uchylony)
+Art. 419. § 1. Niestawiennictwo stron, ich obrońców i pełnomocników nie stoi na przeszkodzie ogłoszeniu wyroku. § 2. (uchylony)
 
 Art. 420. § 1. Jeżeli wyrok nie zawiera rozstrzygnięcia co do przepadku, zaliczenia okresu rzeczywistego pozbawienia wolności, okresu zatrzymania prawa jazdy lub innego odpowiedniego dokumentu lub okresu stosowania środków zapobiegawczych wymienionych w art. 276, nałożenia obowiązku zwrotu dokumentu uprawniającego do prowadzenia pojazdu albo dowodów rzeczowych, sąd orzeka o tym postanowieniem na posiedzeniu.
 
@@ -3366,7 +3480,7 @@ Art. 422. § 1. W terminie zawitym 7 dni od daty ogłoszenia wyroku, strona, a w
 
 § 4. Zarządzenie, o którym mowa w § 3, może wydać również referendarz sądowy.
 
-Art. 423. § 1. Uzasadnienie wyroku powinno być sporządzone w ciągu 14 dni od daty wpływu do sądu wniosku o sporządzenie uzasadnienia, a w wypadku sporządzenia uzasadnienia z urzędu - od daty ogłoszenia wyroku; w sprawie zawiłej lub z innej ważnej przyczyny, w razie niemożności sporządzenia uzasadnienia w terminie, prezes sądu może przedłużyć ten termin na czas oznaczony.
+Art. 423. § 1. Uzasadnienie wyroku powinno być sporządzone w ciągu 14 dni od daty wpływu do sądu wniosku o sporządzenie uzasadnienia, a w wypadku sporządzenia uzasadnienia z urzędu - od daty ogłoszenia wyroku; w sprawie zawiłej lub z innej ważnej przyczyny, w razie niemożności sporządzenia uzasadnienia w terminie, prezes sądu może prze-dłużyć ten termin na czas oznaczony.
 
 § 1a. W wypadku złożenia wniosku o uzasadnienie wyroku w części odnoszącej się do niektórych czynów, których popełnienie oskarżyciel zarzucił oskarżonemu, bądź też jedynie do rozstrzygnięcia o karze i o innych konsekwencjach prawnych czynu lub w części odnoszącej się do niektórych oskarżonych sąd może ograniczyć zakres uzasadnienia do tych tylko części wyroku, których wniosek dotyczy.
 
@@ -3520,7 +3634,7 @@ Art. 442. § 1. Sąd, któremu przekazano sprawę do ponownego rozpoznania, orze
 
 § 2. W wypadku przekazania sprawy do ponownego rozpoznania sąd orzekający w pierwszej instancji, przeprowadzając postępowanie w zakresie dowodów, które nie miały wpływu na uchylenie wyroku, może poprzestać na ich ujawnieniu.
 
-§ 3. Zapatrywania prawne i wskazania sądu odwoławczego co do dalszego postępowania są wiążące dla sądu, któremu sprawę przekazano do ponownego rozpoznania. Wskazania sądu odwoławczego co do dalszego postępowania mogą dotyczyć wyłącznie dowodów i innych czynności, które powinny być przeprowadzone, lub okoliczności, które należy wyjaśnić.Wskazania sądu odwoławczego nie mogą dotyczyć sposobu oceny poszczególnych dowodów.
+§ 3. Zapatrywania prawne i wskazania sądu odwoławczego co do dalszego postępowania są wiążące dla sądu, któremu sprawę przekazano do ponownego rozpoznania. Wskazania sądu odwoławczego co do dalszego postępowania mogą dotyczyć wyłącznie dowodów i innych czynności, które powinny być przeprowadzone, lub okoliczności, które należy wyjaśnić. Wskazania sądu odwoławczego nie mogą dotyczyć sposobu oceny poszczególnych dowodów.
 
 Art. 443. W razie przekazania sprawy do ponownego rozpoznania wolno w dalszym postępowaniu wydać orzeczenie surowsze niż uchylone tylko wtedy, gdy orzeczenie to było zaskarżone na niekorzyść oskarżonego albo na korzyść oskarżonego w warunkach określonych w art. 434 § 4. Nie dotyczy to orzekania o środkach zabezpieczających wymienionych w art. 93a § 1 Kodeksu karnego.
 
@@ -3678,7 +3792,7 @@ Art. 467. § 1. Przepisy rozdziału niniejszego stosuje się odpowiednio do prze
 
 ## Postępowanie w sprawach z oskarżenia prywatnego
 
-Art. 485. Wsprawach z oskarżenia prywatnego stosuje się przepisy o postępowaniu zwyczajnym, z zachowaniem przepisów niniejszego rozdziału.
+Art. 485. W sprawach z oskarżenia prywatnego stosuje się przepisy o postępowaniu zwyczajnym, z zachowaniem przepisów niniejszego rozdziału.
 
 Art. 486. (uchylony)
 
@@ -3778,9 +3892,9 @@ Art. 504. § 1. Wyrok nakazowy powinien zawierać:
 
 § 2. Wyrok nakazowy może nie zawierać uzasadnienia.
 
-Art. 505. § 1. Odpis wyroku nakazowego doręcza się oskarżycielowi i pokrzywdzonemu, a oskarżonemu i jego obrońcy - wraz z odpisem aktu oskarżenia. W każdym wypadku odpis tego wyroku doręcza się prokuratorowi.
+Art. 505. § 1. Odpis wyroku nakazowego doręcza się oskarżycielowi i pokrzywdzonemu, a oskarżonemu i jego obrońcy - wraz z odpisem aktu oskarżenia.Kopię wyroku nakazowego doręcza się oskarżycielowi i pokrzywdzonemu, a oskarżonemu i jego obrońcy - wraz z kopią aktu oskarżenia. W każdym wypadku odpis tego wyroku doręcza się prokuratorowi.W każdym wypadku kopię tego wyroku doręcza się prokuratorowi.
 
-§ 2. Wraz z odpisem wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Pokrzywdzonego należy ponadto pouczyć, że warunkiem wniesienia sprzeciwu jest złożenie w terminie, o którym mowa w art. 506 § 1, nie później niż jednocześnie ze sprzeciwem oświadczenia, że będzie on działał w charakterze oskarżyciela posiłkowego.
+§ 2. Wraz z odpisem wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia.Wraz z kopią wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Pokrzywdzonego należy ponadto pouczyć, że warunkiem wniesienia sprzeciwu jest złożenie w terminie, o którym mowa w art. 506 § 1, nie później niż jednocześnie ze sprzeciwem oświadczenia, że będzie on działał w charakterze oskarżyciela posiłkowego.
 
 § 3. Przepisy art. 131 § 2 i 3 stosuje się odpowiednio.
 
@@ -3836,7 +3950,7 @@ Art. 517c. § 1. Dochodzenie można ograniczyć do przesłuchania osoby podejrza
 
 Art. 517d. § 1. W razie istnienia podstaw do wystąpienia z wnioskiem o rozpoznanie sprawy, Policja sporządza taki wniosek i przekazuje go do sądu wraz ze zgromadzonym materiałem dowodowym, zawiadamiając o tym niezwłocznie prokuratora; wniosek ten zastępuje akt oskarżenia.
 
-§ 1a. W wypadku określonym w art. 517b § 2a sporządza się odpisy wniosku o rozpoznanie sprawy dla sprawcy oraz dla jego obrońcy, jeżeli został ustanowiony, a także uwierzytelnione kopie wszystkich dokumentów materiału dowodowego przekazywanych do sądu i pozostawia w miejscu przebywania sprawcy. Po zakończeniu wszystkich czynności sądowych przeprowadzanych w trybie art. 517b § 2a kopie te włącza się do akt sprawy.
+§ 1a. W wypadku określonym w art. 517b § 2a sporządza się odpisy wniosku o rozpoznanie sprawy dla sprawcy oraz dla jego obrońcy, jeżeli został ustanowiony, a także uwierzytelnione kopie wszystkich dokumentów materiału dowodowego przekazywanych do sądu i pozostawia w miejscu przebywania sprawcy.W wypadku określonym w art. 517b § 2a sporządza się kopie wniosku o rozpoznanie sprawy dla sprawcy oraz dla jego obrońcy, jeżeli został ustanowiony, a także uwierzytelnione kopie wszystkich dokumentów materiału dowodowego przekazywanych do sądu i pozostawia w miejscu przebywania sprawcy. Po zakończeniu wszystkich czynności sądowych przeprowadzanych w trybie art. 517b § 2a kopie te włącza się do akt sprawy.
 
 § 2. Jeżeli zachodzą warunki do wystąpienia z wnioskiem, o którym mowa w art. 335 § 1 lub 2, lub gdy podejrzany złożył wniosek określony w art. 338a, Policja przedstawia wniosek o rozpoznanie sprawy prokuratorowi do zatwierdzenia. Prokurator może odmówić zatwierdzenia wniosku o rozpoznanie sprawy, podejmując decyzję co do dalszego toku sprawy; zatwierdzając wniosek o rozpoznanie sprawy, może też dołączyć do niego wniosek, o którym mowa w art. 335 § 2, albo wystąpić z wnioskiem, o którym mowa w art. 335 § 1.
 
@@ -3844,9 +3958,11 @@ Art. 517d. § 1. W razie istnienia podstaw do wystąpienia z wnioskiem o rozpozn
 
 § 4. Każda osoba wezwana przez Policję w charakterze świadka, biegłego, tłumacza lub specjalisty jest obowiązana stawić się w sądzie lub w miejscu przebywania sprawcy we wskazanym terminie. Art. 177 § 1a stosuje się.
 
-Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręcza oskarżonemu oraz jego obrońcy, jeżeli został ustanowiony, oznaczając czas na przygotowanie do obrony. Oskarżonemu należy umożliwić kontakt z obrońcą bez obecności osób trzecich.
+Art. 517e. § 1. Odpis wniosku o rozpoznanie sprawy prezes sądu lub sąd doręcza oskarżonemu oraz jego obrońcy, jeżeli został ustanowiony, oznaczając czas na przygotowanie do obrony.Kopię wniosku o rozpoznanie sprawy prezes sądu lub sąd doręcza oskarżonemu oraz jego obrońcy, jeżeli został ustanowiony, oznaczając czas na przygotowanie do obrony. Oskarżonemu należy umożliwić kontakt z obrońcą bez obecności osób trzecich.
 
-§ 1a. W wypadku określonym w art. 517b § 2a prezes sądu lub sąd, w sposób wskazany w art. 137, zawiadamia oskarżonego oraz jego obrońcę, jeżeli został ustanowiony, o doręczeniu wniosku o rozpoznanie sprawy i oznacza czas na przygotowanie się do obrony. Oskarżonemu oraz jego obrońcy doręcza się za pokwitowaniem przez funkcjonariusza Policji odpisy wniosku o rozpoznanie sprawy oraz udostępnia się kopie dokumentów, o których mowa w art. 517d § 1a. Zatrzymanemu oskarżonemu należy umożliwić, w miejscu jego przebywania, kontakt z obrońcą bez obecności osób trzecich.
+§ 1a. W wypadku określonym w art. 517b § 2a prezes sądu lub sąd, w sposób wskazany w art. 137, zawiadamia oskarżonego oraz jego obrońcę, jeżeli został ustanowiony, o doręczeniu wniosku o rozpoznanie sprawy i oznacza czas na przygotowanie się do obrony. Oskarżonemu oraz jego obrońcy doręcza się za pokwitowaniem przez funkcjonariusza Policji odpisy wniosku o rozpoznanie sprawy oraz udostępnia się kopie dokumentów, o których mowa w art. 517d § 1a.
+
+Oskarżonemu oraz jego obrońcy doręcza się za pokwitowaniem przez funkcjonariusza Policji kopie wniosku o rozpoznanie sprawy oraz udostępnia się kopie dokumentów, o których mowa w art. 517d § 1a. Zatrzymanemu oskarżonemu należy umożliwić, w miejscu jego przebywania, kontakt z obrońcą bez obecności osób trzecich.
 
 § 2. (uchylony)
 
@@ -4318,7 +4434,7 @@ Art. 579. § 1. Nie podlegają orzecznictwu polskich sądów karnych w zakresie 
 
 2) osoby zrównane z nimi na podstawie umów lub powszechnie uznanych zwyczajów międzynarodowych.
 
-§ 2. Kierownik urzędu konsularnego oraz inni urzędnicy konsularni państw obcych podlegają zatrzymaniu lub tymczasowemu aresztowaniu jedynie w razie zarzutu popełnienia zbrodni. O ich zatrzymaniu lub tymczasowym aresztowaniu zawiadamia się niezwłocznie Ministra Spraw Zagranicznych .
+§ 2. Kierownik urzędu konsularnego oraz inni urzędnicy konsularni państw obcych podlegają zatrzymaniu lub tymczasowemu aresztowaniu jedynie w razie zarzutu popełnienia zbrodni. O ich zatrzymaniu lub tymczasowym aresztowaniu zawiadamia się niezwłocznie Ministra Spraw Zagranicznych74).
 
 § 3. Poza wypadkiem określonym w § 2 osoby te mogą być pozbawione wolności tylko w wykonaniu prawomocnego wyroku sądu polskiego.
 
@@ -4428,7 +4544,11 @@ Art. 589c. § 1. Zespół, w ramach którego współpraca odbywa się na terytor
 
 § 8. W granicach określonych w porozumieniu o powołaniu zespołu polskiego przedstawicielowi instytucji międzynarodowej, o którym mowa w art. 589b § 4, przysługują uprawnienia określone w § 5.
 
-Art. 589d. § 1. Prokurator lub przedstawiciel innego organu uprawnionego do prowadzenia śledztwa może być delegowany do zespołu na terytorium innego państwa współpracującego w wypadkach określonych przepisami państwa, na którego terytorium odbywa się współpraca zespołu. O delegowaniu decyduje odpowiednio Prokurator Generalny albo inny właściwy organ. § 2. Członkowi zespołu, o którym mowa w § 1, będącemu polskim prokuratorem przysługują uprawnienia prokuratora państwa obcego określone w art. 588 § 1. Przepisu art. 613 § 1 nie stosuje się. § 3. Instytucje i organy Rzeczypospolitej Polskiej, inne niż prokurator, o którym mowa w § 2, udzielają niezbędnej pomocy polskiemu członkowi zespołu, o którym mowa w § 1, w granicach i z zastosowaniem przepisów prawa krajowego.
+Art. 589d. § 1. Prokurator lub przedstawiciel innego organu uprawnionego do prowadzenia śledztwa może być delegowany do zespołu na terytorium innego państwa współpracującego w wypadkach określonych przepisami państwa, na którego terytorium odbywa się współpraca zespołu. O delegowaniu decyduje odpowiednio Prokurator Generalny albo inny właściwy organ.
+
+§ 2. Członkowi zespołu, o którym mowa w § 1, będącemu polskim prokuratorem przysługują uprawnienia prokuratora państwa obcego określone w art. 588 § 1. Przepisu art. 613 § 1 nie stosuje się.
+
+§ 3. Instytucje i organy Rzeczypospolitej Polskiej, inne niż prokurator, o którym mowa w § 2, udzielają niezbędnej pomocy polskiemu członkowi zespołu, o którym mowa w § 1, w granicach i z zastosowaniem przepisów prawa krajowego.
 
 Art. 589e. § 1. Informacje uzyskane przez członka zespołu w związku z udziałem w pracach zespołu, niedostępne w innym trybie dla państwa, które go delegowało, mogą być wykorzystane przez właściwy organ tego państwa także w celu:
 
@@ -4548,7 +4668,7 @@ Art. 589s. § 1. Zatrzymanie dowodów oraz zajęcie mienia w celu zabezpieczenia
 
 § 2. Przez wzgląd na okoliczności sprawy właściwy sąd albo prokurator może jednak, po konsultacji z właściwym organem sądowym państwa wydania orzeczenia, wyznaczyć temu organowi nieprzekraczalny termin do przekazania żądania określonego w § 1, po upływie którego może nastąpić zwolnienie spod zatrzymania albo zajęcia.
 
-§ 3. Przed upływem terminu, o którym mowa w § 2, właściwy sąd albo prokurator informuje właściwy organ sądowy państwa wykonania orzeczenia o zamiarze zwolnienia spod zatrzymania albo zajęcia, umożliwiając mu zgłoszenie stanowiska na piśmie. Jeżeli organ ten nie przedstawi argumentów dostatecznie uzasadniających dalsze zatrzymanie albo zajęcie, właściwy sąd albo prokurator wydaje postanowienie o zwolnieniu spod zatrzymania albo zajęcia. Odpis postanowienia doręcza się osobom zainteresowanym.
+§ 3. Przed upływem terminu, o którym mowa w § 2, właściwy sąd albo prokurator informuje właściwy organ sądowy państwa wykonania orzeczenia o zamiarze zwolnienia spod zatrzymania albo zajęcia, umożliwiając mu zgłoszenie stanowiska na piśmie. Jeżeli organ ten nie przedstawi argumentów dostatecznie uzasadniających dalsze zatrzymanie albo zajęcie, właściwy sąd albo prokurator wydaje postanowienie o zwolnieniu spod zatrzymania albo zajęcia. Odpis postanowienia doręcza się osobom zainteresowanym.Kopię postanowienia doręcza się osobom zainteresowanym.
 
 § 4. Postanowienie o zwolnieniu spod zatrzymania albo zajęcia wydaje się także wtedy, gdy właściwy organ sądowy państwa wydania orzeczenia zawiadomi o jego uchyleniu. Przepis § 3 zdanie trzecie stosuje się.
 
@@ -6006,6 +6126,8 @@ Art. 611 tj. § 1. Postanowienie w przedmiocie wykonania orzeczenia, o którym m
 
 § 5. Odpis postanowienia przekazuje się Ministrowi Sprawiedliwości.
 
+§ 5. Kopię postanowienia przekazuje się Ministrowi Sprawiedliwości.
+
 § 6. Do wykonania orzeczenia właściwego sądu lub innego organu państwa wydania orzeczenia sąd przystępuje niezwłocznie.
 
 Art. 611 tk. § 1. Odmawia się wykonania orzeczenia, o którym mowa w art. 611 tg § 1, jeżeli:
@@ -6496,7 +6618,7 @@ Art. 621. § 1. Oskarżyciel prywatny składa przy akcie oskarżenia lub wraz z 
 
 § 2. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość zryczałtowanej równowartości wydatków, mając na uwadze przeciętne koszty postępowania oraz zasadę dostępu do sądu.
 
-Art. 622. Wpostępowaniu z oskarżenia prywatnego w razie pojednania się stron przed wszczęciem przewodu sądowego, warunkowego umorzenia postępowania, umorzenia postępowania z powodu niepoczytalności sprawcy lub znikomej społecznej szkodliwości czynu albo z powodu stwierdzenia w zarzucanym czynie znamion przestępstwa ściganego z urzędu, zmiany trybu ścigania z powodu przyłączenia się prokuratora do postępowania wszczętego przez oskarżyciela prywatnego i zakończenia tego postępowania w trybie publicznoskargowym - prezes sądu lub referendarz sądowy zarządza zwrot uiszczonych przez oskarżyciela prywatnego zryczałtowanych wydatków w całości, a w połowie - w razie pojednania się stron po rozpoczęciu przewodu sądowego.
+Art. 622. W postępowaniu z oskarżenia prywatnego w razie pojednania się stron przed wszczęciem przewodu sądowego, warunkowego umorzenia postępowania, umorzenia postępowania z powodu niepoczytalności sprawcy lub znikomej społecznej szkodliwości czynu albo z powodu stwierdzenia w zarzucanym czynie znamion przestępstwa ściganego z urzędu, zmiany trybu ścigania z powodu przyłączenia się prokuratora do postępowania wszczętego przez oskarżyciela prywatnego i zakończenia tego postępowania w trybie publicznoskargowym - prezes sądu lub referendarz sądowy zarządza zwrot uiszczonych przez oskarżyciela prywatnego zryczałtowanych wydatków w całości, a w połowie - w razie pojednania się stron po rozpoczęciu przewodu sądowego.
 
 ## Rozdział 69
 
@@ -6596,7 +6718,7 @@ Art. 641. Prawo do ściągnięcia zasądzonych kosztów procesu przedawnia się 
 
 ## Przepisy ogólne
 
-Art. 646. Wsprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu prywatnoskargowym, nakazowym i przyspieszonym. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
+Art. 646. W sprawach podlegających orzecznictwu sądów wojskowych nie stosuje się przepisów o postępowaniu prywatnoskargowym, nakazowym i przyspieszonym. Poza tym stosuje się przepisy działów poprzednich, chyba że przepisy działu niniejszego stanowią inaczej.
 
 Art. 647. § 1. Orzecznictwu sądów wojskowych podlegają sprawy:
 
