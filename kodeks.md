@@ -1196,9 +1196,11 @@ Art. 156. § 1. Stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym 
 
 § 4. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne", przeglądanie akt, sporządzanie odpisów i kopii odbywa się z zachowaniem rygorów określonych przez prezesa sądu lub sąd. Uwierzytelnionych odpisów i kopii nie wydaje się, chyba że ustawa stanowi inaczej.
 
-§ 5. Jeżeli nie zachodzi potrzeba zabezpieczenia prawidłowego toku postępowania lub ochrony ważnego interesu państwa, w toku postępowania przygotowawczego stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta, umożliwia sporządzanie odpisów lub kopii oraz wydaje odpłatnie uwierzytelnione odpisy lub kopie; prawo to przysługuje stronom także po zakończeniu postępowania przygotowawczego. W przedmiocie udostępnienia akt, sporządzenia odpisów lub kopii lub wydania uwierzytelnionych odpisów lub kopii prowadzący postępowanie przygotowawcze wydaje zarządzenie. W wypadku odmowy udostępnienia akt pokrzywdzonemu na jego wniosek należy poinformować go o możliwości udostępnienia mu akt w późniejszym terminie. Z chwilą powiadomienia podejrzanego lub obrońcy o terminie końcowego zaznajomienia z materiałami postępowania przygotowawczego pokrzywdzonemu, jego pełnomocnikowi lub przedstawicielowi ustawowemu nie można odmówić udostępnienia akt, umożliwienia sporządzania odpisów lub kopii oraz wydania odpisów lub kopii. Za zgodą prokuratora akta w toku postępowania przygotowawczego mogą być w wyjątkowych wypadkach udostępnione innym osobom. Prokurator może udostępnić akta w postaci elektronicznej.
+§ 5. Jeżeli nie zachodzi potrzeba zabezpieczenia prawidłowego toku postępowania lub ochrony ważnego interesu państwa, w toku postępowania przygotowawczego stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta, umożliwia sporządzanie odpisów lub kopii oraz wydaje odpłatnie uwierzytelnione odpisy lub kopie. W przedmiocie udostępnienia akt, sporządzenia odpisów lub kopii lub wydania uwierzytelnionych odpisów lub kopii prowadzący postępowanie przygotowawcze wydaje zarządzenie. W wypadku odmowy udostępnienia akt pokrzywdzonemu na jego wniosek należy poinformować go o możliwości udostępnienia mu akt w późniejszym terminie. Z chwilą powiadomienia podejrzanego lub obrońcy o terminie końcowego zaznajomienia z materiałami postępowania przygotowawczego pokrzywdzonemu, jego pełnomocnikowi lub przedstawicielowi ustawowemu nie można odmówić udostępnienia akt, umożliwienia sporządzania odpisów lub kopii oraz wydania odpisów lub kopii. Za zgodą prokuratora akta w toku postępowania przygotowawczego mogą być w wyjątkowych wypadkach udostępnione innym osobom. Prokurator może udostępnić akta w postaci elektronicznej.
 
 § 5a. W razie złożenia w toku postępowania przygotowawczego wniosku o zastosowanie albo przedłużenie tymczasowego aresztowania podejrzanemu i jego obrońcy udostępnia się niezwłocznie akta sprawy w części zawierającej treść dowodów dołączonych do wniosku, z wyłączeniem dowodów z zeznań świadków, o których mowa w art. 250 § 2b.
+
+§ 5b. Przepis § 5 stosuje się odpowiednio do udostępniania akt zakończonego postępowania przygotowawczego.
 
 § 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, wysokość opłaty za wydanie kopii dokumentów oraz uwierzytelnionych odpisów z akt sprawy, mając na uwadze koszt wykonania takich kopii i odpisów.
 
@@ -1706,11 +1708,15 @@ Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dzie
 
 § 3. Pozbawioną znaczenia dla postępowania karnego korespondencję i przesyłki należy niezwłocznie zwrócić właściwym urzędom, instytucjom lub przedsiębiorstwom wymienionym w § 1.
 
-Art. 218a. § 1. Urzędy, instytucje i podmioty prowadzące działalność telekomunikacyjną obowiązane są niezwłocznie zabezpieczyć, na żądanie sądu lub prokuratora zawarte w postanowieniu, na czas określony, nieprzekraczający jednak 90 dni, dane informatyczne przechowywane w urządzeniach zawierających te dane na nośniku lub w systemie informatycznym. Przepis art. 218 § 2 zdanie drugie stosuje się odpowiednio.
+Art. 218a. § 1. Urzędy, instytucje i podmioty prowadzące działalność telekomunikacyjną lub świadczące usługi drogą elektroniczną oraz dostawcy usług cyfrowych obowiązani są niezwłocznie zabezpieczyć, na żądanie sądu lub prokuratora zawarte w postanowieniu, na czas określony, nieprzekraczający jednak 90 dni, dane informatyczne przechowywane w urządzeniach zawierających te dane na nośniku lub w systemie informatycznym. W sprawach o przestępstwa określone w art. 200b, art. 202 § 3, 4, 4a, 4b lub art. 255a Kodeksu karnego oraz w rozdziale 7 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2020 r. poz. 2050) zabezpieczenie może być połączone z obowiązkiem uniemożliwienia dostępu do tych danych. Przepis art. 218 § 2 zdanie drugie stosuje się odpowiednio.
 
 § 2. Pozbawione znaczenia dla postępowania karnego dane informatyczne, o których mowa w § 1, należy niezwłocznie zwolnić spod zabezpieczenia.
 
-Art. 218b. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności, ministrem właściwym do spraw informatyzacji, Ministrem Obrony Narodowej oraz ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, sposób technicznego przygotowania systemów i sieci służących do przekazywania informacji - do gromadzenia danych, o których mowa w art. 218 § 1, niestanowiących treści rozmowy telefonicznej lub innego przekazu informacji, a także sposoby zabezpieczania danych informatycznych w urządzeniach zawierających te dane oraz w systemach i na informatycznych nośnikach danych, mając na uwadze konieczność zabezpieczenia tych danych przed ich utratą, zniekształceniem lub nieuprawnionym ujawnieniem.
+§ 3. Przepisy § 1 i 2 stosuje się odpowiednio do zabezpieczania treści publikowanych lub udostępnianych drogą elektroniczną, przy czym podmiotem obowiązanym do wykonania żądania sądu lub prokuratora może być również administrator treści.
+
+§ 4. Jeżeli publikacja lub udostępnienie treści, o których mowa w § 3, stanowiło czyn zabroniony, o którym mowa w § 1, sąd lub prokurator może zarządzić usunięcie tych treści, nakładając obowiązek wykonania postanowienia na podmioty, o których mowa w § 1 lub 3.
+
+Art. 218b. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności, ministrem właściwym do spraw informatyzacji, Ministrem Obrony Narodowej oraz ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, sposób technicznego przygotowania systemów i sieci służących do przekazywania informacji - do gromadzenia danych, o których mowa w art. 218 § 1, niestanowiących treści rozmowy telefonicznej lub innego przekazu informacji, a także sposoby zabezpieczania danych informatycznych, o których mowa w art. 218 § 1 i art. 218a § 1, oraz treści, o których mowa w art. 218a § 3, w urządzeniach zawierających te dane oraz w systemach i na informatycznych nośnikach danych, mając na uwadze konieczność zabezpieczenia tych danych oraz treści przed ich utratą, zniekształceniem lub nieuprawnionym ujawnieniem, a w przypadku połączenia zabezpieczenia z obowiązkiem uniemożliwienia dostępu do tych danych informatycznych lub treści, również konieczność ich zabezpieczenia przed nieuprawnionym dostępem i ujawnieniem, a w przypadku usunięcia treści - przed ich nieuprawnionym odzyskaniem.
 
 Art. 219. § 1. W celu wykrycia lub zatrzymania albo przymusowego doprowadzenia osoby podejrzanej, a także w celu znalezienia rzeczy mogących stanowić dowód w sprawie lub podlegających zajęciu w postępowaniu karnym, można dokonać przeszukania pomieszczeń i innych miejsc, jeżeli istnieją uzasadnione podstawy do przypuszczenia, że osoba podejrzana lub wymienione rzeczy tam się znajdują.
 
@@ -1966,7 +1972,7 @@ Art. 247. § 1. Prokurator może zarządzić zatrzymanie i przymusowe doprowadze
 
 Art. 248. § 1. Zatrzymanego należy natychmiast zwolnić, gdy ustanie przyczyna zatrzymania, a także jeżeli w ciągu 48 godzin od chwili zatrzymania przez uprawniony organ nie zostanie on przekazany do dyspozycji sądu wraz z wnioskiem o zastosowanie tymczasowego aresztowania; należy go także zwolnić na polecenie sądu lub prokuratora.
 
-§ 2. Zatrzymanego należy zwolnić, jeżeli w ciągu 24 godzin od przekazania go do dyspozycji sądu nie doręczono mu postanowienia o zastosowaniu wobec niego tymczasowego aresztowania albo nie ogłoszono mu tego postanowienia na posiedzeniu przeprowadzonym w sposób określony w art. 250 § 3b.
+§ 2. Zatrzymanego należy zwolnić, jeżeli w ciągu 24 godzin od przekazania go do dyspozycji sądu nie doręczono mu postanowienia o zastosowaniu wobec niego tymczasowego aresztowania albo nie ogłoszono mu tego postanowienia na posiedzeniu przeprowadzonym w sposób określony w art. 250 § 3b. Przepis art. 136 § 1 stosuje się odpowiednio, w tym również w przypadku, gdy odbiór tego postanowienia przez zatrzymanego nie jest możliwy.
 
 § 3. Ponowne zatrzymanie osoby podejrzanej na podstawie tych samych faktów i dowodów jest niedopuszczalne.
 
@@ -2142,6 +2148,8 @@ Art. 265. Okres tymczasowego aresztowania liczy się od dnia zatrzymania.
 
 Art. 266. § 1. Poręczenie majątkowe w postaci pieniędzy, papierów wartościowych, zastawu lub hipoteki może złożyć oskarżony albo inna osoba.
 
+§ 1a. Przedmiot poręczenia majątkowego nie może pochodzić z przysporzenia na rzecz oskarżonego albo innej osoby składającej poręczenie dokonanego na ten cel. Sąd albo prokurator może uzależnić przyjęcie przedmiotu poręczenia majątkowego od wykazania przez osobę składającą poręczenie źródła pochodzenia tego przedmiotu.
+
 § 2. Wysokość, rodzaj i warunki poręczenia majątkowego, a w szczególności termin złożenia przedmiotu poręczenia, należy określić w postanowieniu, mając na względzie sytuację materialną oskarżonego i składającego poręczenie majątkowe, wysokość wyrządzonej szkody oraz charakter popełnionego czynu.
 
 Art. 267. Osobę składającą poręczenie majątkowe zawiadamia się o każdorazowym wezwaniu oskarżonego do stawiennictwa; do osoby składającej poręczenie majątkowe za oskarżonego stosuje się odpowiednio art. 138 i 139 § 1.
@@ -2252,7 +2260,13 @@ Art. 280. § 1. W liście gończym podaje się:
 
 ## List żelazny
 
-Art. 281. Jeżeli oskarżony przebywający za granicą złoży oświadczenie, że stawi się do sądu lub do prokuratora w oznaczonym terminie pod warunkiem odpowiadania z wolnej stopy, właściwy miejscowo sąd okręgowy może wydać oskarżonemu list żelazny.
+Art. 281. § 1. Jeżeli oskarżony przebywający za granicą złoży oświadczenie, że stawi się do sądu lub do prokuratora w oznaczonym terminie pod warunkiem odpowiadania z wolnej stopy, właściwy miejscowo sąd okręgowy może wydać oskarżonemu list żelazny.
+
+§ 2. W postępowaniu przygotowawczym list żelazny może być wydany na wniosek prokuratora albo przy braku jego sprzeciwu.
+
+§ 3. Udział prokuratora w posiedzeniu w przedmiocie wydania listu żelaznego jest obowiązkowy.
+
+§ 4. Wydając list żelazny, sąd uchyla tymczasowe aresztowanie. Postanowienie o uchyleniu tymczasowego aresztowania staje się wykonalne z dniem uprawomocnienia się postanowienia o wydaniu listu żelaznego.
 
 Art. 282. § 1. List żelazny zapewnia oskarżonemu pozostawanie na wolności aż do prawomocnego ukończenia postępowania, jeżeli oskarżony:
 
@@ -2264,13 +2278,17 @@ Art. 282. § 1. List żelazny zapewnia oskarżonemu pozostawanie na wolności a�
 
 § 2. W razie nieusprawiedliwionego niestawienia się oskarżonego na wezwanie lub naruszenia innych warunków wymienionych w § 1, właściwy miejscowo sąd okręgowy orzeka o odwołaniu listu żelaznego.
 
+§ 3. W postępowaniu przygotowawczym odwołanie listu żelaznego następuje na wniosek prokuratora.
+
 Art. 283. § 1. Wydanie listu żelaznego można uzależnić od złożenia poręczenia majątkowego.
 
 § 2. W razie odwołania listu żelaznego z powodu naruszenia warunków wymienionych w art. 282 § 1, wartości majątkowe udzielone z tytułu poręczenia ulegają przepadkowi lub ściągnięciu; orzeka o tym sąd wymieniony w art. 282 § 2.
 
 Art. 284. § 1. (uchylony)
 
-§ 2. Na postanowienie o odmowie wydania listu żelaznego oraz na postanowienia wydane w trybie art. 282 § 2 i art. 283 § 2 przysługuje zażalenie.
+§ 2. Na postanowienie w przedmiocie listu żelaznego oraz na postanowienie wydane na podstawie art. 283 § 2 przysługuje zażalenie.
+
+Art. 284a. Wniosek o wydanie listu żelaznego nie wstrzymuje rozpoznania wniosku o zastosowanie wobec podejrzanego tymczasowego aresztowania.
 
 ## Rozdział 31
 
@@ -2784,6 +2802,8 @@ Art. 334. § 1. Z aktem oskarżenia przesyła się sądowi akta postępowania pr
 
 2) po jednej kopii tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego.
 
+§ 2a. Odpisy aktu oskarżenia, o których mowa w § 2 pkt 2, mogą być przesłane sądowi w postaci elektronicznej, z wyłączeniem odpisów przeznaczonych dla adresatów, którzy w dniu przesłania sądowi aktu oskarżenia są pozbawieni wolności lub których adresu poczty elektronicznej nie ustalono.
+
 § 3. O przesłaniu aktu oskarżenia do sądu oraz o treści przepisów art. 343, art. 343a i art. 378a oskarżyciel publiczny zawiadamia oskarżonego i ujawnionego pokrzywdzonego, a także osobę lub instytucję, która złożyła zawiadomienie o przestępstwie. Pokrzywdzonego należy pouczyć o treści przepisu art. 49a, a także o prawie do złożenia oświadczenia o działaniu w charakterze oskarżyciela posiłkowego.
 
 § 4. O złożeniu wniosku, o którym mowa w art. 333 § 5, prokurator zawiadamia podmiot zobowiązany i podmiot uprawniony określone w art. 91a oraz poucza te podmioty o treści przepisów art. 91a, art. 415a i art. 444 § 2.
@@ -2836,7 +2856,7 @@ Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes są
 
 § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes sądu lub referendarz sądowy niezwłocznie zarządza doręczenie jego kopii oskarżonemu, wzywając do składania wniosków dowodowych w terminie 7 dni od daty doręczenia mu aktu oskarżenia.
 
-§ 1a. Oskarżonego poucza się również o treści przepisów art. 291 § 3, art. 338a, art. 338b, art. 341 § 1, art. 349 § 8, art. 374, art. 376, art. 377 i art. 422 oraz o tym, że w zależności od wyniku procesu oskarżony może być obciążony kosztami wyznaczenia obrońcy z urzędu.
+§ 1a. Oskarżonego poucza się również o treści przepisów art. 291 § 3, art. 338a, art. 338b, art. 341 § 1, art. 349 § 8 zdanie trzecie, art. 374, art. 376, art. 377 i art. 422 oraz o tym, że w zależności od wyniku procesu oskarżony może być obciążony kosztami wyznaczenia obrońcy z urzędu.
 
 § 1b. Jeżeli złożono wniosek, o którym mowa w art. 335 § 1, albo akt oskarżenia zawiera wniosek, o którym mowa w art. 335 § 2, jego odpis doręcza się ujawnionemu pokrzywdzonemu.
 
@@ -2845,6 +2865,10 @@ Art. 338. § 1. Jeżeli akt oskarżenia odpowiada warunkom formalnym, prezes są
 § 2. Oskarżony ma prawo wniesienia, w terminie 7 dni od doręczenia mu aktu oskarżenia, pisemnej odpowiedzi na akt oskarżenia, o czym należy go pouczyć.
 
 § 3. Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się odpis aktu oskarżenia bez uzasadnienia.Jeżeli zachodzi niebezpieczeństwo ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne", oskarżonemu doręcza się kopię aktu oskarżenia bez uzasadnienia. Uzasadnienie aktu oskarżenia udostępnia się jednak z zachowaniem rygorów określonych przez prezesa sądu lub sąd.
+
+§ 4. Odpis aktu oskarżenia w postaci elektronicznej doręcza się na adres poczty elektronicznej. Art. 132 § 3 zdanie drugie stosuje się.
+
+§ 5. O dacie doręczenia odpisu aktu oskarżenia oraz adresie poczty elektronicznej, na który odpis został wysłany, zawiadamia się adresata za pośrednictwem operatora pocztowego, o którym mowa w art. 131 § 1 pkt 1, a w uzasadnionych wypadkach można go zawiadomić telefonicznie.
 
 Art. 338a. Oskarżony, któremu zarzucono przestępstwo zagrożone karą nieprzekraczającą 15 lat pozbawienia wolności, może przed doręczeniem mu zawiadomienia o terminie rozprawy złożyć wniosek o wydanie wyroku skazującego i wymierzenie mu określonej kary lub środka karnego, orzeczenie przepadku lub środka kompensacyjnego bez przeprowadzenia postępowania dowodowego. Wniosek może również dotyczyć wydania określonego rozstrzygnięcia w przedmiocie poniesienia kosztów procesu.
 
@@ -2970,21 +2994,27 @@ Art. 347. W dalszym postępowaniu sąd nie jest związany ani oceną faktyczną,
 
 Art. 348. Rozprawę należy wyznaczyć i przeprowadzić bez nieuzasadnionej zwłoki.
 
-Art. 349. § 1. Jeżeli przewidywany zakres postępowania dowodowego uzasadnia przypuszczenie, że w sprawie niezbędne będzie wyznaczenie co najmniej 5 terminów rozprawy, prezes sądu niezwłocznie wyznacza sędziego albo członków składu orzekającego oraz kieruje sprawę na posiedzenie.
+Art. 349. § 1. Jeżeli przewidywany zakres postępowania dowodowego uzasadnia przypuszczenie, że przewód sądowy nie zostanie zamknięty na pierwszym terminie rozprawy, prezes sądu niezwłocznie wyznacza sędziego albo członków składu orzekającego, a przewodniczący składu orzekającego kieruje sprawę na posiedzenie wstępne. Posiedzenie wstępne może zostać wyznaczone na ten sam dzień, na który wyznaczono pierwszy termin rozprawy głównej. Posiedzenia wstępnego można nie przeprowadzać, jeżeli złożono wniosek, o którym mowa w art. 387 § 1.
 
-§ 2. Czynności, o których mowa w § 1, prezes sądu może dokonać także wówczas, jeżeli ze względu na zawiłość sprawy lub z innych ważnych powodów uzna, że może to przyczynić się do usprawnienia postępowania, a zwłaszcza należytego planowania i organizacji rozprawy głównej.
+§ 2. W przypadku zaistnienia okoliczności określonych w § 1, uzasadniających odstąpienie od skierowania sprawy na posiedzenie wstępne, przewodniczący wydaje w tym przedmiocie zarządzenie. Zarządzenie wymaga uzasadnienia.
 
-§ 3. Posiedzenie powinno się odbyć w ciągu 30 dni od daty jego wyznaczenia.
+§ 3. Udział prokuratora, obrońcy i pełnomocnika oskarżyciela posiłkowego w posiedzeniu wstępnym jest obowiązkowy, a pozostałych stron i pokrzywdzonego - jeżeli przewodniczący tak zarządzi. Niestawiennictwo strony, obrońcy, pełnomocnika lub pokrzywdzonego, należycie wezwanych na posiedzenie lub zawiadomionych o jego terminie, nie stoi na przeszkodzie przeprowadzeniu posiedzenia. Strony pozbawionej wolności nie sprowadza się, chyba że przewodniczący uzna to za konieczne.
 
-§ 4. Oskarżyciel publiczny, obrońcy i pełnomocnicy mają prawo wziąć udział w posiedzeniu. Prezes sądu może uznać ich udział w posiedzeniu za obowiązkowy. Prezes sądu może także zawiadomić o posiedzeniu pozostałe strony, jeżeli uzna, że przyczyni się to do usprawnienia postępowania.
+§ 4. Strony i inne osoby, których udział w posiedzeniu wstępnym jest obowiązkowy, a także pozostałe strony i pokrzywdzony mogą przedstawić stanowisko w przedmiocie planowania i organizacji rozprawy głównej. Stanowisko przedstawia się na piśmie, a na posiedzeniu można je przedstawić również ustnie. Przewodniczący może wezwać strony i inne osoby obowiązane lub uprawnione do udziału w posiedzeniu wstępnym do przedstawienia na piśmie oświadczeń lub wniosków, o których mowa w § 5, zakreślając w tym celu stosowny termin.
 
-§ 5. Wyznaczając posiedzenie, prezes sądu wzywa oskarżyciela publicznego, pełnomocników i obrońców do przedstawienia pisemnego stanowiska dotyczącego planowania przebiegu rozprawy głównej oraz jej organizacji, w tym dowodów, które powinny być przeprowadzone jako pierwsze na tych rozprawach, w terminie 7 dni od doręczenia wezwania.
+§ 5. Stanowisko, o którym mowa w § 4, może obejmować oświadczenia o proponowanych terminach rozprawy i okresach występowania obiektywnych przeszkód uniemożliwiających udział w rozprawie, wnioski o przeprowadzenie dowodów bezpośrednio lub poprzez ich odczytanie, a także o ich przeprowadzenie w określonej kolejności, wnioski o sprowadzenie dowodu rzeczowego na rozprawę lub uzyskanie przez sąd określonego dokumentu urzędowego mającego znaczenie dla rozstrzygnięcia sprawy, wnioski o zezwolenie na udział w rozprawie na odległość z wykorzystaniem urządzeń umożliwiających jednoczesny i bezpośredni przekaz obrazu i dźwięku, a także inne oświadczenia i wnioski dotyczące okoliczności istotnych dla sprawnego i prawidłowego przeprowadzenia przewodu sądowego. Stanowisko może też obejmować wnioski dowodowe, jak również odniesienie się do wniosków dowodowych złożonych przez inną stronę.
 
-§ 6. Stanowisko w przedmiocie planowania i organizacji rozprawy głównej obejmuje wnioski dowodowe oraz informacje i oświadczenia, w szczególności o proponowanych terminach rozpraw i ich przedmiocie, terminach usprawiedliwionej nieobecności uczestników procesu, a także oświadczenia wskazujące na potrzebę wezwania na rozprawę główną biegłych, kuratora sądowego, sprawdzenia danych o karalności oskarżonego oraz inne oświadczenia dotyczące okoliczności istotnych dla sprawnego przeprowadzenia dalszego postępowania.
+§ 6. W sprawach, w których wyznaczono posiedzenie wstępne, wnioski formalne dotyczące biegu postępowania, w tym dotyczące właściwości sądu, przekazania sprawy innemu sądowi, występowania okoliczności określonych w art. 17 § 1, przekazania sprawy prokuratorowi w celu uzupełnienia śledztwa lub dochodzenia, a także wnioski o wyłączenie sędziego powinny być złożone najpóźniej na tym posiedzeniu.
 
-§ 7. Na posiedzeniu sąd rozstrzyga w przedmiocie wniosków dowodowych, a przewodniczący składu orzekającego, biorąc pod uwagę stanowiska w przedmiocie planowania i organizacji rozprawy głównej przedstawione przez strony, pełnomocników i obrońców, rozstrzyga w przedmiocie kolejności przeprowadzenia dowodów, przebiegu i organizacji rozprawy głównej oraz wyznacza jej terminy, a także podejmuje inne niezbędne rozstrzygnięcia. Przepisy art. 350 § 2-4 stosuje się odpowiednio.
+§ 7. Wnioski, o których mowa w § 6, złożone po zakończeniu posiedzenia wstępnego pozostawia się bez rozpoznania, chyba że wnioskodawca wykaże, iż okoliczności uzasadniające złożenie wniosku powstały albo stały się mu znane później.
 
-§ 8. Ogłoszenie zarządzenia o wyznaczeniu terminów rozprawy ma skutek równoznaczny z wezwaniem obecnych uczestników postępowania do udziału w rozprawie albo zawiadomieniem o jej terminach.
+§ 8. Na posiedzeniu wstępnym rozpoznaje się wnioski, o których mowa w § 6, a w razie potrzeby można rozpoznać wnioski dowodowe. Przewodniczący, biorąc pod uwagę stanowiska, o których mowa w § 5, rozstrzyga w drodze zarządzenia co do objętych nimi okoliczności oraz innych okoliczności istotnych dla sprawnego i prawidłowego przeprowadzenia przewodu sądowego, wyznacza terminy rozprawy, w liczbie co najmniej 5, o ile zakres przewidywanego postępowania dowodowego nie uzasadnia ich mniejszej liczby, a następnie ogłasza je stronom i innym osobom biorącym udział w posiedzeniu. Ogłoszenie wyznaczonych terminów rozprawy ma skutek równoznaczny z wezwaniem do stawiennictwa na rozprawie lub zawiadomieniem o jej terminie.
+
+§ 9. Jeżeli strona, obrońca lub pełnomocnik nie brali udziału w posiedzeniu wstępnym, o wyznaczonych terminach rozprawy powiadamia się ich na piśmie; powiadomienie ma skutek równoznaczny z wezwaniem do stawiennictwa na rozprawie lub zawiadomieniem o jej terminie. Przepisy art. 129 § 1 i 2 stosuje się odpowiednio.
+
+§ 10. Wniosek o zmianę terminu rozprawy wyznaczonego na posiedzeniu wstępnym można pozostawić bez rozpoznania, chyba że w sposób oczywisty zasługuje na uwzględnienie.
+
+§ 11. Na wniosek strony lub z urzędu można wyznaczyć posiedzenie w przedmiocie planowania i organizacji rozprawy głównej również po rozpoczęciu przewodu sądowego, jeżeli przyczyni się to do usprawnienia dalszego biegu postępowania. Przepisy § 3-10 stosuje się odpowiednio.
 
 Art. 350. § 1. W sprawach, w których nie wyznaczono posiedzenia, o którym mowa w art. 349, prezes sądu wydaje pisemne zarządzenie wskazujące sędziego albo członków składu orzekającego.
 
@@ -5615,6 +5645,8 @@ Art. 610. § 1. W razie prawomocnego skazania cudzoziemca przez sąd polski na k
 § 4. W razie prawomocnego skazania przez sąd polski osoby mającej miejsce stałego pobytu za granicą albo posiadającej mienie lub prowadzącej działalność zawodową za granicą na grzywnę lub prawomocnego orzeczenia wobec niej zakazu zajmowania określonego stanowiska, wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, sąd właściwy do wykonania kary lub środka może wystąpić za pośrednictwem Ministra Sprawiedliwości do właściwego organu państwa, na terytorium którego skazany lub osoba, wobec której orzeczono środek, stale przebywa, posiada mienie lub prowadzi działalność, z wnioskiem o wykonanie orzeczenia.
 
 § 5. W razie otrzymania wniosku państwa obcego o przejęcie do wykonania prawomocnego skazania przez sąd polski osoby mającej miejsce stałego pobytu w tym państwie albo posiadającej mienie lub prowadzącej działalność zawodową w tym państwie na grzywnę lub prawomocnego orzeczenia wobec niej zakazu zajmowania określonego stanowiska, zakazu wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej, zakazu prowadzenia pojazdów, przepadku albo środka zabezpieczającego nie polegającego na pozbawieniu wolności, Minister Sprawiedliwości zwraca się do właściwego sądu o wydanie postanowienia w przedmiocie dopuszczalności przekazania orzeczenia do wykonania za granicą.
+
+Art. 610a. Minister Sprawiedliwości może zawrzeć z odpowiednim organem państwa obcego porozumienie przewidujące podział kwot lub przedmiotów uzyskanych z wykonania orzeczenia skazującego na grzywnę lub z orzeczenia przepadku, o których mowa w art. 609 § 2 oraz art. 610 § 4 i 5.
 
 Art. 611. § 1. Właściwy do rozpoznania spraw określonych w art. 608 § 3 w związku z § 1 i art. 609 § 1 jest sąd okręgowy, w którego okręgu skazany ostatnio stale mieszkał lub czasowo przebywał.
 
