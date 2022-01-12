@@ -1810,6 +1810,10 @@ Art. 236. § 1. Na postanowienie dotyczące przeszukania, zatrzymania rzeczy i w
 
 Art. 236a. Przepisy rozdziału niniejszego stosuje się odpowiednio do dysponenta i użytkownika urządzenia zawierającego dane informatyczne lub systemu informatycznego, w zakresie danych przechowywanych w tym urządzeniu lub systemie albo na nośniku znajdującym się w jego dyspozycji lub użytkowaniu, w tym korespondencji przesyłanej pocztą elektroniczną.
 
+Art. 236b. § 1. Rzeczą lub przedmiotem w rozumieniu przepisów niniejszego rozdziału są również środki na rachunku.
+
+§ 2. Postanowienie w przedmiocie dowodów rzeczowych może dotyczyć środków na rachunku, jeżeli zostały zatrzymane jako dowód w sprawie.
+
 ## Rozdział 26
 
 ## Kontrola i utrwalanie rozmów
@@ -2342,7 +2346,15 @@ Art. 291. § 1. W razie zarzucenia oskarżonemu popełnienia przestępstwa, za k
 
 - może z urzędu nastąpić zabezpieczenie wykonania tego orzeczenia na mieniu oskarżonego lub na mieniu, o którym mowa w art. 45 § 2 Kodeksu karnego, jeżeli zachodzi uzasadniona obawa, że bez takiego zabezpieczenia wykonanie orzeczenia będzie niemożliwe albo znacznie utrudnione.
 
-§ 2. Zabezpieczenie wykonania orzeczenia określonego w § 1 pkt 3 lub 5 może nastąpić również na mieniu osoby fizycznej, o której mowa w art. 44a Kodeksu karnego, lub osoby fizycznej, prawnej lub jednostki organizacyjnej niemającej osobowości prawnej, o której mowa w art. 45 § 3 Kodeksu karnego, lub na mieniu, które podlegałoby przepadkowi na podstawie art. 45a § 1 lub 2 Kodeksu karnego oraz art. 33 § 3, art. 43 § 1 lub 2 lub art. 43a Kodeksu karnego skarbowego.
+§ 2. W razie popełnienia przestępstwa, w związku z którym można orzec przepadek wskazany w § 1 pkt 3 lub zwrot wskazany w § 1 pkt 5, zabezpieczenie wykonania orzeczenia może nastąpić również:
+
+1) na mieniu osoby fizycznej, o której mowa w art. 44a Kodeksu karnego, lub osoby fizycznej, prawnej lub jednostki organizacyjnej niemającej osobowości prawnej, o której mowa w art. 45 § 3 Kodeksu karnego, lub na mieniu, które podlegałoby przepadkowi na podstawie art. 33 § 3 Kodeksu karnego skarbowego;
+
+2) już po wszczęciu postępowania karnego - na mieniu, które podlegałoby:
+
+a) przepadkowi lub zwrotowi na podstawie art. 45a § 1 lub 2 Kodeksu karnego oraz art. 43 § 1 lub 2 lub art. 43a Kodeksu karnego skarbowego,
+
+b) przepadkowi lub zwrotowi na podstawie art. 44 Kodeksu karnego, jeżeli co do tego mienia na podstawie odrębnych przepisów zastosowano wstrzymanie transakcji lub blokadę rachunku.
 
 § 2a. Zabezpieczenie wykonania orzeczenia zwrotu korzyści majątkowej albo jej równowartości lub orzeczenia przepadku świadczenia albo jego równowartości wobec podmiotu zobowiązanego określonego w art. 91a może z urzędu nastąpić na mieniu tego podmiotu.
 
@@ -2387,6 +2399,8 @@ Art. 293. § 1. Postanowienie o zabezpieczeniu majątkowym wydaje sąd, a w post
 § 4. Jeżeli postanowienie wydał prokurator, a postępowanie przygotowawcze prowadzone jest w okręgu innego sądu niż sąd miejscowo i rzeczowo właściwy, zażalenie przysługuje do sądu rzeczowo właściwego do rozpoznania tej sprawy w pierwszej instancji, w którego okręgu prowadzone jest postępowanie przygotowawcze.
 
 § 5. Postanowienie o zabezpieczeniu majątkowym z chwilą wydania stanowi tytuł wykonawczy.
+
+§ 5a. Postanowienie o uchyleniu zabezpieczenia majątkowego lub o zmianie prowadzącej do obniżenia wartości zabezpieczonego mienia staje się wykonalne z dniem uprawomocnienia.
 
 § 6. Jeżeli zabezpieczenie nastąpiło na rzeczach, które uprzednio oskarżony wydał organowi procesowemu lub które zatrzymano w wyniku czynności, o których mowa w rozdziale 25, nie podejmuje się czynności egzekucyjnych dla wykonania postanowienia o zabezpieczeniu.
 
