@@ -2318,7 +2318,7 @@ Art. 288. § 1. W razie uchybienia przez żołnierza w czynnej służbie, z wyj�
 
 § 2. Przepis § 1 stosuje się choćby za uchybienie, którego dopuścił się żołnierz przed wstąpieniem do wojska, była mu poprzednio wymierzona kara porządkowa, lecz nie została do tego czasu wykonana.
 
-Art. 289. § 1. Osobę, w tym obrońcę, pełnomocnika lub oskarżyciela publicznego, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i 1a lub art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego nie obciąża się tymi kosztami.
+Art. 289. § 1. Osobę, w tym obrońcę, pełnomocnika lub oskarżyciela publicznego, która przez niewykonanie obowiązków wymienionych w art. 285 § 1 i 1a lub art. 287 § 1 spowodowała dodatkowe koszty postępowania, można obciążyć tymi kosztami; dopuszczalne jest obciążenie kosztami kilku osób solidarnie. Żołnierza odbywającego zasadniczą służbę wojskową nie obciąża się tymi kosztami.
 
 § 2. W razie uchylenia kary porządkowej ustaje również obowiązek pokrycia kosztów postępowania.
 
@@ -4110,7 +4110,7 @@ Art. 527. § 1. Do kasacji strona dołącza dowód uiszczenia opłaty sądowej; 
 
 § 2. Osoba pozbawiona wolności nie uiszcza opłaty przy wnoszeniu kasacji; w wypadku pozostawienia bez rozpoznania albo oddalenia wniesionej przez nią kasacji zasądza się od niej opłatę.
 
-§ 3. Żołnierz odbywający zasadniczą służbę wojskową lub pełniący służbę wojskową w charakterze kandydata na żołnierza zawodowego nie uiszcza opłaty.
+§ 3. Żołnierz odbywający zasadniczą służbę wojskową nie uiszcza opłaty.
 
 § 4. Opłata ulega zwrotowi stronie, która ją uiściła, jeżeli kasacja zostanie uwzględniona, chociażby w części, albo zostanie cofnięta.
 
@@ -6676,7 +6676,7 @@ Art. 624. § 1. Sąd może zwolnić oskarżonego lub oskarżyciela posiłkowego 
 
 § 2. Przepis § 1 stosuje się odpowiednio do oskarżyciela prywatnego w razie rozpoznania sprawy bez zachowania wymagań określonych w art. 621 § 1.
 
-Art. 625. W razie skazania lub warunkowego umorzenia postępowania wobec żołnierza odbywającego zasadniczą służbę wojskową albo pełniącego służbę w charakterze kandydata na żołnierza zawodowego, nie pobiera się od nich należnych Skarbowi Państwa kosztów sądowych.
+Art. 625. W razie skazania lub warunkowego umorzenia postępowania wobec żołnierza odbywającego zasadniczą służbę wojskową nie pobiera się od niego należnych Skarbowi Państwa kosztów sądowych.
 
 ## Rozdział 70
 
@@ -6942,7 +6942,7 @@ Art. 669. § 1. Ławnikiem nie może być żołnierz mający niższy stopień wo
 
 Art. 670. (uchylony)
 
-Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi odbywającemu zasadniczą służbę wojskową albo pełniącemu służbę w charakterze kandydata na żołnierza zawodowego jest obowiązkowy przed wszystkimi sądami wojskowymi.
+Art. 671. § 1. Udział obrońcy w rozprawie głównej przeciwko żołnierzowi odbywającemu zasadniczą służbę wojskową jest obowiązkowy przed wszystkimi sądami wojskowymi.
 
 § 2. Udział obrońcy w rozprawie głównej jest obowiązkowy przed wszystkimi sądami wojskowymi w sprawie przeciwko żołnierzowi oskarżonemu o przestępstwo popełnione w związku z wykonywaniem przez niego obowiązków służbowych poza granicami państwa.
 
