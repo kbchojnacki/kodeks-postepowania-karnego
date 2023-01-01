@@ -1,4 +1,4 @@
-# DU/2022/1375 -> DU/2022/2582
+# DU/2022/1375 -> DU/2022/1855
 
 ## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
@@ -1344,7 +1344,7 @@ Art. 177. § 1. Każda osoba wezwana w charakterze świadka ma obowiązek stawi�
 
 § 1b. W miejscu przebywania świadka przesłuchiwanego w sposób określony w § 1a, zamiast osób wskazanych w tym przepisie, może być obecny:
 
-1) funkcjonariusz Służby Więziennej - jeżeli świadek przebywa w zakładzie karnym lub areszcie śledczym;
+1) przedstawiciel administracji zakładu karnego lub aresztu śledczego - jeżeli świadek przebywa w zakładzie karnym lub areszcie śledczym;
 
 2) urzędnik konsularny - jeżeli świadek będący obywatelem polskim przebywa za granicą.
 
@@ -2016,7 +2016,7 @@ Art. 250. § 1. Tymczasowe aresztowanie może nastąpić tylko na mocy postanowi
 
 § 3b. Można odstąpić od przymusowego doprowadzenia do sądu podejrzanego, jeżeli zostanie zapewniony udział podejrzanego w posiedzeniu, w szczególności złożenie przez niego wyjaśnień, przy użyciu urządzeń technicznych, umożliwiających przeprowadzenie tego posiedzenia na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku.
 
-§ 3c. W wypadku określonym w § 3b w posiedzeniu bierze udział w miejscu przebywania podejrzanego referendarz sądowy lub asystent sędziego zatrudniony w sądzie, w którego okręgu przebywa podejrzany lub funkcjonariusz Służby Więziennej, jeżeli podejrzany przebywa w zakładzie karnym lub areszcie śledczym.
+§ 3c. W wypadku określonym w § 3b w posiedzeniu bierze udział w miejscu przebywania podejrzanego referendarz sądowy lub asystent sędziego zatrudniony w sądzie, w którego okręgu przebywa podejrzany, lub przedstawiciel administracji zakładu karnego lub aresztu śledczego, jeżeli podejrzany przebywa w zakładzie karnym lub areszcie śledczym.
 
 § 3d. Obrońca bierze udział w posiedzeniu przeprowadzonym w sposób określony w § 3b w miejscu przebywania oskarżonego, chyba że obrońca stawi się w tym celu w sądzie lub sąd zobowiąże go do udziału w posiedzeniu w budynku sądu z uwagi na konieczność uchylenia ryzyka nierozstrzygnięcia wniosku w przedmiocie zastosowania tymczasowego aresztowania przed upływem dopuszczalnego czasu zatrzymania oskarżonego.
 
@@ -2146,7 +2146,9 @@ Art. 264. § 1. W razie uniewinnienia oskarżonego, umorzenia lub warunkowego um
 
 § 3. W wypadku prawomocnego orzeczenia środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym można zastosować tymczasowe aresztowanie do czasu rozpoczęcia wykonywania środka, jednak nie dłużej niż na okres 3 miesięcy, z możliwością jednorazowego przedłużenia w szczególnie uzasadnionym wypadku na kolejny miesiąc.
 
-§ 4. Tymczasowe aresztowanie w wypadku orzeczenia środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym wykonuje się w warunkach umożliwiających stosowanie odpowiedniego postępowania leczniczego, terapeutycznego, rehabilitacyjnego oraz resocjalizacyjnego.
+§ 3a. Tymczasowe aresztowanie stosowane do czasu rozpoczęcia wykonywania środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym wykonuje się tylko w postaci umieszczenia takiego sprawcy w odpowiednim zakładzie leczniczym, w tym w zakładzie psychiatrycznym, wymienionym w wykazie określonym w przepisach wydanych na podstawie art. 260 § 2.
+
+§ 4. Tymczasowe aresztowanie w wypadku orzeczenia wobec skazanego kary pozbawienia wolności oraz środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym stosowane do czasu rozpoczęcia wykonywania kary pozbawienia wolności wykonuje się w warunkach umożliwiających stosowanie odpowiedniego postępowania leczniczego, terapeutycznego, rehabilitacyjnego oraz resocjalizacyjnego.
 
 Art. 265. Okres tymczasowego aresztowania liczy się od dnia zatrzymania.
 
@@ -2258,7 +2260,9 @@ Art. 280. § 1. W liście gończym podaje się:
 
 § 2. W liście gończym można wyznaczyć nagrodę za ujęcie lub przyczynienie się do ujęcia poszukiwanego, a także udzielić zapewnienia o utrzymaniu tajemnicy co do osoby informującej.
 
-§ 3. List gończy rozpowszechnia się, zależnie od potrzeby, przez rozesłanie, rozplakatowanie lub opublikowanie, w szczególności za pomocą prasy, radia, telewizji i Internetu.
+§ 3. List gończy podlega rozpowszechnieniu przez opublikowanie za pomocą Internetu, chyba że sąd lub prokurator postanowi inaczej.
+
+§ 4. Sąd lub prokurator, zależnie od potrzeby, może postanowić o rozpowszechnieniu listu gończego przez rozesłanie, rozplakatowanie lub opublikowanie, w szczególności za pomocą prasy, radia i telewizji.
 
 ## Rozdział 30
 
@@ -3194,7 +3198,7 @@ Art. 374. § 1. Oskarżony ma prawo brać udział w rozprawie. Przewodniczący l
 
 § 4. Przewodniczący może zwolnić z obowiązku stawiennictwa na rozprawie oskarżonego, oskarżyciela posiłkowego albo oskarżyciela prywatnego, którzy są pozbawieni wolności, jeżeli zostanie zapewniony udział tych stron w rozprawie przy użyciu urządzeń technicznych, umożliwiających udział w rozprawie na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku.
 
-§ 5. W wypadku określonym w § 4 w rozprawie bierze udział w miejscu przebywania strony referendarz sądowy lub asystent sędziego, zatrudniony w sądzie, w którego okręgu strona przebywa.
+§ 5. W wypadku określonym w § 4 w rozprawie bierze udział w miejscu przebywania strony referendarz sądowy lub asystent sędziego, zatrudniony w sądzie, w którego okręgu strona przebywa, lub przedstawiciel administracji zakładu karnego lub aresztu śledczego, jeżeli strona przebywa w zakładzie karnym lub areszcie śledczym.
 
 § 6. Obrońca bierze udział w rozprawie przeprowadzanej w sposób określony w § 4 w miejscu przebywania oskarżonego, chyba że stawi się w tym celu w sądzie.
 
