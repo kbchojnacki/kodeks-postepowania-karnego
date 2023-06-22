@@ -1,4 +1,4 @@
-# DU/2022/1375 -> DU/2022/1855
+# DU/2022/1375 -> DU/2023/535
 
 ## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
@@ -2212,7 +2212,7 @@ Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o
 
 § 4. Środek przewidziany w § 1 stosuje się na okres nie dłuższy niż 3 miesiące. Jeżeli nie ustały przesłanki jego stosowania sąd pierwszej instancji właściwy do rozpoznania sprawy, na wniosek prokuratora, może przedłużyć jego stosowanie na dalsze okresy, nie dłuższe niż 3 miesiące.
 
-§ 5. Wydając postanowienie o nakazie okresowego opuszczenia przez oskarżonego lokalu zajmowanego wspólnie z pokrzywdzonym, można, na wniosek oskarżonego, wskazać mu miejsce pobytu w placówkach zapewniających miejsca noclegowe. Placówkami wskazanymi do umieszczenia oskarżonego nie mogą być placówki pobytu ofiar przemocy w rodzinie.
+§ 5. Wydając postanowienie o nakazie okresowego opuszczenia przez oskarżonego lokalu zajmowanego wspólnie z pokrzywdzonym, można, na wniosek oskarżonego, wskazać mu miejsce pobytu w placówkach zapewniających miejsca noclegowe. Placówkami wskazanymi do umieszczenia oskarżonego nie mogą być placówki pobytu osób doznających przemocy domowej.
 
 Art. 276. Tytułem środka zapobiegawczego można zawiesić oskarżonego w czynnościach służbowych lub w wykonywaniu zawodu albo nakazać powstrzymanie się od określonej działalności lub od prowadzenia określonego rodzaju pojazdów, lub zakazać ubiegania się o zamówienia publiczne na czas trwania postępowania.
 
