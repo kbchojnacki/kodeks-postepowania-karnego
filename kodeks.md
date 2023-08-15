@@ -1,4 +1,4 @@
-# DU/2022/1375 -> DU/2023/535
+# DU/2022/1375 -> DU/2023/289
 
 ## Załącznik - Tekst jednolity ustawy z dnia 6 czerwca 1997 r. Kodeks postępowania karnego
 
@@ -73,6 +73,8 @@ Art. 15. § 1. Policja i inne organy w zakresie postępowania karnego wykonują 
 Art. 16. § 1. Jeżeli organ prowadzący postępowanie jest obowiązany pouczyć uczestników postępowania o ciążących obowiązkach i o przysługujących im uprawnieniach, brak takiego pouczenia lub mylne pouczenie nie może wywoływać ujemnych skutków procesowych dla uczestnika postępowania lub innej osoby, której to dotyczy.
 
 § 2. Organ prowadzący postępowanie powinien ponadto w miarę potrzeby udzielać uczestnikom postępowania informacji o ciążących obowiązkach i o przysługujących im uprawnieniach także w wypadkach, gdy ustawa wyraźnie takiego obowiązku nie stanowi. W razie braku takiego pouczenia, gdy w świetle okoliczności sprawy było ono nieodzowne, albo mylnego pouczenia, stosuje się odpowiednio § 1.
+
+§ 3. Jeżeli uczestnikiem postępowania jest osoba, która nie ukończyła 18 lat, lub osoba nieporadna, w szczególności ze względu na wiek lub stan zdrowia, sposób pouczenia powinien być dostosowany do jej wieku, stanu zdrowia i stanu rozwoju umysłowego.
 
 Art. 17. § 1. Nie wszczyna się postępowania, a wszczęte umarza, gdy:
 
@@ -368,7 +370,17 @@ Art. 52. § 1. W razie śmierci pokrzywdzonego prawa, które by mu przysługiwa�
 
 § 2. W przypadku gdy organ prowadzący postępowanie dysponuje informacjami o osobach najbliższych dla pokrzywdzonego lub osobach pozostających na jego utrzymaniu, poucza o przysługujących uprawnieniach co najmniej jedną z nich.
 
-Art. 52a. Mając na względzie potrzebę zastosowania wobec pokrzywdzonego art. 147 § 1 w odniesieniu do czynności, o której mowa w art. 143 § 1 pkt 2, a także art. 177 § 1a, art. 184-185c, art. 299a § 1, art. 360 § 1 pkt 1 lit. d oraz pkt 3, art. 390 § 2 i 3 oraz art. 10 ust. 2 ustawy z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21), organ prowadzący postępowanie karne ustala okoliczności sprawy, w szczególności dotyczące właściwości i warunków osobistych pokrzywdzonego, a także rodzaju i rozmiaru ujemnych następstw przestępstwa. Przed rozpoczęciem czynności wskazanych w przepisach wymienionych w zdaniu pierwszym organ odbiera od pokrzywdzonego oświadczenie, czy chce zastosowania przewidzianych w nich środków, chyba że odebranie oświadczenia jest niemożliwe, zastosowanie określonego środka jest obowiązkowe lub organ prowadzący postępowanie działa na wniosek pokrzywdzonego. Organ bierze pod uwagę oświadczenie pokrzywdzonego.
+Art. 52a. § 1. Mając na względzie potrzebę zastosowania wobec pokrzywdzonego art. 147 § 1, w odniesieniu do czynności, o której mowa w art. 143 § 1 pkt 2, lub potrzebę zastosowania wobec pokrzywdzonego art. 177 § 1a, art. 184-185c, art. 185e, art. 299a § 1, art. 360 § 1 pkt 1 lit. d oraz pkt 3, art. 390 § 2 i 3 oraz art. 10 ust. 2 ustawy z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka (Dz. U. z 2015 r. poz. 21), organ prowadzący postępowanie karne ustala właściwości i warunki osobiste pokrzywdzonego oraz rodzaj i rozmiar ujemnych następstw popełnionego na jego szkodę przestępstwa, mając na uwadze charakter tego przestępstwa oraz okoliczności jego popełnienia.
+
+§ 2. Przed rozpoczęciem czynności, o której mowa w art. 143 § 1 pkt 2 z zastosowaniem art. 147 § 1, lub czynności wskazanych w art. 177 § 1a, art. 184-185c, art. 185e, art. 299a § 1, art. 360 § 1 pkt 1 lit. d oraz pkt 3, art. 390 § 2 i 3 oraz art. 10 ust. 2 ustawy z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka, organ prowadzący postępowanie karne odbiera od pokrzywdzonego oświadczenie, czy chce zastosowania przewidzianych w nich środków, chyba że odebranie oświadczenia jest niemożliwe, zastosowanie określonego środka jest obowiązkowe lub organ prowadzący postępowanie działa na wniosek pokrzywdzonego. Oświadczenie składa się na piśmie albo do protokołu organu prowadzącego postępowanie karne. Organ prowadzący postępowanie karne bierze pod uwagę oświadczenie pokrzywdzonego przy podejmowaniu decyzji dotyczących czynności wskazanych w przepisach wymienionych w zdaniu pierwszym.
+
+§ 3. Ustaleń, o których mowa w § 1, dokonuje organ prowadzący postępowanie karne przy użyciu kwestionariusza indywidualnej oceny pokrzywdzonego najpóźniej przed rozpoczęciem czynności, o której mowa w art. 143 § 1 pkt 2 z zastosowaniem art. 147 § 1, lub czynności wskazanych w art. 177 § 1a, art. 184-185c, art. 185e, art. 299a § 1, art. 360 § 1 pkt 1 lit. d oraz pkt 3, art. 390 § 2 i 3 oraz art. 10 ust. 2 ustawy z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka. Organ prowadzący postępowanie karne może odstąpić od użycia kwestionariusza indywidualnej oceny pokrzywdzonego, gdy zachodzi niebezpieczeństwo utraty lub zniekształcenia dowodu w razie zwłoki lub gdy utrudni to postępowanie. W takim wypadku informacje dotyczące ustaleń, o których mowa w § 1, i oświadczenia, o którym mowa w § 2, należy zamieścić w protokole czynności.
+
+§ 4. Kwestionariusz indywidualnej oceny pokrzywdzonego nie stanowi dowodu okoliczności, o których mowa w § 1.
+
+§ 5. Przepisy § 1-4 stosuje się odpowiednio do świadka, jeżeli występują u niego zaburzenia psychiczne, rozwojowe, zakłócenia zdolności postrzegania lub odtwarzania przez niego postrzeżeń uzasadniające przekonanie, że przesłuchanie powinno się odbyć w trybie określonym w art. 185e, w zakresie niezbędnym do dokonania ustaleń co do przeprowadzenia przesłuchania zgodnie z tym przepisem.
+
+§ 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór kwestionariusza indywidualnej oceny, odrębnie dla pokrzywdzonego i świadka wskazanego w § 5, oraz sposób i miejsce przechowywania tego kwestionariusza, mając na uwadze konieczność zebrania w sposób wyczerpujący danych o pokrzywdzonym lub świadku, niezbędnych do ustalenia, czy zachodzą podstawy do przeprowadzenia czynności przewidzianych w przepisach wymienionych w § 1 oraz konieczność zachowania ustawowych wymogów ochrony danych pokrzywdzonego lub świadka.
 
 ## Rozdział 5
 
@@ -1082,7 +1094,7 @@ Art. 147. § 1. Przebieg czynności protokołowanych może być utrwalony ponadt
 
 2) przesłuchanie następuje w trybie określonym w art. 396.
 
-§ 2a. Przesłuchanie pokrzywdzonego, o którym mowa w art. 185a i art. 185c, oraz świadka, o którym mowa w art. 185b, utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk.
+§ 2a. Przesłuchanie w trybie określonym w art. 185a-185c oraz art. 185e utrwala się za pomocą urządzenia rejestrującego obraz i dźwięk.
 
 § 2b. Przebieg rozprawy utrwala się za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, chyba że jest to niemożliwe ze względów technicznych.
 
@@ -1292,9 +1304,11 @@ Art. 171. § 1. Osobie przesłuchiwanej należy umożliwić swobodne wypowiedzen
 
 § 2. Prawo zadawania pytań mają, oprócz organu przesłuchującego, strony, obrońcy, pełnomocnicy oraz biegli. Pytania zadaje się osobie przesłuchiwanej bezpośrednio, chyba że organ przesłuchujący zarządzi inaczej.
 
-§ 3. Jeżeli osoba przesłuchiwana nie ukończyła 15 lat, czynności z jej udziałem powinny być, w miarę możliwości, przeprowadzone w obecności przedstawiciela ustawowego lub faktycznego opiekuna, chyba że dobro postępowania stoi temu na przeszkodzie.
+§ 3. Jeżeli osoba przesłuchiwana nie ukończyła 18 lat, czynności z jej udziałem powinny być, w miarę możliwości, przeprowadzone w obecności przedstawiciela ustawowego, faktycznego opiekuna lub osoby pełnoletniej wskazanej przez osobę przesłuchiwaną, chyba że dobro postępowania stoi temu na przeszkodzie lub sprzeciwia się temu osoba przesłuchiwana.
 
 § 4. Nie wolno zadawać pytań sugerujących osobie przesłuchiwanej treść odpowiedzi.
+
+§ 4a. Pytania zadawane świadkowi nie mogą dotyczyć jego życia seksualnego, chyba że jest to niezbędne dla rozstrzygnięcia sprawy.
 
 § 5. Niedopuszczalne jest:
 
@@ -1302,9 +1316,13 @@ Art. 171. § 1. Osobie przesłuchiwanej należy umożliwić swobodne wypowiedzen
 
 2) stosowanie hipnozy albo środków chemicznych lub technicznych wpływających na procesy psychiczne osoby przesłuchiwanej albo mających na celu kontrolę nieświadomych reakcji jej organizmu w związku z przesłuchaniem.
 
-§ 6. Organ przesłuchujący uchyla pytania określone w § 4, jak również pytania nieistotne.
+§ 6. Organ przesłuchujący uchyla pytania określone w § 4 lub 4a, jak również pytania nieistotne.
 
 § 7. Wyjaśnienia, zeznania oraz oświadczenia złożone w warunkach wyłączających swobodę wypowiedzi lub uzyskane wbrew zakazom wymienionym w § 5 nie mogą stanowić dowodu.
+
+§ 8. Przed pierwszym przesłuchaniem osoba, o której mowa w § 3, otrzymuje informacje o przebiegu, sposobie i warunkach przesłuchania. Informacje zawierają opisowe lub graficzne przedstawienie przebiegu, sposobu i warunków przesłuchania. Pomiędzy doręczeniem informacji a terminem przesłuchania powinno upłynąć co najmniej 3 dni, chyba że dobro postępowania stoi temu na przeszkodzie.
+
+§ 9. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla osób, o których mowa w § 3, odrębnie dla podejrzanego i świadka, uwzględniając potrzebę zrozumienia tych informacji przez osoby przesłuchiwane.
 
 Art. 172. Osoby przesłuchiwane mogą być konfrontowane w celu wyjaśnienia sprzeczności. Konfrontacja nie jest dopuszczalna w wypadku określonym w art. 184.
 
@@ -1410,7 +1428,7 @@ Art. 184. § 1. Jeżeli zachodzi uzasadniona obawa niebezpieczeństwa dla życia
 
 Art. 185. Można zwolnić od złożenia zeznania lub odpowiedzi na pytania osobę pozostającą z oskarżonym w szczególnie bliskim stosunku osobistym, jeżeli osoba taka wnosi o zwolnienie.
 
-Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXIII, XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub żąda tego oskarżony, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
+Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXIII, XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
 § 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego, o którym mowa w § 1, ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Jeżeli oskarżony zawiadomiony o tej czynności nie posiada obrońcy z wyboru, sąd wyznacza mu obrońcę z urzędu.
 
@@ -1418,7 +1436,9 @@ Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub 
 
 § 4. W sprawach o przestępstwa wymienione w § 1 małoletniego pokrzywdzonego, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w warunkach określonych w § 1-3, gdy zachodzi uzasadniona obawa, że przesłuchanie w innych warunkach mogłoby wywrzeć negatywny wpływ na jego stan psychiczny. W takim wypadku przepisu art. 185c nie stosuje się.
 
-Art. 185b. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXV i XXVI Kodeksu karnego świadka, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w warunkach określonych w art. 185a § 1-3, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
+§ 5. W sprawach o przestępstwa określone w § 1 biegły psycholog biorący udział w przesłuchaniu powinien być osobą płci wskazanej przez pokrzywdzonego, chyba że będzie to utrudniać postępowanie.
+
+Art. 185b. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXV i XXVI Kodeksu karnego świadka, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w warunkach określonych w art. 185a § 1-3 i 5, jeżeli zeznania tego świadka mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy.
 
 § 2. W sprawach o przestępstwa wymienione w § 1 małoletniego świadka, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w trybie określonym w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania świadka lub wywierać negatywny wpływ na jego stan psychiczny.
 
@@ -1426,17 +1446,33 @@ Art. 185b. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub 
 
 Art. 185c. § 1. W sprawach o przestępstwa określone w art. 197-199 Kodeksu karnego zawiadomienie o przestępstwie, jeżeli składa je pokrzywdzony, powinno ograniczyć się do wskazania najważniejszych faktów i dowodów.
 
-§ 1a. W sprawach o przestępstwa określone w § 1 pokrzywdzonego, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania.
+§ 1a. W sprawach o przestępstwa określone w § 1 pokrzywdzonego, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
 § 2. Przesłuchanie pokrzywdzonego, o którym mowa w § 1a, w charakterze świadka przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
-§ 3. Jeżeli zajdzie konieczność ponownego przesłuchania pokrzywdzonego w charakterze świadka w związku z wyjściem na jaw okoliczności, o których mowa w § 1a, na jego wniosek przesłuchanie przeprowadza się w sposób wskazany w art. 177 § 1a, gdy zachodzi uzasadniona obawa, że bezpośrednia obecność oskarżonego przy przesłuchaniu mogłaby oddziaływać krępująco na zeznania pokrzywdzonego lub wywierać negatywny wpływ na jego stan psychiczny.
+§ 3. (uchylony)
 
-§ 4. Na wniosek pokrzywdzonego należy zapewnić, aby biegły psycholog biorący udział w przesłuchaniu był osobą tej samej płci co pokrzywdzony, chyba że będzie to utrudniać postępowanie.
+§ 4. Na wniosek pokrzywdzonego należy zapewnić, aby biegły psycholog biorący udział w przesłuchaniu był osobą o wskazanej przez niego płci, chyba że będzie to utrudniać postępowanie.
 
-Art. 185d. § 1. Przesłuchania w trybie określonym w art. 185a-185c przeprowadza się w odpowiednio przystosowanych pomieszczeniach w siedzibie sądu lub poza jego siedzibą.
+Art. 185d. (uchylony)
 
-§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przygotowania przesłuchania w trybie, o którym mowa w § 1, oraz warunki, jakim powinny odpowiadać pomieszczenia przeznaczone do przeprowadzania takich przesłuchań, w tym ich wyposażenie techniczne, mając na względzie konieczność zapewnienia swobody wypowiedzi i poczucia bezpieczeństwa osób przesłuchiwanych.
+Art. 185e. § 1. Jeżeli u świadka występują zaburzenia psychiczne, rozwojowe, zakłócenia zdolności postrzegania lub odtwarzania przez niego postrzeżeń i zachodzi uzasadniona obawa, że przesłuchanie w innych warunkach niż wskazane w tym przepisie mogłoby wpłynąć negatywnie na jego stan psychiczny lub byłoby znacznie utrudnione, świadka przesłuchuje się tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania świadka.
+
+§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub 3 lub osoba pełnoletnia wskazana przez świadka ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
+
+§ 3. Biegły psycholog biorący udział w przesłuchaniu powinien być osobą płci wskazanej przez świadka, chyba że będzie to utrudniać postępowanie.
+
+§ 4. Jeżeli świadek ma problemy z komunikacją werbalną, przesłuchanie przeprowadza się przy wykorzystaniu komunikacji wspomagającej i alternatywnej, którymi posługuje się świadek. W przesłuchaniu bierze udział biegły mający odpowiednią wiedzę w zakresie komunikacji wspomagającej i alternatywnej.
+
+§ 5. W odniesieniu do świadków, o których mowa w § 1, przepisów art. 185a-185c nie stosuje się.
+
+Art. 185f. § 1. Przesłuchania w trybie określonym w art. 185a-185c oraz art. 185e przeprowadza się w odpowiednio przystosowanych pomieszczeniach w siedzibie sądu lub poza jego siedzibą. Przesłuchanie w trybie określonym w art. 185e może być przeprowadzone także w innym miejscu, jeżeli uzasadniają to indywidualne potrzeby świadka i istnieje możliwość utrwalenia czynności za pomocą urządzenia rejestrującego obraz i dźwięk.
+
+§ 2. Przed pierwszym przesłuchaniem osoba przesłuchiwana w trybie określonym w art. 185a-185c oraz art. 185e otrzymuje informacje o przebiegu, sposobie i warunkach przesłuchania. Informacje zawierają opisowe lub graficzne przedstawienie przebiegu, sposobu i warunków przesłuchania. Pomiędzy doręczeniem informacji a terminem przesłuchania powinno upłynąć co najmniej 3 dni, chyba że dobro postępowania stoi temu na przeszkodzie. Przepisu art. 171 § 8 nie stosuje się.
+
+§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór informacji o przebiegu, sposobie i warunkach przesłuchania dla osób, o których mowa w § 2, odrębnie dla osób przesłuchiwanych, o których mowa w art. 185a-185c oraz art. 185e, uwzględniając potrzebę zrozumienia tych informacji przez osoby przesłuchiwane.
+
+§ 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przygotowania i przeprowadzenia przesłuchań, o których mowa w § 1, oraz warunki, jakim powinny odpowiadać pomieszczenia przeznaczone do przeprowadzania przesłuchań, o których mowa w § 1 zdanie pierwsze, w tym ich wyposażenie techniczne, mając na względzie konieczność zapewnienia swobody wypowiedzi i poczucia bezpieczeństwa osób przesłuchiwanych przy uwzględnieniu indywidualnych potrzeb tych osób.
 
 Art. 186. § 1. Osoba uprawniona do odmowy złożenia zeznań albo zwolniona na podstawie art. 185 może oświadczyć, że chce z tego prawa skorzystać, nie później jednak niż przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym; poprzednio złożone zeznanie tej osoby nie może wówczas służyć za dowód ani być odtworzone.
 
@@ -2204,7 +2240,7 @@ Art. 275. § 1. Tytułem środka zapobiegawczego można oddać oskarżonego pod 
 
 § 5. W wypadku niestosowania się przez oddanego pod dozór do wymagań określonych w postanowieniu organ dozorujący niezwłocznie zawiadamia o tym sąd lub prokuratora, który wydał postanowienie.
 
-Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o przestępstwo popełnione z użyciem przemocy na szkodę osoby wspólnie zamieszkującej okresowe opuszczenie lokalu zajmowanego wspólnie z pokrzywdzonym, jeżeli zachodzi uzasadniona obawa, że oskarżony ponownie popełni przestępstwo z użyciem przemocy wobec tej osoby, zwłaszcza gdy popełnieniem takiego przestępstwa groził.
+Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o przestępstwo popełnione z użyciem przemocy na szkodę osoby wspólnie zamieszkującej okresowe opuszczenie lokalu zajmowanego wspólnie z pokrzywdzonym i jego najbliższego otoczenia lub zakazać mu zbliżania się do pokrzywdzonego na wskazaną odległość, jeżeli zachodzi uzasadniona obawa, że oskarżony ponownie popełni przestępstwo z użyciem przemocy wobec tej osoby, zwłaszcza gdy popełnieniem takiego przestępstwa groził.
 
 § 2. W postępowaniu przygotowawczym środek przewidziany w § 1 stosuje się na wniosek Policji albo z urzędu.
 
@@ -2468,7 +2504,15 @@ Art. 300. § 1. Przed pierwszym przesłuchaniem należy pouczyć podejrzanego o 
 
 § 3. Przed pierwszym przesłuchaniem poucza się świadka o jego uprawnieniach i obowiązkach określonych w art. 177-192a oraz dostępnych środkach ochrony i pomocy, o których mowa w ustawie z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka.
 
-§ 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory pisemnych pouczeń, o których mowa w § 1-3, mając na względzie konieczność zrozumienia pouczenia także przez osoby niekorzystające z pomocy obrońcy lub pełnomocnika.
+§ 3a. Osoby, o których mowa w § 1-3, nieporadne ze względu na wiek lub stan zdrowia, oraz które nie ukończyły 18 lat, mogą otrzymać dostęp do wyjaśnień co do zakresu ich uprawnień i obowiązków oraz sposobu i warunków przesłuchania. Wzory wyjaśnień umieszcza się także na stronie internetowej Ministerstwa Sprawiedliwości.
+
+§ 3b. Pouczenia, o których mowa w § 1-3, i wyjaśnienia, o których mowa w § 3a, mogą być opisowe lub graficzne.
+
+§ 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory pisemnych:
+
+1) pouczeń, o których mowa w § 1-3, w tym odrębne dla osób, które nie ukończyły 18 lat, mając na względzie konieczność zrozumienia pouczenia przez osoby niekorzystające z pomocy obrońcy lub pełnomocnika, osoby nieporadne ze względu na wiek lub stan zdrowia lub osoby, które nie ukończyły 18 lat;
+
+2) wyjaśnień, o których mowa w § 3a, odrębne dla osób nieporadnych ze względu na wiek lub stan zdrowia oraz osób, które nie ukończyły 18 lat, mając na względzie konieczność zrozumienia wyjaśnień przez te osoby.
 
 Art. 300a. Przed pierwszym przesłuchaniem podejrzanego, pokrzywdzonego lub świadka odbiera się od nich na piśmie albo zamieszcza w protokole przesłuchania oświadczenie o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych wraz z podaniem tego adresu albo o braku takiej zgody. Przed odebraniem oświadczenia osoby te należy pouczyć o skutkach procesowych wyrażenia zgody albo jej braku.
 
@@ -3136,7 +3180,9 @@ d) naruszyć ważny interes prywatny;
 
 Art. 361. § 1. W razie wyłączenia jawności mogą być obecne na rozprawie, oprócz osób biorących udział w postępowaniu, po dwie osoby wskazane przez oskarżyciela publicznego, oskarżyciela posiłkowego, oskarżyciela prywatnego i oskarżonego. Jeżeli jest kilku oskarżycieli lub oskarżonych, każdy z nich może żądać pozostawienia na sali rozpraw po jednej osobie.
 
-§ 2. Przepisu § 1 nie stosuje się, jeżeli zachodzi obawa ujawnienia informacji niejawnych o klauzuli tajności "tajne" lub "ściśle tajne".
+§ 1a. Podczas czynności z udziałem pokrzywdzonego przeprowadzanych na rozprawie z wyłączeniem jawności może być obecna osoba przez niego wskazana.
+
+§ 2. Przepisów § 1 i 1a nie stosuje się, jeżeli zachodzi obawa ujawnienia informacji niejawnych o klauzuli "tajne" lub "ściśle tajne".
 
 § 3. W razie wyłączenia jawności przewodniczący może zezwolić poszczególnym osobom na obecność na rozprawie.
 
@@ -3336,7 +3382,7 @@ Art. 393. § 1. Wolno odczytywać na rozprawie protokoły oględzin, przeszukani
 
 § 3. Mogą być odczytywane na rozprawie wszelkie dokumenty prywatne, powstałe poza postępowaniem karnym, w szczególności oświadczenia, publikacje, listy oraz notatki.
 
-§ 4. Wolno odczytywać na rozprawie protokoły zeznań świadka przesłuchanego w warunkach określonych w art. 184. Rozprawa jest wówczas niejawna; przepisu art. 361 § 1 nie stosuje się.
+§ 4. Wolno odczytywać na rozprawie protokoły zeznań świadka przesłuchanego w warunkach określonych w art. 184. Rozprawa jest wówczas niejawna; przepisów art. 361 § 1 i 1a nie stosuje się.
 
 Art. 393a. W warunkach określonych w art. 389 § 1 i 3, art. 391 § 1 i 2, art. 392 i art. 393 wolno również odczytywać lub odtwarzać zapisy, o których mowa w art. 145 § 1 i art. 147 § 1-2b.
 
