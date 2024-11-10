@@ -1790,7 +1790,7 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 180c i art. 180d ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne (Dz. U. z 2022 r. poz. 1648, 1933 i 2581 oraz z 2023 r. poz. 1394, 1703 i 2005), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. - Prawo komunikacji elektronicznej (Dz. U. poz. 1221), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
 § 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
 
@@ -1970,7 +1970,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 § 4. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne w stosunku do osoby podejrzanej, oskarżonego oraz w stosunku do pokrzywdzonego lub innej osoby, z którą może się kontaktować oskarżony albo która może mieć związek ze sprawcą lub z grożącym przestępstwem.
 
-§ 5. Urzędy i instytucje prowadzące działalność telekomunikacyjną oraz przedsiębiorca telekomunikacyjny w rozumieniu ustawy z dnia 16 lipca 2004 r. - Prawo telekomunikacyjne, obowiązani są umożliwić wykonanie postanowienia sądu lub prokuratora w zakresie przeprowadzenia kontroli rozmów telefonicznych oraz zapewnić rejestrowanie faktu przeprowadzenia takiej kontroli.
+§ 5. Urzędy i instytucje prowadzące działalność telekomunikacyjną oraz przedsiębiorca telekomunikacyjny w rozumieniu ustawy z dnia 12 lipca 2024 r. - Prawo komunikacji elektronicznej, obowiązani są umożliwić wykonanie postanowienia sądu lub prokuratora w zakresie przeprowadzenia kontroli rozmów telefonicznych oraz zapewnić rejestrowanie faktu przeprowadzenia takiej kontroli.
 
 § 6. Prawo odtwarzania zapisów ma sąd lub prokurator, a w wypadkach niecierpiących zwłoki, za zgodą sądu lub prokuratora, także Policja.
 
