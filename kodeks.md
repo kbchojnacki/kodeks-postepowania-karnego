@@ -1378,6 +1378,8 @@ Art. 173. § 1. Osobie przesłuchiwanej można okazać inną osobę, jej wizerun
 
 § 3. Podczas okazania osoba okazywana powinna znajdować się w grupie obejmującej łącznie co najmniej cztery osoby.
 
+§ 3a. Jeżeli przebieg okazania nie był utrwalony za pomocą urządzenia rejestrującego obraz i dźwięk, do protokołu okazania załącza się zdjęcia osób okazanych podczas tej czynności.
+
 § 4. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw wewnętrznych, określi, w drodze rozporządzenia, warunki techniczne przeprowadzenia okazania, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także właściwej realizacji gwarancji procesowych jej uczestników.
 
 Art. 174. Dowodu z wyjaśnień oskarżonego lub z zeznań świadka nie wolno zastępować treścią pism, zapisków lub notatek urzędowych.
