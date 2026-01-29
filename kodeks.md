@@ -2514,7 +2514,7 @@ Art. 294. § 1. Zabezpieczenie upada, gdy niezależnie od tego, jakie orzeczenie
 
 Art. 295. § 1. W razie popełnienia przestępstwa, o którym mowa w art. 291, Policja może dokonać tymczasowego zajęcia mienia ruchomego osoby podejrzanej, jeżeli zachodzi obawa usunięcia tego mienia.
 
-§ 1a. W razie popełnienia przestępstwa za które orzeka się przepadek pojazdu mechanicznego, o którym mowa w art. 44b Kodeksu karnego, Policja dokonuje tymczasowego zajęcia pojazdu mechanicznego prowadzonego przez sprawcę w czasie popełnienia tego przestępstwa.
+§ 1a. W razie popełnienia przestępstwa, za które orzeka się przepadek pojazdu mechanicznego, o którym mowa w art. 44b § 1a Kodeksu karnego, Policja dokonuje tymczasowego zajęcia pojazdu mechanicznego prowadzonego przez sprawcę w czasie popełnienia tego przestępstwa.
 
 § 2. Przepisy art. 217-235 stosuje się odpowiednio.
 
