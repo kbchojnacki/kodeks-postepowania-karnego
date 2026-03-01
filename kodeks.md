@@ -858,6 +858,10 @@ Art. 116. § 1. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do 
 
 § 3. Oświadczenie złożone elektronicznie włącza się do akt sprawy.
 
+Art. 116a. § 1. Jeżeli przepis ustawy tak stanowi, pisma można wnosić przez umieszczenie ich treści w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. - Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm.), zwanym dalej "portalem informacyjnym", w sposób, który umożliwia wnoszącemu pismo uzyskanie dokumentu elektronicznego potwierdzającego wniesienie pisma do sądu.
+
+§ 2. Pisma wnoszone za pośrednictwem portalu informacyjnego włącza się do akt sprawy.
+
 Art. 117. § 1. Uprawnionego do wzięcia udziału w czynności procesowej zawiadamia się o jej czasie i miejscu, chyba że ustawa stanowi inaczej.
 
 § 2. Czynności nie przeprowadza się, jeżeli osoba uprawniona nie stawiła się, a brak dowodu, że została o niej powiadomiona, oraz jeżeli zachodzi uzasadnione przypuszczenie, że niestawiennictwo wynikło z powodu przeszkód żywiołowych lub innych wyjątkowych przyczyn, a także wtedy, gdy osoba ta usprawiedliwiła należycie niestawiennictwo i wnosi o nieprzeprowadzanie czynności bez jej obecności, chyba że ustawa stanowi inaczej.
@@ -894,11 +898,19 @@ a) oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym
 
 b) numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;
 
+2a) numer wpisu na właściwą listę adwokatów lub radców prawnych - w przypadku obrońcy lub pełnomocnika będącego adwokatem lub radcą prawnym;
+
 3) treść wniosku lub oświadczenia, w miarę potrzeby z uzasadnieniem;
 
 4) datę i podpis składającego pismo.
 
 § 2. Za osobę, która nie może się podpisać, pismo podpisuje osoba przez nią upoważniona, ze wskazaniem przyczyny złożenia swego podpisu.
+
+§ 3. Pismo procesowe wniesione za pośrednictwem portalu informacyjnego opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, a w przypadku prokuratora - także zaawansowanym podpisem elektronicznym wydawanym przez właściwe jednostki organizacyjne prokuratury.
+
+§ 4. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, tryb i sposób wnoszenia pism procesowych w postaci elektronicznej za pośrednictwem portalu informacyjnego, mając na względzie skuteczność ich wnoszenia, konieczność zapewnienia sprawnego toku postępowania, a także ochronę praw osób wnoszących pisma.
+
+Art. 119a. Dokumenty dołączane do pisma procesowego wnoszonego za pośrednictwem portalu informacyjnego obrońca lub pełnomocnik będący adwokatem, radcą prawnym lub radcą Prokuratorii Generalnej Rzeczypospolitej Polskiej opatrują kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Strona, która powołuje się w piśmie na dokument, jest obowiązana na żądanie sądu lub strony przeciwnej złożyć oryginał dokumentu w sądzie jeszcze przed rozprawą.
 
 Art. 120. § 1. Jeżeli pismo nie odpowiada wymaganiom formalnym, przewidzianym w art. 119 lub w przepisach szczególnych, a brak jest tego rodzaju, że pismo nie może otrzymać biegu, albo brak polega na niezłożeniu należytych opłat lub upoważnienia do podjęcia czynności procesowej, wzywa się osobę, która wniosła pismo, do usunięcia braku w terminie 7 dni.
 
@@ -944,6 +956,8 @@ Art. 124. Termin jest zachowany, jeżeli przed jego upływem pismo zostało:
 
 3) wysłane na adres do doręczeń elektronicznych.
 
+Art. 124a. Jeżeli pismo zostanie wniesione przez umieszczenie jego treści w portalu informacyjnym, uznaje się je za wniesione w chwili wskazanej w elektronicznym potwierdzeniu wniesienia pisma.
+
 Art. 125. Pismo omyłkowo wniesione przed upływem terminu do niewłaściwego sądu, prokuratora, organu Policji albo innego organu postępowania przygotowawczego uważa się za wniesione z zachowaniem terminu.
 
 Art. 126. § 1. Jeżeli niedotrzymanie terminu zawitego nastąpiło z przyczyn od strony niezależnych, strona w zawitym terminie 7 dni od daty ustania przeszkody może zgłosić wniosek o przywrócenie terminu, dopełniając jednocześnie czynności, która miała być w terminie wykonana; to samo stosuje się do osób niebędących stronami.
@@ -975,6 +989,8 @@ Art. 128. § 1. Orzeczenia i zarządzenia doręcza się w uwierzytelnionych odpi
 § 1b. Przepis § 1 stosuje się odpowiednio do aktu oskarżenia, wniosku o wydanie wyroku skazującego, wniosku o rozpoznanie sprawy w postępowaniu przyspieszonym, wniosku o warunkowe umorzenie postępowania, wniosku o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środka zabezpieczającego.
 
 § 2. Wszelkie pisma przeznaczone dla uczestników postępowania doręcza się w taki sposób, by treść ich nie była udostępniona osobom niepowołanym.
+
+§ 3. Orzeczenia i zarządzenia mogą być doręczane przez umieszczenie ich treści w portalu informacyjnym.
 
 Art. 129. § 1. W wezwaniu należy oznaczyć organ wysyłający oraz podać, w jakiej sprawie, w jakim charakterze, miejscu i czasie ma się stawić adresat i czy jego stawiennictwo jest obowiązkowe, a także uprzedzić o skutkach niestawiennictwa.
 
@@ -1042,11 +1058,15 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 133a. § 1. Sąd dokonuje doręczeń pism procesowych lub innych pism prokuratorowi, obrońcy i pełnomocnikowi będącemu adwokatem lub radcą prawnym, Prokuratorii Generalnej Rzeczypospolitej Polskiej, przez umieszczenie ich treści w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. - Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334), w sposób umożliwiający uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
+Art. 133a. § 1. Sąd dokonuje doręczeń pism procesowych lub innych pism prokuratorowi, obrońcy i pełnomocnikowi będącemu adwokatem lub radcą prawnym, Prokuratorii Generalnej Rzeczypospolitej Polskiej, a także stronie, która dokonała wyboru takiego sposobu doręczania, przez umieszczenie ich treści w portalu informacyjnym w sposób, który umożliwia uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
 
-§ 2. Sąd może doręczyć pismo procesowe lub inne pismo w sposób określony w § 1, jeżeli dysponuje nim w postaci elektronicznej. Nie dotyczy to pism, które podlegają doręczeniu wraz z odpisami pism procesowych stron lub innymi dokumentami niepochodzącymi od sądu.
+§ 1a. Oświadczenie o wyborze doręczeń dokonywanych w sposób, o którym mowa w § 1, lub oświadczenie o rezygnacji z nich strona składa za pośrednictwem portalu informacyjnego i opatruje kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Oświadczenie o rezygnacji z doręczeń dokonywanych w sposób, o którym mowa w § 1, można złożyć również na piśmie.
 
-§ 3. W przypadku, o którym mowa w § 1, pismo uznaje się za doręczone w czasie wskazanym w dokumencie potwierdzającym doręczenie. W przypadku braku dokumentu potwierdzającego doręczenie pisma, doręczenie to uznaje się za skuteczne po upływie 14 dni od dnia umieszczenia treści tego pisma w portalu informacyjnym w sposób określony w § 1.
+§ 2. Sąd może doręczyć pismo procesowe lub inne pismo w sposób określony w § 1, jeżeli dysponuje nim w postaci elektronicznej. Nie dotyczy to pism, które podlegają doręczeniu wraz z odpisami pism procesowych stron lub innymi dokumentami niepochodzącymi od sądu, chyba że zostały złożone przez umieszczenie ich treści w portalu informacyjnym na podstawie art. 428 § 3.
+
+§ 3. W przypadku, o którym mowa w § 1, pismo uznaje się za doręczone w czasie wskazanym w dokumencie potwierdzającym doręczenie. W przypadku braku dokumentu, który potwierdza doręczenie pisma, doręczenie to uznaje się za skuteczne z upływem 14 dni od dnia umieszczenia treści tego pisma w portalu informacyjnym w sposób określony w § 1.
+
+§ 3a. Jeżeli podmiot wskazany w § 1 nie posiada konta w portalu informacyjnym, pismo uważa się za doręczone z upływem 14 dni od dnia umieszczenia treści tego pisma w tym portalu w sposób, który umożliwia uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
 
 § 4. Przewodniczący zarządza odstąpienie od doręczenia pisma przez umieszczenie jego treści w portalu informacyjnym, jeżeli dokonanie doręczenia w taki sposób jest niemożliwe ze względu na charakter tego pisma, w szczególności jeżeli zachodzi potrzeba wydania stronie uwierzytelnionego odpisu orzeczenia.
 
@@ -3684,6 +3704,8 @@ Art. 422. § 1. W terminie zawitym 7 dni od daty ogłoszenia wyroku, strona, a w
 
 § 1a. Wniosek, o którym mowa w § 1, może również złożyć podmiot zobowiązany określony w art. 91a. Przepis § 1 stosuje się odpowiednio.
 
+§ 1b. Prokurator, obrońca lub pełnomocnik będący adwokatem lub radcą prawnym lub Prokuratoria Generalna Rzeczypospolitej Polskiej mogą złożyć wniosek, o którym mowa w § 1, przez umieszczenie jego treści w portalu informacyjnym.
+
 § 2. We wniosku należy wskazać, czy dotyczy całości wyroku czy też niektórych czynów, których popełnienie oskarżyciel zarzucił oskarżonemu, bądź też jedynie rozstrzygnięcia o karze i o innych konsekwencjach prawnych czynu. Wniosek niepochodzący od oskarżonego powinien również wskazywać tego z oskarżonych, którego dotyczy.
 
 § 2a. Dla oskarżonego pozbawionego wolności, który nie ma obrońcy i - pomimo złożenia wniosku o doprowadzenie go na termin rozprawy, na którym ogłoszono wyrok - nie był obecny podczas ogłoszenia wyroku, termin wymieniony w § 1 biegnie od daty doręczenia mu wyroku.
@@ -3743,6 +3765,8 @@ Art. 427. § 1. Odwołujący się powinien wskazać zaskarżone rozstrzygnięcie
 Art. 428. § 1. Środek odwoławczy wnosi się na piśmie do sądu, który wydał zaskarżone orzeczenie.
 
 § 2. Strona może złożyć pisemną odpowiedź na środek odwoławczy.
+
+§ 3. Prokurator, obrońca lub pełnomocnik będący adwokatem lub radcą prawnym lub Prokuratoria Generalna Rzeczypospolitej Polskiej mogą złożyć środek odwoławczy, a także odpowiedź na środek odwoławczy oraz dalsze pisma w toku postępowania odwoławczego - przez umieszczenie ich treści w portalu informacyjnym.
 
 Art. 429. § 1. Prezes sądu pierwszej instancji odmawia przyjęcia środka odwoławczego, jeżeli wniesiony został po terminie lub przez osobę nieuprawnioną albo jest niedopuszczalny z mocy ustawy.
 
@@ -4228,7 +4252,7 @@ DZIAŁ XI
 
 ## Kasacja
 
-Art. 518. Jeżeli przepisy niniejszego rozdziału nie stanowią inaczej, do postępowania w trybie kasacji stosuje się odpowiednio przepisy działu IX.
+Art. 518. Jeżeli przepisy niniejszego rozdziału nie stanowią inaczej, do postępowania w trybie kasacji stosuje się odpowiednio przepisy działu IX, z wyjątkiem art. 428 § 3.
 
 Art. 519. Od prawomocnego wyroku sądu odwoławczego kończącego postępowanie oraz od prawomocnego postanowienia sądu odwoławczego o umorzeniu postępowania i zastosowaniu środka zabezpieczającego określonego w art. 93a Kodeksu karnego może być wniesiona kasacja. Przepisu art. 425 § 2 zdanie trzecie nie stosuje się.
 
@@ -5902,13 +5926,15 @@ Art. 610a. Minister Sprawiedliwości może zawrzeć z odpowiednim organem państ
 
 Art. 611. § 1. Właściwy do rozpoznania spraw określonych w art. 608 § 3 w związku z § 1 i art. 609 § 1 jest sąd okręgowy, w którego okręgu skazany ostatnio stale mieszkał lub czasowo przebywał.
 
-§ 2. Właściwy do rozpoznania spraw określonych w art. 608 § 3 w związku z § 2, art. 609 § 2 i art. 610 § 5 jest sąd rejonowy, w którego okręgu skazany stale mieszkał lub czasowo przebywał, a jeżeli tego nie ustalono, gdzie znajduje się mienie nadające się do egzekucji lub też skazany prowadzi działalność objętą zakazem.
+§ 2. (uchylony)
 
 § 3. Właściwy do rozpoznania spraw określonych w art. 610 § 2 i 3 jest sąd okręgowy, w którego okręgu wydano orzeczenie, którego wniosek dotyczy.
 
+§ 3a. Do rozpoznania spraw innych niż określone w § 1 i 3 właściwy jest sąd rejonowy, w którego okręgu skazany stale mieszkał lub czasowo przebywał, a jeżeli tego nie ustalono - sąd rejonowy, w którego okręgu znajduje się mienie nadające się do egzekucji lub w którego okręgu skazany prowadzi działalność objętą zakazem.
+
 § 4. Jeżeli nie można ustalić właściwości według zasad określonych w § 1, sprawę rozpoznaje Sąd Okręgowy w Warszawie.
 
-§ 5. Jeżeli nie można ustalić właściwości według zasad określonych w § 2, sprawę rozpoznaje sąd właściwy dla dzielnicy Śródmieście miasta stołecznego Warszawy.
+§ 5. Jeżeli nie można ustalić właściwości według zasad określonych w § 3a, sprawę rozpoznaje sąd właściwy dla dzielnicy Śródmieście miasta stołecznego Warszawy.
 
 Art. 611a. § 1. Sąd rozpoznaje sprawę dopuszczalności przejęcia lub przekazania orzeczenia do wykonania na posiedzeniu, w którym ma prawo wziąć udział prokurator i skazany, jeżeli przebywa na terytorium Rzeczypospolitej Polskiej, oraz obrońca skazanego, jeżeli się na nie stawi. Jeżeli skazany, który nie przebywa na terytorium Rzeczypospolitej Polskiej, nie posiada obrońcy, prezes sądu właściwego do rozpoznania sprawy może mu wyznaczyć obrońcę z urzędu.
 
@@ -5959,6 +5985,24 @@ Art. 611d. § 1. Jeżeli w toku postępowania zajdą okoliczności uzasadniając
 § 2. Jeżeli organ państwa obcego zwróci się o wykonanie prawomocnego orzeczenia o zabezpieczeniu mienia, gdy mienie podlegające zabezpieczeniu znajduje się na terytorium Rzeczypospolitej Polskiej, właściwy do wykonania orzeczenia jest sąd rejonowy lub prokurator, w którego okręgu znajduje się to mienie.
 
 Art. 611e. Jeżeli skazany prawomocnym wyrokiem albo wobec którego prawomocnie orzeczono środek, opuści terytorium państwa skazania, udając się na terytorium państwa, którego jest obywatelem, zanim odbędzie orzeczoną karę albo zanim zostanie wykonany orzeczony wobec niego środek, przepisy niniejszego rozdziału stosuje się odpowiednio. Przepisów art. 611b § 1 pkt 3 oraz § 2 pkt 2 nie stosuje się.
+
+Art. 611 ea. § 1. Jeżeli umowa międzynarodowa, której Rzeczpospolita Polska jest stroną, przewiduje bezpośrednie przekazywanie wniosków o przejęcie i przekazanie orzeczeń do wykonania między polskimi sądami a właściwymi organami państwa obcego, to:
+
+1) przepisów niniejszego rozdziału o udziale Ministra Sprawiedliwości w przejmowaniu i przekazywaniu orzeczeń do wykonania nie stosuje się;
+
+2) postępowanie w przedmiocie dopuszczalności przejęcia lub przekazania można wszcząć z urzędu;
+
+3) o przekazanie orzeczenia do wykonania sąd może do właściwego organu państwa obcego zwrócić się z urzędu;
+
+4) stwierdzenie dopuszczalności przejęcia lub przekazania jest równoznaczne ze zgodą na przejęcie lub przekazanie;
+
+5) stwierdzenie niedopuszczalności przejęcia lub przekazania jest równoznaczne z odmową zgody na przejęcie lub przekazanie.
+
+§ 2. Minister Sprawiedliwości może przejąć prowadzenie każdej sprawy w przedmiocie przejęcia lub przekazania orzeczenia do wykonania, jeżeli umowa międzynarodowa nie sprzeciwia się temu.
+
+§ 3. Minister Sprawiedliwości może zażądać przedstawienia mu niezbędnych informacji lub kopii dokumentów z akt sprawy, jeśli zachodzi konieczność, aby rozważył przejęcie prowadzenia sprawy o przejęcie lub przekazanie orzeczenia do wykonania.
+
+§ 4. Przejęcie prowadzenia sprawy przez Ministra Sprawiedliwości może nastąpić do czasu prawomocnego zakończenia postępowania w przedmiocie dopuszczalności przejęcia lub przekazania orzeczenia do wykonania. W razie skutecznego przejęcia sprawy przepisu § 1 nie stosuje się, a postępowanie prowadzi się od początku.
 
 Art. 611f. Przepisy niniejszego rozdziału stosuje się odpowiednio do przejęcia lub przekazania do wykonania orzeczeń o karach pieniężnych.
 
@@ -6809,6 +6853,8 @@ Art. 618. § 1. Wydatki Skarbu Państwa obejmują w szczególności wypłaty dok
 2) przejazdów sędziów, prokuratorów i innych osób z powodu czynności postępowania;
 
 3) sprowadzenia i przewozu oskarżonego, świadków i biegłych;
+
+3a) sprowadzenia i przewozu osoby wydanej na skutek wniosku, o którym mowa w art. 593, lub zobowiązanej do powrotu do Rzeczypospolitej Polskiej, jeżeli organ procesowy tak postanowi ze względu na wagę sprawy;
 
 4) oględzin, badań przedsięwziętych w toku postępowania oraz przesyłek i przechowania zajętych przedmiotów, jak również ich sprzedaży;
 
