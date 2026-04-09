@@ -1,4 +1,4 @@
-# DU/2025/46
+# DU/2026/490
 
 DZIAŁ I
 
@@ -118,13 +118,13 @@ Art. 19. § 1. W razie stwierdzenia w postępowaniu karnym poważnego uchybienia
 
 § 4. Na postanowienie o nałożeniu kary pieniężnej przysługuje zażalenie. Zażalenie na postanowienie prokuratora rozpoznaje sąd rejonowy, w którego okręgu toczy się postępowanie.
 
-Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika strony ich obowiązków procesowych sąd, a w postępowaniu przygotowawczym prokurator, zawiadamia o tym właściwą okręgową radę adwokacką lub radę okręgowej izby radców prawnych, żądając od dziekana właściwej rady nadesłania w wyznaczonym, nie krótszym niż 30 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia. Odpis zawiadomienia przesyła się Ministrowi Sprawiedliwości.
+Art. 20. § 1. W razie rażącego naruszenia przez obrońcę lub pełnomocnika strony ich obowiązków procesowych sąd, a w postępowaniu przygotowawczym prokurator, zawiadamia o tym właściwą okręgową radę adwokacką lub radę okręgowej izby radców prawnych, żądając od dziekana właściwej rady nadesłania w wyznaczonym, niekrótszym niż 30 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia. Odpis zawiadomienia przesyła się Ministrowi Sprawiedliwości.
 
 § 1a. W razie nienadesłania w wyznaczonym terminie informacji, o których mowa w § 1, można nałożyć na dziekana właściwej rady karę pieniężną w wysokości do 10000 złotych.
 
 § 1b. Na postanowienie o ukaraniu przysługuje zażalenie. Na postanowienie o ukaraniu wydane przez prokuratora w postępowaniu przygotowawczym zażalenie przysługuje do sądu rejonowego, w którego okręgu toczy się postępowanie.
 
-§ 2. W razie rażącego naruszenia obowiązków procesowych przez oskarżyciela publicznego lub prowadzącego postępowanie przygotowawcze sąd zawiadamia o tym bezpośredniego przełożonego osoby, która dopuściła się uchybienia, żądając nadesłania w wyznaczonym, nie krótszym niż 14 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia; w stosunku do Policji oraz innych organów postępowania przygotowawczego uprawnienie takie przysługuje również prokuratorowi.
+§ 2. W razie rażącego naruszenia obowiązków procesowych przez oskarżyciela publicznego lub prowadzącego postępowanie przygotowawcze sąd zawiadamia o tym bezpośredniego przełożonego osoby, która dopuściła się uchybienia, żądając nadesłania w wyznaczonym, niekrótszym niż 14 dni, terminie informacji o podjętych działaniach wynikających z zawiadomienia; w stosunku do Policji oraz innych organów postępowania przygotowawczego uprawnienie takie przysługuje również prokuratorowi.
 
 § 2a. Odpis zawiadomienia, o którym mowa w § 2, sąd przesyła Prokuratorowi Generalnemu, jeżeli uchybienia dopuścił się prokurator, a w wypadku gdy uchybienia dopuścił się oskarżyciel publiczny niebędący prokuratorem - właściwemu organowi przełożonemu w stosunku do bezpośredniego przełożonego tego oskarżyciela.
 
@@ -378,7 +378,7 @@ Art. 51. § 1. Za pokrzywdzonego, który nie jest osobą fizyczną, czynności p
 
 § 2. Jeżeli pokrzywdzonym jest małoletni albo ubezwłasnowolniony całkowicie lub częściowo, prawa jego wykonuje przedstawiciel ustawowy albo osoba, pod której stałą pieczą pokrzywdzony pozostaje.
 
-§ 2a. Sąd, a w postępowaniu przygotowawczym prokurator niezwłocznie, nie później niż w terminie 7 dni od dnia zaistnienia okoliczności, o których mowa w art. 98 § 2 Kodeksu rodzinnego i opiekuńczego, występuje do sądu opiekuńczego z wnioskiem o wyznaczenie reprezentanta dziecka, o którym mowa w art. 99 § 1 Kodeksu rodzinnego i opiekuńczego.
+§ 2a. Sąd, a w postępowaniu przygotowawczym prokurator niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zaistnienia okoliczności, o których mowa w art. 98 § 2 Kodeksu rodzinnego i opiekuńczego, występuje do sądu opiekuńczego z wnioskiem o wyznaczenie reprezentanta dziecka, o którym mowa w art. 99 § 1 Kodeksu rodzinnego i opiekuńczego.
 
 § 3. Jeżeli pokrzywdzonym jest osoba nieporadna, w szczególności ze względu na wiek lub stan zdrowia, jego prawa może wykonywać osoba, pod której pieczą pokrzywdzony pozostaje.
 
@@ -520,13 +520,13 @@ Art. 75. § 1. Oskarżony jest obowiązany zawiadamiać organ prowadzący postę
 
 Art. 76. Jeżeli oskarżony nie ukończył 18 lat lub jest ubezwłasnowolniony, jego przedstawiciel ustawowy lub osoba, pod której pieczą oskarżony pozostaje, może podejmować na jego korzyść wszelkie czynności procesowe, a przede wszystkim wnosić środki zaskarżenia, składać wnioski oraz ustanowić obrońcę.
 
-Art. 76a. § 1. Na wniosek oskarżonego, który nie ukończył 18 lat, podczas posiedzenia albo rozprawy z jego udziałem może być obecny jego przedstawiciel ustawowy lub osoba, pod której pieczą oskarżony pozostaje. Jeśli oskarżony nie posiada przedstawiciela ustawowego lub osoby, pod której pieczą pozostaje, albo przewodniczący uznał, że udział tych osób może prowadzić do naruszenia praw lub interesów oskarżonego, jest niecelowy ze względu na jego dobro, uniemożliwia przeprowadzenie posiedzenia albo rozprawy albo utrudnia je w istotny sposób, oskarżony może wskazać inną osobę pełnoletnią. Jeżeli oskarżony nie wskazał takiej osoby lub przewodniczący uznał, że jej obecność może prowadzić do naruszenia praw lub interesów oskarżonego, jest niecelowa ze względu na jego dobro, uniemożliwia przeprowadzenie posiedzenia albo rozprawy albo utrudnia je w istotny sposób, przewodniczący wyznacza asystenta rodziny, o którym mowa w art. 12 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2024 r. poz. 177, 742, 743, 858 i 1572).
+Art. 76a. § 1. Na wniosek oskarżonego, który nie ukończył 18 lat, podczas posiedzenia albo rozprawy z jego udziałem może być obecny jego przedstawiciel ustawowy lub osoba, pod której pieczą oskarżony pozostaje. Jeśli oskarżony nie posiada przedstawiciela ustawowego lub osoby, pod której pieczą pozostaje, albo przewodniczący uznał, że udział tych osób może prowadzić do naruszenia praw lub interesów oskarżonego, jest niecelowy ze względu na jego dobro, uniemożliwia przeprowadzenie posiedzenia albo rozprawy albo utrudnia je w istotny sposób, oskarżony może wskazać inną osobę pełnoletnią. Jeżeli oskarżony nie wskazał takiej osoby lub przewodniczący uznał, że jej obecność może prowadzić do naruszenia praw lub interesów oskarżonego, jest niecelowa ze względu na jego dobro, uniemożliwia przeprowadzenie posiedzenia albo rozprawy albo utrudnia je w istotny sposób, przewodniczący wyznacza asystenta rodziny, o którym mowa w art. 12 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49 i 1301 oraz z 2026 r. poz. 187 i 203).
 
 § 2. Przewodniczący wyznacza asystenta rodziny, mając na uwadze konieczność ochrony praw lub interesów oskarżonego oraz zapewnienia sprawnego przeprowadzenia posiedzenia lub rozprawy. Przed wyznaczeniem asystenta rodziny przewodniczący wzywa podmiot wskazany w art. 17 ust. 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, właściwy miejscowo ze względu na miejsce prowadzenia postępowania, do niezwłocznego przekazania listy asystentów rodziny wraz z danymi kontaktowymi.
 
-Art. 77. Oskarżony może mieć jednocześnie nie więcej niż trzech obrońców.
+Art. 77. Oskarżony może mieć jednocześnie niewięcej niż trzech obrońców.
 
-Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez oskarżonego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2024 r. poz. 1534).
+Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez oskarżonego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2026 r. poz. 44).
 
 § 1a. Przepis § 1 stosuje się odpowiednio, jeżeli oskarżony żąda wyznaczenia obrońcy z urzędu w celu dokonania określonej czynności procesowej.
 
@@ -534,9 +534,9 @@ Art. 78. § 1. Oskarżony, który nie ma obrońcy z wyboru, może żądać, aby 
 
 Art. 78a. § 1. Żołnierz, funkcjonariusz Policji lub funkcjonariusz Straży Granicznej oskarżony o przestępstwo popełnione w następstwie stosowania środków przymusu bezpośredniego, użycia broni lub innego uzbrojenia albo użycia lub wykorzystania środków przymusu bezpośredniego lub broni palnej w związku z wykonywaniem czynności lub zadań służbowych odpowiednio:
 
-1) na podstawie art. 11b albo art. 11c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm.), art. 18 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2024 r. poz. 145, z późn. zm.) albo w czasie trwania operacji wojskowej, o której mowa w art. 2 pkt 18a ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, 834, 1089, 1222, 1248 i 1585),
+1) na podstawie art. 11b albo art. 11c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2025 r. poz. 914 i 1366 oraz z 2026 r. poz. 50 i 187), art. 18 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, 718 i 1366 oraz z 2026 r. poz. 187) albo w czasie trwania operacji wojskowej, o której mowa w art. 2 pkt 18a ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080 oraz z 2026 r. poz. 26),
 
-2) w przypadku konieczności odparcia bezpośredniego, bezprawnego zamachu na życie, zdrowie lub wolność swoją lub innej osoby albo nienaruszalność granicy państwowej lub przeciwdziałania czynnościom zmierzającym bezpośrednio do tych zamachów albo prowadzenia działań kontrterrorystycznych, o których mowa w art. 2 pkt 2 ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2024 r. poz. 92, 1248 i 1684)
+2) w przypadku konieczności odparcia bezpośredniego, bezprawnego zamachu na życie, zdrowie lub wolność swoją lub innej osoby albo nienaruszalność granicy państwowej lub przeciwdziałania czynnościom zmierzającym bezpośrednio do tych zamachów albo prowadzenia działań kontrterrorystycznych, o których mowa w art. 2 pkt 2 ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2025 r. poz. 194)
 
 - który nie ma obrońcy z wyboru, może żądać, aby mu wyznaczono obrońcę z urzędu.
 
@@ -644,7 +644,7 @@ Art. 90. § 1. W postępowaniu sądowym udział w postępowaniu może zgłosić 
 
 § 5. Sąd odmawia dopuszczenia przedstawiciela organizacji społecznej do występowania w sprawie, jeżeli stwierdzi, że wskazany w zgłoszeniu interes społeczny lub indywidualny nie jest objęty zadaniami statutowymi tej organizacji lub nie jest związany z rozpoznawaną sprawą.
 
-§ 6. Sąd może ograniczyć liczbę przedstawicieli organizacji społecznych występujących w sprawie, jeżeli jest to konieczne dla zabezpieczenia prawidłowego toku postępowania. Sąd wzywa wówczas oskarżyciela i oskarżonego do wskazania nie więcej niż dwóch przedstawicieli organizacji społecznych, którzy będą mogli występować w sprawie. Jeżeli w sprawie występuje więcej niż jeden oskarżony lub więcej niż jeden oskarżyciel, każdy z nich może wskazać jednego przedstawiciela. Niewskazanie przedstawiciela uznaje się za cofnięcie zgody na jego występowanie w sprawie. Niezależnie od stanowisk stron sąd może postanowić o dalszym udziale poszczególnych przedstawicieli organizacji społecznych, jeżeli ich udział leży w interesie wymiaru sprawiedliwości.
+§ 6. Sąd może ograniczyć liczbę przedstawicieli organizacji społecznych występujących w sprawie, jeżeli jest to konieczne dla zabezpieczenia prawidłowego toku postępowania. Sąd wzywa wówczas oskarżyciela i oskarżonego do wskazania niewięcej niż dwóch przedstawicieli organizacji społecznych, którzy będą mogli występować w sprawie. Jeżeli w sprawie występuje więcej niż jeden oskarżony lub więcej niż jeden oskarżyciel, każdy z nich może wskazać jednego przedstawiciela. Niewskazanie przedstawiciela uznaje się za cofnięcie zgody na jego występowanie w sprawie. Niezależnie od stanowisk stron sąd może postanowić o dalszym udziale poszczególnych przedstawicieli organizacji społecznych, jeżeli ich udział leży w interesie wymiaru sprawiedliwości.
 
 Art. 91. Dopuszczony do udziału w postępowaniu sądowym przedstawiciel organizacji społecznej może uczestniczyć w rozprawie, wypowiadać się i składać oświadczenia na piśmie.
 
@@ -854,7 +854,7 @@ Art. 116. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do wzięc
 
 Art. 116. § 1. Jeżeli ustawa nie stanowi inaczej, strony i inni uprawnieni do wzięcia udziału w czynności procesowej mogą składać oświadczenia, w tym wnioski, na piśmie albo ustnie do protokołu. Za oświadczenie złożone na piśmie uważa się również oświadczenie złożone elektronicznie.
 
-§ 2. Oświadczenie składane elektronicznie opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym i wysyła na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045), zwany dalej "adresem do doręczeń elektronicznych", wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
+§ 2. Oświadczenie składane elektronicznie opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym i wysyła na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3), zwany dalej "adresem do doręczeń elektronicznych", wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
 
 § 3. Oświadczenie złożone elektronicznie włącza się do akt sprawy.
 
@@ -1002,7 +1002,7 @@ Art. 130. Pisma doręcza się za pokwitowaniem odbioru. Odbierający potwierdza 
 
 Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręczenia biegną terminy, doręcza się przez:
 
-1) operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2023 r. poz. 1640 oraz z 2024 r. poz. 467, 1222 i 1717);
+1) operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456);
 
 2) pracownika organu wysyłającego;
 
@@ -1020,7 +1020,7 @@ Art. 131. § 1. Wezwania, zawiadomienia oraz inne pisma, od których daty doręc
 
 1) przez operatora wyznaczonego w ramach publicznej usługi hybrydowej, o której mowa w art. 2 pkt 7 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych;
 
-2) przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2023 r. poz. 1640 oraz z 2024 r. poz. 467, 1222 i 1717);
+2) przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. - Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456);
 
 3) przez pracownika organu wysyłającego;
 
@@ -1058,7 +1058,9 @@ Art. 133. § 1. Jeżeli doręczenia nie można dokonać w sposób wskazany w art
 
 § 3. Pismo można również pozostawić osobie upoważnionej do odbioru korespondencji w miejscu stałego zatrudnienia adresata.
 
-Art. 133a. § 1. Sąd dokonuje doręczeń pism procesowych lub innych pism prokuratorowi, obrońcy i pełnomocnikowi będącemu adwokatem lub radcą prawnym, Prokuratorii Generalnej Rzeczypospolitej Polskiej, a także stronie, która dokonała wyboru takiego sposobu doręczania, przez umieszczenie ich treści w portalu informacyjnym w sposób, który umożliwia uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
+Art. 133a. § 1. Sąd dokonuje doręczeń pism procesowych lub innych pism prokuratorowi, obrońcy i pełnomocnikowi będącemu adwokatem lub radcą prawnym, Prokuratorii Generalnej Rzeczypospolitej Polskiej, przez umieszczenie ich treści w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. - Prawo o ustroju sądów powszechnych, w sposób umożliwiający uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
+
+§ 1. Sąd dokonuje doręczeń pism procesowych lub innych pism prokuratorowi, obrońcy i pełnomocnikowi będącemu adwokatem lub radcą prawnym, Prokuratorii Generalnej Rzeczypospolitej Polskiej, a także stronie, która dokonała wyboru takiego sposobu doręczania, przez umieszczenie ich treści w portalu informacyjnym w sposób, który umożliwia uzyskanie przez nadawcę i odbiorcę dokumentu potwierdzającego doręczenie.
 
 § 1a. Oświadczenie o wyborze doręczeń dokonywanych w sposób, o którym mowa w § 1, lub oświadczenie o rezygnacji z nich strona składa za pośrednictwem portalu informacyjnego i opatruje kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Oświadczenie o rezygnacji z doręczeń dokonywanych w sposób, o którym mowa w § 1, można złożyć również na piśmie.
 
@@ -1456,7 +1458,7 @@ Art. 179. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnych o klauzuli tajności "zastrzeżone" lub "poufne" lub tajemnicy związanej z wykonywaniem zawodu lub funkcji mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator dla dobra wymiaru sprawiedliwości zwolni te osoby od obowiązku zachowania tajemnicy, jeżeli ustawy szczególne nie stanowią inaczej. Na postanowienie w tym przedmiocie przysługuje zażalenie.
 
-§ 2. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, lekarskiej, dziennikarskiej lub statystycznej oraz tajemnicy Prokuratorii Generalnej, mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. W postępowaniu przygotowawczym w przedmiocie przesłuchania lub zezwolenia na przesłuchanie decyduje sąd, na posiedzeniu bez udziału stron, w terminie nie dłuższym niż 7 dni od daty doręczenia wniosku prokuratora. Na postanowienie sądu przysługuje zażalenie.
+§ 2. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, lekarskiej, dziennikarskiej lub statystycznej oraz tajemnicy Prokuratorii Generalnej, mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. Osoby obowiązane do zachowania tajemnicy notarialnej, adwokackiej, radcy prawnego, doradcy podatkowego, psychologa, lekarskiej, dziennikarskiej lub statystycznej oraz tajemnicy Prokuratorii Generalnej, mogą być przesłuchiwane co do faktów objętych tą tajemnicą tylko wtedy, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu. W postępowaniu przygotowawczym w przedmiocie przesłuchania lub zezwolenia na przesłuchanie decyduje sąd, na posiedzeniu bez udziału stron, w terminie niedłuższym niż 7 dni od daty doręczenia wniosku prokuratora. Na postanowienie sądu przysługuje zażalenie.
 
 § 3. Zwolnienie dziennikarza od obowiązku zachowania tajemnicy nie może dotyczyć danych umożliwiających identyfikację autora materiału prasowego, listu do redakcji lub innego materiału o tym charakterze, jak również identyfikację osób udzielających informacji opublikowanych lub przekazanych do opublikowania, jeżeli osoby te zastrzegły nieujawnianie powyższych danych.
 
@@ -1464,7 +1466,7 @@ Art. 180. § 1. Osoby obowiązane do zachowania w tajemnicy informacji niejawnyc
 
 § 5. Odmowa przez dziennikarza ujawnienia danych, o których mowa w § 3, nie uchyla jego odpowiedzialności za przestępstwo, którego dopuścił się publikując informację.
 
-Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3, art. 40 ust. 3b i 3c ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287), art. 14 ust. 2 pkt 3, art. 14 ust. 3 lub art. 14 ust. 6 i 7 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581), w przewidzianym przez te ustawy zakresie.
+Art. 181. § 1. W wypadkach przewidzianych w art. 179 i art. 180 sąd przesłuchuje taką osobę na rozprawie z wyłączeniem jawności. Nie dotyczy to wypadku, gdy zwolnienie z tajemnicy nastąpiło na podstawie art. 40 ust. 2 pkt 4, art. 40 ust. 3, art. 40 ust. 3b i 3c ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37 i 203), art. 14 ust. 2 pkt 3, art. 14 ust. 3 lub art. 14 ust. 6 i 7 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26), w przewidzianym przez te ustawy zakresie.
 
 § 1a. Jeżeli zwolnienie z tajemnicy nastąpiło na podstawie i na zasadach, o których mowa w § 1 zdanie drugie, okoliczności objęte tajemnicą, które zostały ujawnione na rozprawie z wyłączeniem jawności, mogą być rozpowszechniane publicznie przez osobę, której zgoda była wymagana do zwolnienia z tej tajemnicy.
 
@@ -1502,7 +1504,7 @@ Art. 185. Można zwolnić od złożenia zeznania lub odpowiedzi na pytania osob�
 
 Art. 185a. § 1. W sprawach o przestępstwa popełnione z użyciem przemocy lub groźby bezprawnej lub określone w rozdziałach XXIII, XXV i XXVI Kodeksu karnego pokrzywdzonego, który w chwili przesłuchania nie ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
-§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego, o którym mowa w § 1, ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Jeżeli oskarżony zawiadomiony o tej czynności nie posiada obrońcy z wyboru, sąd wyznacza mu obrońcę z urzędu.
+§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, niepóźniej niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego, o którym mowa w § 1, ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Jeżeli oskarżony zawiadomiony o tej czynności nie posiada obrońcy z wyboru, sąd wyznacza mu obrońcę z urzędu.
 
 § 3. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
@@ -1520,7 +1522,7 @@ Art. 185c. § 1. W sprawach o przestępstwa określone w art. 197-199 Kodeksu ka
 
 § 1a. W sprawach o przestępstwa określone w § 1 pokrzywdzonego, który w chwili przesłuchania ukończył 15 lat, przesłuchuje się w charakterze świadka tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania pokrzywdzonego.
 
-§ 2. Przesłuchanie pokrzywdzonego, o którym mowa w § 1a, w charakterze świadka przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
+§ 2. Przesłuchanie pokrzywdzonego, o którym mowa w § 1a, w charakterze świadka przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa niezwłocznie, niepóźniej niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik pokrzywdzonego mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub osoba pełnoletnia wskazana przez pokrzywdzonego ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
 § 3. (uchylony)
 
@@ -1530,7 +1532,7 @@ Art. 185d. (uchylony)
 
 Art. 185e. § 1. Jeżeli u świadka występują zaburzenia psychiczne, rozwojowe, zakłócenia zdolności postrzegania lub odtwarzania przez niego postrzeżeń i zachodzi uzasadniona obawa, że przesłuchanie w innych warunkach niż wskazane w tym przepisie mogłoby wpłynąć negatywnie na jego stan psychiczny lub byłoby znacznie utrudnione, świadka przesłuchuje się tylko wówczas, gdy jego zeznania mogą mieć istotne znaczenie dla rozstrzygnięcia sprawy, i tylko raz, chyba że wyjdą na jaw istotne okoliczności, których wyjaśnienie wymaga ponownego przesłuchania, lub w razie uwzględnienia wniosku dowodowego oskarżonego, który nie miał obrońcy w czasie pierwszego przesłuchania świadka.
 
-§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa, nie później niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub 3 lub osoba pełnoletnia wskazana przez świadka ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
+§ 2. Przesłuchanie przeprowadza sąd na posiedzeniu z udziałem biegłego psychologa, niepóźniej niż w terminie 14 dni od dnia wpływu wniosku. Prokurator, obrońca oraz pełnomocnik mają prawo wziąć udział w przesłuchaniu. Osoba wymieniona w art. 51 § 2 lub 3 lub osoba pełnoletnia wskazana przez świadka ma prawo również być obecna przy przesłuchaniu, jeżeli nie ogranicza to swobody wypowiedzi przesłuchiwanego. Na rozprawie głównej odtwarza się sporządzony zapis obrazu i dźwięku przesłuchania oraz odczytuje się protokół przesłuchania.
 
 § 3. Biegły psycholog biorący udział w przesłuchaniu powinien być osobą płci wskazanej przez świadka, chyba że będzie to utrudniać postępowanie.
 
@@ -1546,7 +1548,7 @@ Art. 185f. § 1. Przesłuchania w trybie określonym w art. 185a-185c oraz art. 
 
 § 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przygotowania i przeprowadzenia przesłuchań, o których mowa w § 1, oraz warunki, jakim powinny odpowiadać pomieszczenia przeznaczone do przeprowadzania przesłuchań, o których mowa w § 1 zdanie pierwsze, w tym ich wyposażenie techniczne, mając na względzie konieczność zapewnienia swobody wypowiedzi i poczucia bezpieczeństwa osób przesłuchiwanych przy uwzględnieniu indywidualnych potrzeb tych osób.
 
-Art. 186. § 1. Osoba uprawniona do odmowy złożenia zeznań albo zwolniona na podstawie art. 185 może oświadczyć, że chce z tego prawa skorzystać, nie później jednak niż przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym; poprzednio złożone zeznanie tej osoby nie może wówczas służyć za dowód ani być odtworzone.
+Art. 186. § 1. Osoba uprawniona do odmowy złożenia zeznań albo zwolniona na podstawie art. 185 może oświadczyć, że chce z tego prawa skorzystać, niepóźniej jednak niż przed rozpoczęciem pierwszego zeznania w postępowaniu sądowym; poprzednio złożone zeznanie tej osoby nie może wówczas służyć za dowód ani być odtworzone.
 
 § 2. Sporządzone w postępowaniu karnym protokoły oględzin ciała podlegają ujawnieniu na rozprawie, choćby osoba poddana oględzinom odmówiła wyjaśnień lub zeznań albo została od nich zwolniona na podstawie art. 182 lub art. 185.
 
@@ -1810,9 +1812,9 @@ Art. 217. § 1. Rzeczy mogące stanowić dowód w sprawie lub podlegające zaję
 
 § 5. W razie odmowy dobrowolnego wydania rzeczy można przeprowadzić jej odebranie. Przepisy art. 220 § 3 i art. 229 stosuje się odpowiednio.
 
-Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. - Prawo komunikacji elektronicznej (Dz. U. poz. 1221), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
+Art. 218. § 1. Urzędy, instytucje i podmioty prowadzące działalność w dziedzinie poczty lub działalność telekomunikacyjną, urzędy celno-skarbowe oraz instytucje i przedsiębiorstwa transportowe obowiązane są wydać sądowi lub prokuratorowi, na żądanie zawarte w postanowieniu, korespondencję i przesyłki oraz dane, o których mowa w art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. - Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252), jeżeli mają znaczenie dla toczącego się postępowania. Tylko sąd lub prokurator mają prawo je otwierać lub zarządzić ich otwarcie.
 
-§ 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz nie później niż do czasu prawomocnego zakończenia postępowania.
+§ 2. Postanowienie, o którym mowa w § 1, doręcza się adresatom korespondencji oraz abonentowi telefonu lub nadawcy, którego wykaz połączeń lub innych przekazów informacji został wydany. Doręczenie postanowienia może być odroczone na czas oznaczony, niezbędny ze względu na dobro sprawy, lecz niepóźniej niż do czasu prawomocnego zakończenia postępowania.
 
 § 3. Pozbawioną znaczenia dla postępowania karnego korespondencję i przesyłki należy niezwłocznie zwrócić właściwym urzędom, instytucjom lub przedsiębiorstwom wymienionym w § 1.
 
@@ -1984,7 +1986,7 @@ Art. 237. § 1. Po wszczęciu postępowania sąd na wniosek prokuratora może za
 
 18) stręczycielstwa, kuplerstwa i sutenerstwa;
 
-19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2024 r. poz. 17 i 1228) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708 oraz z 2018 r. poz. 1753), zwanego dalej "Statutem".
+19) przestępstw określonych w rozdziale XVI ustawy z dnia 6 czerwca 1997 r. - Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872) oraz w art. 5-8 Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządzonego w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708 oraz z 2018 r. poz. 1753), zwanego dalej "Statutem".
 
 § 3a. Kontrola i utrwalanie treści rozmów telefonicznych są dopuszczalne również w celu ujawnienia mienia zagrożonego przepadkiem, o którym mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego.
 
@@ -2010,11 +2012,11 @@ Art. 238. § 1. Kontrola i utrwalanie rozmów telefonicznych mogą być wprowadz
 
 § 4. Po zakończeniu postępowania przygotowawczego prokurator wnosi o zarządzenie zniszczenia utrwalonych zapisów w części, w jakiej nie mają znaczenia dla postępowania karnego, w którym zarządzono kontrolę i utrwalanie rozmów telefonicznych, oraz nie stanowią dowodu, o którym mowa w art. 237a. Sąd orzeka w przedmiocie wniosku na posiedzeniu, w którym mogą wziąć udział strony.
 
-§ 5. Z wnioskiem o zarządzenie zniszczenia utrwalonych zapisów, nie wcześniej niż po zakończeniu postępowania przygotowawczego, może wystąpić także osoba wymieniona w art. 237 § 4. Sąd orzeka w przedmiocie wniosku na posiedzeniu, w którym mogą wziąć udział strony oraz wnioskodawca.
+§ 5. Z wnioskiem o zarządzenie zniszczenia utrwalonych zapisów, niewcześniej niż po zakończeniu postępowania przygotowawczego, może wystąpić także osoba wymieniona w art. 237 § 4. Sąd orzeka w przedmiocie wniosku na posiedzeniu, w którym mogą wziąć udział strony oraz wnioskodawca.
 
 Art. 239. § 1. Ogłoszenie postanowienia o kontroli i utrwalaniu rozmów telefonicznych osobie, której ono dotyczy, może być odroczone na czas niezbędny ze względu na dobro sprawy.
 
-§ 2. Ogłoszenie postanowienia, o którym mowa w § 1, w postępowaniu przygotowawczym może być odroczone nie później niż do czasu zakończenia tego postępowania.
+§ 2. Ogłoszenie postanowienia, o którym mowa w § 1, w postępowaniu przygotowawczym może być odroczone niepóźniej niż do czasu zakończenia tego postępowania.
 
 Art. 240. Na postanowienie dotyczące kontroli i utrwalania rozmów telefonicznych przysługuje zażalenie. Osoba, której dotyczy postanowienie, może w zażaleniu domagać się zbadania zasadności oraz legalności kontroli i utrwalania rozmów telefonicznych. Zażalenie na postanowienie prokuratora rozpoznaje sąd.
 
@@ -2152,7 +2154,7 @@ Art. 252. § 1. Na postanowienie w przedmiocie środka zapobiegawczego przysług
 
 § 2. Na postanowienie prokuratora w przedmiocie środka zapobiegawczego zażalenie przysługuje do sądu rejonowego, w którego okręgu prowadzi się postępowanie.
 
-§ 3. Zażalenie na postanowienie w przedmiocie środka zapobiegawczego sąd rozpoznaje niezwłocznie, z tym że zażalenie na postanowienie w przedmiocie tymczasowego aresztowania nie później niż przed upływem 7 dni od przekazania sądowi zażalenia wraz z niezbędnymi aktami.
+§ 3. Zażalenie na postanowienie w przedmiocie środka zapobiegawczego sąd rozpoznaje niezwłocznie, z tym że zażalenie na postanowienie w przedmiocie tymczasowego aresztowania niepóźniej niż przed upływem 7 dni od przekazania sądowi zażalenia wraz z niezbędnymi aktami.
 
 Art. 253. § 1. Środek zapobiegawczy należy niezwłocznie uchylić lub zmienić, jeżeli ustaną przyczyny, wskutek których został on zastosowany, lub powstaną przyczyny uzasadniające jego uchylenie albo zmianę.
 
@@ -2174,7 +2176,7 @@ Art. 256. Nadzór nad prawidłowością zatrzymania i wykonania środków zapobi
 
 Art. 257. § 1. Tymczasowego aresztowania nie stosuje się, jeżeli wystarczający jest inny środek zapobiegawczy.
 
-§ 2. Stosując tymczasowe aresztowanie, sąd może zastrzec, że środek ten ulegnie zmianie pod warunkiem złożenia, nie później niż w wyznaczonym terminie, określonego poręczenia majątkowego; na uzasadniony wniosek oskarżonego lub jego obrońcy, złożony najpóźniej w ostatnim dniu wyznaczonego terminu, sąd może przedłużyć termin złożenia poręczenia.
+§ 2. Stosując tymczasowe aresztowanie, sąd może zastrzec, że środek ten ulegnie zmianie pod warunkiem złożenia, niepóźniej niż w wyznaczonym terminie, określonego poręczenia majątkowego; na uzasadniony wniosek oskarżonego lub jego obrońcy, złożony najpóźniej w ostatnim dniu wyznaczonego terminu, sąd może przedłużyć termin złożenia poręczenia.
 
 § 3. Jeżeli prokurator oświadczy, najpóźniej na posiedzeniu po ogłoszeniu postanowienia wydanego na podstawie § 2, że sprzeciwia się zmianie środka zapobiegawczego, postanowienie to, w zakresie dotyczącym zmiany tymczasowego aresztowania na poręczenie majątkowe, staje się wykonalne z dniem uprawomocnienia.
 
@@ -2184,7 +2186,7 @@ Art. 258. § 1. Tymczasowe aresztowanie i pozostałe środki zapobiegawcze możn
 
 2) uzasadniona obawa, że oskarżony będzie nakłaniał do składania fałszywych zeznań lub wyjaśnień albo w inny bezprawny sposób utrudniał postępowanie karne.
 
-§ 2. Jeżeli oskarżonemu zarzuca się popełnienie zbrodni lub występku zagrożonego karą pozbawienia wolności, której górna granica wynosi co najmniej 8 lat, albo gdy sąd pierwszej instancji skazał go na karę pozbawienia wolności nie niższą niż 3 lata, potrzeba zastosowania tymczasowego aresztowania w celu zabezpieczenia prawidłowego toku postępowania może być uzasadniona grożącą oskarżonemu surową karą.
+§ 2. Jeżeli oskarżonemu zarzuca się popełnienie zbrodni lub występku zagrożonego karą pozbawienia wolności, której górna granica wynosi co najmniej 8 lat, albo gdy sąd pierwszej instancji skazał go na karę pozbawienia wolności nieniższą niż 3 lata, potrzeba zastosowania tymczasowego aresztowania w celu zabezpieczenia prawidłowego toku postępowania może być uzasadniona grożącą oskarżonemu surową karą.
 
 § 3. Środek zapobiegawczy można wyjątkowo zastosować także wtedy, gdy zachodzi uzasadniona obawa, że oskarżony, któremu zarzucono popełnienie zbrodni lub umyślnego występku, popełni przestępstwo przeciwko życiu, zdrowiu lub bezpieczeństwu powszechnemu, zwłaszcza gdy popełnieniem takiego przestępstwa groził.
 
@@ -2226,7 +2228,7 @@ Art. 262. § 1. Sąd stosujący tymczasowe aresztowanie ma obowiązek:
 
 § 2. O poczynionych wystąpieniach i wydanych zarządzeniach należy powiadomić tymczasowo aresztowanego.
 
-Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresztowanie, oznacza jego termin na okres nie dłuższy niż 3 miesiące.
+Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresztowanie, oznacza jego termin na okres niedłuższy niż 3 miesiące.
 
 § 2. Jeżeli ze względu na szczególne okoliczności sprawy nie można było ukończyć postępowania przygotowawczego w terminie określonym w § 1, na wniosek prokuratora, sąd pierwszej instancji właściwy do rozpoznania sprawy, gdy zachodzi tego potrzeba, może przedłużyć tymczasowe aresztowanie na okres, który łącznie nie może przekroczyć 12 miesięcy.
 
@@ -2242,9 +2244,9 @@ Art. 263. § 1. W postępowaniu przygotowawczym sąd, stosując tymczasowe aresz
 
 § 5. Na postanowienie sądu apelacyjnego wydane na podstawie § 4 przysługuje zażalenie do sądu apelacyjnego orzekającego w składzie trzech sędziów.
 
-§ 6. Z wnioskiem o przedłużenie okresu tymczasowego aresztowania należy wystąpić, z jednoczesnym przesłaniem właściwemu sądowi akt sprawy, nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
+§ 6. Z wnioskiem o przedłużenie okresu tymczasowego aresztowania należy wystąpić, z jednoczesnym przesłaniem właściwemu sądowi akt sprawy, niepóźniej niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
 
-§ 7. Jeżeli zachodzi potrzeba stosowania tymczasowego aresztowania po wydaniu pierwszego wyroku przez sąd pierwszej instancji, każdorazowe jego przedłużenie może następować na okres nie dłuższy niż 6 miesięcy.
+§ 7. Jeżeli zachodzi potrzeba stosowania tymczasowego aresztowania po wydaniu pierwszego wyroku przez sąd pierwszej instancji, każdorazowe jego przedłużenie może następować na okres niedłuższy niż 6 miesięcy.
 
 § 8. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór pouczenia o przysługujących oskarżonemu w wypadku zastosowania tymczasowego aresztowania uprawnieniach: do składania wyjaśnień, do odmowy składania wyjaśnień lub odmowy odpowiedzi na pytania, do informacji o treści stawianych zarzutów, do przeglądania akt w części zawierającej treść dowodów wskazanych we wniosku o tymczasowe aresztowanie, do dostępu do pierwszej pomocy medycznej, jak również uprawnieniach wskazanych w art. 72 § 1, art. 78 § 1, art. 78a § 1, art. 249 § 5, art. 252, art. 254 § 1 i 2, art. 261 § 1, 2 i 2a oraz art. 612 § 1, mając na względzie konieczność zrozumienia pouczenia także przez osoby niekorzystające z pomocy obrońcy.
 
@@ -2254,7 +2256,7 @@ Art. 264. § 1. W razie uniewinnienia oskarżonego, umorzenia lub warunkowego um
 
 § 2a. W razie umorzenia postępowania z powodu niepoczytalności sprawcy i orzeczenia środka zabezpieczającego polegającego na umieszczeniu go w zakładzie zamkniętym można zastosować tymczasowe aresztowanie.
 
-§ 3. W wypadku prawomocnego orzeczenia środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym można zastosować tymczasowe aresztowanie do czasu rozpoczęcia wykonywania środka, jednak nie dłużej niż na okres 3 miesięcy, z możliwością jednorazowego przedłużenia w szczególnie uzasadnionym wypadku na kolejny miesiąc.
+§ 3. W wypadku prawomocnego orzeczenia środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym można zastosować tymczasowe aresztowanie do czasu rozpoczęcia wykonywania środka, jednak niedłużej niż na okres 3 miesięcy, z możliwością jednorazowego przedłużenia w szczególnie uzasadnionym wypadku na kolejny miesiąc.
 
 § 3a. Tymczasowe aresztowanie stosowane do czasu rozpoczęcia wykonywania środka zabezpieczającego polegającego na umieszczeniu sprawcy w zakładzie zamkniętym wykonuje się tylko w postaci umieszczenia takiego sprawcy w odpowiednim zakładzie leczniczym, w tym w zakładzie psychiatrycznym, wymienionym w wykazie określonym w przepisach wydanych na podstawie art. 260 § 2.
 
@@ -2320,9 +2322,9 @@ Art. 275a. § 1. Tytułem środka zapobiegawczego można nakazać oskarżonemu o
 
 § 2. W postępowaniu przygotowawczym środek przewidziany w § 1 stosuje się na wniosek Policji albo z urzędu.
 
-§ 3. Jeżeli wobec oskarżonego, zatrzymanego na podstawie art. 244 § 1a lub 1b, zachodzą podstawy do zastosowania środka zapobiegawczego przewidzianego w § 1, Policja niezwłocznie, nie później niż przed upływem 24 godzin od chwili zatrzymania, występuje z wnioskiem do prokuratora o zastosowanie tego środka zapobiegawczego; wniosek powinien być rozpoznany przed upływem 48 godzin od chwili zatrzymania oskarżonego.
+§ 3. Jeżeli wobec oskarżonego, zatrzymanego na podstawie art. 244 § 1a lub 1b, zachodzą podstawy do zastosowania środka zapobiegawczego przewidzianego w § 1, Policja niezwłocznie, niepóźniej niż przed upływem 24 godzin od chwili zatrzymania, występuje z wnioskiem do prokuratora o zastosowanie tego środka zapobiegawczego; wniosek powinien być rozpoznany przed upływem 48 godzin od chwili zatrzymania oskarżonego.
 
-§ 4. Środek przewidziany w § 1 stosuje się na okres nie dłuższy niż 3 miesiące. Jeżeli nie ustały przesłanki jego stosowania sąd pierwszej instancji właściwy do rozpoznania sprawy, na wniosek prokuratora, może przedłużyć jego stosowanie na dalsze okresy, nie dłuższe niż 3 miesiące.
+§ 4. Środek przewidziany w § 1 stosuje się na okres niedłuższy niż 3 miesiące. Jeżeli nie ustały przesłanki jego stosowania sąd pierwszej instancji właściwy do rozpoznania sprawy, na wniosek prokuratora, może przedłużyć jego stosowanie na dalsze okresy, niedłuższe niż 3 miesiące.
 
 § 5. Wydając postanowienie o nakazie okresowego opuszczenia przez oskarżonego lokalu zajmowanego wspólnie z pokrzywdzonym, można, na wniosek oskarżonego, wskazać mu miejsce pobytu w placówkach zapewniających miejsca noclegowe. Placówkami wskazanymi do umieszczenia oskarżonego nie mogą być placówki pobytu osób doznających przemocy domowej.
 
@@ -2342,7 +2344,7 @@ Art. 276a. § 1. Tytułem środka zapobiegawczego można orzec wobec oskarżoneg
 
 Art. 277. § 1. W razie uzasadnionej obawy ucieczki można zastosować w charakterze środka zapobiegawczego zakaz opuszczania przez oskarżonego kraju, który może być połączony z zatrzymaniem mu paszportu lub innego dokumentu uprawniającego do przekroczenia granicy albo z zakazem wydania takiego dokumentu.
 
-§ 2. Do czasu wydania postanowienia w przedmiocie, o którym mowa w § 1, organ prowadzący postępowanie może zatrzymać dokument, jednakże na czas nie dłuższy niż 7 dni. Do odebrania dokumentów stosuje się odpowiednio przepisy rozdziału 25.
+§ 2. Do czasu wydania postanowienia w przedmiocie, o którym mowa w § 1, organ prowadzący postępowanie może zatrzymać dokument, jednakże na czas niedłuższy niż 7 dni. Do odebrania dokumentów stosuje się odpowiednio przepisy rozdziału 25.
 
 ## Rozdział 29
 
@@ -2510,7 +2512,7 @@ Art. 292a. § 1. Zabezpieczenie wykonania orzeczenia, o którym mowa w art. 291 
 
 § 10. Na postanowienie w przedmiocie wyłączenia określonych składników majątku lub praw majątkowych z zabezpieczenia stronom, pokrzywdzonemu oraz właścicielowi lub innej osobie kierującej przedsiębiorstwem w jego imieniu przysługuje zażalenie.
 
-Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2023 r. poz. 659 oraz z 2024 r. poz. 1222), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
+Art. 292b. Zabezpieczenie, o którym mowa w art. 292a § 1, może nastąpić również w stosunku do przedsiębiorstwa podmiotu zbiorowego w rozumieniu ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2024 r. poz. 1822), jeśli zebrane dowody wskazują na wysokie prawdopodobieństwo, że podmiot ten może podlegać odpowiedzialności na podstawie tej ustawy.
 
 Art. 293. § 1. Postanowienie o zabezpieczeniu majątkowym wydaje sąd, a w postępowaniu przygotowawczym prokurator.
 
@@ -2698,7 +2700,7 @@ Art. 309. Śledztwo prowadzi się w sprawach:
 
 Art. 310. § 1. Śledztwo powinno być ukończone w ciągu 3 miesięcy.
 
-§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora bezpośrednio przełożonego wobec prokuratora, który prowadzi śledztwo, nie dłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator nadrzędny nad prokuratorem nadzorującym lub prowadzącym śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
+§ 2. W uzasadnionych wypadkach okres śledztwa może być przedłużony na dalszy czas oznaczony przez prokuratora nadzorującego śledztwo lub prokuratora bezpośrednio przełożonego wobec prokuratora, który prowadzi śledztwo, niedłuższy jednak niż rok. W szczególnie uzasadnionych wypadkach właściwy prokurator nadrzędny nad prokuratorem nadzorującym lub prowadzącym śledztwo może przedłużyć jego okres na dalszy czas oznaczony.
 
 Art. 311. § 1. Śledztwo prowadzi prokurator.
 
@@ -2908,7 +2910,7 @@ Art. 331. § 1. W ciągu 14 dni od daty zamknięcia śledztwa albo od otrzymania
 
 § 3. Jeżeli podejrzany jest tymczasowo aresztowany, termin wymieniony w § 1 wynosi 7 dni.
 
-§ 4. W sprawie, w której wobec podejrzanego stosowane jest tymczasowe aresztowanie, akt oskarżenia należy wnieść nie później niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
+§ 4. W sprawie, w której wobec podejrzanego stosowane jest tymczasowe aresztowanie, akt oskarżenia należy wnieść niepóźniej niż 14 dni przed upływem dotychczas określonego terminu stosowania tego środka.
 
 Art. 332. § 1. Akt oskarżenia powinien zawierać:
 
@@ -3536,7 +3538,7 @@ Art. 400. § 1. Jeżeli po rozpoczęciu przewodu sądowego ujawni się, że czyn
 
 Art. 401. § 1. Przewodniczący może przerwać rozprawę główną w celu przygotowania przez strony wniosków dowodowych lub sprowadzenia dowodu albo dla wypoczynku lub z innej ważnej przyczyny.
 
-§ 2. Każdorazowa przerwa w rozprawie może trwać nie dłużej niż 42 dni.
+§ 2. Każdorazowa przerwa w rozprawie może trwać niedłużej niż 42 dni.
 
 Art. 402. § 1. Jeżeli przewodniczący, zarządzając przerwę, oznaczy jednocześnie czas i miejsce dalszego ciągu rozprawy, osoby obecne na rozprawie przerwanej, których obecność była obowiązkowa, są obowiązane stawić się w nowym terminie bez wezwania. Przepis art. 285 stosuje się odpowiednio. Osoby uprawnione do stawiennictwa nie muszą być zawiadamiane o nowym terminie, nawet jeśli nie uczestniczyły w rozprawie przerwanej.
 
@@ -4132,7 +4134,7 @@ Art. 504. § 1. Wyrok nakazowy powinien zawierać:
 
 Art. 505. § 1. Odpis wyroku nakazowego doręcza się oskarżycielowi i pokrzywdzonemu, a oskarżonemu i jego obrońcy - wraz z odpisem aktu oskarżenia. Kopię wyroku nakazowego doręcza się oskarżycielowi i pokrzywdzonemu, a oskarżonemu i jego obrońcy - wraz z kopią aktu oskarżenia. W każdym wypadku odpis tego wyroku doręcza się prokuratorowi. W każdym wypadku kopię tego wyroku doręcza się prokuratorowi.
 
-§ 2. Wraz z odpisem wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Wraz z kopią wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Pokrzywdzonego należy ponadto pouczyć, że warunkiem wniesienia sprzeciwu jest złożenie w terminie, o którym mowa w art. 506 § 1, nie później niż jednocześnie ze sprzeciwem oświadczenia, że będzie on działał w charakterze oskarżyciela posiłkowego.
+§ 2. Wraz z odpisem wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Wraz z kopią wyroku należy doręczyć pouczenie przytaczające przepisy o prawie, terminie i sposobie wniesienia sprzeciwu oraz skutkach jego niewniesienia. Pokrzywdzonego należy ponadto pouczyć, że warunkiem wniesienia sprzeciwu jest złożenie w terminie, o którym mowa w art. 506 § 1, niepóźniej niż jednocześnie ze sprzeciwem oświadczenia, że będzie on działał w charakterze oskarżyciela posiłkowego.
 
 § 3. Przepisy art. 131 § 2 i 3 stosuje się odpowiednio.
 
@@ -5086,11 +5088,11 @@ Art. 589 zf. § 1. Jeżeli END dotyczy czasowego wydania do Rzeczypospolitej Pol
 
 § 4. Jeżeli END dotyczy czasowego wydania osoby pozbawionej wolności do państwa wydania orzeczenia w celu przeprowadzenia czynności dochodzeniowej, okres faktycznego pozbawienia wolności tej osoby w tym państwie zalicza się na poczet orzeczonej lub wykonywanej w Rzeczypospolitej Polskiej kary pozbawienia wolności.
 
-Art. 589 zg. § 1. Sąd lub prokurator orzeka w przedmiocie wykonania END niezwłocznie, nie później jednak niż w terminie 30 dni, licząc od dnia jego otrzymania.
+Art. 589 zg. § 1. Sąd lub prokurator orzeka w przedmiocie wykonania END niezwłocznie, niepóźniej jednak niż w terminie 30 dni, licząc od dnia jego otrzymania.
 
 § 2. Jeżeli termin określony w § 1 nie może być dotrzymany, orzeczenie w przedmiocie wykonania END powinno zostać wydane w terminie kolejnych 30 dni, licząc od dnia upływu tego terminu. O opóźnieniu należy powiadomić organ wydający END, podając przyczynę opóźnienia oraz przewidywany termin wydania orzeczenia w przedmiocie wykonania END.
 
-Art. 589 zh. § 1. Jeżeli dowód, którego dotyczy END, nie został jeszcze przeprowadzony, sąd lub prokurator przeprowadza ten dowód niezwłocznie po wydaniu postanowienia o wykonaniu END, nie później jednak niż w terminie 90 dni, licząc od dnia wydania tego postanowienia. Jeżeli organ wydający END określił termin do przeprowadzenia dowodu, sąd lub prokurator w miarę możliwości uwzględnia ten termin.
+Art. 589 zh. § 1. Jeżeli dowód, którego dotyczy END, nie został jeszcze przeprowadzony, sąd lub prokurator przeprowadza ten dowód niezwłocznie po wydaniu postanowienia o wykonaniu END, niepóźniej jednak niż w terminie 90 dni, licząc od dnia wydania tego postanowienia. Jeżeli organ wydający END określił termin do przeprowadzenia dowodu, sąd lub prokurator w miarę możliwości uwzględnia ten termin.
 
 § 2. Jeżeli termin określony w § 1 nie może być dotrzymany, o opóźnieniu należy powiadomić organ wydający END, podając przyczynę opóźnienia oraz przewidywany termin przeprowadzenia dowodu.
 
@@ -5416,7 +5418,7 @@ Art. 604. § 1. Wydanie jest niedopuszczalne, jeżeli:
 
 Art. 605. § 1. Jeżeli wniosek o wydanie dotyczy przestępstwa, którego sprawca podlega wydaniu, sąd okręgowy z urzędu lub na wniosek prokuratora może wydać postanowienie o tymczasowym aresztowaniu osoby ściganej; przepis art. 263 stosuje się odpowiednio.
 
-§ 2. Przed złożeniem wniosku o wydanie sąd może wydać postanowienie o tymczasowym aresztowaniu ściganego na czas nie dłuższy niż 40 dni, jeżeli organ państwa obcego zwraca się o to, zapewniając, że wobec tej osoby zapadł w tym państwie prawomocny wyrok skazujący lub wydano decyzję o tymczasowym aresztowaniu.
+§ 2. Przed złożeniem wniosku o wydanie sąd może wydać postanowienie o tymczasowym aresztowaniu ściganego na czas niedłuższy niż 40 dni, jeżeli organ państwa obcego zwraca się o to, zapewniając, że wobec tej osoby zapadł w tym państwie prawomocny wyrok skazujący lub wydano decyzję o tymczasowym aresztowaniu.
 
 § 3. Na postanowienie sądu w przedmiocie tymczasowego aresztowania przysługuje zażalenie.
 
@@ -5428,7 +5430,7 @@ Art. 605. § 1. Jeżeli wniosek o wydanie dotyczy przestępstwa, którego sprawc
 
 Art. 605a. § 1. Zatrzymanie osoby ściganej może nastąpić także na podstawie informacji o poszukiwaniu zamieszczonych w bazie danych Międzynarodowej Organizacji Policji Kryminalnej lub w Systemie Informacyjnym Schengen. Przepisy art. 244-246 i art. 248 stosuje się.
 
-§ 2. Przed złożeniem kierowanego do Rzeczypospolitej Polskiej wniosku o tymczasowe aresztowanie osoby ściganej sąd może zastosować wobec tej osoby tymczasowe aresztowanie na czas nie dłuższy niż 7 dni, jeżeli zwraca się o to właściwy organ państwa obcego poprzez wprowadzenie wpisu do bazy danych Międzynarodowej Organizacji Policji Kryminalnej lub do Systemu Informacyjnego Schengen, stanowiącego zapewnienie, że wobec osoby ściganej zapadł prawomocny wyrok skazujący lub wydano inną decyzję będącą podstawą pozbawienia wolności, a w przypadku rejestracji w bazie Międzynarodowej Organizacji Policji Kryminalnej - że państwo to wystąpi o jej wydanie.
+§ 2. Przed złożeniem kierowanego do Rzeczypospolitej Polskiej wniosku o tymczasowe aresztowanie osoby ściganej sąd może zastosować wobec tej osoby tymczasowe aresztowanie na czas niedłuższy niż 7 dni, jeżeli zwraca się o to właściwy organ państwa obcego poprzez wprowadzenie wpisu do bazy danych Międzynarodowej Organizacji Policji Kryminalnej lub do Systemu Informacyjnego Schengen, stanowiącego zapewnienie, że wobec osoby ściganej zapadł prawomocny wyrok skazujący lub wydano inną decyzję będącą podstawą pozbawienia wolności, a w przypadku rejestracji w bazie Międzynarodowej Organizacji Policji Kryminalnej - że państwo to wystąpi o jej wydanie.
 
 Art. 606. § 1. Zezwolenia na przewóz osoby ściganej przez terytorium Rzeczypospolitej Polskiej udziela Minister Sprawiedliwości. Przepisy art. 594, 604 i 605 stosuje się odpowiednio.
 
@@ -5550,7 +5552,7 @@ Art. 607k. § 1. Przekazanie z terytorium Rzeczypospolitej Polskiej osoby ściga
 
 § 3. Na wniosek prokuratora sąd okręgowy może zastosować tymczasowe aresztowanie, oznaczając jego termin na czas niezbędny do przekazania osoby ściganej. Łączny okres stosowania tymczasowego aresztowania nie może przekroczyć 100 dni. Samoistną podstawą zastosowania tymczasowego aresztowania jest istnienie wydanego w innym państwie członkowskim Unii Europejskiej prawomocnego wyroku skazującego lub innej decyzji stanowiącej podstawę pozbawienia wolności osoby ściganej.
 
-§ 3a. Przed wpłynięciem nakazu europejskiego sąd może zastosować wobec osoby ściganej tymczasowe aresztowanie na czas nie dłuższy niż 7 dni, jeżeli zwraca się o to właściwy organ sądowy, który wydał nakaz europejski, poprzez wprowadzenie wpisu do Systemu Informacyjnego Schengen lub do bazy danych Międzynarodowej Organizacji Policji Kryminalnej, stanowiącego zapewnienie, że wobec osoby ściganej zapadł prawomocny wyrok skazujący lub wydano inną decyzję będącą podstawą pozbawienia wolności.
+§ 3a. Przed wpłynięciem nakazu europejskiego sąd może zastosować wobec osoby ściganej tymczasowe aresztowanie na czas niedłuższy niż 7 dni, jeżeli zwraca się o to właściwy organ sądowy, który wydał nakaz europejski, poprzez wprowadzenie wpisu do Systemu Informacyjnego Schengen lub do bazy danych Międzynarodowej Organizacji Policji Kryminalnej, stanowiącego zapewnienie, że wobec osoby ściganej zapadł prawomocny wyrok skazujący lub wydano inną decyzję będącą podstawą pozbawienia wolności.
 
 § 4. Jeżeli odrębne przepisy prawa polskiego stanowią, że ściganie osoby, wobec której wydano nakaz europejski, jest uzależnione od zezwolenia właściwej władzy, przed skierowaniem sprawy do sądu stosuje się przepis art. 13.
 
@@ -7082,7 +7084,7 @@ b) popełnione przeciwko organowi wojskowemu lub innemu żołnierzowi,
 
 c) popełnione podczas lub w związku z pełnieniem obowiązków służbowych, w obrębie obiektu wojskowego lub wyznaczonego miejsca przebywania, na szkodę wojska lub z naruszeniem obowiązku wynikającego ze służby wojskowej,
 
-d) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. z 2023 r. poz. 755);
+d) popełnione za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. z 2023 r. poz. 755 oraz z 2026 r. poz. 50);
 
 2) pracowników wojska o przestępstwa:
 
