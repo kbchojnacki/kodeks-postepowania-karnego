@@ -5562,7 +5562,11 @@ Art. 607k. § 1. Przekazanie z terytorium Rzeczypospolitej Polskiej osoby ściga
 
 § 4. Jeżeli odrębne przepisy prawa polskiego stanowią, że ściganie osoby, wobec której wydano nakaz europejski, jest uzależnione od zezwolenia właściwej władzy, przed skierowaniem sprawy do sądu stosuje się przepis art. 13.
 
-§ 5. Jeżeli jednocześnie z wydaniem nakazu europejskiego państwo członkowskie Unii Europejskiej zwróciło się o dokonanie przesłuchania osoby ściganej, osobę taką należy przesłuchać przed rozpoznaniem nakazu. Przesłuchanie odbywa się w obecności osoby wskazanej w nakazie europejskim. Przepis art. 588 § 4 stosuje się odpowiednio.
+§ 5. Jeżeli w związku z wydaniem nakazu europejskiego państwo członkowskie Unii Europejskiej zwróciło się o dokonanie przesłuchania albo o czasowe przekazanie osoby, której nakaz dotyczy, sąd stosownie do okoliczności sprawy wyraża zgodę na przesłuchanie albo czasowe przekazanie tej osoby jeszcze przed rozpoznaniem nakazu.
+
+§ 6. Jeżeli sąd nie wyrazi zgody na dokonanie przesłuchania zgodnie z art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2844 z dnia 13 grudnia 2023 r. w sprawie cyfryzacji współpracy sądowej i dostępu do wymiaru sprawiedliwości w sprawach cywilnych i handlowych o charakterze transgranicznym oraz współpracy wymiarów sprawiedliwości i dostępu do wymiaru sprawiedliwości w sprawach karnych o charakterze transgranicznym oraz zmieniającego niektóre akty w tych dziedzinach (Dz. Urz. UE L 2023/2844 z 27.12.2023, z późn. zm.) sąd dokonuje przesłuchania na warunkach ustalonych z organem sądowym państwa wydania nakazu europejskiego. W przesłuchaniu ma prawo uczestniczyć osoba wyznaczona zgodnie z prawem państwa organu, który wydał nakaz europejski. Przepis art. 588 § 4 stosuje się odpowiednio.
+
+§ 7. W razie wyrażenia zgody na czasowe przekazanie osoby, której nakaz europejski dotyczy, sąd w pisemnym porozumieniu z organem, który wydał ten nakaz, ustala warunki czasowego przekazania, w tym termin powrotnego przekazania umożliwiający wzięcie tej osobie udziału w czynnościach jej dotyczących w postępowaniu w przedmiocie przekazania.
 
 Art. 607l. § 1. W przedmiocie przekazania i tymczasowego aresztowania sąd orzeka na posiedzeniu, w którym mają prawo wziąć udział prokurator i obrońca.
 
@@ -5590,7 +5594,7 @@ Art. 607m. § 1. Postanowienie w przedmiocie przekazania sąd okręgowy wydaje w
 
 § 2. W szczególnie uzasadnionych wypadkach, gdy terminy określone w § 1a nie mogą być dotrzymane, postępowanie w przedmiocie przekazania powinno zakończyć się prawomocnie w terminie kolejnych 30 dni od dnia upływu tych terminów. O opóźnieniu należy powiadomić organ sądowy, który wydał nakaz europejski, podając przyczynę opóźnienia.
 
-§ 3. W wypadku, określonym w art. 607k § 4, terminy, o których mowa w § 1 i 2, biegną od uzyskania zezwolenia na ściganie. Jeżeli bieg tych terminów już się rozpoczął, ulega on zawieszeniu do czasu uzyskania zezwolenia.
+§ 3. W wypadku, określonym w art. 607k § 4, terminy, o których mowa w § 1-2, biegną od uzyskania zezwolenia na ściganie. Jeżeli bieg tych terminów już się rozpoczął, ulega on zawieszeniu do czasu uzyskania zezwolenia.
 
 Art. 607n. § 1. Osobę ściganą, wobec której zapadło prawomocne postanowienie o przekazaniu, przekazuje się właściwemu organowi sądowemu państwa wydania nakazu europejskiego najpóźniej w terminie 10 dni od dnia uprawomocnienia się postanowienia.
 
@@ -5654,7 +5658,7 @@ Art. 607s. § 1. Nie podlega wykonaniu nakaz europejski wydany w celu wykonania 
 
 § 5. Wykonanie kary odbywa się według przepisów prawa polskiego. Przepisy rozdziału 66g stosuje się odpowiednio, z wyjątkiem art. 611 tg, art. 611 ti § 2 i 3, art. 611 tk, art. 611 tm, art. 611 to § 2 i art. 611 tp.
 
-Art. 607t. § 1. Jeżeli nakaz europejski został wydany w celu ścigania osoby, która jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu, przekazanie może nastąpić pod warunkiem, że osoba ta będzie odesłana na terytorium Rzeczypospolitej Polskiej po prawomocnym zakończeniu postępowania w państwie wydania nakazu europejskiego, jeśli osoba ta wyraża na to zgodę.
+Art. 607t. § 1. Jeżeli nakaz europejski został wydany w celu ścigania osoby, która jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu lub ma miejsce zamieszkania lub stale przebywa na terytorium Rzeczypospolitej Polskiej, przekazanie może nastąpić pod warunkiem, że osoba ta będzie odesłana na terytorium Rzeczypospolitej Polskiej po prawomocnym zakończeniu postępowania w państwie wydania nakazu europejskiego, jeśli osoba ta wyraża na to zgodę.
 
 § 2. W razie skazania osoby, o której mowa w § 1, na karę pozbawienia wolności albo orzeczenia wobec niej innego środka polegającego na pozbawieniu wolności stosuje się odpowiednio przepisy art. 607s § 3-5.
 
@@ -5746,6 +5750,10 @@ Art. 607y. § 1. Jeżeli w stosunku do tej samej osoby ściganej wpłynie nakaz 
 
 § 2. Jeżeli Minister Sprawiedliwości postanowi o wydaniu państwu obcemu osoby, której dotyczy nakaz europejski, postępowanie w przedmiocie nakazu europejskiego umarza się. W wypadku odmowy wydania sąd podejmuje zawieszone postępowanie i wydaje postanowienie w przedmiocie przekazania.
 
+Art. 607 ya. § 1. Jeżeli w stosunku do osoby wydanej przez państwo obce wpłynie nakaz europejski, sąd bezzwłocznie występuje do organu państwa obcego o wyrażenie zgody na przekazanie osoby ściganej na podstawie nakazu europejskiego.
+
+§ 2. W wypadku określonym w § 1 terminy, o których mowa w art. 607m § 1-2, biegną od uzyskania zgody na przekazanie. Jeżeli bieg tych terminów już się rozpoczął, ulega on zawieszeniu do czasu uzyskania zgody.
+
 Art. 607z. § 1. Jeżeli informacje przekazane przez państwo wydania nakazu europejskiego nie są wystarczające do podjęcia decyzji w przedmiocie przekazania osoby ściganej, sąd wzywa organ sądowy, który wydał nakaz europejski, do ich uzupełnienia we wskazanym terminie.
 
 § 2. W wypadku niedotrzymania terminu, o którym mowa w § 1, nakaz europejski podlega rozpoznaniu w oparciu o informacje przekazane wcześniej.
@@ -5768,7 +5776,7 @@ Art. 607 zb. § 1. Na wniosek państwa wykonania nakazu europejskiego Minister S
 
 5) zwięzły opis stanu faktycznego sprawy.
 
-§ 3. Jeżeli osoba ścigana jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu, zezwolenie, o którym mowa w § 1, można wydać pod warunkiem, że osoba ta po zakończeniu postępowania zostanie przekazana do wykonania kary pozbawienia wolności lub środka polegającego na pozbawieniu wolności na terytorium Rzeczypospolitej Polskiej.
+§ 3. Jeżeli osoba ścigana jest obywatelem polskim albo korzysta w Rzeczypospolitej Polskiej z prawa azylu lub ma miejsce zamieszkania lub stale przebywa na terytorium Rzeczypospolitej Polskiej, zezwolenie, o którym mowa w § 1, można wydać pod warunkiem, że osoba ta po zakończeniu postępowania zostanie przekazana do wykonania kary pozbawienia wolności lub środka polegającego na pozbawieniu wolności na terytorium Rzeczypospolitej Polskiej.
 
 § 4. W wypadku korzystania z drogi powietrznej bez planowanego lądowania, można poprzestać na powiadomieniu Ministra Sprawiedliwości o przewożeniu osoby ściganej nad terytorium Rzeczypospolitej Polskiej. Jeżeli jednak nastąpi nieprzewidziane lądowanie, państwo wykonania nakazu europejskiego dostarcza niezwłocznie dane, o których mowa w § 2; przepis § 3 stosuje się odpowiednio.
 
